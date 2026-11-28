@@ -2,10 +2,10 @@
 title: "Global Markets"
 date: "2026-11-28"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Nov 28, 4:53 PM ET"
+data_as_of: "Market data as of Nov 28, 5:18 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 28, 4:53 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 28, 5:18 PM ET - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">23.81</span><span class="gm-sub">1d <span class="down">-11.16%</span> / 1w <span class="down">-33.66%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.49%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
@@ -94,6 +94,7 @@ data_as_of: "Market data as of Nov 28, 4:53 PM ET"
 <tbody>
 <tr><td data-v="United Kingdom"><a href="/markets/united-kingdom/">United Kingdom</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="5.14">5.14</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="1.3"><span class="up">+1.3</span></td><td class="num" data-v="29">+29</td></tr>
 <tr><td data-v="France"><a href="/markets/france/">France</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="4.74">4.74</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="-0.4"><span class="down">-0.4</span></td><td class="num" data-v="-11">-11</td></tr>
+<tr><td data-v="Germany"><a href="/markets/germany/">Germany</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="3.29">3.29</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="4.0"><span class="up">+4.0</span></td><td class="num" data-v="-156">-156</td></tr>
 <tr><td data-v="Eurozone"><a href="/markets/eurozone/">Eurozone</a></td><td class="num" data-v="2.96">2.96</td><td class="num" data-v="3.27">3.27</td><td class="num" data-v="3.53">3.53</td><td class="num" data-v="-4.6"><span class="down">-4.6</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="Italy"><a href="/markets/italy/">Italy</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="4.59">4.59</td><td class="num" data-v="5.15">5.15</td><td class="num" data-v="-0.5"><span class="down">-0.5</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="Spain"><a href="/markets/spain/">Spain</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="3.85">3.85</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="-2.0"><span class="down">-2.0</span></td><td class="num" data-v="-100">-100</td></tr>
@@ -110,6 +111,7 @@ data_as_of: "Market data as of Nov 28, 4:53 PM ET"
 <tr><td data-v="Japan"><a href="/markets/japan/">Japan</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="2.7">2.70</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="-0.9"><span class="down">-0.9</span></td><td class="num" data-v="-215">-215</td></tr>
 <tr><td data-v="China"><a href="/markets/china/">China</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="1.6">1.60</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="0.6"><span class="up">+0.6</span></td><td class="num" data-v="-325">-325</td></tr>
 <tr><td data-v="Hong Kong"><a href="/markets/hong-kong/">Hong Kong</a></td><td class="num" data-v="3.35">3.35</td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td></tr>
+<tr><td data-v="South Korea"><a href="/markets/south-korea/">South Korea</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="3.83">3.83</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="4.5"><span class="up">+4.5</span></td><td class="num" data-v="-102">-102</td></tr>
 <tr><td data-v="Taiwan"><a href="/markets/taiwan/">Taiwan</a></td><td class="num" data-v="1.54">1.54</td><td class="num" data-v="2.03">2.03</td><td class="num" data-v="1.89">1.89</td><td class="num" data-v="0.0"><span class="up">+0.0</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="Australia"><a href="/markets/australia/">Australia</a></td><td class="num" data-v="4.83">4.83</td><td class="num" data-v="5.08">5.08</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="-0.4"><span class="down">-0.4</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="Singapore"><a href="/markets/singapore/">Singapore</a></td><td class="num" data-v="1.86">1.86</td><td class="num" data-v="2.21">2.21</td><td class="num" data-v="2.25">2.25</td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td></tr>

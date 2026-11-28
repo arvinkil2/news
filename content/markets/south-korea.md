@@ -2,15 +2,20 @@
 title: "South Korea"
 date: "2026-11-28"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Korea, refreshed every 15 minutes."
-data_as_of: "Nov 28, 4:53 PM ET"
+data_as_of: "Nov 28, 5:18 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 28, 4:53 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 28, 5:18 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>KOSPI (index)</td><td class="num">4,916 <span class="gm-sub-inline">as of 2026-11-27</span></td><td class="num"><span class="up">+4.34%</span></td><td class="num"><span class="up">+0.94%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,8.8 4.2,2.0 8.3,3.4 12.5,7.1 16.7,4.8 20.9,8.6 25.0,8.0 29.2,13.5 33.4,19.4 37.6,20.1 41.7,16.1 45.9,13.6 50.1,14.2 54.3,15.2 58.4,18.6 62.6,21.1 66.8,19.2 71.0,18.0 75.1,22.9 79.3,25.8 83.5,20.4 87.7,26.0 91.8,25.7 96.0,22.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Korea (EWY)</td><td class="num">$135.86 <span class="gm-sub-inline">as of 2026-11-27</span></td><td class="num"><span class="up">+5.16%</span></td><td class="num"><span class="up">+0.94%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,4.3 9.1,9.3 13.7,10.0 18.3,8.1 22.9,9.8 27.4,21.3 32.0,18.3 36.6,15.4 41.1,17.0 45.7,12.2 50.3,13.6 54.9,15.0 59.4,18.5 64.0,19.2 68.6,18.4 73.1,19.6 77.7,26.0 82.3,19.0 86.9,21.8 91.4,22.7 96.0,18.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/KRW</td><td class="num">1,334 <span class="gm-sub-inline">as of 2026-11-28</span></td><td class="num"><span class="up">+0.72%</span></td><td class="num"><span class="up">+0.77%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.0,24.7 8.0,16.1 12.0,17.6 16.0,25.5 20.0,13.3 24.0,14.5 28.0,16.3 32.0,6.0 36.0,2.0 40.0,13.9 44.0,15.2 48.0,18.7 52.0,20.3 56.0,20.6 60.0,19.1 64.0,20.8 68.0,22.4 72.0,19.7 76.0,13.6 80.0,15.7 84.0,14.7 88.0,14.5 92.0,14.1 96.0,20.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
+<h2>Sovereign yields</h2>
+<table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
+<tr><td>10Y benchmark yield</td><td class="num">3.83 <span class="unit">%</span></td><td class="num"><span class="up">+4.5</span> <span class="unit">bp</span></td><td class="num"><span class="down">-2.1</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 3.3,3.5 6.6,4.4 9.9,4.7 13.2,8.0 16.6,9.1 19.9,11.6 23.2,7.4 26.5,8.7 29.8,12.7 33.1,11.5 36.4,13.0 39.7,14.9 43.0,19.1 46.3,21.2 49.7,20.6 53.0,21.3 56.3,15.9 59.6,16.6 62.9,13.1 66.2,14.1 69.5,14.9 72.8,14.5 76.1,16.3 79.4,21.0 82.8,22.6 86.1,23.1 89.4,26.0 92.7,24.6 96.0,22.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+</tbody></table>
+<p class="gm-method">10Y benchmark yield as of 2026-11-27 (Korea Exchange), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-bank-of-korea-hikes-base-rate-3-25-percent/">Bank of Korea raises base rate to 3.25 percent in split vote</a></p>
