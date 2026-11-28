@@ -27,6 +27,7 @@
 {{ else }}
 <div class="dateline">Today's briefing - {{ $latest.Key | time.Format "Monday, January 2, 2006" }}</div>
 {{ end }}
+{{ with .Site.Data.newsroom }}{{ with .last_checked }}<div class="dateline">Last checked {{ (. | time.AsTime).Format "3:04 PM" }}</div>{{ end }}{{ end }}
 {{ $top := where (where $ordered "Params.featured" true) "Params.movers_note" "!=" true }}
 {{ if $bumped }}{{ $top = where $top "Params.update_bump" "!=" true }}{{ end }}
 {{ if $top }}
