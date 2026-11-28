@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:28:31.378384-05:00",
+ "updated": "2026-11-28T16:44:58.882996-05:00",
  "volatility": {
   "vix": {
    "value": 23.81,
@@ -4809,7 +4809,7 @@
   }
  ],
  "errors": [
-  "Poland index (^WIG20): yahoo ^WIG20: <urlopen error timed out>",
+  "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
   "Saudi Arabia index (^TASI.SR): not enough data",
   "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
