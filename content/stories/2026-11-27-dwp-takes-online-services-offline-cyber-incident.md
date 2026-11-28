@@ -1,7 +1,7 @@
 ---
 title: "DWP takes online services offline after cyber incident"
 date: 2026-11-27T06:42:46-05:00
-last_updated: 2026-11-27T06:42:46-05:00
+last_updated: 2026-11-28T15:04:15-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
@@ -23,10 +23,20 @@ sources:
     publisher: "Infosecurity Magazine"
     url: "https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/"
     published: "2026-11-27"
+  - title: "DWP confirms it was targeted by cyber attack"
+    publisher: "Press Association, via Glasgow Times"
+    url: "https://www.glasgowtimes.co.uk/news/national/26771872.dwp-confirms-targeted-cyber-attack/"
+    published: "2026-11-28"
+  - title: "UK pensions department confirms cyberattack"
+    publisher: "Deutsche Welle"
+    url: "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-xml-mrss"
+    published: "2026-11-28"
 tags: []
-data_as_of: "Department for Work and Pensions notice on GOV.UK, published November 27, 2026 at 08:11 UTC, read in full; service detail from Civil Service World and Infosecurity Magazine reporting of November 27, 2026. The DWP has not stated the nature of the incident or whether any data was accessed. Developing item."
+data_as_of: "Department for Work and Pensions notice on GOV.UK, published November 27, 2026 at 08:11 UTC, read in full; service detail from Civil Service World and Infosecurity Magazine reporting of November 27, 2026. Confirmation that the incident was a deliberate attack from a DWP spokesperson quoted by the Press Association on November 28, 2026, and Deutsche Welle reporting of November 28, 2026. Developing item."
 update_bump: true
 ---
+
+**Latest:** The DWP confirmed on Saturday that the incident was a deliberate cyber attack, saying it had experienced an attempt to gain unauthorised access to its systems. Officials said there was no evidence that any personal details were compromised, that benefit and pension payments continue as normal, and that several online services, including the state pension, universal credit and Personal Independence Payment portals, remained offline on Saturday while the department, the National Cyber Security Centre and the Government Cyber Co-ordination Centre investigate who was behind the attack.
 
 The Department for Work and Pensions said on Friday that it had taken some of its online services offline as a precaution after identifying a cyber incident affecting its systems. The department is working with the National Cyber Security Centre and the Government Cyber Coordination Centre to investigate and restore services, and said regular benefit and pension payments are not affected and will be paid as normal.
 
