@@ -1,16 +1,20 @@
 ---
 title: "Six killed in Bangladesh unrest ahead of Hasina return"
 date: 2026-11-22T01:41:23-05:00
-last_updated: 2026-11-24T04:44:13-05:00
+last_updated: 2026-11-29T04:09:36-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "Sheikh Hasina has named December 16, Bangladesh's Victory Day, as her return date from exile in Delhi and has asked the government to arrange her flight, while a state minister said she would be brought back in handcuffs."
+lede: "One man was killed on November 29 in clashes between Awami League supporters and ruling BNP activists in and around Gopalganj, Sheikh Hasina's hometown, as her banned party called a two-day nationwide strike ahead of her planned December return from exile."
 why_it_matters: "Hasina was sentenced to death in absentia last year over the 2024 crackdown and denies the charges, so a December 16 return on the government's terms or hers sets up a direct confrontation between the BNP government and the banned Awami League, whose supporters have kept up protests and shutdown calls."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return"
+    publisher: "AFP, via Arab News"
+    url: "https://www.arabnews.com/world/one-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return-3014463"
+    published: "2026-11-29"
   - title: "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December"
     publisher: "BBC News"
     url: "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo"
@@ -28,9 +32,11 @@ sources:
     url: "https://bharataffairs.com/article/bangladesh-violent-protests-arson-sheikh-hasina-return"
     published: "2026-11-19"
 tags: []
-data_as_of: "Latest update: BBC News report of November 24, 2026, read in full, carrying the statement by Hasina's spokesperson Syed Mozammel Ali and State Minister for Foreign Affairs Humayun Kabir's response at a Tuesday press briefing; the December 16 date is corroborated by Al Jazeera, Arab News and Deutsche Welle headlines in the same pool. Earlier reporting: Reuters carried by CGN Today on November 19, 2026, with the six-death toll from Bangladeshi media as reported by Pakistan Point News on November 21, 2026 and further detail from The Bharat Affairs, all read in full. Developing item."
+data_as_of: "Latest update: AFP report of November 29, 2026, carried by Arab News and read in full; AFP reporters witnessed the Gopalganj clashes and the death and police account are from senior police officer Md Zakaria Rahman as quoted by AFP; no injury count was reported. Earlier update: BBC News report of November 24, 2026, read in full, carrying the statement by Hasina's spokesperson Syed Mozammel Ali and State Minister for Foreign Affairs Humayun Kabir's response at a Tuesday press briefing; the December 16 date is corroborated by Al Jazeera, Arab News and Deutsche Welle headlines in the same pool. Earlier reporting: Reuters carried by CGN Today on November 19, 2026, with the six-death toll from Bangladeshi media as reported by Pakistan Point News on November 21, 2026 and further detail from The Bharat Affairs, all read in full. Developing item."
 update_bump: true
 ---
+
+**Latest, November 29.** Awami League supporters clashed with activists of the ruling Bangladesh Nationalist Party in Gopalganj, Hasina's hometown, on Sunday, and one man, Ibrahim Sepahi, believed to be an Awami League activist, was killed in related violence in Shariatpur district, about 80 kilometres from Gopalganj. Senior police officer Md Zakaria Rahman told AFP there was an exchange of Molotov cocktails during the clash and Sepahi died on the way to hospital. Rival groups had gathered overnight near a Padma Bridge link connecting the southwest with Dhaka, and mobs set fire to several shops, roadside stalls and motorcycles; hundreds of extra paramilitary troops were deployed in Gopalganj, where most shops were shut on Sunday. The Awami League, whose activities are banned, has called a two-day nationwide strike against what it calls political retribution. No injury count was reported.
 
 Latest: Sheikh Hasina said on Tuesday, through her spokesperson Syed Mozammel Ali, that she plans to return to Bangladesh on December 16 and called on the government to arrange her air transport from Delhi to Dhaka, arguing she was forced into exile in violation of the constitution. December 16 is Victory Day, marking the end of the 1971 war of independence led by her father, Sheikh Mujibur Rahman. State Minister for Foreign Affairs Humayun Kabir dismissed a return on her own terms, telling a press briefing she would not arrive as an ordinary passenger and would be brought back in handcuffs. Hasina was sentenced to death in absentia last year for crimes against humanity over the crackdown that ended her rule, a verdict she denies, and India's foreign ministry did not immediately respond to a request for comment.
 
