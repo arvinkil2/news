@@ -1,7 +1,7 @@
 ---
 title: "Myanmar airstrikes kill at least 59 in three days, Yonhap tally says"
 date: 2026-11-28T09:43:36-05:00
-last_updated: 2026-11-28T22:23:52-05:00
+last_updated: 2026-11-29T10:46:00-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -31,12 +31,16 @@ sources:
     publisher: "NOS, in Dutch"
     url: "https://nos.nl/l/2641473"
     published: "2026-11-29"
+  - title: "Army airstrikes in Myanmar: dozens dead reported"
+    publisher: "ORF, in German"
+    url: "https://orf.at/stories/3449604/"
+    published: "2026-11-29"
 tags: []
-data_as_of: "AFP report published November 28, 2026, read in full via a syndicated copy after the Arab News page could not be read directly. Update November 28: Yonhap report published November 29, 2026, in Korean, and NOS report published November 29, 2026, in Dutch, both read in full. Casualty figures rest on witnesses, rescuers, a local funeral group and the National Unity Government in exile, relayed by AFP, Reuters and the BBC; no toll has been independently verified and Myanmar's military government has not commented on the strikes. Developing item."
+data_as_of: "AFP report published November 28, 2026, read in full via a syndicated copy after the Arab News page could not be read directly. Update November 28: Yonhap report published November 29, 2026, in Korean, and NOS report published November 29, 2026, in Dutch, both read in full. Update November 29: ORF report published November 29, 2026, in German, read in full via the estate browser route. Casualty figures rest on witnesses, rescuers, a local funeral group and the National Unity Government in exile, relayed by AFP, Reuters and the BBC; no toll has been independently verified and Myanmar's military government has not commented on the strikes. Developing item."
 update_bump: true
 ---
 
-**Latest:** Yonhap, citing AFP and Reuters, put the toll from four military airstrikes over three days at at least 59 dead: 21 at the Moe Bye wedding venue, nine at a market in Mrauk-U in Rakhine state, several more in a second Rakhine strike late on Saturday, and 20 civilians and nine rebel fighters in the November 26 strike on a school and temple complex in Magway region. NOS, the Dutch public broadcaster, put the Rakhine toll at at least ten. The National Unity Government condemned the attacks as a war crime and a violation of the Geneva Conventions, saying they were carried out without provocation. NOS, citing The Guardian, said a pro-government Telegram account claimed the school strike followed a tip-off that People's Defence Force members were meeting there.
+**Latest, November 29:** ORF, the Austrian public broadcaster, citing eyewitnesses and agency reports, put the weekend toll at about 50 dead, including 29 in Rakhine state: 10 at the Mrauk-U market and 19 in a second attack there on Saturday evening. Yonhap, citing AFP and Reuters, put the toll from four military airstrikes over three days at at least 59 dead: 21 at the Moe Bye wedding venue, nine at a market in Mrauk-U in Rakhine state, several more in a second Rakhine strike late on Saturday, and 20 civilians and nine rebel fighters in the November 26 strike on a school and temple complex in Magway region. NOS, the Dutch public broadcaster, put the Rakhine toll at at least ten. The National Unity Government condemned the attacks as a war crime and a violation of the Geneva Conventions, saying they were carried out without provocation. NOS, citing The Guardian, said a pro-government Telegram account claimed the school strike followed a tip-off that People's Defence Force members were meeting there.
 
 The BBC reported a third strike on Saturday evening, on a residential area of Mrauk-U in Rakhine state, in western Myanmar, reportedly killing more than 10 people and injuring about 20. Mrauk-U is controlled by the Arakan Army, one of the strongest ethnic armed groups fighting the military. The BBC, citing rescuers, also put the wedding venue toll at at least 21 confirmed dead and at least 35 injured, and said Myanmar's military led government had not commented on the strikes.
 
