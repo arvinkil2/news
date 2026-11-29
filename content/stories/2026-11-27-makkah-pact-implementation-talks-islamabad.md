@@ -1,7 +1,7 @@
 ---
 title: "Pakistan deploys troops to Saudi Arabia under Makkah pact"
 date: 2026-11-27T15:04:02-05:00
-last_updated: 2026-11-29T03:23:32-05:00
+last_updated: 2026-11-29T13:08:17-05:00
 beats: ["politics"]
 regions: ["middle-east", "asia-pacific"]
 status: "developing"
@@ -19,14 +19,20 @@ sources:
     publisher: "Arab News"
     url: "https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460"
     published: "2026-11-29"
+  - title: "Pakistan confirms Saudi Arabia troop deployment under defense pact"
+    publisher: "Deutsche Welle, with AFP and AP"
+    url: "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629"
+    published: "2026-11-29"
 tags: []
-data_as_of: "Arab News report of November 29, 2026, read in full via the estate browser route, reporting a statement by Pakistan's Inter-Services Public Relations; the military disclosed no troop number, unit, station or duration. Single source, a Saudi state-aligned outlet, so the item is graded C. Earlier: Arab News report of November 27, 2026 on the Islamabad talks. Developing item."
+data_as_of: "Arab News report of November 29, 2026, read in full via the estate browser route, reporting a statement by Pakistan's Inter-Services Public Relations; the military disclosed no troop number, unit, station or duration. Single source, a Saudi state-aligned outlet, so the item is graded C. Earlier: Arab News report of November 27, 2026 on the Islamabad talks. Update November 29 (afternoon): Deutsche Welle report published November 29, 2026, read in full via the estate browser route, corroborated the deployment and added the holy-sites protection aim and the Houthi official's response. Developing item."
 update_bump: true
 ---
 
 ## Latest
 
 Pakistan announced on Sunday, November 29, that it is deploying army troops to Saudi Arabia to strengthen the Kingdom's defensive capabilities, Arab News reported, citing a statement by the military's media wing, Inter-Services Public Relations. The military said the troops would serve inside Saudi territory under the two countries' defence cooperation framework, but disclosed no number, unit, station or duration. A send-off ceremony was held on November 28, attended by Defence Minister Khawaja Muhammad Asif and Saudi Ambassador Rajeh Albugamy.
+
+Deutsche Welle, citing the same military statement, reported that the protection of mosques and other important religious sites in Mecca and Medina was one stated aim of the deployment, and called it Pakistan’s first known deployment under the pact. In a statement late on Saturday, senior Houthi official Mohamed Ali al-Houthi criticised Pakistan and Turkiye over the alliance, accusing it of ignoring what he called Saudi aggression and the blockade in Yemen.
 
 The deployment follows the November 27 Islamabad talks on implementing the Makkah pact and a pledge there to intensify efforts to help Saudi Arabia defend itself amid continued Houthi attacks on the Kingdom. Pakistan has said it will defend Saudi territory but has ruled out attacking the Houthis inside Yemen; it previously sent fighter jets and support aircraft to Saudi Arabia in April under a separate bilateral agreement.
 
