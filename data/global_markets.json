@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:08:10.021518-05:00",
+ "updated": "2026-11-28T22:21:23.503109-05:00",
  "volatility": {
   "vix": {
    "value": 23.81,
@@ -4853,8 +4853,7 @@
   }
  ],
  "errors": [
-  "Germany y10 (official:DE): official official:DE: Remote end closed connection without response",
-  "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
+  "Poland index (^WIG20): yahoo ^WIG20: <urlopen error timed out>",
   "Saudi Arabia index (^TASI.SR): not enough data",
   "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
