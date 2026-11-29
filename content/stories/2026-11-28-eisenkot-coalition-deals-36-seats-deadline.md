@@ -1,7 +1,7 @@
 ---
 title: "Eisenkot signs two coalition deals, still 25 seats short"
 date: 2026-11-28T07:05:26-05:00
-last_updated: 2026-11-28T14:41:45-05:00
+last_updated: 2026-11-28T22:47:27-05:00
 beats: ["politics"]
 regions: ["middle-east"]
 status: "story"
@@ -23,11 +23,17 @@ sources:
     publisher: "NPR"
     url: "https://www.kdlg.org/2026-11-27/israels-rival-factions-consider-coalition-deals-as-government-deadlock-continues"
     published: "2026-11-27"
+  - title: "Netanyahu proposes rotational govt as he fights for survival"
+    publisher: "Al Jazeera"
+    url: "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss"
+    published: "2026-11-29"
 tags: []
-data_as_of: "Netanyahu statement and Eisenkot response reported by Reuters on November 28, 2026, read in full via a syndicated copy. Coalition agreements announced November 26 to 27, 2026; mandate deadline December 6, 2026, extendable by 14 days. Seat counts from the October 27, 2026 election results."
+data_as_of: "Netanyahu statement and Eisenkot response reported by Reuters on November 28, 2026, read in full via a syndicated copy. Coalition agreements announced November 26 to 27, 2026; mandate deadline December 6, 2026, extendable by 14 days. Seat counts from the October 27, 2026 election results. Change bloc reaction and Bennett conditions from Al Jazeera reporting of November 29, 2026, viewed in full."
 ---
 
-**Latest:** Prime Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, offering to go second in a rotation agreement between Likud and Eisenkot's Yashar party, Reuters reported. Netanyahu said in a statement that he should lead the government but that, given the magnitude of the existential threat and the possibility that a government could be formed that is not able to deal with this danger, his responsibility as a leader required him to put everything aside. Eisenkot replied that Yashar's negotiating team had for weeks tried to conduct a real, sincere and accelerated negotiation with Likud but faced refusal and evasion, and he invited Netanyahu to serious negotiations on the core lines and policy issues.
+**Latest:** Al Jazeera reported late Saturday that most of Eisenkot's change bloc partners have rejected Netanyahu's rotation proposal, calling it a manoeuvre to stay in power and sabotage Eisenkot's coalition effort, while Naftali Bennett, who has pushed hardest in the bloc for a unity agreement, welcomed it with conditions that include an independent commission of inquiry and legislation setting an eight-year term limit on the premiership. Netanyahu and Eisenkot are due to meet on Sunday to discuss the proposals.
+
+**Earlier:** Prime Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, offering to go second in a rotation agreement between Likud and Eisenkot's Yashar party, Reuters reported. Netanyahu said in a statement that he should lead the government but that, given the magnitude of the existential threat and the possibility that a government could be formed that is not able to deal with this danger, his responsibility as a leader required him to put everything aside. Eisenkot replied that Yashar's negotiating team had for weeks tried to conduct a real, sincere and accelerated negotiation with Likud but faced refusal and evasion, and he invited Netanyahu to serious negotiations on the core lines and policy issues.
 
 Gadi Eisenkot, the centrist Yashar leader tasked with forming Israel's next government, has signed coalition agreements with two parties this week, the right-wing Yisrael Beiteinu of Avigdor Liberman on Tuesday and the left-leaning Democrats of Yair Golan on Thursday. Together the three parties hold 36 seats in the 120-member Knesset, well short of the 61 needed for a majority.
 
