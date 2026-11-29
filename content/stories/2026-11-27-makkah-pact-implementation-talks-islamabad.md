@@ -1,13 +1,13 @@
 ---
-title: "Saudi Arabia, Pakistan and Turkiye open Makkah pact talks"
+title: "Pakistan deploys troops to Saudi Arabia under Makkah pact"
 date: 2026-11-27T15:04:02-05:00
-last_updated: 2026-11-27T15:04:02-05:00
+last_updated: 2026-11-29T03:23:32-05:00
 beats: ["politics"]
 regions: ["middle-east", "asia-pacific"]
 status: "developing"
 developing: true
-lede: "Saudi Arabia, Pakistan and Turkiye opened two days of talks in Islamabad on November 27 on putting their Makkah mutual defence pact into practice, as Turkiye completed ratification of the agreement the same day."
-why_it_matters: "The pact, signed in Makkah on August 7, treats an armed attack on any one of the three as an attack on all; the Islamabad committee meeting is where that pledge starts acquiring machinery, with the Saudi-Houthi conflict on the agenda."
+lede: "Pakistan announced on November 29 that it is deploying army troops to Saudi Arabia to strengthen the Kingdom's defences, days after the Islamabad talks on putting the Makkah mutual defence pact into practice."
+why_it_matters: "This is the first troop deployment under the Makkah pact, which treats an armed attack on any member as an attack on all: the August pledge now has Pakistani soldiers on Saudi soil while Houthi attacks on the Kingdom continue."
 featured: false
 evidence_grade: "C"
 sources:
@@ -15,10 +15,20 @@ sources:
     publisher: "Arab News"
     url: "https://www.arabnews.com/saudi-arabia/saudi-arabia-pakistan-turkiye-hold-makkah-defense-pact-talks-in-islamabad-3014266"
     published: "2026-11-27"
+  - title: "Pakistan deploys troops to Saudi Arabia amid heightened regional security concerns"
+    publisher: "Arab News"
+    url: "https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460"
+    published: "2026-11-29"
 tags: []
-data_as_of: "Arab News report of November 27, 2026, read in full via the estate browser route; single source, a Saudi state-aligned outlet reporting a Pakistani Foreign Office official, so the item is graded C. Developing item."
+data_as_of: "Arab News report of November 29, 2026, read in full via the estate browser route, reporting a statement by Pakistan's Inter-Services Public Relations; the military disclosed no troop number, unit, station or duration. Single source, a Saudi state-aligned outlet, so the item is graded C. Earlier: Arab News report of November 27, 2026 on the Islamabad talks. Developing item."
 update_bump: true
 ---
+
+## Latest
+
+Pakistan announced on Sunday, November 29, that it is deploying army troops to Saudi Arabia to strengthen the Kingdom's defensive capabilities, Arab News reported, citing a statement by the military's media wing, Inter-Services Public Relations. The military said the troops would serve inside Saudi territory under the two countries' defence cooperation framework, but disclosed no number, unit, station or duration. A send-off ceremony was held on November 28, attended by Defence Minister Khawaja Muhammad Asif and Saudi Ambassador Rajeh Albugamy.
+
+The deployment follows the November 27 Islamabad talks on implementing the Makkah pact and a pledge there to intensify efforts to help Saudi Arabia defend itself amid continued Houthi attacks on the Kingdom. Pakistan has said it will defend Saudi territory but has ruled out attacking the Houthis inside Yemen; it previously sent fighter jets and support aircraft to Saudi Arabia in April under a separate bilateral agreement.
 
 Saudi Arabia, Pakistan and Turkiye opened a two-day committee meeting in Islamabad on Friday, November 27, on how to implement the Makkah defence pact they signed on August 7, which commits each to treat an armed attack on one as an attack on all. A Pakistani Foreign Office official confirmed to Arab News that the committee meetings had started, without giving the agenda; Pakistan's defence minister Khawaja Asif had told AFP that the conflict between Saudi Arabia and Yemen's Houthis would be among the issues discussed.
 
