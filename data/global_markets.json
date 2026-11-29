@@ -1,7 +1,43 @@
 {
- "updated": "2026-11-29T05:54:47.743636-05:00",
+ "updated": "2026-11-29T06:18:40.150757-05:00",
  "volatility": {
-  "implied_daily_pct": null
+  "vix": {
+   "value": 23.81,
+   "change_1d": -11.16,
+   "change_1w": -33.66,
+   "change_unit": "%",
+   "history": [
+    17.52,
+    16.91,
+    17.2,
+    19.42,
+    21.15,
+    20.83,
+    16.61,
+    28.18,
+    25.64,
+    19.92,
+    19.46,
+    17.49,
+    18.7,
+    19.3,
+    22.91,
+    25.46,
+    24.56,
+    28.44,
+    35.89,
+    26.62,
+    26.36,
+    28.29,
+    26.8,
+    23.81
+   ],
+   "spark": "0.0,24.9 4.2,25.6 8.3,25.3 12.5,22.5 16.7,20.3 20.9,20.7 25.0,26.0 29.2,11.6 33.4,14.8 37.6,21.9 41.7,22.5 45.9,24.9 50.1,23.4 54.3,22.7 58.4,18.2 62.6,15.0 66.8,16.1 71.0,11.3 75.1,2.0 79.3,13.5 83.5,13.9 87.7,11.5 91.8,13.3 96.0,17.0",
+   "up_1d": false,
+   "move_flag": "suspect_break",
+   "as_of": "2026-11-27"
+  },
+  "implied_daily_pct": 1.49
  },
  "countries": [
   {
@@ -9,7 +45,41 @@
    "name": "United States",
    "group": "americas",
    "region_tag": "north-america",
-   "index": null,
+   "index": {
+    "value": 7297.49,
+    "change_1d": 1.6,
+    "change_1w": 1.7,
+    "change_unit": "%",
+    "history": [
+     7743.98,
+     7720.39,
+     7580.07,
+     7541.4,
+     7568.92,
+     7688.62,
+     7353.73,
+     7376.86,
+     7549.94,
+     7520.93,
+     7619.38,
+     7592.4,
+     7561.67,
+     7416.59,
+     7340.53,
+     7323.63,
+     7175.83,
+     6910.39,
+     7237.17,
+     7201.09,
+     7182.78,
+     7297.49
+    ],
+    "spark": "0.0,2.0 4.6,2.7 9.1,6.7 13.7,7.8 18.3,7.0 22.9,3.6 27.4,13.2 32.0,12.6 36.6,7.6 41.1,8.4 45.7,5.6 50.3,6.4 54.9,7.2 59.4,11.4 64.0,13.6 68.6,14.1 73.1,18.4 77.7,26.0 82.3,16.6 86.9,17.6 91.4,18.2 96.0,14.9",
+    "up_1d": true,
+    "as_of": "2026-11-27",
+    "label": "S&P 500",
+    "symbol": "^GSPC"
+   },
    "index2": {
     "value": 24129.5,
     "change_1d": 2.31,
@@ -4738,11 +4808,9 @@
   }
  ],
  "errors": [
-  "vix: yahoo ^VIX: <urlopen error timed out>",
-  "United States index (^GSPC): yahoo ^GSPC: <urlopen error timed out>",
-  "Poland index (^WIG20): yahoo ^WIG20: <urlopen error timed out>",
-  "Saudi Arabia index (^TASI.SR): yahoo ^TASI.SR: <urlopen error timed out>",
-  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: <urlopen error timed out>"
+  "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
+  "Saudi Arabia index (^TASI.SR): not enough data",
+  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
  "sofr": {
   "overnight": {
