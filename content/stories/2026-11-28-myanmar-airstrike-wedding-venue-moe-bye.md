@@ -1,13 +1,13 @@
 ---
-title: "Myanmar airstrike on wedding venue kills around 20"
+title: "Myanmar airstrikes kill at least 59 in three days, Yonhap tally says"
 date: 2026-11-28T09:43:36-05:00
-last_updated: 2026-11-28T14:25:36-05:00
+last_updated: 2026-11-28T22:23:52-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "Around 20 people were killed when a Myanmar military airstrike hit a wedding venue in Moe Bye, on the borders of Shan and Karenni states, on Saturday, witnesses told AFP, with a rescue organisation putting the toll at 21, including five children."
-why_it_matters: "It is the second mass casualty airstrike reported in Myanmar in three days, a week after the International Court of Justice found the country committed genocide against the Rohingya in 2017."
+lede: "At least 59 people have been killed in four Myanmar military airstrikes over three days, Yonhap reported, counting 21 dead at a wedding venue in Moe Bye, nine at a market in Mrauk-U and 29 in an earlier strike on a school and temple complex in Magway region."
+why_it_matters: "The strikes are the deadliest reported run of air attacks in Myanmar in days, a week after the International Court of Justice found the country committed genocide against the Rohingya in 2017, and the exiled National Unity Government has condemned them as a war crime."
 featured: false
 evidence_grade: "C"
 sources:
@@ -23,12 +23,22 @@ sources:
     publisher: "BBC"
     url: "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
     published: "2026-11-28"
+  - title: "Myanmar military carries out four airstrikes in areas in civil war with rebels, at least 59 dead"
+    publisher: "Yonhap News Agency, in Korean"
+    url: "https://www.yna.co.kr/view/AKR20261129024700104"
+    published: "2026-11-29"
+  - title: "Dozens reported dead in airstrikes on market and school in Myanmar"
+    publisher: "NOS, in Dutch"
+    url: "https://nos.nl/l/2641473"
+    published: "2026-11-29"
 tags: []
-data_as_of: "AFP report published November 28, 2026, read in full via a syndicated copy after the Arab News page could not be read directly. Single wire source based on witnesses; AFP said it could not independently verify the videos or pictures, and the Myanmar military could not be reached for comment. Developing item."
+data_as_of: "AFP report published November 28, 2026, read in full via a syndicated copy after the Arab News page could not be read directly. Update November 28: Yonhap report published November 29, 2026, in Korean, and NOS report published November 29, 2026, in Dutch, both read in full. Casualty figures rest on witnesses, rescuers, a local funeral group and the National Unity Government in exile, relayed by AFP, Reuters and the BBC; no toll has been independently verified and Myanmar's military government has not commented on the strikes. Developing item."
 update_bump: true
 ---
 
-**Latest:** The BBC reported a third strike on Saturday evening, on a residential area of Mrauk-U in Rakhine state, in western Myanmar, reportedly killing more than 10 people and injuring about 20. Mrauk-U is controlled by the Arakan Army, one of the strongest ethnic armed groups fighting the military. The BBC, citing rescuers, also put the wedding venue toll at at least 21 confirmed dead and at least 35 injured, and said Myanmar's military led government had not commented on the strikes.
+**Latest:** Yonhap, citing AFP and Reuters, put the toll from four military airstrikes over three days at at least 59 dead: 21 at the Moe Bye wedding venue, nine at a market in Mrauk-U in Rakhine state, several more in a second Rakhine strike late on Saturday, and 20 civilians and nine rebel fighters in the November 26 strike on a school and temple complex in Magway region. NOS, the Dutch public broadcaster, put the Rakhine toll at at least ten. The National Unity Government condemned the attacks as a war crime and a violation of the Geneva Conventions, saying they were carried out without provocation. NOS, citing The Guardian, said a pro-government Telegram account claimed the school strike followed a tip-off that People's Defence Force members were meeting there.
+
+The BBC reported a third strike on Saturday evening, on a residential area of Mrauk-U in Rakhine state, in western Myanmar, reportedly killing more than 10 people and injuring about 20. Mrauk-U is controlled by the Arakan Army, one of the strongest ethnic armed groups fighting the military. The BBC, citing rescuers, also put the wedding venue toll at at least 21 confirmed dead and at least 35 injured, and said Myanmar's military led government had not commented on the strikes.
 
 Around 20 people were killed when a Myanmar military airstrike hit a wedding venue in a village in Moe Bye, on the borders of Shan and Karenni states, on Saturday, witnesses told AFP. One witness said he found 17 dead bodies at the scene, where preparations were under way for two displaced people to marry. The leader of the Nway Oo Yaung Chi Foundation, which helps displaced people in camps, said he could confirm 21 deaths, five of them children, and more than 40 wounded, and said a second bomb fell after rescuers arrived.
 
