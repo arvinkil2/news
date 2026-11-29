@@ -1,7 +1,7 @@
 ---
 title: "Spain's right bloc wins majority as Sanchez concedes"
 date: 2026-11-29T07:13:07-05:00
-last_updated: 2026-11-29T17:05:54-05:00
+last_updated: 2026-11-29T17:55:21-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
@@ -27,6 +27,10 @@ sources:
     publisher: "AFP, via Arab News"
     url: "https://www.arabnews.com/world/spanish-right-wins-majority-over-sanchez-in-key-vote-partial-results-3014534"
     published: "2026-11-29"
+  - title: "Spain's conservatives, right-wing on course to win snap election (live blog)"
+    publisher: "Deutsche Welle"
+    url: "https://www.dw.com/en/spain-s-conservatives-right-wing-on-course-to-win-snap-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss"
+    published: "2026-11-29"
   - title: "Primer: Spanish general election on 29th November 2026"
     publisher: "Newsquawk"
     url: "https://www.newsquawk.com/headlines/primer-spanish-general-election-on-29th-november-2026"
@@ -38,6 +42,8 @@ sources:
 tags: []
 data_as_of: "Election day, November 29, 2026. Update November 29 (evening): partial official results as reported by The Guardian live blog (its results graphic sourced to the Spanish interior ministry, read at 93.28 percent counted via the estate browser route) and by AFP via Arab News (two-thirds counted), both read in full via the estate browser route; Sanchez's concession reported by EFE via The Guardian. Seat figures are provisional and move as the count progresses. Earlier updates: RTVE poll published at poll close (8 p.m. CET) and interior ministry turnout figures, and three further exit polls (NC Report for La Razon, Sociometrica for Democrata, Demoscopia for ESdiario), all as reported by The Guardian live blog and read via the estate browser route. Earlier: final pre-election polling by 40dB for El Pais and Cadena SER and Target Point for El Debate, published before the polling cutoff."
 ---
+
+**Latest, November 29 (night):** Pedro Sanchez followed his phone concession with a public address to Socialist supporters, accepting the result and calling it a sad night, and telling supporters that the darkness would also be a new beginning and that his party would keep fighting it, according to Deutsche Welle's live coverage. Supporters were celebrating at the PP's Madrid headquarters, but Alberto Nunez Feijoo had not yet addressed them and Vox leader Santiago Abascal had not spoken when this update was written, so the terms on which the two right parties would govern together remain unstated. The seat figures in the latest count are unchanged in substance from the update below.
 
 **Latest, November 29 (evening):** The official count gave the right bloc a clear majority. With two-thirds of votes counted, the People's Party (PP) held 134 seats, the Socialists (PSOE) 117 and Vox 50, with the allied UPN-PP on 2, a bloc total of 186 against the 176 needed for a majority, according to The Guardian and AFP. With 93.28 percent counted, the Guardian's results graphic, sourced to the Spanish interior ministry, put the PP at 133 seats, the PSOE at 116 and Vox at 52, a bloc of 187 with UPN-PP. Pedro Sanchez conceded the election in a phone call to Alberto Nunez Feijoo, EFE reported; it was the two leaders' first call since April 2025. Final turnout surpassed 79 percent, the highest since 1982, according to AFP. In Washington, President Donald Trump, shown the result on Air Force One, called it great news for Spain. Neither Feijoo nor Vox leader Santiago Abascal had addressed supporters when this update was written, and the seat figures remain provisional until the count completes.
 
