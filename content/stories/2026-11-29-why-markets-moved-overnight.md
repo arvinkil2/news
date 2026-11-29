@@ -1,13 +1,13 @@
 ---
-title: "Why markets moved overnight"
+title: "Why markets are moving today"
 date: 2026-11-29T07:13:07-05:00
-last_updated: 2026-11-29T07:13:07-05:00
-kicker: "Overnight markets"
+last_updated: 2026-11-29T12:37:05-05:00
+kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "Miners led Friday's risk-on close, with silver miners up 7.44 percent and gold miners up 7.16 percent as the metals surge extended into the weekend."
-why_it_matters: "The weekend brings two scheduled resets, the OPEC+ ministerial meetings today and Spain's election count tonight, before markets reopen on Monday."
+lede: "OPEC+ ended its ministerial meeting on Sunday without setting new production levels, deferring the 2027 decision to June, while the market tables still carry Friday's risk-on close led by silver miners, up 7.44 percent, and gold miners, up 7.16 percent."
+why_it_matters: "Markets are closed for the weekend, so Monday's open is the first chance to price three of today's developments together: the OPEC+ rollover with Brent near $95, Spain's election count tonight, and ECB officials warming to another rate hike as soon as December."
 evidence_grade: "B"
 sources:
   - title: "Yahoo Finance market data"
@@ -15,13 +15,17 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-11-29"
 tags: []
-data_as_of: "Market close Friday, November 27, 2026"
+data_as_of: "Midday November 29, 2026"
 ---
 
-Silver miners rose 7.44 percent and gold miners 7.16 percent on Friday, the largest moves in the market tables, extending the metals surge covered in yesterday's edition: silver jumped about 10 percent in Friday's session and copper posted its biggest intraday gain since January. Today's commodities report carries the follow-through, with copper's weekly gain, its first since the week ended October 9, driven by short covering as risk appetite returned.
+Silver miners rose 7.44 percent and gold miners 7.16 percent, the two largest moves in the market tables. Both are Friday's closing moves carried over the weekend; no story in today's reporting explains the metals-miner surge, and today's mining report, covering an emerald auction, manganese and Nigerian mining risk, does not address it.
 
-Uranium miners rose 5.27 percent. No single uranium story appears in this morning's reporting; the move sits alongside the week's nuclear developments, including Taiwan's referendum vote to end its nuclear-free policy, covered on November 27, and Friday's broad bid for miners.
+Corn rose 5.29 percent and wheat 4.51 percent. Wheat links to today's commodities report, "Commodities also notable: shipping risk, wheat and floating LNG", which records EU wheat extending its gains on Black Sea disruption. Corn is the opposite case: today's story "Ukraine corn prices fall to lowest since 2022 invasion" reports Ukrainian farm-gate prices at about $70 to $85 a tonne, cut off from world prices by export logistics costs and limited storage, so it explains the gap between Ukrainian and world prices rather than the rise in the futures table itself.
 
-Tesla rose 5.22 percent and semiconductors 4.76 percent as the AI complex recovered further from this month's selloff, the same rebound in risk appetite that traders cited for copper's short covering. Copper miners rose 4.57 percent and the lithium and battery group 4.56 percent, tracking the metal itself. Amazon rose 3.96 percent, with US online Black Friday spending up 11 percent to a record $13.1 billion in Adobe Analytics data reported in this morning's pool.
+Uranium miners rose 5.27 percent. No story in today's reporting explains the move.
 
-The cross-market read is a risk-on Friday that the weekend has not disturbed: miners and growth shares led, the dollar was little changed, and the two scheduled events that could reset the tone, today's OPEC+ ministerial meetings and Spain's election count tonight, both land before Monday's open.
+Tesla rose 5.22 percent and semiconductors 4.76 percent. Today's technology report, "Technology also notable: data centre finance and AI disputes", and the FCC's authorisation of SpaceX's orbital data centres cover the AI build-out around these names, but no story in today's reporting explains Friday's share-price moves directly.
+
+Copper miners rose 4.57 percent and the lithium and battery group 4.56 percent. No story in today's reporting explains either move; both track Friday's broad bid for miners in the tables.
+
+The cross-market read is unchanged from Friday's close, because nothing has traded since: the tone was risk-on, with miners and growth shares leading, Treasury yields higher on the day with the 10-year at 4.94 percent, and the dollar little changed. What has changed over the weekend is the news waiting for Monday: OPEC+ deferred its 2027 production decision to June 2027 in today's story "OPEC+ defers 2027 production decision to June, endorses capacity review", Spain is voting in a snap election, and ECB officials are warming to more hikes in December.
