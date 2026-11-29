@@ -1,7 +1,7 @@
 ---
 title: "Taiwan votes in local elections watched in Beijing"
 date: 2026-11-28T00:24:36-05:00
-last_updated: 2026-11-28T11:04:34-05:00
+last_updated: 2026-11-29T00:03:03-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -32,11 +32,17 @@ sources:
     publisher: "The Guardian"
     url: "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
     published: "2026-11-28"
+  - title: "China advierte que 'reunificación' con Taiwán es 'inevitable'"
+    publisher: "Deutsche Welle (Spanish), citing EFE and Reuters"
+    url: "https://www.dw.com/es/el-gobierno-de-china-advierte-que-reunificación-con-taiwán-es-inevitable-tras-los-comicios-locales/a-80088947"
+    published: "2026-11-29"
 tags: []
-data_as_of: "Election day November 28, 2026; Reuters count reporting read in full via SRN News, Al Jazeera report read in full earlier today, AFP concession report and Reuters concession flash read in full this run; Guardian results report read in full this run via a syndicated copy (the Guardian site itself is blocked to this reader). Figures are media vote counts, not Central Election Commission certification. Developing item."
+data_as_of: "Election day November 28, 2026; Reuters count reporting read in full via SRN News, Al Jazeera report read in full earlier today, AFP concession report and Reuters concession flash read in full this run; Guardian results report read in full this run via a syndicated copy (the Guardian site itself is blocked to this reader); Deutsche Welle report on Beijing's response read in full on November 29, in Spanish, citing EFE and Reuters. Figures are media vote counts, not Central Election Commission certification. Developing item."
 ---
 
-**Latest.** With counting well advanced, the DPP had won at least nine of Taiwan's 22 mayoral and county magistrate races, up from five in 2022 and its best local election result in a decade, according to the Guardian. The KMT won 10 races, down from 14, but retained Taipei and neighbouring New Taipei. President Lai Ching-te thanked voters for their support and trust in the DPP's candidates; China's Taiwan Affairs Office had not yet commented on the results.
+**Latest.** Beijing has now commented. Taiwan Affairs Office spokesperson Zhang Han said on Sunday that China had taken note of the results, that wanting peace, development, exchanges and cooperation was the majority view on the island, and that no change in Taiwan's political landscape could stop what she called the historical trend that the homeland must and inevitably will be reunified, according to Deutsche Welle, citing EFE and Reuters. The statement announced no new policy, deadline or measure, and repeated Beijing's standing pledges to deepen cross-strait exchanges while firmly combating separatist forces and opposing external interference. With counting further advanced, Deutsche Welle put the DPP at 10 of the 22 mayoralties, double its 2022 total, and the KMT at 11, three fewer than in 2022.
+
+With counting well advanced earlier, the DPP had won at least nine of Taiwan's 22 mayoral and county magistrate races, up from five in 2022 and its best local election result in a decade, according to the Guardian. The KMT won 10 races, down from 14, but retained Taipei and neighbouring New Taipei. President Lai Ching-te thanked voters for their support and trust in the DPP's candidates; China's Taiwan Affairs Office had not yet commented on the results at that point.
 
 The DPP's Puma Shen conceded defeat in the Taipei mayoral race on Saturday, handing a second term to the KMT incumbent Chiang Wan-an. Shen confirmed the result in front of supporters outside DPP headquarters in the capital after his campaign team announced it, and the ruling party separately confirmed its candidate had lost the race. The concession settles the capital, the most closely watched contest of the day, while counts elsewhere continued.
 
