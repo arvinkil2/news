@@ -1,7 +1,7 @@
 ---
 title: "Spain's right bloc wins majority as Sanchez concedes"
 date: 2026-11-29T07:13:07-05:00
-last_updated: 2026-11-29T17:55:21-05:00
+last_updated: 2026-11-29T22:12:11-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
@@ -39,9 +39,15 @@ sources:
     publisher: "Target Point for El Debate"
     url: "https://www.democrata.es/en/center-of-surveys-and-electoral-polls/general-elections/general-election-survey-the-psoe-narrows-the-gap-with-the-pp-and-the-right-is-left-between-186-and-194-seats-according-to-target-point"
     published: "2026-11-23"
+  - title: "Trump, Meloni hail Sanchez defeat as Spain's conservative party wins election"
+    publisher: "CNBC"
+    url: "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+    published: "2026-11-30"
 tags: []
 data_as_of: "Election day, November 29, 2026. Update November 29 (evening): partial official results as reported by The Guardian live blog (its results graphic sourced to the Spanish interior ministry, read at 93.28 percent counted via the estate browser route) and by AFP via Arab News (two-thirds counted), both read in full via the estate browser route; Sanchez's concession reported by EFE via The Guardian. Seat figures are provisional and move as the count progresses. Earlier updates: RTVE poll published at poll close (8 p.m. CET) and interior ministry turnout figures, and three further exit polls (NC Report for La Razon, Sociometrica for Democrata, Demoscopia for ESdiario), all as reported by The Guardian live blog and read via the estate browser route. Earlier: final pre-election polling by 40dB for El Pais and Cadena SER and Target Point for El Debate, published before the polling cutoff."
 ---
+
+**Latest, November 29 (late night):** Alberto Nunez Feijoo addressed supporters and promised to govern for all Spaniards, telling the crowd that governing does not mean seeking revenge when some called for Sanchez to be jailed, according to CNBC, which put the Interior Ministry tally at 132 seats for the PP and 52 for Vox, a combined 184, with the PSOE on 116. Italy's Giorgia Meloni congratulated Feijoo and Vox leader Santiago Abascal, Argentina's Javier Milei said freedom had won, European Commission President Ursula von der Leyen pledged to work with Feijoo, and France's Emmanuel Macron said France was ready to work toward a stronger Europe while thanking Sanchez. No PP-Vox coalition agreement has been announced.
 
 **Latest, November 29 (night):** Pedro Sanchez followed his phone concession with a public address to Socialist supporters, accepting the result and calling it a sad night, and telling supporters that the darkness would also be a new beginning and that his party would keep fighting it, according to Deutsche Welle's live coverage. Supporters were celebrating at the PP's Madrid headquarters, but Alberto Nunez Feijoo had not yet addressed them and Vox leader Santiago Abascal had not spoken when this update was written, so the terms on which the two right parties would govern together remain unstated. The seat figures in the latest count are unchanged in substance from the update below.
 
