@@ -2,14 +2,14 @@
 title: "Japan"
 date: "2026-11-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Japan, refreshed every 15 minutes."
-data_as_of: "Nov 29, 9:24 PM ET"
+data_as_of: "Nov 29, 10:08 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 29, 9:24 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 29, 10:08 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Nikkei 225 (index)</td><td class="num">59,410 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+1.19%</span></td><td class="num"><span class="up">+5.27%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,2.7 10.1,5.9 15.2,9.7 20.2,22.5 25.3,17.8 30.3,11.9 35.4,9.1 40.4,10.7 45.5,9.5 50.5,14.7 55.6,17.5 60.6,16.9 65.7,15.5 70.7,26.0 75.8,18.3 80.8,24.0 85.9,22.3 90.9,18.0 96.0,15.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Nikkei 225 (index)</td><td class="num">59,465 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+1.28%</span></td><td class="num"><span class="up">+5.37%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,2.7 10.1,5.9 15.2,9.7 20.2,22.5 25.3,17.8 30.3,11.9 35.4,9.1 40.4,10.7 45.5,9.5 50.5,14.7 55.6,17.5 60.6,16.9 65.7,15.5 70.7,26.0 75.8,18.3 80.8,24.0 85.9,22.3 90.9,18.0 96.0,15.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Japan (EWJ)</td><td class="num">$89.07 <span class="gm-sub-inline">as of 2026-11-27</span></td><td class="num"><span class="up">+2.09%</span></td><td class="num"><span class="up">+2.37%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,2.1 9.1,6.3 13.7,6.5 18.3,7.0 22.9,4.3 27.4,16.0 32.0,16.0 36.6,9.3 41.1,11.6 45.7,8.0 50.3,9.3 54.9,8.7 59.4,12.7 64.0,15.1 68.6,16.4 73.1,18.6 77.7,26.0 82.3,18.8 86.9,19.3 91.4,18.1 96.0,14.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/JPY</td><td class="num">159.41 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.08%</span></td><td class="num"><span class="down">-0.30%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.9 4.6,24.2 9.1,21.8 13.7,16.2 18.3,17.3 22.9,26.0 27.4,18.0 32.0,21.1 36.6,13.8 41.1,3.4 45.7,2.0 50.3,3.0 54.9,5.6 59.4,5.7 64.0,7.0 68.6,3.7 73.1,11.5 77.7,10.7 82.3,8.2 86.9,8.7 91.4,8.0 96.0,6.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/JPY</td><td class="num">159.48 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.12%</span></td><td class="num"><span class="down">-0.34%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.9 4.6,24.2 9.1,21.8 13.7,16.2 18.3,17.3 22.9,26.0 27.4,18.0 32.0,21.1 36.6,13.8 41.1,3.4 45.7,2.0 50.3,3.0 54.9,5.6 59.4,5.7 64.0,7.0 68.6,3.7 73.1,11.5 77.7,10.7 82.3,8.2 86.9,8.7 91.4,8.0 96.0,6.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -19,11 +19,11 @@ data_as_of: "Nov 29, 9:24 PM ET"
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-japan-factory-output-falls-october/">Japan factory output falls 1.6 percent in October, missing forecasts</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-boj-ueda-core-inflation-could-top-3-percent/">Ueda warns Japan core inflation could top 3 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-27</span> <a href="/stories/2026-11-27-japan-anti-dumping-duties-steel-chemicals/">Japan makes steel and chemical anti-dumping duties definitive</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-rates-also-notable/">Rates also notable: RBI liquidity, Japan issuance, Fed speech</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-25</span> <a href="/stories/2026-11-25-rates-also-notable/">Rates also notable: JGB dialogue, Bank of Japan publications</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-25</span> <a href="/stories/2026-11-25-japan-india-missile-training-ranges-pact/">Japan to fire long-range missiles at Indian ranges under pact</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-24</span> <a href="/stories/2026-11-24-japan-life-insurers-bond-sale-losses/">Japan&#x27;s top life insurers book $7.5 billion in bond sale losses</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-24</span> <a href="/stories/2026-11-24-japan-pays-icc-dues-early-us-sanctions/">Japan to pay 2027 ICC dues early as US sanctions loom</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-24</span> <a href="/stories/2026-11-24-japan-spark-spread-positive-lng-buying/">Japan power prices restore gas margins, lifting LNG buying</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
