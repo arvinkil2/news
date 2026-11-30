@@ -2,13 +2,13 @@
 title: "China"
 date: "2026-11-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Nov 30, 3:46 PM ET"
+data_as_of: "Nov 30, 3:54 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 30, 3:46 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 30, 3:54 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,606 <span class="gm-sub-inline">as of 2026-11-27, stale</span></td><td class="num"><span class="up">+3.73%</span></td><td class="num"><span class="up">+2.06%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.2 4.8,7.8 9.6,11.2 14.4,2.4 19.2,2.0 24.0,6.6 28.8,5.3 33.6,4.9 38.4,3.0 43.2,5.8 48.0,8.2 52.8,11.8 57.6,13.8 62.4,13.5 67.2,14.6 72.0,19.6 76.8,19.0 81.6,17.9 86.4,26.0 91.2,26.0 96.0,11.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.8300 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.32%</span></td><td class="num"><span class="up">+3.94%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,13.8 4.8,11.8 9.6,12.5 14.4,3.9 19.2,2.0 24.0,2.6 28.8,4.1 33.6,5.7 38.4,7.4 43.2,11.1 48.0,11.8 52.8,13.9 57.6,16.5 62.4,18.9 67.2,22.0 72.0,26.0 76.8,21.9 81.6,23.6 86.4,24.4 91.2,18.1 96.0,18.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.7500 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.50%</span></td><td class="num"><span class="up">+3.76%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.8 5.1,12.5 10.1,3.9 15.2,2.0 20.2,2.6 25.3,4.1 30.3,5.7 35.4,7.4 40.4,11.1 45.5,11.8 50.5,13.9 55.6,16.5 60.6,18.9 65.7,22.0 70.7,26.0 75.8,21.9 80.8,23.6 85.9,24.4 90.9,18.1 96.0,19.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/CNY</td><td class="num">6.6517 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.18%</span></td><td class="num"><span class="up">+0.38%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.2 4.6,18.2 9.1,26.0 13.7,12.7 18.3,10.9 22.9,2.0 27.4,9.2 32.0,11.2 36.6,12.6 41.1,12.6 45.7,12.6 50.3,12.2 54.9,16.3 59.4,15.3 64.0,14.2 68.6,14.9 73.1,8.6 77.7,16.2 82.3,16.4 86.9,16.4 91.4,16.4 96.0,23.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
