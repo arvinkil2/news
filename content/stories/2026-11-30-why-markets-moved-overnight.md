@@ -1,12 +1,12 @@
 ---
-title: "Why markets moved overnight"
+title: "Why markets are moving today"
 date: 2026-11-30T07:12:12-05:00
-last_updated: 2026-11-30T07:12:12-05:00
-kicker: "Overnight markets"
+last_updated: 2026-11-30T12:44:25-05:00
+kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "Brent crude fell 7 percent as Gulf exports kept moving through the attacks, while grains, miners and technology shares led a broad risk-on session."
+lede: "Brent crude fell 6.75 percent to $89.00 a barrel as Gulf exports kept moving through the attacks, while technology shares, wheat and freight led a broad risk-on session."
 why_it_matters: "The tape splits cleanly: energy is deflating because threatened supply never stopped, while everything tied to growth and shipping risk is bid into the new week."
 evidence_grade: "B"
 sources:
@@ -15,15 +15,15 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-11-30"
 tags: []
-data_as_of: "Market close November 27, 2026"
+data_as_of: "Midday November 30, 2026"
 ---
 
-Brent crude fell 6.99 percent to $88.77 a barrel, the session's biggest move. November is on track to be oil's first monthly decline since June, with Brent down about 18 percent on the month, because Gulf exports kept moving despite the attacks on shipping (see today's oil story).
+Brent crude fell 6.75 percent to $89.00 a barrel, the session's biggest move. November is on track to be oil's first monthly decline since June, with Brent down about 18 percent on the month, because Gulf exports kept moving despite the attacks on shipping (see today's oil story).
 
-Wheat rose 5.78 percent to 599.2 cents a bushel and corn rose 3.36 percent to 461.8 cents. Wheat added premium back after five vessels were struck in the Black Sea in a week raised grain shipping risks (see today's wheat story).
+Technology shares led equities. Alphabet rose 5.97 percent to $291.37, Broadcom rose 5.23 percent to $328.67, the semiconductor index rose 3.87 percent and Tesla rose 2.52 percent to $410.06, with the Nasdaq 100 up 1.27 percent on the day. No story in today's reporting explains the individual technology names; the move reads as a broad bid for growth shares rather than a response to one announcement.
 
-Technology shares led equities. Tesla rose 5.22 percent to $400.00, the semiconductor index rose 4.76 percent, Amazon rose 3.96 percent and Broadcom rose 3.82 percent, with the Nasdaq 100 up 2.61 percent on the day. No single story in this morning's reporting explains the individual technology names; the move reads as a broad bid for growth shares rather than a response to one announcement.
+Wheat rose 4.15 percent to 590.0 cents a bushel and corn rose 2.46 percent to 457.8 cents. Wheat added premium back after five vessels were struck in the Black Sea in a week raised grain shipping risks (see today's wheat story).
 
-BHP rose 4.08 percent to $73.66 and Rio Tinto rose 2.53 percent. BHP's move came on the day it outlined a $27 billion expansion plan for its South Australian copper business (see today's BHP story).
+Freight was bid alongside grains. Dry bulk freight rose 3.43 percent and tanker freight rose 2.42 percent, consistent with the shipping-risk repricing in today's wheat story, though no story in today's reporting isolates a separate cause for the freight moves. Natural gas fell 2.46 percent to $3.40 per mmBtu; no story in today's reporting explains that move.
 
-The cross-market read is risk-on with one deflating exception. Equities, grains and the big miners were all bid, long-end Treasury yields backed up about 9 basis points, and the only large faller was crude, where the market is concluding that threatened supply and interrupted supply are different things.
+The cross-market read is risk-on with one deflating exception. Equities, grains and freight were all bid and Treasury yields backed up, with the US 10-year at 4.97 percent, while the large fallers were Brent crude and natural gas, where the market is concluding that threatened supply and interrupted supply are different things.
