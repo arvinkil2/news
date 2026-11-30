@@ -2,12 +2,12 @@
 title: "Spain"
 date: "2026-11-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Spain, refreshed every 15 minutes."
-data_as_of: "Nov 30, 6:52 AM ET"
+data_as_of: "Nov 30, 7:17 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 30, 6:52 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 30, 7:17 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>IBEX 35 (index)</td><td class="num">19,414 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.14%</span></td><td class="num"><span class="up">+1.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.7 4.6,20.4 9.1,23.0 13.7,13.3 18.3,11.3 22.9,13.4 27.4,6.9 32.0,3.6 36.6,2.0 41.1,3.1 45.7,2.1 50.3,3.4 54.9,8.9 59.4,13.3 64.0,16.5 68.6,21.9 73.1,16.6 77.7,19.4 82.3,26.0 86.9,18.7 91.4,13.1 96.0,12.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>IBEX 35 (index)</td><td class="num">19,416 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.15%</span></td><td class="num"><span class="up">+1.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.7 4.6,20.4 9.1,23.0 13.7,13.3 18.3,11.3 22.9,13.4 27.4,6.9 32.0,3.6 36.6,2.0 41.1,3.1 45.7,2.1 50.3,3.4 54.9,8.9 59.4,13.3 64.0,16.5 68.6,21.9 73.1,16.6 77.7,19.4 82.3,26.0 86.9,18.7 91.4,13.1 96.0,12.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Spain (EWP)</td><td class="num">$57.56 <span class="gm-sub-inline">as of 2026-11-27</span></td><td class="num"><span class="up">+2.37%</span></td><td class="num"><span class="up">+2.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.2 4.6,18.0 9.1,21.5 13.7,17.6 18.3,18.7 22.9,8.2 27.4,10.5 32.0,14.0 36.6,2.6 41.1,2.0 45.7,4.0 50.3,5.4 54.9,4.5 59.4,7.7 64.0,11.2 68.6,15.7 73.1,21.1 77.7,26.0 82.3,20.9 86.9,20.3 91.4,22.0 96.0,15.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>EUR/USD</td><td class="num">1.0910 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.57%</span></td><td class="num"><span class="down">-0.56%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 4.6,7.7 9.1,5.2 13.7,4.1 18.3,2.0 22.9,2.5 27.4,8.5 32.0,3.0 36.6,6.8 41.1,12.3 45.7,15.6 50.3,17.4 54.9,19.4 59.4,19.8 64.0,21.3 68.6,21.4 73.1,21.3 77.7,26.0 82.3,22.0 86.9,21.4 91.4,21.3 96.0,25.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
@@ -18,6 +18,7 @@ data_as_of: "Nov 30, 6:52 AM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-26 (Banco de España), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-spain-right-bloc-wins-election-sanchez-concedes/">Spain&#x27;s right bloc wins election as Sanchez concedes defeat</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-spain-votes-snap-election-right-bloc/">Spain&#x27;s right bloc wins majority as Sanchez concedes</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-spain-snap-election-right-bloc-favoured/">Spain votes Sunday with right bloc favoured to oust Sanchez</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-27</span> <a href="/stories/2026-11-27-france-spain-inflation-falls-ecb-decision/">France and Spain inflation falls sharply in November</a></p>
@@ -25,5 +26,4 @@ data_as_of: "Nov 30, 6:52 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-11-25</span> <a href="/stories/2026-11-25-puigdemont-returns-spain-december-12/">Puigdemont says he will return to Spain on December 12</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-24</span> <a href="/stories/2026-11-24-spain-data-centre-royal-decree/">Spain requires data centres to source 80 percent new renewables</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-23</span> <a href="/stories/2026-11-23-spain-hotel-prices-rise-7-4-percent-october/">Spain hotel prices rise 7.4 percent as stays grow slowly</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-22</span> <a href="/stories/2026-11-22-spain-snap-election-november-29-polls-right-ahead/">Spain votes November 29 with right bloc ahead in polls</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
