@@ -1,7 +1,7 @@
 ---
 title: "Ueda says BOJ will decide appropriately at December meeting"
 date: 2026-11-29T21:06:12-05:00
-last_updated: 2026-11-29T21:42:13-05:00
+last_updated: 2026-11-29T21:06:12-05:00
 beats: ["rates"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -26,4 +26,4 @@ update_bump: true
 
 Bank of Japan Governor Kazuo Ueda said on Monday the central bank would make appropriate policy decisions at each meeting, including the next one on December 17 and 18, with a focus on upside price risks. Firms' behaviour has been shifting more toward raising wages and prices, he told business leaders in Nagoya, making it increasingly important to stabilise underlying inflation around the bank's 2 percent target.
 
-Ueda also said the yen has recently depreciated, reflecting the US Federal Reserve's hawkish policy shift, and that the slide could push up prices and inflation expectations more than in the past as firms grow keener to pass on higher import costs. Reuters noted the remarks echo comments Ueda made when the bank was on the cusp of raising rates, heightening the chance of an increase to 1.5 percent from 1.25 percent in December. Markets read the speech the same way: the yield on the benchmark 10-year Japanese government bond jumped and the yen rose against the dollar after the comments.
+Ueda also said the yen has recently depreciated, reflecting the US Federal Reserve's hawkish policy shift, and that the slide could push up prices and inflation expectations more than in the past as firms grow keener to pass on higher import costs. Reuters noted the remarks echo comments Ueda made when the bank was on the cusp of raising rates, heightening the chance of an increase to 1.5 percent from 1.25 percent in December.
