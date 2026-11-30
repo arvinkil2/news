@@ -2,12 +2,12 @@
 title: "Hong Kong"
 date: "2026-11-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Hong Kong, refreshed every 15 minutes."
-data_as_of: "Nov 29, 10:52 PM ET"
+data_as_of: "Nov 29, 11:08 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 29, 10:52 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 29, 11:08 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Hang Seng (index)</td><td class="num">22,811 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.51%</span></td><td class="num"><span class="up">+1.91%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.7 4.6,13.9 9.1,12.8 13.7,9.4 18.3,2.0 22.9,4.7 27.4,5.0 32.0,4.0 36.6,6.1 41.1,8.7 45.7,11.8 50.3,10.8 54.9,12.9 59.4,14.7 64.0,18.6 68.6,22.2 73.1,22.5 77.7,23.8 82.3,26.0 86.9,23.8 91.4,19.8 96.0,18.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Hang Seng (index)</td><td class="num">22,862 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.74%</span></td><td class="num"><span class="up">+2.14%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.7 4.6,13.9 9.1,12.8 13.7,9.4 18.3,2.0 22.9,4.7 27.4,5.0 32.0,4.0 36.6,6.1 41.1,8.7 45.7,11.8 50.3,10.8 54.9,12.9 59.4,14.7 64.0,18.6 68.6,22.2 73.1,22.5 77.7,23.8 82.3,26.0 86.9,23.8 91.4,19.8 96.0,18.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Hong Kong (EWH)</td><td class="num">$22.4200 <span class="gm-sub-inline">as of 2026-11-27</span></td><td class="num"><span class="up">+1.22%</span></td><td class="num"><span class="down">-0.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,23.1 9.1,15.5 13.7,15.1 18.3,16.7 22.9,2.0 27.4,5.0 32.0,3.4 36.6,2.5 41.1,4.1 45.7,7.3 50.3,5.6 54.9,7.3 59.4,9.3 64.0,11.3 68.6,13.1 73.1,16.3 77.7,23.1 82.3,19.5 86.9,18.1 91.4,21.1 96.0,17.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/HKD</td><td class="num">7.8325 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.05%</span></td><td class="num"><span class="up">+0.10%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.0 4.6,6.2 9.1,2.0 13.7,2.2 18.3,4.8 22.9,15.2 27.4,14.2 32.0,8.4 36.6,4.6 41.1,5.3 45.7,5.5 50.3,3.9 54.9,2.0 59.4,2.3 64.0,4.1 68.6,8.4 73.1,13.0 77.7,9.8 82.3,10.5 86.9,15.6 91.4,19.0 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
