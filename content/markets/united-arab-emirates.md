@@ -2,12 +2,12 @@
 title: "United Arab Emirates"
 date: "2026-11-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Arab Emirates, refreshed every 15 minutes."
-data_as_of: "Nov 30, 1:35 PM ET"
+data_as_of: "Nov 30, 1:48 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 30, 1:35 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 30, 1:48 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>iShares MSCI UAE (UAE)</td><td class="num">$22.6200 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+1.96%</span></td><td class="num"><span class="up">+8.72%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.8,24.5 9.6,24.5 14.4,18.1 19.2,21.6 24.0,20.3 28.8,17.4 33.6,16.9 38.4,15.3 43.2,12.0 48.0,13.3 52.8,13.5 57.6,11.9 62.4,11.4 67.2,13.5 72.0,14.0 76.8,10.6 81.6,8.5 86.4,5.7 91.2,4.9 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI UAE (UAE)</td><td class="num">$22.6300 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+1.98%</span></td><td class="num"><span class="up">+8.75%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.8,24.5 9.6,24.5 14.4,18.1 19.2,21.6 24.0,20.3 28.8,17.5 33.6,16.9 38.4,15.3 43.2,12.0 48.0,13.3 52.8,13.6 57.6,12.0 62.4,11.5 67.2,13.5 72.0,14.0 76.8,10.6 81.6,8.5 86.4,5.8 91.2,4.9 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/AED</td><td class="num">3.6726 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.03%</span></td><td class="num"><span class="down">-0.03%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,26.0 9.1,26.0 13.7,2.0 18.3,26.0 22.9,26.0 27.4,26.0 32.0,26.0 36.6,26.0 41.1,26.0 45.7,26.0 50.3,26.0 54.9,26.0 59.4,26.0 64.0,26.0 68.6,2.0 73.1,26.0 77.7,26.0 82.3,26.0 86.9,26.0 91.4,26.0 96.0,7.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
