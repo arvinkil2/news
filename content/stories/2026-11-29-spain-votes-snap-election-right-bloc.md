@@ -1,12 +1,12 @@
 ---
 title: "Spain's right bloc wins majority as Sanchez concedes"
 date: 2026-11-29T07:13:07-05:00
-last_updated: 2026-11-29T22:12:11-05:00
+last_updated: 2026-11-30T06:24:08-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
-lede: "Partial official results gave the PP and Vox a clear majority: with 93.28 percent of votes counted the PP held 133 seats, Vox 52 and the allied UPN-PP 2, a bloc of 187 against 176 needed, and Pedro Sanchez conceded to Alberto Nunez Feijoo by phone."
-why_it_matters: "The result ends eight years of Socialist government and puts Vox in line to enter national government for the first time since the restoration of democracy, subject to a PP-Vox negotiation over posts and policy and a confirmation vote in Congress."
+lede: "Pedro Sanchez resigned as leader of the Socialist party on Monday morning, hours after the confirmed result gave the PP 132 seats and the PSOE 116, with the PP and Vox holding 184 seats between them, and said he will not take up his seat in the new parliament."
+why_it_matters: "The result ends eight years of Socialist government and puts Vox in line to enter national government for the first time since the restoration of democracy, subject to a PP-Vox negotiation over posts and policy and a confirmation vote in Congress. Sanchez's resignation leaves the PSOE to rebuild under an interim leadership while he stays on as caretaker prime minister."
 featured: true
 evidence_grade: "B"
 update_bump: true
@@ -39,6 +39,10 @@ sources:
     publisher: "Target Point for El Debate"
     url: "https://www.democrata.es/en/center-of-surveys-and-electoral-polls/general-elections/general-election-survey-the-psoe-narrows-the-gap-with-the-pp-and-the-right-is-left-between-186-and-194-seats-according-to-target-point"
     published: "2026-11-23"
+  - title: "Sanchez resigns as leader of Spain's Socialist party after election defeat - Europe live"
+    publisher: "The Guardian live blog"
+    url: "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+    published: "2026-11-30"
   - title: "Trump, Meloni hail Sanchez defeat as Spain's conservative party wins election"
     publisher: "CNBC"
     url: "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
@@ -46,6 +50,8 @@ sources:
 tags: []
 data_as_of: "Election day, November 29, 2026. Update November 29 (evening): partial official results as reported by The Guardian live blog (its results graphic sourced to the Spanish interior ministry, read at 93.28 percent counted via the estate browser route) and by AFP via Arab News (two-thirds counted), both read in full via the estate browser route; Sanchez's concession reported by EFE via The Guardian. Seat figures are provisional and move as the count progresses. Earlier updates: RTVE poll published at poll close (8 p.m. CET) and interior ministry turnout figures, and three further exit polls (NC Report for La Razon, Sociometrica for Democrata, Demoscopia for ESdiario), all as reported by The Guardian live blog and read via the estate browser route. Earlier: final pre-election polling by 40dB for El Pais and Cadena SER and Target Point for El Debate, published before the polling cutoff."
 ---
+
+**Latest, November 30 (morning):** Pedro Sanchez resigned as leader of the Socialist party (PSOE), announcing the decision to colleagues at a meeting of the party's federal committee hours after the defeat, El Pais first reported and The Guardian confirmed. In a brief statement after a meeting of the party executive, he said he was taking the first step so the party could rise to its feet again and that from now on he was just another party member, and he confirmed he will not take up his seat in the new parliament. No successor has been named; El Pais reported an interim leadership will run the PSOE until the regional and municipal elections in May, and Sanchez stays on as caretaker prime minister while the next government is formed. The confirmed result in the 350-seat Congress gave the PP 132 seats and the PSOE 116; the PP and Vox together hold 184 seats, and 186 with the PP's UPN partner, above the 176 needed for a majority.
 
 **Latest, November 29 (late night):** Alberto Nunez Feijoo addressed supporters and promised to govern for all Spaniards, telling the crowd that governing does not mean seeking revenge when some called for Sanchez to be jailed, according to CNBC, which put the Interior Ministry tally at 132 seats for the PP and 52 for Vox, a combined 184, with the PSOE on 116. Italy's Giorgia Meloni congratulated Feijoo and Vox leader Santiago Abascal, Argentina's Javier Milei said freedom had won, European Commission President Ursula von der Leyen pledged to work with Feijoo, and France's Emmanuel Macron said France was ready to work toward a stronger Europe while thanking Sanchez. No PP-Vox coalition agreement has been announced.
 
