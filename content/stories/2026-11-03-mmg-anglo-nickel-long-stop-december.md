@@ -1,12 +1,13 @@
 ---
 title: "MMG extends Anglo nickel deal deadline to December 31"
 date: 2026-11-03T07:09:26-05:00
-last_updated: 2026-11-03T07:09:26-05:00
+last_updated: 2026-11-30T09:14:44-05:00
 beats: ["mining"]
 regions: ["latin-america", "europe"]
 status: "story"
-lede: "MMG and Anglo American have extended the long-stop date for MMG's acquisition of Anglo's Brazilian nickel business to December 31 from October 31, with the European Commission's Phase II merger review, due by December 21, now the only condition left."
-why_it_matters: "Anglo has warned it has no fallback buyer and would move the operations toward care and maintenance if Brussels blocks the sale, so the December review decides the future of 39,400 tonnes a year of ferronickel capacity, not just a closing date."
+lede: "EU antitrust regulators have extended the deadline for their decision on MMG's $500 million bid for Anglo American's Brazilian nickel business to January 27, 2027, past the deal's December 31 long-stop date, while MMG works on fresh remedies."
+why_it_matters: "Anglo has warned it has no fallback buyer and would move the operations toward care and maintenance if Brussels blocks the sale, so the review decides the future of 39,400 tonnes a year of ferronickel capacity, and the new deadline now falls after the date on which either party can walk away."
+update_bump: true
 featured: false
 evidence_grade: "B"
 sources:
@@ -22,9 +23,15 @@ sources:
     publisher: "Investing News Network"
     url: "https://investingnews.com/anglo-mmg-deal-eu-ultimatum/"
     published: "2026-10-08"
+  - title: "EU regulators extend deadline for MMG, Anglo American deal to January 27"
+    publisher: "Reuters"
+    url: "https://live.euronext.com/en/financial-news/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27"
+    published: "2026-11-30"
 tags: []
-data_as_of: "Extension announced November 3, 2026. Deal terms and 2024 production are from the original February 2025 transaction reporting; the European Commission decision deadline is December 21, 2026."
+data_as_of: "Extension announced November 3, 2026. Deal terms and 2024 production are from the original February 2025 transaction reporting. Updated November 30, 2026: the European Commission's decision deadline was extended to January 27, 2027, as posted on the Commission's website and reported by Reuters."
 ---
+
+**Latest, November 30:** EU antitrust regulators have extended the deadline for their decision on whether to clear or block MMG's $500 million bid for Anglo American's Brazilian nickel business to January 27, 2027, while awaiting fresh remedies from MMG, Reuters reported. The new deadline, posted on the European Commission's website, replaces the previous December 21 date and gives the parties an extra 20 working days. It also falls nearly a month after the deal's December 31 long-stop date, so unless the parties extend the contract again, either side could elect to terminate before Brussels rules. MMG has said it is using the extension to flesh out a remedy intended to secure clearance.
 
 Hong Kong listed MMG said on Tuesday that it had agreed with Anglo American to extend the long-stop date for its proposed acquisition of Anglo's nickel business in Brazil to December 31, from October 31. All other conditions under the transaction have been satisfied, and the remaining condition is the European Commission's merger review, which has moved to a Phase II investigation with a decision due by December 21, 2026.
 
