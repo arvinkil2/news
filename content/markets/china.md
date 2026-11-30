@@ -2,10 +2,10 @@
 title: "China"
 date: "2026-11-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Nov 30, 3:54 PM ET"
+data_as_of: "Nov 30, 4:16 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 30, 3:54 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 30, 4:16 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,606 <span class="gm-sub-inline">as of 2026-11-27, stale</span></td><td class="num"><span class="up">+3.73%</span></td><td class="num"><span class="up">+2.06%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.2 4.8,7.8 9.6,11.2 14.4,2.4 19.2,2.0 24.0,6.6 28.8,5.3 33.6,4.9 38.4,3.0 43.2,5.8 48.0,8.2 52.8,11.8 57.6,13.8 62.4,13.5 67.2,14.6 72.0,19.6 76.8,19.0 81.6,17.9 86.4,26.0 91.2,26.0 96.0,11.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.7500 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.50%</span></td><td class="num"><span class="up">+3.76%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.8 5.1,12.5 10.1,3.9 15.2,2.0 20.2,2.6 25.3,4.1 30.3,5.7 35.4,7.4 40.4,11.1 45.5,11.8 50.5,13.9 55.6,16.5 60.6,18.9 65.7,22.0 70.7,26.0 75.8,21.9 80.8,23.6 85.9,24.4 90.9,18.1 96.0,19.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -21,9 +21,9 @@ data_as_of: "Nov 30, 3:54 PM ET"
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-png-marape-taiwan-office-china-backing/">Marape says Taiwan office closure was traded for China&#x27;s UN backing</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-china-lng-imports-fall-november-spot-prices/">China LNG imports fall 15 percent in November as spot prices bite</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-china-mobile-xing-model-huawei-chips/">China Mobile trains flagship model entirely on Huawei chips</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-us-warns-businesses-china-decrees-risks/">United States warns firms six China decrees raise business risks</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-kim-jong-un-possible-china-visit-early-december/">Kim Jong Un to pay state visit to China, Xinhua says</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-china-manufacturing-pmi-49-4-november/">China factory PMI edges up to 49.4, still contracting</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-gsk-hibsago-china-hepatitis-b-approval/">China approves GSK Hibsago for hepatitis B functional cure</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-eu-weighs-wider-battery-waste-export-curbs/">EU weighs wider battery waste export curbs aimed at China</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-27</span> <a href="/stories/2026-11-27-duration-gold-china-railway-zimbabwe-gold-mou/">Duration Gold signs $600 million China Railway framework for Zimbabwe gold</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
