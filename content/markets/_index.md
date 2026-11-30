@@ -1,6 +1,6 @@
 ---
 title: "Global Markets"
-date: "2026-11-29"
+date: "2026-11-30"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
 data_as_of: "Market data as of Nov 29, 6:52 PM ET"
 ---

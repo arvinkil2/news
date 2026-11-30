@@ -1,6 +1,6 @@
 ---
 title: "Saudi Arabia"
-date: "2026-11-29"
+date: "2026-11-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
 data_as_of: "Nov 29, 6:52 PM ET"
 ---
