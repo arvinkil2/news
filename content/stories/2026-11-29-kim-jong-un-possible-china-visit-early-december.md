@@ -1,12 +1,12 @@
 ---
 title: "Kim Jong Un to pay state visit to China, Xinhua says"
 date: 2026-11-29T08:01:50-05:00
-last_updated: 2026-11-29T22:21:47-05:00
+last_updated: 2026-11-30T09:27:06-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "China's Xinhua news agency announced on Monday that Kim Jong Un will pay a state visit to China at Xi Jinping's invitation, confirming a trip that unconfirmed reports had pointed to for early December; no dates were given."
+lede: "Kim Jong Un left Pyongyang by train on Monday for a state visit to China at Xi Jinping's invitation, South Korea's intelligence service said, with arrival on December 1 and a return on December 3 expected."
 why_it_matters: "A Kim-Xi summit before the mid-December G20 would let Pyongyang and Beijing coordinate their approach to talks with the United States, including the nuclear issue, and it would be the leaders' second meeting this year after Xi's June visit to Pyongyang."
 featured: false
 evidence_grade: "B"
@@ -24,11 +24,13 @@ sources:
     url: "https://www.yna.co.kr/view/AKR20261129022651504"
     published: "2026-11-29"
 tags: []
-data_as_of: "Xinhua announcement of November 30, 2026 (Beijing time), read in full via People's Daily Online, and Reuters reporting of the KCNA announcement, read in full via syndication; neither announcement gave dates for the visit. Developing item."
+data_as_of: "Xinhua announcement of November 30, 2026 (Beijing time), read in full via People's Daily Online, and Reuters reporting of the KCNA announcement and the South Korean National Intelligence Service briefing, read in full via syndication; neither announcement gave dates for the visit. Updated November 30, 2026 with the intelligence service's itinerary. Developing item."
 update_bump: true
 ---
 
-**Latest, November 30 (Beijing):** Kim Jong Un will pay a state visit to China at the invitation of Xi Jinping, a spokesperson for the International Department of the Communist Party of China Central Committee announced on Monday, according to Xinhua. Reuters reported that North Korea's KCNA carried the same announcement. Neither side gave dates or a duration for the trip. The visit would be Kim's second meeting with Xi this year, after the Chinese leader's visit to Pyongyang in June, and Reuters noted it follows Kim's single-day trip to the border city of Dandong in October.
+**Latest, November 30:** South Korea's National Intelligence Service told the National Assembly's intelligence committee that Kim Jong Un would leave Pyongyang by train on Monday afternoon, pass through the Chinese border city of Dandong early on December 1 for two days of summit diplomacy, and return to North Korea on December 3, Reuters reported, citing Yonhap. The trip is Kim's first state visit to China, and the first by a North Korean leader since his grandfather, state founder Kim Il Sung, visited in 1982. The intelligence service said Kim was expected to coordinate a message to the United States during the visit, ahead of the mid-December G20 summit in Miami where Xi may discuss Korean peninsula issues with President Donald Trump.
+
+**November 30 (Beijing):** Kim Jong Un will pay a state visit to China at the invitation of Xi Jinping, a spokesperson for the International Department of the Communist Party of China Central Committee announced on Monday, according to Xinhua. Reuters reported that North Korea's KCNA carried the same announcement. Neither side gave dates or a duration for the trip. The visit would be Kim's second meeting with Xi this year, after the Chinese leader's visit to Pyongyang in June, and Reuters noted it follows Kim's single-day trip to the border city of Dandong in October.
 
 Kyodo reported on November 29, citing diplomatic sources, that a plan was emerging for North Korean leader Kim Jong Un and Chinese President Xi Jinping to hold a summit in China in early December, with a visit by Kim to several Chinese cities under consideration. In Dandong, the Chinese city across the Yalu River from North Korea, the Zhonglian Hotel facing the river bridge stopped taking reservations from the afternoon of November 28, with rooms unavailable through December 4, and a screen was installed overnight around the cross-border railway, then removed on the afternoon of November 29 for reasons Yonhap said were not known.
 
