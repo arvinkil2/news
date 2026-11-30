@@ -2,14 +2,14 @@
 title: "Mexico"
 date: "2026-11-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Mexico, refreshed every 15 minutes."
-data_as_of: "Nov 30, 12:52 PM ET"
+data_as_of: "Nov 30, 1:35 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 30, 12:52 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 30, 1:35 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>IPC (index)</td><td class="num">71,591 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.09%</span></td><td class="num"><span class="up">+3.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.8 5.1,14.9 10.1,10.4 15.2,8.5 20.2,6.4 25.3,3.1 30.3,2.8 35.4,2.0 40.4,3.4 45.5,7.7 50.5,13.5 55.6,22.3 60.6,25.4 65.7,26.0 70.7,20.8 75.8,21.2 80.8,6.5 85.9,13.7 90.9,4.5 96.0,5.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Mexico (EWW)</td><td class="num">$73.47 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.39%</span></td><td class="num"><span class="up">+1.79%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,15.4 4.8,9.5 9.6,14.3 14.4,7.6 19.2,8.8 24.0,6.0 28.8,2.6 33.6,3.1 38.4,2.0 43.2,2.4 48.0,4.4 52.8,7.3 57.6,5.6 62.4,18.8 67.2,23.4 72.0,24.8 76.8,22.5 81.6,26.0 86.4,20.0 91.2,18.3 96.0,19.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/MXN</td><td class="num">19.7371 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.17%</span></td><td class="num"><span class="down">-3.46%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.1 4.6,19.1 9.1,23.2 13.7,18.7 18.3,22.5 22.9,19.4 27.4,22.0 32.0,23.9 36.6,22.7 41.1,22.3 45.7,22.8 50.3,24.0 54.9,24.1 59.4,26.0 64.0,18.1 68.6,13.7 73.1,14.0 77.7,12.2 82.3,7.3 86.9,4.6 91.4,2.6 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>IPC (index)</td><td class="num">72,191 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.74%</span></td><td class="num"><span class="up">+4.09%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.3 5.1,15.5 10.1,11.2 15.2,9.4 20.2,7.4 25.3,4.3 30.3,4.0 35.4,3.2 40.4,4.6 45.5,8.6 50.5,14.1 55.6,22.5 60.6,25.4 65.7,26.0 70.7,21.1 75.8,21.5 80.8,7.5 85.9,14.4 90.9,5.6 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Mexico (EWW)</td><td class="num">$73.80 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.05%</span></td><td class="num"><span class="up">+2.24%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,15.4 4.8,9.5 9.6,14.3 14.4,7.6 19.2,8.8 24.0,6.0 28.8,2.6 33.6,3.1 38.4,2.0 43.2,2.4 48.0,4.4 52.8,7.3 57.6,5.6 62.4,18.8 67.2,23.4 72.0,24.8 76.8,22.5 81.6,26.0 86.4,20.0 91.2,18.3 96.0,18.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/MXN</td><td class="num">19.6711 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.16%</span></td><td class="num"><span class="down">-3.12%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.9 4.6,18.9 9.1,23.1 13.7,18.5 18.3,22.4 22.9,19.2 27.4,21.9 32.0,23.8 36.6,22.6 41.1,22.2 45.7,22.7 50.3,23.9 54.9,24.1 59.4,26.0 64.0,17.9 68.6,13.4 73.1,13.7 77.7,11.9 82.3,6.8 86.9,4.0 91.4,2.0 96.0,2.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -19,6 +19,7 @@ data_as_of: "Nov 30, 12:52 PM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-17 (Banco de México), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-vinfast-buys-compas-mexico-plant-370-million/">VinFast buys Mercedes and Nissan Mexico plant for $370 million</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-mexico-trade-surplus-october-inegi/">Mexico posts October trade surplus as exports jump 30 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-mexico-files-complaint-us-dea-tip-line/">Mexico files formal complaint over DEA cartel tip line</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-torex-morelos-mill-expansions-mexico-growth/">Torex weighs two mill expansions in Mexico growth bid</a></p>
@@ -26,5 +27,4 @@ data_as_of: "Nov 30, 12:52 PM ET"
 <p class="gm-story"><span class="gm-story-date">2026-11-21</span> <a href="/stories/2026-11-21-mexico-captures-el-chapo-isidro-sinaloa/">Mexico captures FBI most wanted cartel boss El Chapo Isidro</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-13</span> <a href="/stories/2026-11-13-ustr-seeks-mexico-review-industrias-fg-workers-rights/">US asks Mexico to review workers rights at Industrias FG plant</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-12</span> <a href="/stories/2026-11-12-rates-also-notable/">Rates also notable: buyback today, Swiss jobs, Mexico output</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-12</span> <a href="/stories/2026-11-12-trump-threatens-double-mexico-tariffs-caravans/">Trump threatens to double Mexico tariffs over migrant caravans</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
