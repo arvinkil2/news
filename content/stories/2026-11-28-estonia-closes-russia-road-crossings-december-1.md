@@ -1,12 +1,12 @@
 ---
 title: "Estonia closes all road crossings with Russia on Tuesday"
 date: 2026-11-28T07:05:26-05:00
-last_updated: 2026-11-30T05:44:49-05:00
+last_updated: 2026-11-30T13:53:23-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
-lede: "Russia's Kremlin spokesman Dmitry Peskov said on November 30 that Estonia's closure of all road crossings from December 1 will hurt residents on both sides of the border, as Tallinn prepares to shut the checkpoints for an initial six months after an attempted arson attack it attributes to Russian military intelligence."
-why_it_matters: "The closure severs one of the European Union's last overland links with Russia, ends Tallinn and Riga bus routes to St Petersburg, and leaves rail freight as the only remaining channel; Moscow says diplomatic contacts are now too limited to change it."
+lede: "Estonia's road and pedestrian crossings with Russia close at 7pm on Monday for at least six months, and Prime Minister Kristen Michal said Tallinn may also shut cross-border rail traffic, the last channel the December 1 closure leaves open."
+why_it_matters: "The closure severs one of the European Union's last overland links with Russia and ends Tallinn and Riga bus routes to St Petersburg; if rail follows, no regular land channel between Russia and the EU remains through Estonia, and Moscow calls the move a new Iron Curtain."
 featured: false
 evidence_grade: "B"
 sources:
@@ -22,12 +22,18 @@ sources:
     publisher: "Vedomosti"
     url: "https://www.vedomosti.ru/politics/news/2026/11/30/1416532-zakritie-granitsi"
     published: "2026-11-30"
+  - title: "Estonia prepares to close Russian border crossings, deepening rift"
+    publisher: "Al Jazeera, with AFP and Reuters"
+    url: "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
+    published: "2026-11-30"
 tags: []
 update_bump: true
-data_as_of: "Government decision November 20, 2026, confirmed by Foreign Minister Margus Tsahkna on November 27, 2026; closure effective December 1, 2026. The sabotage attribution is the Estonian government's claim. Russia's foreign ministry protested on November 23, calling Tallinn's accusations unsubstantiated, and Kremlin spokesman Dmitry Peskov commented at his November 30 briefing; both via Vedomosti, in Russian, read in full in this run."
+data_as_of: "Government decision November 20, 2026, confirmed by Foreign Minister Margus Tsahkna on November 27, 2026; closure effective December 1, 2026. The sabotage attribution is the Estonian government's claim. Russia's foreign ministry protested on November 23, calling Tallinn's accusations unsubstantiated, and Kremlin spokesman Dmitry Peskov commented at his November 30 briefing; both via Vedomosti, in Russian, read in full in this run. Updated November 30, 2026, with Al Jazeera's report of the same day, with AFP and Reuters, read in full via the estate browser route: the 7pm Monday closing time, Prime Minister Michal's rail remark to Reuters, Interior Minister Taro's reopening condition, and the official crossing figures are as those officials stated them; Moscow denies the sabotage allegations, and its 'new Iron Curtain' and 'open war' characterisations are the Russian government's own, as a party to the confrontation."
 ---
 
 ## Latest
+
+The closure took effect on Monday evening. Road and pedestrian border points, including Narva, closed at 7pm local time for at least six months, after a final group of people was allowed to cross into Russia, Al Jazeera reported with AFP and Reuters. Prime Minister Kristen Michal told Reuters Estonia may also shut Russian cross-border rail traffic, and that other countries still allowing land crossings could follow suit. Interior Minister Igor Taro said the border would reopen only if Moscow ends its war in Ukraine and its aggressive actions against European and NATO countries. Official figures put crossings at the Estonia-Russia border at about 760,000 this year, of which about 307,000 were by Russian nationals and 175,000 by Estonian citizens. Moscow, which denies the sabotage allegations, has called the closure a new Iron Curtain, and its foreign ministry warned of a growing risk of open war over Estonia's sabotage claims.
 
 Russia responded formally ahead of the closure. Kremlin spokesman Dmitry Peskov told his November 30 briefing that closing the border would complicate life for residents of the border regions and that people on both the Russian and the Estonian side would suffer, adding that Moscow could only express regret. He said Russia was unlikely to be able to change the situation given Tallinn's unfriendly actions, but would use every available channel to explain its position, and that contacts with Estonia and with European countries in general were practically absent, with diplomatic relations reduced to a minimum. Russia's foreign ministry had already protested to Estonia on November 23, calling Tallinn's accusations unsubstantiated and warning of negative consequences for the Estonian economy, and Narva's mayor Jaan Toots said on November 26 that the closure amounted to a punishment for Estonia's own residents, while not disputing the government's security decisions.
 
