@@ -1,6 +1,6 @@
 {
  "as_of": "2026-11-30",
- "history_sha256": "c624310d273e00730bc9e08b7bbe5371c067f45e94d0b8eaa220b6d88736d020",
+ "history_sha256": "7faad8cdab89d69857b72814867f1ff7f505fafb4ee1a44cca15b80420a344ff",
  "issuers": {
   "alphabet": {
    "bridged_tenors": "",
@@ -76305,11 +76305,11 @@
      "date": "2026-11-30",
      "gate_status": "published",
      "tenors": {
-      "1": 176.32,
+      "1": 176.16,
       "10": 450.88,
-      "2": 241.78,
-      "3": 302.42,
-      "5": 365.92,
+      "2": 241.73,
+      "3": 302.41,
+      "5": 365.91,
       "7": 375.99
      }
     }
@@ -76321,23 +76321,23 @@
    "rmse_pts": 1.8062,
    "tenors": [
     {
-     "change_bp": -44.7,
-     "par_cds_bp": 176.32,
+     "change_bp": -44.86,
+     "par_cds_bp": 176.16,
      "tenor_years": 1
     },
     {
-     "change_bp": -21.94,
-     "par_cds_bp": 241.78,
+     "change_bp": -21.99,
+     "par_cds_bp": 241.73,
      "tenor_years": 2
     },
     {
-     "change_bp": 5.07,
-     "par_cds_bp": 302.42,
+     "change_bp": 5.06,
+     "par_cds_bp": 302.41,
      "tenor_years": 3
     },
     {
-     "change_bp": 22.18,
-     "par_cds_bp": 365.92,
+     "change_bp": 22.17,
+     "par_cds_bp": 365.91,
      "tenor_years": 5
     },
     {
