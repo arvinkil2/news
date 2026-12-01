@@ -2,14 +2,14 @@
 title: "Taiwan"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Taiwan, refreshed every 15 minutes."
-data_as_of: "Dec 1, 8:20 AM ET"
+data_as_of: "Dec 1, 8:40 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 8:20 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 8:40 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>TAIEX (index)</td><td class="num">41,540 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+1.02%</span></td><td class="num"><span class="up">+3.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,6.4 9.1,7.3 13.7,11.0 18.3,16.1 22.9,10.8 27.4,8.0 32.0,3.8 36.6,6.9 41.1,5.4 45.7,12.5 50.3,15.0 54.9,14.8 59.4,19.5 64.0,26.0 68.6,23.9 73.1,15.0 77.7,20.2 82.3,17.6 86.9,17.2 91.4,12.3 96.0,11.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Taiwan (EWT)</td><td class="num">$90.91 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+4.87%</span></td><td class="num"><span class="up">+21.59%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,4.2 10.1,5.3 15.2,15.7 20.2,12.6 25.3,6.6 30.3,7.5 35.4,2.4 40.4,5.2 45.5,5.0 50.5,11.1 55.6,13.1 60.6,13.1 65.7,17.5 70.7,26.0 75.8,13.5 80.8,16.9 85.9,17.9 90.9,15.0 96.0,11.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/TWD</td><td class="num">32.8900 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.29%</span></td><td class="num"><span class="down">-0.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.2 4.6,26.0 9.1,20.1 13.7,16.6 18.3,5.2 22.9,19.0 27.4,17.9 32.0,11.3 36.6,15.0 41.1,11.9 45.7,14.4 50.3,11.0 54.9,13.1 59.4,12.3 64.0,8.5 68.6,11.3 73.1,15.5 77.7,12.7 82.3,2.0 86.9,12.8 91.4,10.0 96.0,13.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/TWD</td><td class="num">32.9100 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.23%</span></td><td class="num"><span class="down">-0.19%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.2 4.6,26.0 9.1,20.1 13.7,16.6 18.3,5.2 22.9,19.0 27.4,17.9 32.0,11.3 36.6,15.0 41.1,11.9 45.7,14.4 50.3,11.0 54.9,13.1 59.4,12.3 64.0,8.5 68.6,11.3 73.1,15.5 77.7,12.7 82.3,2.0 86.9,12.8 91.4,10.0 96.0,13.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
