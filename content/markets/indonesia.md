@@ -2,13 +2,13 @@
 title: "Indonesia"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Indonesia, refreshed every 15 minutes."
-data_as_of: "Dec 1, 11:11 AM ET"
+data_as_of: "Dec 1, 11:24 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 11:11 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 11:24 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Jakarta Composite (index)</td><td class="num">5,476 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+1.52%</span></td><td class="num"><span class="up">+4.48%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.9 4.6,26.0 9.1,25.4 13.7,20.7 18.3,19.9 22.9,18.9 27.4,16.7 32.0,17.2 36.6,11.5 41.1,7.5 45.7,8.5 50.3,9.2 54.9,11.6 59.4,13.8 64.0,15.8 68.6,12.9 73.1,11.8 77.7,13.7 82.3,11.8 86.9,7.8 91.4,5.4 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$11.0000 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+1.48%</span></td><td class="num"><span class="up">+3.58%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.4 4.8,26.0 9.6,22.6 14.4,23.0 19.2,18.7 24.0,14.4 28.8,16.3 33.6,16.1 38.4,11.5 43.2,9.2 48.0,10.8 52.8,9.9 57.6,11.1 62.4,14.9 67.2,17.9 72.0,8.8 76.8,9.0 81.6,11.0 86.4,5.9 91.2,4.9 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$10.9900 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+1.39%</span></td><td class="num"><span class="up">+3.49%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.3 4.8,26.0 9.6,22.6 14.4,22.9 19.2,18.6 24.0,14.3 28.8,16.3 33.6,16.1 38.4,11.4 43.2,9.0 48.0,10.7 52.8,9.8 57.6,11.0 62.4,14.8 67.2,17.9 72.0,8.7 76.8,8.9 81.6,10.8 86.4,5.8 91.2,4.7 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/IDR</td><td class="num">18,300 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.27%</span></td><td class="num"><span class="down">-0.65%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,8.5 4.6,26.0 9.1,24.3 13.7,25.0 18.3,25.8 22.9,9.0 27.4,10.0 32.0,7.7 36.6,25.5 41.1,21.6 45.7,5.5 50.3,22.6 54.9,20.9 59.4,21.5 64.0,4.6 68.6,3.7 73.1,6.6 77.7,5.7 82.3,4.9 86.9,19.6 91.4,2.0 96.0,3.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
