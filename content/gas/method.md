@@ -106,13 +106,24 @@ Italy, the Netherlands, France, Austria and the United
 Kingdom), from the same zone aggregates as the route tables;
 where both systems publish the same crossing, the arrow
 carries the mean of the two reports.</p>
+<p>Each covered country is printed on the map with its name
+and, under the name, its storage full percent for the latest
+gas day, the same figure as the lead table, and is coloured
+in five bands of that percent: under 40, 40 to 55, 55 to 70,
+70 to 85, and 85 or more. The bands are stated in the legend
+under the map. Greece and Lithuania have no underground
+storage; their printed figures and colours show LNG in store,
+percent of maximum inventory, and the label is marked LNG so
+the figure is not read as storage.</p>
 <p>Label priority on the map, highest first: country name,
-facility name, corridor name, value. Country names are the
-only permanent labels. When space forces a drop, the lowest
-priority goes first: a country name that cannot be placed
-without overlapping another label is dropped, and the country
-remains reachable from the Markets list and the tables, which
-carry every figure the map shows.</p>
+facility name, corridor name, value. Country names, each with
+its fill figure under the name, are the only permanent
+labels. When space forces a drop, the lowest priority goes
+first: a country label that cannot be placed without
+overlapping another label is dropped whole, name and figure
+together, and the country remains reachable from the Markets
+list and the tables, which carry every figure the map
+shows.</p>
 <h2>What is not shown</h2>
 <p>Cold-winter stress paths are computed in the background
 analysis and are not displayed in this section. This section

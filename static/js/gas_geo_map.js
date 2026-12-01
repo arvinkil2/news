@@ -4,10 +4,16 @@
    from the three JSON blocks on the same page (country
    outlines, pipeline lines, and the data payload).
 
-   Form, per the 2026-12-01 design study: country polygons are
-   the click targets and carry their names permanently, with a
-   white halo; fill levels live in the tooltip and the tables,
-   never printed on the map. Pipeline lines from SciGRID_gas
+   Form, per the 2026-12-01 design study as amended the same
+   day: country polygons are the click targets and carry a
+   permanent two-line label, the country name and under it the
+   storage full percent for the latest gas day (the LNG in
+   store percent, marked LNG, for Greece and Lithuania, which
+   have no storage), with a white halo. Covered countries are
+   coloured in the five stepped bands of the payload's band
+   list, the same bands the legend under the map states; the
+   scale is data, not decoration. Pipeline lines from
+   SciGRID_gas
    are drawn at one constant hairline weight and carry no
    quantities. Storage sites are squares and LNG terminals
    triangles at their banked GIE coordinates, distinguished by
@@ -19,10 +25,11 @@
    Labels: country labels use the ECharts label layout with
    overlap hiding on, applied in the priority order of the
    payload data array (largest markets first), so where two
-   names collide the smaller market's name is the one dropped,
-   as the caption and the method page state. Arrow labels use
-   the same hiding; a hidden arrow value remains in the
-   tooltip and in the route tables.
+   labels collide the smaller market's label is the one
+   dropped, name and figure together, as the caption and the
+   method page state. Arrow labels use the same hiding; a
+   hidden arrow value remains in the tooltip and in the route
+   tables.
 
    The canvas renderer is used, unlike the SVG charts on the
    hub pages, because the pipeline layer carries over two
@@ -63,16 +70,33 @@
     return i < 0 ? 99 : i;
   }
 
+  function bandColor(v) {
+    if (v == null || !D.bands) return PAPER;
+    for (var i = 0; i < D.bands.length; i++) {
+      var b = D.bands[i];
+      if (v >= b.min && (b.max == null || v < b.max)) {
+        return b.color;
+      }
+    }
+    return PAPER;
+  }
+
   var byName = {};
   var mapData = countries.features.map(function (f) {
     var p = f.properties || {};
     var meta = D.meta[p.iso2] || null;
     var covered = !!(meta && meta.path);
+    var fillText = null;
+    if (covered && meta.fill != null) {
+      fillText = meta.fill.toFixed(1) + "%" +
+        (meta.kind === "lng" ? " LNG" : "");
+    }
     var d = {
       name: p.name, value: meta ? meta.fill : null,
-      code: p.iso2, covered: covered,
+      code: p.iso2, covered: covered, fillText: fillText,
       itemStyle: covered
-        ? { areaColor: PAPER, borderColor: INK, borderWidth: 1 }
+        ? { areaColor: bandColor(meta ? meta.fill : null),
+            borderColor: INK, borderWidth: 1 }
         : { areaColor: FAINT, borderColor: GREY,
             borderWidth: 0.5 },
       label: { show: covered },
@@ -119,6 +143,27 @@
                kind: kind, country: f.country };
     });
   }
+
+  /* Two-line country label: name in the name style, the fill
+     figure under it in the value style. One label object, so
+     the overlap layout drops name and figure together. */
+  var countryLabel = {
+    show: true, color: INK, fontFamily: SANS,
+    textBorderColor: "#ffffff", textBorderWidth: 3,
+    formatter: function (p) {
+      var t = p.data && p.data.fillText;
+      return t ? "{n|" + p.name + "}\n{v|" + t + "}"
+               : "{n|" + p.name + "}";
+    },
+    rich: {
+      n: { fontSize: 11, fontWeight: 600, color: INK,
+           fontFamily: SANS, lineHeight: 14,
+           textBorderColor: "#ffffff", textBorderWidth: 3 },
+      v: { fontSize: 10.5, fontWeight: 400, color: INK,
+           fontFamily: SANS, lineHeight: 13,
+           textBorderColor: "#ffffff", textBorderWidth: 3 }
+    }
+  };
 
   var option = {
     animation: false,
@@ -170,17 +215,10 @@
       {
         type: "map", map: "gasEurope", geoIndex: 0,
         data: mapData,
-        label: {
-          show: true, fontSize: 11, color: INK,
-          fontFamily: SANS, fontWeight: 600,
-          textBorderColor: "#ffffff", textBorderWidth: 3
-        },
+        label: countryLabel,
         labelLayout: { hideOverlap: true },
         emphasis: {
-          label: { show: true, fontSize: 11, color: INK,
-                   fontFamily: SANS, fontWeight: 600,
-                   textBorderColor: "#ffffff",
-                   textBorderWidth: 3 }
+          label: countryLabel
         },
         select: { disabled: true }
       },
