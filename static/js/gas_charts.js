@@ -8,7 +8,9 @@
 // computed for the static charts these replace. Same pattern as
 // gas_map.js: SVG renderer, site sans stack, ink colour, animation
 // off, container cleared before init so the no-JS fallback line only
-// shows when this script does not run.
+// shows when this script does not run. (The overview map,
+// gas_geo_map.js, follows the same payload pattern on the
+// canvas renderer.)
 (function () {
   "use strict";
   if (typeof echarts === "undefined") return;
