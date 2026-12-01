@@ -93,6 +93,26 @@ closed balance would invent precision the source does not
 carry. The generic transmission entry row combines several
 entry points; the hub pages name the points it combines, and it
 is not split further.</p>
+<h2>The map</h2>
+<p>The overview map is geographic. Country outlines are from
+Natural Earth (public domain). Pipeline lines are from
+SciGRID_gas IGGINL (CC BY 4.0), a fixed 2020 network, drawn at
+one constant weight: the lines show where pipelines run and
+carry no quantities. Storage sites and LNG terminals are
+points at the coordinates GIE publishes in the AGSI and ALSI
+facility data banked by this site. Flow arrows are drawn only
+between the six systems ENTSOG measures as zones (Germany,
+Italy, the Netherlands, France, Austria and the United
+Kingdom), from the same zone aggregates as the route tables;
+where both systems publish the same crossing, the arrow
+carries the mean of the two reports.</p>
+<p>Label priority on the map, highest first: country name,
+facility name, corridor name, value. Country names are the
+only permanent labels. When space forces a drop, the lowest
+priority goes first: a country name that cannot be placed
+without overlapping another label is dropped, and the country
+remains reachable from the Markets list and the tables, which
+carry every figure the map shows.</p>
 <h2>What is not shown</h2>
 <p>Cold-winter stress paths are computed in the background
 analysis and are not displayed in this section. This section
