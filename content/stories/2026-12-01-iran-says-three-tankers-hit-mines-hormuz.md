@@ -1,13 +1,13 @@
 ---
 title: "Iran says three tankers hit mines near Hormuz"
 date: 2026-12-01T13:43:07-05:00
-last_updated: 2026-12-01T13:43:07-05:00
+last_updated: 2026-12-01T16:30:42-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "developing"
 developing: true
-lede: "Iran's Revolutionary Guard navy said three oil tankers struck mines off the northern coast of Oman while leaving the Strait of Hormuz on Tuesday, a claim the UK Maritime Trade Operations centre had not listed and no other source had corroborated."
-why_it_matters: "Uncorroborated mine claims in the strait still move insurance and routing decisions for the tankers that continue to transit under United States military protection, and they follow a United States strike on Sunday on an Iranian sea drone it said was laying mines."
+lede: "Oil prices rose nearly 5 percent on Tuesday after Iran's Revolutionary Guard navy said three oil tankers struck mines while leaving the Strait of Hormuz, with Brent closing at $94.79 a barrel and WTI at $86.41."
+why_it_matters: "The tanker claim itself remains uncorroborated, but the market has now priced it: a near 5 percent one-day rise in both crude benchmarks shows traders treating a prolonged Hormuz disruption as a live risk rather than background noise."
 featured: false
 evidence_grade: "C"
 sources:
@@ -15,10 +15,16 @@ sources:
     publisher: "The Hill"
     url: "https://thehill.com/policy/defense/6251729-strait-of-hormuz-mines-hit-3-tankers-iran-war/"
     published: "2026-12-01"
+  - title: "International oil prices surge nearly 5% as tankers in Strait of Hormuz are hit by mines one after another"
+    publisher: "Yonhap News Agency"
+    url: "https://www.yna.co.kr/view/AKR20261202009100072"
+    published: "2026-12-02"
 tags: []
-data_as_of: "The Hill report of December 1, 2026 (1:23 PM ET), read in full in this run, reporting the IRGC Navy claim as carried by Iranian state media (Mehr News Agency). The claim is uncorroborated: UKMTO had not listed any of the three incidents. Developing item, grade C."
+data_as_of: "The Hill report of December 1, 2026 (1:23 PM ET), reporting the IRGC Navy claim as carried by Iranian state media (Mehr News Agency); the claim is uncorroborated and UKMTO had not listed any of the three incidents. Oil settlement figures from Yonhap News Agency, December 2, 2026 (in Korean), read in full in this run, citing New York Mercantile Exchange and ICE Futures Europe settlements. Developing item, grade C for the tanker claim."
 update_bump: true
 ---
+
+Latest: Oil prices rose nearly 5 percent on Tuesday as the tanker reports circulated. Yonhap reported that WTI for January delivery closed at $86.41 a barrel on the New York Mercantile Exchange, up $4.01 or 4.87 percent, and Brent for February delivery closed at $94.79 on ICE Futures Europe, up $4.35 or 4.81 percent. Yonhap also reported remarks by President Donald Trump ruling out an early agreement with Iran, and quoted Iran's parliamentary speaker Mohammad Bagher Ghalibaf telling the semi-official Fars News Agency that if Iran cannot export oil, no one will be able to export oil.
 
 Iran's Islamic Revolutionary Guard Corps navy said on Tuesday that three oil tankers struck mines off the northern coast of Oman while attempting to leave the Strait of Hormuz, The Hill reported, citing Iranian state media. The Guard said two tankers struck mines early on Tuesday, causing explosions, and Tehran later claimed a third ship had struck a mine and caught fire. No casualties were reported, and the Guard did not name the tankers or their flags, saying only that they were taking a route it considers unauthorized.
 
