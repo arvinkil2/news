@@ -2,14 +2,14 @@
 title: "Switzerland"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Switzerland, refreshed every 15 minutes."
-data_as_of: "Dec 1, 6:12 AM ET"
+data_as_of: "Dec 1, 6:28 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 6:12 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 6:28 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>SMI (index)</td><td class="num">14,856 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.04%</span></td><td class="num"><span class="up">+0.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.1 4.6,19.4 9.1,8.6 13.7,10.7 18.3,17.3 22.9,11.5 27.4,8.0 32.0,7.4 36.6,3.7 41.1,5.3 45.7,2.0 50.3,10.4 54.9,13.9 59.4,20.2 64.0,26.0 68.6,19.7 73.1,19.7 77.7,22.4 82.3,16.5 86.9,14.1 91.4,14.8 96.0,15.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>SMI (index)</td><td class="num">14,879 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.11%</span></td><td class="num"><span class="up">+0.99%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.1 4.6,19.4 9.1,8.6 13.7,10.7 18.3,17.3 22.9,11.5 27.4,8.0 32.0,7.4 36.6,3.7 41.1,5.3 45.7,2.0 50.3,10.4 54.9,13.9 59.4,20.2 64.0,26.0 68.6,19.7 73.1,19.7 77.7,22.4 82.3,16.5 86.9,14.1 91.4,14.8 96.0,14.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Switzerland (EWL)</td><td class="num">$63.48 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.86%</span></td><td class="num"><span class="up">+2.70%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.8 5.1,13.4 10.1,2.0 15.2,7.7 20.2,11.8 25.3,6.2 30.3,6.8 35.4,10.4 40.4,10.4 45.5,11.0 50.5,11.3 55.6,15.1 60.6,18.2 65.7,22.6 70.7,26.0 75.8,20.6 80.8,17.2 85.9,14.6 90.9,14.8 96.0,17.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/CHF</td><td class="num">0.8396 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.36%</span></td><td class="num"><span class="up">+0.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.1 4.6,23.5 9.1,22.7 13.7,25.1 18.3,26.0 22.9,22.6 27.4,22.6 32.0,18.1 36.6,11.9 41.1,8.9 45.7,6.2 50.3,5.6 54.9,4.3 59.4,2.5 64.0,2.0 68.6,4.7 73.1,4.2 77.7,8.9 82.3,12.8 86.9,10.0 91.4,8.3 96.0,5.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/CHF</td><td class="num">0.8404 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.46%</span></td><td class="num"><span class="up">+0.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.1 4.6,23.5 9.1,22.7 13.7,25.1 18.3,26.0 22.9,22.6 27.4,22.6 32.0,18.1 36.6,11.9 41.1,8.9 45.7,6.2 50.3,5.6 54.9,4.3 59.4,2.5 64.0,2.0 68.6,4.7 73.1,4.2 77.7,8.9 82.3,12.8 86.9,10.0 91.4,8.3 96.0,5.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
