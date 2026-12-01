@@ -1,15 +1,27 @@
 ---
 title: "China cabinet pledges market support as stocks surge from lows"
 date: 2026-11-27T02:09:44-05:00
-last_updated: 2026-11-27T02:09:44-05:00
+last_updated: 2026-12-01T06:11:36-05:00
 beats: ["rates"]
 regions: ["asia-pacific"]
 status: "story"
-lede: "China's State Council, chaired by Premier Li Qiang, pledged a bigger market-stabilising role for state-backed 'national team' investors and a stronger quasi-stabilisation fund function for Central Huijin, and mainland stocks posted their best session in two years after falling to 16-month lows."
-why_it_matters: "Beijing's strongest gesture yet in this selloff puts an explicit policy floor under mainland equities, but the meeting gave no size or timing for new measures, so follow-through now sits with the securities regulator and the state funds themselves."
+lede: "Mainland stocks fell again on Tuesday, with the STAR 50 down 3.5 percent, as the rebound from Friday's State Council support pledge faded, and Bloomberg reported officials had warned quant funds, insurers and other asset managers against heavy selling in recent weeks."
+why_it_matters: "The five-month rout has left the CSI 300 about 20 percent below its June high and is spreading into wealth management products and consumer confidence, so Beijing's intervention is escalating from state buying toward direct pressure on sellers, with investors still calling for more than the cabinet's pledge."
 featured: true
 evidence_grade: "B"
 sources:
+  - title: "China Warned Funds Against Heavy Selling After Stock Market Rout"
+    publisher: "Bloomberg"
+    url: "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout"
+    published: "2026-12-01"
+  - title: "Analysis: Why Beijing is starting to worry about sliding stocks"
+    publisher: "Reuters"
+    url: "https://www.devdiscourse.com/article/international/4013921-analysis-why-beijing-is-starting-to-worry-about-sliding-stocks?amp"
+    published: "2026-11-30"
+  - title: "China's four major A-share indexes all turn lower; ChiNext index plunges 2.88% as trading value drops"
+    publisher: "BigGo Finance"
+    url: "https://finance.biggo.com/news/80df7d98-6213-45dd-8bae-aaef4c1a2f59"
+    published: "2026-12-01"
   - title: "State Council executive meeting: strengthening the role of the 'national team' to stabilize the market and further optimizing Central Huijin's 'stabilization fund' function"
     publisher: "Xinhua News Agency"
     url: "https://www.weex.fit/news/detail/state-council-executive-meeting-strengthening-the-role-of-the-national-team-to-stabilize-the-market-and-further-optimize-the-central-huijin-companys-stabilization-fund-function-zwkonzeje9btauftlm9e0sgx"
@@ -23,9 +35,13 @@ sources:
     url: "https://www.investing.com/news/stock-market-news/chinese-stocks-rebound-from-1yr-lows-after-beijing-pledges-more-support-5052940"
     published: "2026-11-27"
 tags: []
-data_as_of: "Xinhua readout of the November 27, 2026 State Council executive meeting, read in full in syndicated reproduction; market figures from Reuters and Investing.com reporting of November 27, 2026, read in full. The meeting announced no figures for the size or timing of new measures."
+data_as_of: "Xinhua readout of the November 27, 2026 State Council executive meeting, read in full in syndicated reproduction; market figures from Reuters and Investing.com reporting of November 27, 2026, read in full. The meeting announced no figures for the size or timing of new measures. Updated December 1, 2026 with Reuters analysis of November 30, read in full via Devdiscourse syndication, December 1 closing figures from BigGo Finance, read in full, and Bloomberg's report of official warnings to funds, read via a syndicated summary of the article; the Bloomberg article itself is paywalled to this reader."
 update_bump: true
 ---
+
+**Latest, December 1:** The rebound did not hold. Mainland indexes fell again on Tuesday, with the STAR 50 down 3.54 percent, the ChiNext down 2.88 percent and the Shanghai Composite down 0.58 percent to 3,653.22, after Monday's session had already slowed Friday's surge. Bloomberg reported that Chinese officials had warned quant funds, insurers and other asset managers in recent weeks to avoid heavy selling, a step beyond the state buying the cabinet ordered on Friday.
+
+The rout is now five months old and spreading beyond equities. The CSI 300 stands about 20 percent below its June high and the STAR 50 nearly 40 percent lower, Reuters reported, and the share of wealth management products trading below face value has reached 13 percent, a four-year high, according to Guosheng Securities, raising the risk that redemptions feed further selling across China's 35-trillion-yuan wealth industry. "A sluggish stock market hurts consumption and weak consumption hurts the economy," said Wang Yapei, a portfolio manager at Zijie Private Fund. Nomura cited the slide in cutting its fourth-quarter growth forecast for China to 4.4 percent from 4.6 percent. On Monday the central bank pumped cash into the banking system and some banks prepared to lower deposit rates, Reuters reported, while investors said a durable recovery would need a better macroeconomic backdrop, not only official support.
 
 China's State Council pledged a bigger role for state-backed investors in steadying the stock market on Friday, in Beijing's strongest gesture yet during a selloff that had taken mainland benchmarks to 16-month lows. Premier Li Qiang chaired the cabinet's executive meeting, which studied deepening the comprehensive reform of capital market investment and financing and said the capital market is crucial to the overall economy, according to the Xinhua readout.
 

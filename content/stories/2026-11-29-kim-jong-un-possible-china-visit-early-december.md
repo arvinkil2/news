@@ -1,16 +1,24 @@
 ---
 title: "Kim Jong Un to pay state visit to China, Xinhua says"
 date: 2026-11-29T08:01:50-05:00
-last_updated: 2026-12-01T02:45:55-05:00
+last_updated: 2026-12-01T06:11:36-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "Kim Jong Un arrived in Beijing by armoured train at about 2pm local time on Tuesday for his first state visit to China, with Xi Jinping to hold a welcoming ceremony and banquet before the two leaders meet."
+lede: "Xi Jinping held a welcome ceremony for Kim Jong Un at the Great Hall of the People in Beijing on Tuesday and the two leaders then held talks, as Kim's first state visit to China, the first by a North Korean leader in 44 years, got under way."
 why_it_matters: "A Kim-Xi summit before the mid-December G20 would let Pyongyang and Beijing coordinate their approach to talks with the United States, including the nuclear issue, and it would be the leaders' second meeting this year after Xi's June visit to Pyongyang."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Xi holds welcome ceremony for DPRK top leader"
+    publisher: "Xinhua, via State Council of China (gov.cn)"
+    url: "https://english.www.gov.cn/news/202612/01/content_WS6b0e89a3c6d00ca5f9a0eade.html"
+    published: "2026-12-01"
+  - title: "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China"
+    publisher: "Associated Press"
+    url: "https://isp.netscape.com/pf/story/0001/20261201/4ec84e064fa0fd7c1f359a50ef844c95"
+    published: "2026-12-01"
   - title: "Kim Jong-un arrives in Beijing on armoured train for first state visit to China"
     publisher: "The Guardian"
     url: "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
@@ -32,11 +40,13 @@ sources:
     url: "https://www.yna.co.kr/view/AKR20261129022651504"
     published: "2026-11-29"
 tags: []
-data_as_of: "Xinhua announcement of November 30, 2026 (Beijing time), read in full via People's Daily Online, and Reuters reporting of the KCNA announcement and the South Korean National Intelligence Service briefing, read in full via syndication; neither announcement gave dates for the visit. Updated November 30, 2026 with the intelligence service's itinerary, and again on December 1, 2026 (Korea time) with KCNA's confirmation of the departure and Aju Press reporting, read in full, on the train's passage through Shenyang, and later on December 1 with the Guardian's report, read in full, of the arrival in Beijing. Developing item."
+data_as_of: "Xinhua announcement of November 30, 2026 (Beijing time), read in full via People's Daily Online, and Reuters reporting of the KCNA announcement and the South Korean National Intelligence Service briefing, read in full via syndication; neither announcement gave dates for the visit. Updated November 30, 2026 with the intelligence service's itinerary, and again on December 1, 2026 (Korea time) with KCNA's confirmation of the departure and Aju Press reporting, read in full, on the train's passage through Shenyang, and later on December 1 with the Guardian's report, read in full, of the arrival in Beijing, and with Xinhua's report, read in full via the State Council website, of the welcome ceremony and the Associated Press report of the leaders' talks. Developing item."
 update_bump: true
 ---
 
-**Latest, December 1:** Kim Jong Un arrived in Beijing on his armoured train at about 2pm local time on Tuesday, the Guardian reported from Beijing. Xi Jinping will hold a welcoming ceremony and a banquet for him, and China's foreign ministry said the two leaders would exchange views on issues of common concern. A KCNA photograph showed Kim with his wife Ri Sol Ju, speaking with Foreign Minister Choe Son-hui in front of the train. The trip is Kim's seventh known visit to China since he took power in 2011.
+**Latest, December 1:** Xi Jinping held a welcome ceremony for Kim Jong Un at the Great Hall of the People in Beijing on Tuesday, Xinhua reported, and the Associated Press reported the two leaders then held talks there. The ceremony puts Kim in the tier of visiting leaders accorded China's highest diplomatic honours, on the first state visit to China by a North Korean leader since Kim Il Sung in 1982 and Kim's first since he took power in 2011.
+
+**Earlier, December 1:** Kim Jong Un arrived in Beijing on his armoured train at about 2pm local time on Tuesday, the Guardian reported from Beijing. Xi Jinping will hold a welcoming ceremony and a banquet for him, and China's foreign ministry said the two leaders would exchange views on issues of common concern. A KCNA photograph showed Kim with his wife Ri Sol Ju, speaking with Foreign Minister Choe Son-hui in front of the train. The trip is Kim's seventh known visit to China since he took power in 2011.
 
 **December 1 (Korea time):** KCNA confirmed on Tuesday that Kim Jong Un departed Pyongyang on Monday evening, accompanied by Workers' Party Secretary Jo Yong-won and Foreign Minister Choe Son-hui, and agency photos also showed his wife Ri Sol-ju, Aju Press reported. Japanese broadcasters TBS and FNN reported the train crossed into China at Dandong around midnight and passed through Shenyang early on Tuesday, with arrival in Beijing expected on Tuesday afternoon, where a welcoming ceremony and a state banquet are reportedly being prepared.
 
