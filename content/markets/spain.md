@@ -2,10 +2,10 @@
 title: "Spain"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Spain, refreshed every 15 minutes."
-data_as_of: "Nov 30, 8:07 PM ET"
+data_as_of: "Nov 30, 8:15 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Nov 30, 8:07 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Nov 30, 8:15 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>IBEX 35 (index)</td><td class="num">19,387 <span class="gm-sub-inline">as of 2026-11-27, stale</span></td><td class="num"><span class="up">+1.72%</span></td><td class="num"><span class="up">+2.72%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.7 4.8,20.4 9.6,23.0 14.4,13.3 19.2,11.3 24.0,13.4 28.8,6.9 33.6,3.6 38.4,2.0 43.2,3.1 48.0,2.1 52.8,3.4 57.6,8.9 62.4,13.3 67.2,16.5 72.0,21.9 76.8,16.6 81.6,19.4 86.4,26.0 91.2,18.7 96.0,13.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Spain (EWP)</td><td class="num">$57.56 <span class="gm-sub-inline">as of 2026-11-27, stale</span></td><td class="num"><span class="up">+2.37%</span></td><td class="num"><span class="up">+2.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.6 5.3,18.7 10.7,8.2 16.0,10.5 21.3,14.0 26.7,2.6 32.0,2.0 37.3,4.0 42.7,5.4 48.0,4.5 53.3,7.7 58.7,11.2 64.0,15.7 69.3,21.1 74.7,26.0 80.0,20.9 85.3,20.3 90.7,22.0 96.0,15.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
