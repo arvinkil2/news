@@ -2,14 +2,14 @@
 title: "China"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 1, 9:41 AM ET"
+data_as_of: "Dec 1, 9:53 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 9:41 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 9:53 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,653 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.58%</span></td><td class="num"><span class="up">+2.95%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.8 4.6,11.2 9.1,2.4 13.7,2.0 18.3,6.6 22.9,5.3 27.4,4.9 32.0,3.0 36.6,5.8 41.1,8.2 45.7,11.8 50.3,13.8 54.9,13.5 59.4,14.6 64.0,19.6 68.6,19.0 73.1,17.9 77.7,26.0 82.3,26.0 86.9,11.4 91.4,3.7 96.0,6.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.7200 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.07%</span></td><td class="num"><span class="up">+1.39%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.8 4.8,12.5 9.6,3.9 14.4,2.0 19.2,2.6 24.0,4.1 28.8,5.7 33.6,7.4 38.4,11.1 43.2,11.8 48.0,13.9 52.8,16.5 57.6,18.9 62.4,22.0 67.2,26.0 72.0,21.9 76.8,23.6 81.6,24.4 86.4,18.1 91.2,19.1 96.0,19.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/CNY</td><td class="num">6.6639 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.00%</span></td><td class="num"><span class="up">+0.01%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.2 4.6,26.0 9.1,12.7 13.7,10.9 18.3,2.0 22.9,9.2 27.4,11.2 32.0,12.6 36.6,12.6 41.1,12.6 45.7,12.2 50.3,16.3 54.9,15.3 59.4,14.2 64.0,14.9 68.6,8.6 73.1,16.2 77.7,16.4 82.3,16.4 86.9,16.4 91.4,16.4 96.0,16.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.7700 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.04%</span></td><td class="num"><span class="up">+1.51%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.8 4.8,12.5 9.6,3.9 14.4,2.0 19.2,2.6 24.0,4.1 28.8,5.7 33.6,7.4 38.4,11.1 43.2,11.8 48.0,13.9 52.8,16.5 57.6,18.9 62.4,22.0 67.2,26.0 72.0,21.9 76.8,23.6 81.6,24.4 86.4,18.1 91.2,19.1 96.0,19.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/CNY</td><td class="num">6.6631 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.01%</span></td><td class="num"><span class="up">+0.02%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.2 4.6,26.0 9.1,12.7 13.7,10.9 18.3,2.0 22.9,9.2 27.4,11.2 32.0,12.6 36.6,12.6 41.1,12.6 45.7,12.2 50.3,16.3 54.9,15.3 59.4,14.2 64.0,14.9 68.6,8.6 73.1,16.2 77.7,16.4 82.3,16.4 86.9,16.4 91.4,16.4 96.0,16.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -20,10 +20,10 @@ data_as_of: "Dec 1, 9:41 AM ET"
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-china-manufacturing-pmi-49-4-november/">China factory activity stays in contraction in November</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-politics-also-notable/">Politics also notable: GAO reports, UN AIDS call, China tobacco quotas</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-china-export-controls-legged-robots/">China imposes export controls on advanced legged robots</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-png-marape-taiwan-office-china-backing/">Marape says Taiwan office closure was traded for China&#x27;s UN backing</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-china-lng-imports-fall-november-spot-prices/">China LNG imports fall 15 percent in November as spot prices bite</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-china-mobile-xing-model-huawei-chips/">China Mobile trains flagship model entirely on Huawei chips</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-us-warns-businesses-china-decrees-risks/">United States warns firms six China decrees raise business risks</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-china-export-controls-legged-robots-licences-december-29/">China to license exports of high-performance legged robots</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-china-extends-pps-anti-dumping-duties-five-years/">China extends anti-dumping duties on PPS resin for five years</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
