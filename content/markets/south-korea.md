@@ -18,6 +18,7 @@ data_as_of: "Dec 1, 12:22 AM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-12-01 (Korea Exchange), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-japan-korea-renew-bilateral-swap-10-billion/">Japan and Korea renew $10 billion bilateral swap arrangement</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-rates-also-notable/">Rates also notable: Indonesia stance, Nigeria markets, Korea fund</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-bank-of-korea-hikes-base-rate-3-25-percent/">Bank of Korea raises base rate to 3.25 percent in split vote</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-ukraine-says-north-korea-paused-military-support-russia/">Ukraine says North Korea has paused military support for Russia</a></p>
@@ -25,5 +26,4 @@ data_as_of: "Dec 1, 12:22 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-korea-fsc-raises-prepaid-payment-limits/">South Korea to raise prepaid payment top-up limits</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-samsung-sdi-sk-on-split-korea-ess-tender/">Samsung SDI and SK On split Korea&#x27;s largest storage tender</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-korea-weighs-expanding-stock-stabilization-fund/">Korea weighs expanding stock stabilization fund after swings</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-25</span> <a href="/stories/2026-11-25-north-korea-expels-swiss-envoy-pyongyang-office/">North Korea expels Swiss envoy, orders Pyongyang office closed</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

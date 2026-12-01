@@ -18,6 +18,7 @@ data_as_of: "Dec 1, 12:22 AM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-30 (Japan Ministry of Finance), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-japan-korea-renew-bilateral-swap-10-billion/">Japan and Korea renew $10 billion bilateral swap arrangement</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-japan-no-fx-intervention-two-year-jgb-auction/">Japan reports no currency intervention as two-year auction clears</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-japan-corporate-profits-rise-12-percent-september-quarter/">Japan corporate profits rise 12 percent in September quarter</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-japan-factory-output-falls-october/">Japan factory output falls 1.6 percent in October, missing forecasts</a></p>
@@ -25,5 +26,4 @@ data_as_of: "Dec 1, 12:22 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-japan-two-year-jgb-auction-weaker-demand/">Japan two-year JGB auction draws weaker demand</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-27</span> <a href="/stories/2026-11-27-japan-anti-dumping-duties-steel-chemicals/">Japan makes steel and chemical anti-dumping duties definitive</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-rates-also-notable/">Rates also notable: RBI liquidity, Japan issuance, Fed speech</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-25</span> <a href="/stories/2026-11-25-rates-also-notable/">Rates also notable: JGB dialogue, Bank of Japan publications</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
