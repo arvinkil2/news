@@ -2,20 +2,20 @@
 title: "France"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for France, refreshed every 15 minutes."
-data_as_of: "Dec 1, 7:39 AM ET"
+data_as_of: "Dec 1, 8:05 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 7:39 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 8:05 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>CAC 40 (index)</td><td class="num">8,185 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.43%</span></td><td class="num"><span class="up">+1.80%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.5 4.6,21.0 9.1,12.4 13.7,10.9 18.3,14.5 22.9,9.4 27.4,6.9 32.0,4.0 36.6,2.4 41.1,2.0 45.7,2.9 50.3,10.3 54.9,14.1 59.4,17.7 64.0,26.0 68.6,19.6 73.1,19.9 77.7,23.1 82.3,16.2 86.9,13.6 91.4,13.9 96.0,12.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>CAC 40 (index)</td><td class="num">8,187 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.46%</span></td><td class="num"><span class="up">+1.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.5 4.6,21.0 9.1,12.4 13.7,10.9 18.3,14.5 22.9,9.4 27.4,6.9 32.0,4.0 36.6,2.4 41.1,2.0 45.7,2.9 50.3,10.3 54.9,14.1 59.4,17.7 64.0,26.0 68.6,19.6 73.1,19.9 77.7,23.1 82.3,16.2 86.9,13.6 91.4,13.9 96.0,11.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI France (EWQ)</td><td class="num">$42.2700 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.24%</span></td><td class="num"><span class="up">+3.40%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.3 5.1,13.7 10.1,4.0 15.2,7.4 20.2,11.2 25.3,2.3 30.3,2.0 35.4,3.4 40.4,4.3 45.5,3.8 50.5,7.1 55.6,10.6 60.6,14.4 65.7,18.6 70.7,26.0 75.8,20.3 80.8,17.6 85.9,16.5 90.9,15.0 96.0,15.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0918 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.14%</span></td><td class="num"><span class="up">+0.09%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.7 4.6,5.2 9.1,4.1 13.7,2.0 18.3,2.5 22.9,8.5 27.4,3.0 32.0,6.8 36.6,12.3 41.1,15.6 45.7,17.4 50.3,19.4 54.9,19.8 59.4,21.3 64.0,21.4 68.6,21.3 73.1,26.0 77.7,22.0 82.3,21.4 86.9,21.3 91.4,24.2 96.0,25.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0910 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.21%</span></td><td class="num"><span class="up">+0.02%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.7 4.6,5.2 9.1,4.1 13.7,2.0 18.3,2.5 22.9,8.5 27.4,3.0 32.0,6.8 36.6,12.3 41.1,15.6 45.7,17.4 50.3,19.4 54.9,19.8 59.4,21.3 64.0,21.4 68.6,21.3 73.1,26.0 77.7,22.0 82.3,21.4 86.9,21.3 91.4,24.2 96.0,25.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>10Y benchmark yield</td><td class="num">4.65 <span class="unit">%</span></td><td class="num"><span class="down">-9.0</span> <span class="unit">bp</span></td><td class="num"><span class="down">-18.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,16.7 6.0,14.1 12.0,24.9 18.0,16.9 24.0,16.5 30.0,5.6 36.0,2.0 42.0,3.5 48.0,10.1 54.0,6.0 60.0,6.8 66.0,10.5 72.0,16.1 78.0,19.1 84.0,17.9 90.0,18.3 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">4.67 <span class="unit">%</span></td><td class="num"><span class="up">+1.8</span> <span class="unit">bp</span></td><td class="num"><span class="down">-9.7</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.1 6.0,24.9 12.0,16.9 18.0,16.5 24.0,5.6 30.0,2.0 36.0,3.5 42.0,10.1 48.0,6.0 54.0,6.8 60.0,10.5 66.0,16.1 72.0,19.1 78.0,17.9 84.0,18.3 90.0,26.0 96.0,24.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-11-30 (Banque de France), the publisher's latest daily observation.</p>
+<p class="gm-method">10Y benchmark yield as of 2026-12-01 (Banque de France), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-11-27</span> <a href="/stories/2026-11-27-france-gdp-falls-q3-2026-insee/">France GDP falls 0.2 percent in third quarter</a></p>
