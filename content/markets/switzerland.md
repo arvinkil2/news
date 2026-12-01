@@ -2,11 +2,12 @@
 title: "Switzerland"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Switzerland, refreshed every 15 minutes."
-data_as_of: "Dec 1, 12:53 PM ET"
+data_as_of: "Dec 1, 1:13 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 12:53 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 1:13 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
+<tr><td>SMI (index)</td><td class="num">14,976 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.77%</span></td><td class="num"><span class="up">+1.64%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.1 4.6,19.4 9.1,8.6 13.7,10.7 18.3,17.3 22.9,11.5 27.4,8.0 32.0,7.4 36.6,3.7 41.1,5.3 45.7,2.0 50.3,10.4 54.9,13.9 59.4,20.2 64.0,26.0 68.6,19.7 73.1,19.7 77.7,22.4 82.3,16.5 86.9,14.1 91.4,14.8 96.0,10.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Switzerland (EWL)</td><td class="num">$63.24 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.39%</span></td><td class="num"><span class="up">+0.58%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.8 4.8,13.4 9.6,2.0 14.4,7.7 19.2,11.8 24.0,6.2 28.8,6.8 33.6,10.4 38.4,10.4 43.2,11.0 48.0,11.3 52.8,15.1 57.6,18.2 62.4,22.6 67.2,26.0 72.0,20.6 76.8,17.2 81.6,14.6 86.4,14.8 91.2,17.6 96.0,18.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/CHF</td><td class="num">0.8467 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-1.21%</span></td><td class="num"><span class="down">-0.62%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.8 4.6,23.7 9.1,22.9 13.7,25.2 18.3,26.0 22.9,22.9 27.4,22.9 32.0,18.7 36.6,13.0 41.1,10.3 45.7,7.8 50.3,7.3 54.9,6.1 59.4,4.5 64.0,4.0 68.6,6.4 73.1,6.0 77.7,10.4 82.3,13.9 86.9,11.4 91.4,9.7 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
