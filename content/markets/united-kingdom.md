@@ -2,13 +2,13 @@
 title: "United Kingdom"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Kingdom, refreshed every 15 minutes."
-data_as_of: "Dec 1, 1:13 PM ET"
+data_as_of: "Dec 1, 1:20 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 1:13 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 1:20 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE 100 (index)</td><td class="num">10,785 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.84%</span></td><td class="num"><span class="up">+3.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,8.1 4.6,13.4 9.1,5.2 13.7,7.2 18.3,11.9 22.9,7.2 27.4,8.5 32.0,4.9 36.6,3.7 41.1,2.0 45.7,2.9 50.3,11.2 54.9,17.2 59.4,21.4 64.0,26.0 68.6,20.2 73.1,20.8 77.7,22.5 82.3,14.7 86.9,10.8 91.4,10.9 96.0,7.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$46.8300 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.42%</span></td><td class="num"><span class="up">+2.89%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.2 4.8,11.3 9.6,2.0 14.4,8.0 19.2,11.8 24.0,5.5 28.8,7.6 33.6,8.4 38.4,8.7 43.2,7.5 48.0,9.7 52.8,13.4 57.6,18.3 62.4,21.9 67.2,26.0 72.0,21.5 76.8,19.5 81.6,18.1 86.4,14.0 91.2,15.1 96.0,14.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$46.8300 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.41%</span></td><td class="num"><span class="up">+2.88%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.2 4.8,11.3 9.6,2.0 14.4,8.0 19.2,11.8 24.0,5.5 28.8,7.6 33.6,8.4 38.4,8.7 43.2,7.5 48.0,9.7 52.8,13.4 57.6,18.3 62.4,21.9 67.2,26.0 72.0,21.5 76.8,19.5 81.6,18.1 86.4,14.0 91.2,15.1 96.0,14.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>GBP/USD</td><td class="num">1.3018 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.60%</span></td><td class="num"><span class="down">-0.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.8 4.6,5.5 9.1,4.2 13.7,2.0 18.3,3.1 22.9,8.1 27.4,3.8 32.0,8.7 36.6,12.5 41.1,14.9 45.7,15.6 50.3,17.3 54.9,16.2 59.4,19.3 64.0,22.4 68.6,22.0 73.1,25.1 77.7,21.1 82.3,21.0 86.9,21.3 91.4,21.9 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
@@ -18,6 +18,7 @@ data_as_of: "Dec 1, 1:13 PM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-30 (Bank of England), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-rutte-all-purl-pac3-missiles-delivered-ukraine/">Rutte says all PURL PAC-3 missiles delivered to Ukraine</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-bank-sepah-international-failing-administration/">UK regulators declare Bank Sepah International failing, headed for administration</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-ukraine-says-struck-yeysk-airfield-krasnodar/">Ukraine says it struck Yeysk airfield in Krasnodar region</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-uk-bridgepoint-defence-partnership-500-million/">UK and Bridgepoint launch 500 million pound defence partnership</a></p>
@@ -25,5 +26,4 @@ data_as_of: "Dec 1, 1:13 PM ET"
 <p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-hanwha-ocean-exits-jeonbuk-offshore-wind/">Hanwha Ocean exits 800 MW Jeonbuk offshore wind consortium</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-29</span> <a href="/stories/2026-11-29-ukraine-corn-prices-lowest-since-2022-invasion/">Ukraine corn prices fall to lowest since 2022 invasion</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-russia-strikes-grain-ships-near-odesa/">Russia strikes two grain ships near Odesa, Ukraine says</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-commodities-also-notable/">Commodities also notable: UK power margins, hog lows, cobalt ban</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
