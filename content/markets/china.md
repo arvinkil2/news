@@ -2,10 +2,10 @@
 title: "China"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 1, 5:46 PM ET"
+data_as_of: "Dec 1, 5:54 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 5:46 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 5:54 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,674 <span class="gm-sub-inline">as of 2026-11-30, stale</span></td><td class="num"><span class="up">+1.89%</span></td><td class="num"><span class="up">+3.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.8 4.8,11.2 9.6,2.4 14.4,2.0 19.2,6.6 24.0,5.3 28.8,4.9 33.6,3.0 38.4,5.8 43.2,8.2 48.0,11.8 52.8,13.8 57.6,13.5 62.4,14.6 67.2,19.6 72.0,19.0 76.8,17.9 81.6,26.0 86.4,26.0 91.2,11.4 96.0,3.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.7100 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.08%</span></td><td class="num"><span class="up">+1.38%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.8 4.8,12.5 9.6,3.9 14.4,2.0 19.2,2.6 24.0,4.1 28.8,5.7 33.6,7.4 38.4,11.1 43.2,11.8 48.0,13.9 52.8,16.5 57.6,18.9 62.4,22.0 67.2,26.0 72.0,21.9 76.8,23.6 81.6,24.4 86.4,18.1 91.2,19.1 96.0,19.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
