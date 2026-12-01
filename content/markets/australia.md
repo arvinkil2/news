@@ -2,10 +2,10 @@
 title: "Australia"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Australia, refreshed every 15 minutes."
-data_as_of: "Dec 1, 5:54 PM ET"
+data_as_of: "Dec 1, 6:18 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 5:54 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 6:18 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/ASX 200 (index)</td><td class="num">8,929 <span class="gm-sub-inline">as of 2026-11-30, stale</span></td><td class="num"><span class="up">+1.08%</span></td><td class="num"><span class="up">+4.18%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.2 4.8,13.0 9.6,15.1 14.4,5.6 19.2,7.5 24.0,7.1 28.8,3.0 33.6,2.0 38.4,2.3 43.2,4.9 48.0,6.5 52.8,13.1 57.6,15.7 62.4,19.4 67.2,25.1 72.0,26.0 76.8,19.6 81.6,21.0 86.4,18.0 91.2,15.2 96.0,11.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Australia (EWA)</td><td class="num">$28.2600 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+1.18%</span></td><td class="num"><span class="up">+3.82%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.3 4.8,8.0 9.6,2.0 14.4,6.7 19.2,7.3 24.0,3.5 28.8,5.5 33.6,5.5 38.4,7.0 43.2,7.9 48.0,11.8 52.8,15.0 57.6,18.1 62.4,22.5 67.2,26.0 72.0,22.2 76.8,21.7 81.6,21.1 86.4,17.2 91.2,16.8 96.0,14.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
