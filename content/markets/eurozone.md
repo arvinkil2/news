@@ -2,12 +2,12 @@
 title: "Eurozone"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Eurozone, refreshed every 15 minutes."
-data_as_of: "Dec 1, 5:06 AM ET"
+data_as_of: "Dec 1, 5:43 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 5:06 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 5:43 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>EURO STOXX 50 (index)</td><td class="num">6,109 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.28%</span></td><td class="num"><span class="up">+1.76%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.6 4.6,14.1 9.1,8.3 13.7,10.0 18.3,12.9 22.9,7.2 27.4,5.4 32.0,2.3 36.6,2.0 41.1,2.6 45.7,4.4 50.3,10.9 54.9,13.6 59.4,15.6 64.0,23.7 68.6,17.4 73.1,20.8 77.7,26.0 82.3,20.3 86.9,16.7 91.4,16.6 96.0,15.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EURO STOXX 50 (index)</td><td class="num">6,124 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+0.53%</span></td><td class="num"><span class="up">+2.01%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.6 4.6,14.1 9.1,8.3 13.7,10.0 18.3,12.9 22.9,7.2 27.4,5.4 32.0,2.3 36.6,2.0 41.1,2.6 45.7,4.4 50.3,10.9 54.9,13.6 59.4,15.6 64.0,23.7 68.6,17.4 73.1,20.8 77.7,26.0 82.3,20.3 86.9,16.7 91.4,16.6 96.0,15.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>SPDR EURO STOXX 50 (FEZ)</td><td class="num">$63.30 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="down">-0.50%</span></td><td class="num"><span class="up">+3.09%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.3 5.1,11.0 10.1,2.5 15.2,8.3 20.2,11.7 25.3,2.4 30.3,2.2 35.4,2.0 40.4,3.7 45.5,3.3 50.5,7.7 55.6,11.4 60.6,14.6 65.7,18.9 70.7,26.0 75.8,19.4 80.8,19.4 85.9,20.5 90.9,17.3 96.0,18.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>EUR/USD</td><td class="num">1.0927 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="down">-0.06%</span></td><td class="num"><span class="up">+0.17%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.7 4.6,5.2 9.1,4.1 13.7,2.0 18.3,2.5 22.9,8.5 27.4,3.0 32.0,6.8 36.6,12.3 41.1,15.6 45.7,17.4 50.3,19.4 54.9,19.8 59.4,21.3 64.0,21.4 68.6,21.3 73.1,26.0 77.7,22.0 82.3,21.4 86.9,21.3 91.4,24.2 96.0,24.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
@@ -20,6 +20,7 @@ data_as_of: "Dec 1, 5:06 AM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-05 (European Central Bank), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-euro-area-inflation-eases-3-7-percent-november/">Euro area inflation eases to 3.7 percent in November</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-16</span> <a href="/stories/2026-11-16-euro-area-industrial-production-rises-september/">Euro area industrial production rises 0.2 percent in September</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-13</span> <a href="/stories/2026-11-13-euro-area-growth-slows-04-percent-third-quarter/">Euro area growth slows to 0.4 percent in third quarter</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-06</span> <a href="/stories/2026-11-06-euro-area-retail-trade-falls-september/">Euro area retail trade falls 0.7 percent in September</a></p>
@@ -27,5 +28,4 @@ data_as_of: "Dec 1, 5:06 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-10-30</span> <a href="/stories/2026-10-30-euro-area-gdp-grows-0-4-percent-q3/">Euro area growth slows to 0.4 percent in third quarter</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-10-27</span> <a href="/stories/2026-10-27-ecb-bank-lending-survey-tightening/">Euro area banks tighten firm credit as loan demand falls</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-10-26</span> <a href="/stories/2026-10-26-ecb-safe-firms-bank-loan-rates-tightening/">Euro area firms report tighter bank loan rates in ECB survey</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-10-23</span> <a href="/stories/2026-10-23-eurozone-flash-pmi-falls-october/">Euro zone flash PMI falls to four-month low</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
