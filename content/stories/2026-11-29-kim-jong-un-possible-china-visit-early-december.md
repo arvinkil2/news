@@ -1,16 +1,24 @@
 ---
 title: "Kim Jong Un to pay state visit to China, Xinhua says"
 date: 2026-11-29T08:01:50-05:00
-last_updated: 2026-12-01T06:11:36-05:00
+last_updated: 2026-12-01T12:04:04-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "Xi Jinping held a welcome ceremony for Kim Jong Un at the Great Hall of the People in Beijing on Tuesday and the two leaders then held talks, as Kim's first state visit to China, the first by a North Korean leader in 44 years, got under way."
-why_it_matters: "A Kim-Xi summit before the mid-December G20 would let Pyongyang and Beijing coordinate their approach to talks with the United States, including the nuclear issue, and it would be the leaders' second meeting this year after Xi's June visit to Pyongyang."
+lede: "Xi Jinping told Kim Jong Un in talks in Beijing that China's support for him in leading North Korea's socialist cause will not change, and called for practical cooperation on cross-border infrastructure and trade, while Kim called developing ties with China the top priority of his foreign strategy."
+why_it_matters: "The readout from the two leaders' second meeting this year, two weeks before Xi meets President Trump at the G20 in Miami, signals Beijing and Pyongyang coordinating their positions ahead of any renewed North Korea-United States dialogue, with economic cooperation and cross-border trade at the centre of the agenda."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Kim Jong-un Calls China a Top Foreign Strategy Amid US-China-Russia Summit"
+    publisher: "Aju Press (AJP)"
+    url: "https://www.ajupress.com/view/20261201212870328"
+    published: "2026-12-01"
+  - title: "Xi tells North Korea's Kim he has China's 'steadfast support'"
+    publisher: "AFP, via MagnifyPost"
+    url: "https://www.magnifypost.com/xi-tells-north-koreas-kim-he-has-chinas-steadfast-support/"
+    published: "2026-12-01"
   - title: "Xi holds welcome ceremony for DPRK top leader"
     publisher: "Xinhua, via State Council of China (gov.cn)"
     url: "https://english.www.gov.cn/news/202612/01/content_WS6b0e89a3c6d00ca5f9a0eade.html"
@@ -40,11 +48,13 @@ sources:
     url: "https://www.yna.co.kr/view/AKR20261129022651504"
     published: "2026-11-29"
 tags: []
-data_as_of: "Xinhua announcement of November 30, 2026 (Beijing time), read in full via People's Daily Online, and Reuters reporting of the KCNA announcement and the South Korean National Intelligence Service briefing, read in full via syndication; neither announcement gave dates for the visit. Updated November 30, 2026 with the intelligence service's itinerary, and again on December 1, 2026 (Korea time) with KCNA's confirmation of the departure and Aju Press reporting, read in full, on the train's passage through Shenyang, and later on December 1 with the Guardian's report, read in full, of the arrival in Beijing, and with Xinhua's report, read in full via the State Council website, of the welcome ceremony and the Associated Press report of the leaders' talks. Developing item."
+data_as_of: "Xinhua announcement of November 30, 2026 (Beijing time), read in full via People's Daily Online, and Reuters reporting of the KCNA announcement and the South Korean National Intelligence Service briefing, read in full via syndication; neither announcement gave dates for the visit. Updated November 30, 2026 with the intelligence service's itinerary, and again on December 1, 2026 (Korea time) with KCNA's confirmation of the departure and Aju Press reporting, read in full, on the train's passage through Shenyang, and later on December 1 with the Guardian's report, read in full, of the arrival in Beijing, and with Xinhua's report, read in full via the State Council website, of the welcome ceremony and the Associated Press report of the leaders' talks. Updated again on December 1, 2026 with Aju Press's report, read in full, of the CCTV readout of the leaders' two-hour summit, and AFP's report of the same readout; the summit wording is China's official account of the talks. Developing item."
 update_bump: true
 ---
 
-**Latest, December 1:** Xi Jinping held a welcome ceremony for Kim Jong Un at the Great Hall of the People in Beijing on Tuesday, Xinhua reported, and the Associated Press reported the two leaders then held talks there. The ceremony puts Kim in the tier of visiting leaders accorded China's highest diplomatic honours, on the first state visit to China by a North Korean leader since Kim Il Sung in 1982 and Kim's first since he took power in 2011.
+**Latest, December 1:** Xi Jinping and Kim Jong Un held talks for about two hours at the Great Hall of the People, followed by an official dinner, according to Chinese state broadcaster CCTV's readout, reported by Aju Press and AFP. Xi set out three positions he said will not change: China's valuing of the traditional friendship, its support for Kim in leading North Korea's socialist cause, and its determination to safeguard the two sides' common interests and a favourable strategic environment. He called for the two countries to unleash the potential for practical cooperation, advance cross-border infrastructure, facilitate the movement of people and goods, and promote steady economic and trade relations. Kim said developing North Korea's relationship with China is the top priority of its foreign strategy, cited the opening of the new Yalu River Bridge as a sign of active exchanges, and proposed expanding cooperation in the economy, trade and infrastructure.
+
+**Earlier, December 1:** Xi Jinping held a welcome ceremony for Kim Jong Un at the Great Hall of the People in Beijing on Tuesday, Xinhua reported, and the Associated Press reported the two leaders then held talks there. The ceremony puts Kim in the tier of visiting leaders accorded China's highest diplomatic honours, on the first state visit to China by a North Korean leader since Kim Il Sung in 1982 and Kim's first since he took power in 2011.
 
 **Earlier, December 1:** Kim Jong Un arrived in Beijing on his armoured train at about 2pm local time on Tuesday, the Guardian reported from Beijing. Xi Jinping will hold a welcoming ceremony and a banquet for him, and China's foreign ministry said the two leaders would exchange views on issues of common concern. A KCNA photograph showed Kim with his wife Ri Sol Ju, speaking with Foreign Minister Choe Son-hui in front of the train. The trip is Kim's seventh known visit to China since he took power in 2011.
 
