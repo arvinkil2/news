@@ -76,10 +76,19 @@
   }
   function legend(names, small) {
     if (!names) return { show: false };
-    return { show: true, top: 0, right: 0, data: names,
-             textStyle: { fontFamily: SANS,
-                          fontSize: small ? 10.5 : 11.5, color: INK },
-             itemWidth: 16, itemHeight: 8, itemGap: 10 };
+    var L = { show: true, top: 0, right: 0, data: names,
+              textStyle: { fontFamily: SANS,
+                           fontSize: small ? 10.5 : 11.5, color: INK },
+              itemWidth: 16, itemHeight: 8, itemGap: 10 };
+    if (small) {
+      // Phone widths cannot hold a full legend row: scroll it
+      // inside its own strip above the plot instead of letting
+      // the entries run over the plot area.
+      L.type = "scroll";
+      L.left = 0;
+      L.width = "94%";
+    }
+    return L;
   }
   function grid(legendNames, right, small) {
     return { left: 6, right: right,
@@ -132,7 +141,7 @@
     });
     var cur = line(D.curName, D.cur, INK, 2.2, "solid");
     if (D.mark) cur.markPoint = endMark(INK, [D.mark.i, D.mark.v],
-                                        D.mark.text, false);
+                                        D.mark.text, small);
     var series = [
       { name: "Five-winter range", type: "line", stack: "band",
         data: D.lo, symbol: "none", z: 1, silent: true,
@@ -275,12 +284,15 @@
 
   function optLine(D, small) {
     var series = [line(D.name, D.data, INK, 1.6, "solid")];
+    var unit = D.unit || "GWh/d";
+    var fmt = unit === "GWh/d" ? gwhd
+      : function (v) { return commas(v) + " " + unit; };
     return { animation: false, textStyle: { fontFamily: SANS },
-             legend: legend(null, small), tooltip: rowsTip(gwhd),
+             legend: legend(null, small), tooltip: rowsTip(fmt),
              grid: grid(null, 14, small),
              xAxis: catAxis(D.dates, shortDate, small),
              yAxis: yAxis({ min: 0, max: D.peak, interval: D.peak / 2,
-                            name: "GWh/d", fmt: commas }, small),
+                            name: unit, fmt: commas }, small),
              series: series };
   }
 
