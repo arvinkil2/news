@@ -2,10 +2,10 @@
 title: "Brazil"
 date: "2026-12-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 1, 5:43 AM ET"
+data_as_of: "Dec 1, 6:10 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 5:43 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 6:10 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Ibovespa (index)</td><td class="num">178,348 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+1.01%</span></td><td class="num"><span class="up">+8.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.5 5.1,23.6 10.1,20.2 15.2,22.5 20.2,18.6 25.3,12.3 30.3,13.8 35.4,12.6 40.4,13.8 45.5,11.9 50.5,17.2 55.6,16.4 60.6,20.2 65.7,22.2 70.7,24.8 75.8,26.0 80.8,21.6 85.9,4.6 90.9,5.0 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$33.2700 <span class="gm-sub-inline">as of 2026-11-30</span></td><td class="num"><span class="up">+0.45%</span></td><td class="num"><span class="up">+16.57%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.6 5.1,9.8 10.1,7.2 15.2,9.7 20.2,8.5 25.3,5.3 30.3,7.7 35.4,6.2 40.4,9.6 45.5,7.3 50.5,13.9 55.6,13.4 60.6,18.2 65.7,21.1 70.7,26.0 75.8,22.4 80.8,22.1 85.9,17.8 90.9,2.8 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -13,10 +13,10 @@ data_as_of: "Dec 1, 5:43 AM ET"
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>2Y benchmark yield</td><td class="num">13.75 <span class="unit">%</span></td><td class="num"><span class="down">-80.0</span> <span class="unit">bp</span></td><td class="num"><span class="down">-132.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.7 3.3,24.5 6.6,25.1 9.9,25.3 13.2,26.0 16.6,24.8 19.9,24.7 23.2,2.3 26.5,6.8 29.8,6.9 33.1,7.0 36.4,6.2 39.7,3.5 43.0,4.0 46.3,5.5 49.7,7.0 53.0,7.6 56.3,8.6 59.6,8.0 62.9,8.1 66.2,6.4 69.5,7.1 72.8,5.2 76.1,5.6 79.4,4.6 82.8,2.0 86.1,4.1 89.4,5.9 92.7,9.1 96.0,15.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>10Y benchmark yield</td><td class="num">14.14 <span class="unit">%</span></td><td class="num"><span class="down">-89.0</span> <span class="unit">bp</span></td><td class="num"><span class="down">-134.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.6 3.3,24.9 6.6,25.2 9.9,25.0 13.2,26.0 16.6,24.8 19.9,25.4 23.2,2.9 26.5,7.3 29.8,7.8 33.1,6.6 36.4,4.6 39.7,2.2 43.0,2.9 46.3,4.8 49.7,5.8 53.0,6.6 56.3,6.6 59.6,6.2 62.9,5.8 66.2,4.0 69.5,4.8 72.8,4.1 76.1,4.7 79.4,3.4 82.8,2.0 86.1,3.7 89.4,4.7 92.7,7.4 96.0,15.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>2Y benchmark yield</td><td class="num">13.73 <span class="unit">%</span></td><td class="num"><span class="down">-2.0</span> <span class="unit">bp</span></td><td class="num"><span class="down">-165.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.5 3.3,25.1 6.6,25.3 9.9,26.0 13.2,24.8 16.6,24.7 19.9,2.3 23.2,6.8 26.5,6.9 29.8,7.0 33.1,6.2 36.4,3.5 39.7,4.0 43.0,5.5 46.3,7.0 49.7,7.6 53.0,8.6 56.3,8.0 59.6,8.1 62.9,6.4 66.2,7.1 69.5,5.2 72.8,5.6 76.1,4.6 79.4,2.0 82.8,4.1 86.1,5.9 89.4,9.1 92.7,15.9 96.0,16.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">14.32 <span class="unit">%</span></td><td class="num"><span class="up">+18.0</span> <span class="unit">bp</span></td><td class="num"><span class="down">-132.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.9 3.3,25.2 6.6,25.0 9.9,26.0 13.2,24.8 16.6,25.4 19.9,2.9 23.2,7.3 26.5,7.8 29.8,6.6 33.1,4.6 36.4,2.2 39.7,2.9 43.0,4.8 46.3,5.8 49.7,6.6 53.0,6.6 56.3,6.2 59.6,5.8 62.9,4.0 66.2,4.8 69.5,4.1 72.8,4.7 76.1,3.4 79.4,2.0 82.8,3.7 86.1,4.7 89.4,7.4 92.7,15.4 96.0,13.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-11-27 (Tesouro Nacional), the publisher's latest daily observation.</p>
+<p class="gm-method">10Y benchmark yield as of 2026-11-30 (Tesouro Nacional), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-valore-135-million-agua-azul-brazil-gold/">ValOre agrees $135 million deal for Brazil gold mine</a></p>
