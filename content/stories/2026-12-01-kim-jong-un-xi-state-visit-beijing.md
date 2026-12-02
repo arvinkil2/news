@@ -1,13 +1,13 @@
 ---
 title: "Kim Jong Un holds first North Korean state visit to China since 1982"
 date: 2026-12-01T21:41:55-05:00
-last_updated: 2026-12-01T21:41:55-05:00
+last_updated: 2026-12-02T02:08:12-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "Kim Jong Un met Xi Jinping at the Great Hall of the People in Beijing on the first state visit by a North Korean leader to China since Kim Il Sung's in 1982, with Xi calling for practical cooperation and cross-border infrastructure projects."
-why_it_matters: "The visit formalises a warming Pyongyang-Beijing alignment two weeks after Xi hosted Trump and Putin in Shenzhen, and it lands while Washington is seeking to resume in-person diplomacy with Kim."
+lede: "North Korea's state media said Kim Jong Un and Xi Jinping agreed at their Beijing summit to jointly safeguard the two countries' sovereignty, security and development interests, language China's own readout did not carry, with Kim calling stronger ties with Beijing the first strategic task of his foreign policy."
+why_it_matters: "Pyongyang's readout adds a joint sovereignty and security commitment that Beijing's account omitted, deepening the formal alignment on the first North Korean state visit to China since 1982 while Washington seeks to resume in-person diplomacy with Kim."
 featured: false
 evidence_grade: "B"
 sources:
@@ -19,9 +19,19 @@ sources:
     publisher: "Washington Post"
     url: "https://www.washingtonpost.com/world/2026/12/01/kim-jong-un-meets-xi-jinping-state-visit-effort-strengthen-ties/"
     published: "2026-12-01"
+  - title: "N Korea's Kim pledges 'most special' ties with China in talks with Xi"
+    publisher: "Al Jazeera (Reuters)"
+    url: "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss"
+    published: "2026-12-02"
+  - title: "North Korea: North Korea-China summit discussed important issues, agreement of views on jointly safeguarding sovereignty and security (in Korean)"
+    publisher: "Yonhap News Agency"
+    url: "https://www.yna.co.kr/view/AKR20261202018851504"
+    published: "2026-12-02"
 tags: []
-data_as_of: "CNBC report of December 1, 2026, read in full; Xi's remarks as reported by Reuters citing Chinese state broadcaster CCTV. No agreement was announced in the reporting. Developing item."
+data_as_of: "Updated December 2, 2026 with the Korean Central News Agency readout of the summit, reported in full by Yonhap News Agency in Korean and by Reuters via Al Jazeera, both read in full through the estate browser route after direct fetches were blocked; the joint sovereignty and security language is Pyongyang's account, flagged by Yonhap as absent from Chinese state media reporting. Earlier: CNBC report of December 1, 2026, read in full. Developing item."
 update_bump: true
 ---
+
+Latest: North Korea's Korean Central News Agency reported on Wednesday that Kim and Xi reached an agreement of views at their December 1 summit on maintaining close strategic communication through high-level exchanges and on jointly safeguarding the sovereignty, security and development interests of both countries, a formulation Yonhap noted did not appear in Chinese state media's reporting of the talks. Kim told Xi that developing relations with China into the most special and durable strategic relationship is the first strategic task of North Korea's foreign policy, and Xi said China's firm support for the socialist cause led by Kim will not change and pledged stronger high-level exchanges, cross-border infrastructure construction and easier movement of people and goods. South Korea's intelligence service has said Kim is expected to return home on Thursday.
 
 Kim Jong Un held talks with Xi Jinping at the Great Hall of the People in Beijing on Tuesday, arriving by armoured train for the first state visit by a North Korean leader to China since his grandfather Kim Il Sung's visit in 1982; Kim's earlier trips to China were working visits. Xi, as reported by Reuters citing state broadcaster CCTV, called for the two countries to unlock the potential for practical cooperation, advance cross-border infrastructure projects and ease the movement of people and goods, and said Beijing's commitment to Pyongyang's socialist cause will not change. No agreement was announced, and the visit follows Xi's rare trip to Pyongyang in June and comes two weeks after he hosted Presidents Trump and Putin for trilateral talks in Shenzhen.
