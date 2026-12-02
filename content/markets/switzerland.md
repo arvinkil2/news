@@ -2,10 +2,10 @@
 title: "Switzerland"
 date: "2026-12-02"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Switzerland, refreshed every 15 minutes."
-data_as_of: "Dec 1, 8:12 PM ET"
+data_as_of: "Dec 1, 8:22 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 1, 8:12 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 1, 8:22 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>SMI (index)</td><td class="num">14,862 <span class="gm-sub-inline">as of 2026-11-30, stale</span></td><td class="num"><span class="down">-0.12%</span></td><td class="num"><span class="up">+0.86%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.1 4.8,19.4 9.6,8.6 14.4,10.7 19.2,17.3 24.0,11.5 28.8,8.0 33.6,7.4 38.4,3.7 43.2,5.3 48.0,2.0 52.8,10.4 57.6,13.9 62.4,20.2 67.2,26.0 72.0,19.7 76.8,19.7 81.6,22.4 86.4,16.5 91.2,14.1 96.0,14.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Switzerland (EWL)</td><td class="num">$63.48 <span class="gm-sub-inline">as of 2026-11-30, stale</span></td><td class="num"><span class="down">-0.86%</span></td><td class="num"><span class="up">+2.70%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.8 5.1,13.4 10.1,2.0 15.2,7.7 20.2,11.8 25.3,6.2 30.3,6.8 35.4,10.4 40.4,10.4 45.5,11.0 50.5,11.3 55.6,15.1 60.6,18.2 65.7,22.6 70.7,26.0 75.8,20.6 80.8,17.2 85.9,14.6 90.9,14.8 96.0,17.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
