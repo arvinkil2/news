@@ -2,20 +2,15 @@
 title: "Germany"
 date: "2026-12-02"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Germany, refreshed every 15 minutes."
-data_as_of: "Dec 2, 5:15 PM ET"
+data_as_of: "Dec 2, 5:29 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 2, 5:15 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 2, 5:29 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>DAX (index)</td><td class="num">25,801 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="up">+0.95%</span></td><td class="num"><span class="up">+4.45%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.2 4.4,12.5 8.7,5.9 13.1,7.2 17.5,13.0 21.8,7.9 26.2,6.9 30.5,3.3 34.9,2.0 39.3,2.3 43.6,4.0 48.0,10.4 52.4,14.0 56.7,17.2 61.1,24.8 65.5,18.6 69.8,22.3 74.2,26.0 78.5,20.0 82.9,17.4 87.3,18.2 91.6,16.1 96.0,13.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Germany (EWG)</td><td class="num">$40.5400 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="up">+0.30%</span></td><td class="num"><span class="up">+1.17%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.0 4.8,2.0 9.6,6.2 14.4,12.6 19.2,4.8 24.0,5.0 28.8,4.7 33.6,5.8 38.4,5.3 43.2,8.5 48.0,12.1 52.8,15.7 57.6,20.3 62.4,26.0 67.2,20.9 72.0,21.0 76.8,21.0 81.6,18.5 86.4,20.2 91.2,19.1 96.0,18.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0844 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="down">-0.36%</span></td><td class="num"><span class="down">-1.08%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.8 4.4,4.6 8.7,3.7 13.1,2.0 17.5,2.4 21.8,7.4 26.2,2.8 30.5,6.1 34.9,10.6 39.3,13.4 43.6,14.9 48.0,16.5 52.4,16.9 56.7,18.1 61.1,18.3 65.5,18.1 69.8,22.1 74.2,18.8 78.5,18.3 82.9,18.1 87.3,20.5 91.6,23.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0845 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="down">-0.35%</span></td><td class="num"><span class="down">-1.07%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.8 4.4,4.6 8.7,3.7 13.1,2.0 17.5,2.4 21.8,7.4 26.2,2.8 30.5,6.1 34.9,10.6 39.3,13.4 43.6,14.9 48.0,16.6 52.4,16.9 56.7,18.2 61.1,18.3 65.5,18.2 69.8,22.1 74.2,18.8 78.5,18.3 82.9,18.2 87.3,20.6 91.6,23.7 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<h2>Sovereign yields</h2>
-<table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>10Y benchmark yield</td><td class="num">3.33 <span class="unit">%</span></td><td class="num"><span class="up">+5.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+11.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 3.3,9.5 6.6,3.5 9.9,6.5 13.2,3.5 16.6,5.0 19.9,8.0 23.2,12.5 26.5,12.5 29.8,11.0 33.1,18.5 36.4,26.0 39.7,20.0 43.0,23.0 46.3,14.0 49.7,15.5 53.0,3.5 56.3,2.0 59.6,6.5 62.9,5.0 66.2,2.0 69.5,11.0 72.8,14.0 76.1,18.5 79.4,26.0 82.8,21.5 86.1,15.5 89.4,20.0 92.7,17.0 96.0,9.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-</tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-12-02 (Deutsche Bundesbank), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-11-27</span> <a href="/stories/2026-11-27-cyclic-materials-germany-rare-earth-plant/">Cyclic Materials picks Germany for first European plant</a></p>
