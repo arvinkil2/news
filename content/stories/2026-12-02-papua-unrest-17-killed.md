@@ -23,23 +23,3 @@ update_bump: true
 At least 17 people were killed in Indonesia's Papua region as unrest broke out around the anniversary of Papua's 1961 declaration of independence, the Associated Press reported. Police said unidentified attackers set fire to buildings and vehicles in Jayapura, the provincial capital, shortly after midnight on Wednesday, and a police spokesperson said a mob vandalised and set fire to property and assaulted residents to death. Six people died in Jayapura, including civilians trapped in burning buildings and a police officer who died trying to evacuate residents, and 11 more bodies, including six children, were found in and around about 40 burned shops in Paniai, in central Papua.
 
 The violence followed demonstrations on Tuesday in Papua and several Indonesian cities marking the anniversary, and came a day after the military said it had killed five separatists in a gun battle in Central Papua. A spokesperson for the West Papua National Liberation Army disputed that account, saying four of those killed were civilians, and said Wednesday's attacks were retaliation for events in Kendari, on Sulawesi, where authorities said one person was killed and 22 injured when police dispersed a rally.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
