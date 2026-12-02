@@ -1,11 +1,11 @@
 ---
 title: "Lutnick agrees to testify on Nvidia exports after Senate subpoena threat"
 date: 2026-12-02T07:24:11-05:00
-last_updated: 2026-12-02T08:50:28-05:00
+last_updated: 2026-12-02T13:41:10-05:00
 beats: ["politics"]
 regions: ["north-america", "asia-pacific"]
 status: "story"
-lede: "Lawmakers who questioned Nvidia chief Jensen Huang behind closed doors for more than 11 hours on Tuesday said he acknowledged under oath that some Nvidia chips had been diverted to China, reversing his prior denials, as Commerce Secretary Howard Lutnick agreed to testify to the Senate after a subpoena threat."
+lede: "Commerce Secretary Howard Lutnick will appear under oath before the Senate Banking Committee on December 17 for a transcribed interview behind closed doors on the Nvidia chip export affair, the committee said on Wednesday, replacing the public December 10 hearing appearance he had withdrawn from."
 why_it_matters: "An admission of diversion under oath undercuts the case for loosening export controls on advanced AI chips for Chinese buyers, and it lands a week before Huang and Lutnick are both scheduled to appear at the December 10 Senate hearing on the affair."
 update_bump: true
 featured: false
@@ -23,11 +23,21 @@ sources:
     publisher: "CNBC"
     url: "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
     published: "2026-12-02"
+  - title: "Lutnick to testify before Senate Banking Committee on December 17"
+    publisher: "Reuters"
+    url: "https://wtbx.com/2026/12/02/lutnick-to-testify-before-senate-banking-committee-on-december-17/"
+    published: "2026-12-02"
+  - title: "Senate Banking chair agrees to move Lutnick testimony behind closed doors"
+    publisher: "The Hill"
+    url: "https://thehill.com/homenews/senate/6254542-lutnick-agrees-transcribed-banking-hearing/"
+    published: "2026-12-02"
 tags: []
-data_as_of: "Fox News report of December 2, 2026, read in full, incorporating Associated Press reporting of the White House confirmation; The Hill carried the same reversal the same day (thehill.com is blocked to this reader's direct fetch). Update of December 2: CNBC report of December 2, 2026, read in full via the estate browser, reporting lawmaker statements on Huang's December 1 closed-door testimony; the diversion admission is the lawmakers' account of sworn testimony, not a published transcript. Developing item."
+data_as_of: "Fox News report of December 2, 2026, read in full, incorporating Associated Press reporting of the White House confirmation; The Hill carried the same reversal the same day (thehill.com is blocked to this reader's direct fetch). Update of December 2: CNBC report of December 2, 2026, read in full via the estate browser, reporting lawmaker statements on Huang's December 1 closed-door testimony; the diversion admission is the lawmakers' account of sworn testimony, not a published transcript. Update of December 2 afternoon: Reuters report of December 2, 2026, read in full via a syndicated copy, carrying the Senate Banking Committee spokesperson's statement on the December 17 transcribed interview; The Hill carried the same agreement the same day (thehill.com is blocked to this reader's direct fetch). Developing item."
 ---
 
-**Latest (Wednesday morning ET):** Lawmakers from the House Foreign Affairs Committee and the House Select Committee on China said Nvidia chief executive Jensen Huang, questioned behind closed doors for more than 11 hours on Tuesday, acknowledged under oath that some Nvidia chips had been diverted to China. Representative Gregory Meeks, the Foreign Affairs Committee's ranking Democrat, said in a statement late Tuesday that Huang now agreed diversion had occurred, which Meeks said was not the case when Huang made prior statements denying it. Representative John Moolenaar, the Republican chairman of the Select Committee on China, said Huang had dropped his longstanding argument that chip smuggling was not real and had begun moderating his opposition to anti-smuggling legislation. In prepared remarks, Huang said Nvidia had complied with applicable export control laws and had not sold restricted chips to any customer it believed was diverting them, and said Megaspeed did not divert chips to China to the best of his knowledge. Secretary of State Marco Rubio said on Wednesday, in comments reported by Reuters, that Nvidia had told the US government it would fully cooperate with any investigation into possible diversion.
+**Latest (Wednesday afternoon ET):** The Senate Banking Committee said on Wednesday that Lutnick had agreed to Chairman Tim Scott's request and will appear under oath on December 17 for a sworn, transcribed interview, Reuters reported. The session will be held behind closed doors, so the public December 10 hearing appearance Lutnick had first accepted and then withdrawn from will not take place in that form. "Proper oversight is one of Congress' most essential roles," a committee spokesperson said. Lutnick has faced criticism from lawmakers over the administration's refusal to add dozens of Chinese companies to a key US trade blacklist, and over whether the government properly oversaw Nvidia's exports to China.
+
+**Earlier (Wednesday morning ET):** Lawmakers from the House Foreign Affairs Committee and the House Select Committee on China said Nvidia chief executive Jensen Huang, questioned behind closed doors for more than 11 hours on Tuesday, acknowledged under oath that some Nvidia chips had been diverted to China. Representative Gregory Meeks, the Foreign Affairs Committee's ranking Democrat, said in a statement late Tuesday that Huang now agreed diversion had occurred, which Meeks said was not the case when Huang made prior statements denying it. Representative John Moolenaar, the Republican chairman of the Select Committee on China, said Huang had dropped his longstanding argument that chip smuggling was not real and had begun moderating his opposition to anti-smuggling legislation. In prepared remarks, Huang said Nvidia had complied with applicable export control laws and had not sold restricted chips to any customer it believed was diverting them, and said Megaspeed did not divert chips to China to the best of his knowledge. Secretary of State Marco Rubio said on Wednesday, in comments reported by Reuters, that Nvidia had told the US government it would fully cooperate with any investigation into possible diversion.
 
 Commerce Secretary Howard Lutnick will testify at the Senate Banking Committee's hearing on the Nvidia affair after all, the White House said on Tuesday, reversing his decision to withdraw from the appearance scheduled for next week. The reversal came about an hour after committee chairman Tim Scott said he was prepared to compel Lutnick's attendance, calling the refusal to appear "troubling and potentially telling." Senator John Kennedy, another Republican on the panel, had also said he would vote to subpoena him.
 
