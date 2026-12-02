@@ -2,14 +2,14 @@
 title: "Australia"
 date: "2026-12-02"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Australia, refreshed every 15 minutes."
-data_as_of: "Dec 2, 12:37 AM ET"
+data_as_of: "Dec 2, 12:52 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 2, 12:37 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 2, 12:52 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/ASX 200 (index)</td><td class="num">9,066 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="up">+0.75%</span></td><td class="num"><span class="up">+4.30%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.2 4.4,13.0 8.7,15.1 13.1,5.6 17.5,7.5 21.8,7.1 26.2,3.0 30.5,2.0 34.9,2.3 39.3,4.9 43.6,6.5 48.0,13.1 52.4,15.7 56.7,19.4 61.1,25.1 65.5,26.0 69.8,19.6 74.2,21.0 78.5,18.0 82.9,15.2 87.3,11.2 91.6,8.4 96.0,5.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Australia (EWA)</td><td class="num">$28.2600 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+1.18%</span></td><td class="num"><span class="up">+3.82%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.3 4.8,8.0 9.6,2.0 14.4,6.7 19.2,7.3 24.0,3.5 28.8,5.5 33.6,5.5 38.4,7.0 43.2,7.9 48.0,11.8 52.8,15.0 57.6,18.1 62.4,22.5 67.2,26.0 72.0,22.2 76.8,21.7 81.6,21.1 86.4,17.2 91.2,16.8 96.0,14.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>AUD/USD</td><td class="num">0.6634 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="up">+0.31%</span></td><td class="num"><span class="up">-0.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,3.7 8.7,5.5 13.1,3.4 17.5,7.7 21.8,11.3 26.2,8.2 30.5,11.2 34.9,12.8 39.3,14.8 43.6,16.5 48.0,18.9 52.4,18.7 56.7,20.3 61.1,23.6 65.5,24.4 69.8,25.1 74.2,24.8 78.5,25.2 82.9,24.7 87.3,24.0 91.6,26.0 96.0,24.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>AUD/USD</td><td class="num">0.6632 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="up">+0.27%</span></td><td class="num"><span class="down">-0.03%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,3.7 8.7,5.5 13.1,3.4 17.5,7.7 21.8,11.3 26.2,8.2 30.5,11.2 34.9,12.8 39.3,14.8 43.6,16.5 48.0,18.9 52.4,18.7 56.7,20.3 61.1,23.6 65.5,24.4 69.8,25.1 74.2,24.8 78.5,25.2 82.9,24.7 87.3,24.0 91.6,26.0 96.0,25.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -19,6 +19,7 @@ data_as_of: "Dec 2, 12:37 AM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-04 (Reserve Bank of Australia), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-zip-proposes-split-australian-us-businesses-nasdaq/">Zip proposes splitting Australian and US businesses for Nasdaq listing</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-australia-gdp-grows-0-3-percent-september-quarter/">Australia GDP grows 0.3 percent in September quarter</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-bhp-copper-south-australia-27-billion-plan/">BHP outlines $27 billion South Australian copper expansion plan</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-caravel-copper-dfs-27-year-mine/">Caravel DFS prices 27-year Western Australian copper mine at A$2.78 billion</a></p>
@@ -26,5 +27,4 @@ data_as_of: "Dec 2, 12:37 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-greens-backing-clears-australia-eu-trade-deal/">Greens backing clears Australia-EU trade deal for ratification</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-australia-current-account-deficit-data-centre-imports/">Data centre imports widen Australia&#x27;s current account deficit</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-australia-dwelling-value-falls-largest-on-record/">Australia dwelling value falls 3.2 percent, largest on record</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-harmony-gold-australian-copper-growth/">Harmony turns to Australian copper as gold options narrow</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
