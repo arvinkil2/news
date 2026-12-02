@@ -2,10 +2,10 @@
 title: "Indonesia"
 date: "2026-12-02"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Indonesia, refreshed every 15 minutes."
-data_as_of: "Dec 2, 5:08 AM ET"
+data_as_of: "Dec 2, 5:17 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 2, 5:08 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 2, 5:17 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Jakarta Composite (index)</td><td class="num">5,435 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="down">-0.76%</span></td><td class="num"><span class="up">+4.56%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.9 4.4,26.0 8.7,25.4 13.1,20.7 17.5,19.9 21.8,18.9 26.2,16.7 30.5,17.2 34.9,11.5 39.3,7.5 43.6,8.5 48.0,9.2 52.4,11.6 56.7,13.8 61.1,15.8 65.5,12.9 69.8,11.8 74.2,13.7 78.5,11.8 82.9,7.8 87.3,5.4 91.6,2.0 96.0,3.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$11.0100 <span class="gm-sub-inline">as of 2026-12-01</span></td><td class="num"><span class="up">+1.57%</span></td><td class="num"><span class="up">+3.67%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.4 4.8,26.0 9.6,22.6 14.4,23.0 19.2,18.7 24.0,14.4 28.8,16.4 33.6,16.2 38.4,11.6 43.2,9.3 48.0,10.9 52.8,10.0 57.6,11.2 62.4,15.0 67.2,18.0 72.0,8.9 76.8,9.1 81.6,11.1 86.4,6.1 91.2,5.0 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
