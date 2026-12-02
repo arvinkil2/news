@@ -1,6 +1,6 @@
 ---
 title: "EU Gas: Lithuania"
-date: "2026-11-30"
+date: "2026-12-01"
 lede: "Lithuania has no underground gas storage in the banked AGSI data. It is tracked through its LNG terminals in the GIE ALSI data: inventory, send-out and terminal capacity, recomputed from the banked data on each refresh."
 data_as_of: "LNG gas day 2026-11-27. LNG: GIE ALSI. Storage: no underground storage in the banked AGSI data."
 ---
