@@ -1,13 +1,13 @@
 ---
 title: "Iran says three tankers hit mines near Hormuz"
 date: 2026-12-01T13:43:07-05:00
-last_updated: 2026-12-02T10:38:16-05:00
+last_updated: 2026-12-02T12:05:54-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "developing"
 developing: true
-lede: "Oil prices rose nearly 5 percent on Tuesday amid tanker attacks at the Strait of Hormuz, as India confirmed the Liberia-flagged crude tanker MT Leader came under drone attack on December 1 with all 10 Indian seafarers aboard safe, alongside Iran's uncorroborated claim that three tankers struck mines."
-why_it_matters: "The tanker claim itself remains uncorroborated, but the market has now priced it: a near 5 percent one-day rise in both crude benchmarks shows traders treating a prolonged Hormuz disruption as a live risk rather than background noise."
+lede: "A second named tanker was struck in the Strait of Hormuz on Wednesday, the Liberia-flagged LNG carrier MT Glasgow, hit by an unknown projectile with its crew reported safe, as Iran's Revolutionary Guards said two more tankers struck mines late on Tuesday and Brent crude rose above $96 a barrel."
+why_it_matters: "Two named tanker strikes in two days, a second round of Iranian mine claims, and Brent above $96 show the Hormuz disruption widening from a single claim into a sustained threat to energy shipments through the strait."
 featured: false
 evidence_grade: "C"
 sources:
@@ -27,10 +27,20 @@ sources:
     publisher: "Reuters (via Arab News)"
     url: "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855"
     published: "2026-12-02"
+  - title: "LNG tanker struck in Hormuz strait: maritime agency"
+    publisher: "Arab News (AFP)"
+    url: "https://www.arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942"
+    published: "2026-12-02"
+  - title: "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes"
+    publisher: "OilPrice.com"
+    url: "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"
+    published: "2026-12-02"
 tags: []
-data_as_of: "The Hill report of December 1, 2026 (1:23 PM ET), reporting the IRGC Navy claim as carried by Iranian state media (Mehr News Agency); the claim is uncorroborated and UKMTO had not listed any of the three incidents. Oil settlement figures from Yonhap News Agency, December 2, 2026 (in Korean), read in full in this run, citing New York Mercantile Exchange and ICE Futures Europe settlements. Developing item, grade C for the tanker claim."
+data_as_of: "UKMTO report via AFP (Arab News), December 2, 2026, on the MT Glasgow strike, crew reported safe; OilPrice.com, December 2, 2026, reporting the Revolutionary Guards claim of two further mine strikes late December 1 and Brent at $96.20 at 10:23 AM ET. The Iranian mine claims remain uncorroborated. Developing item, grade C for the mine claims."
 update_bump: true
 ---
+Latest: A Liberia-flagged LNG carrier, the MT Glasgow, was struck by an unknown projectile while exiting the Gulf through the Strait of Hormuz on Wednesday, Britain's UKMTO maritime agency said, with the crew reported safe, AFP reported via Arab News. India's ports minister Sarbananda Sonowal identified the vessel. Separately, Iran's Revolutionary Guards said two more tankers struck mines late on Tuesday, both catching fire, one close to Khasab in Oman and the other in the strait's eastern section, OilPrice.com reported; that mine claim, like Tuesday's, is uncorroborated. Brent crude traded at $96.20 a barrel at 10:23 AM ET on Wednesday, up 1.49 percent on the day, and West Texas Intermediate rose 1.79 percent to $87.96, OilPrice.com reported.
+
 Latest: A named tanker attack in the strait on December 1 has been reported by India. The Liberia-flagged crude tanker MT Leader came under drone attack while sailing outbound from the Strait of Hormuz, India's Union Shipping Minister Sarbananda Sonowal said, with all 10 Indian seafarers aboard safe and the full crew accounted for, Marine Insight reported, citing PTI and Indian ministries. No damage assessment and no attribution for the attack have been confirmed, and India's Ministry of External Affairs condemned the targeting of merchant vessels on December 1 and called for talks to restore freedom of navigation.
 
 Oil extended its gains in early trading on Wednesday, with Brent crude futures up 29 cents, or 0.31 percent, at $95.08 a barrel and US West Texas Intermediate up 33 cents, or 0.38 percent, at $86.74, Reuters reported, after both benchmarks jumped more than $4 a barrel in the previous session on the tanker reports.
