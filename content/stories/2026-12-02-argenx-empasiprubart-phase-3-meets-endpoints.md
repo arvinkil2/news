@@ -1,14 +1,14 @@
 ---
 title: "Argenx empasiprubart meets Phase 3 endpoints in rare nerve disease"
 date: 2026-12-02T06:41:33-05:00
-last_updated: 2026-12-02T06:41:33-05:00
+last_updated: 2026-12-02T07:11:21-05:00
 beats: ["life-sciences"]
 regions: ["europe", "north-america"]
 status: "developing"
 developing: true
 lede: "Argenx said its C2 inhibitor empasiprubart met the primary endpoint of the 154-patient Phase 3 EMPASSION study in multifocal motor neuropathy, showing non-inferiority to IVIg on grip strength and superiority on every key secondary endpoint."
 why_it_matters: "IVIg is the only approved treatment for MMN worldwide, so a positive Phase 3 for a targeted therapy would give argenx a second medicine and patients the first new option in more than two decades."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy"
