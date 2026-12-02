@@ -1,7 +1,7 @@
 ---
 title: "Iran says three tankers hit mines near Hormuz"
 date: 2026-12-01T13:43:07-05:00
-last_updated: 2026-12-01T16:30:42-05:00
+last_updated: 2026-12-02T02:32:03-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "developing"
@@ -19,12 +19,17 @@ sources:
     publisher: "Yonhap News Agency"
     url: "https://www.yna.co.kr/view/AKR20261202009100072"
     published: "2026-12-02"
+  - title: "Oil prices extend gains on shipping attacks in Strait of Hormuz"
+    publisher: "Reuters (via Arab News)"
+    url: "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855"
+    published: "2026-12-02"
 tags: []
 data_as_of: "The Hill report of December 1, 2026 (1:23 PM ET), reporting the IRGC Navy claim as carried by Iranian state media (Mehr News Agency); the claim is uncorroborated and UKMTO had not listed any of the three incidents. Oil settlement figures from Yonhap News Agency, December 2, 2026 (in Korean), read in full in this run, citing New York Mercantile Exchange and ICE Futures Europe settlements. Developing item, grade C for the tanker claim."
 update_bump: true
 ---
+Latest: Oil extended its gains in early trading on Wednesday, with Brent crude futures up 29 cents, or 0.31 percent, at $95.08 a barrel and US West Texas Intermediate up 33 cents, or 0.38 percent, at $86.74, Reuters reported, after both benchmarks jumped more than $4 a barrel in the previous session on the tanker reports.
 
-Latest: Oil prices rose nearly 5 percent on Tuesday as the tanker reports circulated. Yonhap reported that WTI for January delivery closed at $86.41 a barrel on the New York Mercantile Exchange, up $4.01 or 4.87 percent, and Brent for February delivery closed at $94.79 on ICE Futures Europe, up $4.35 or 4.81 percent. Yonhap also reported remarks by President Donald Trump ruling out an early agreement with Iran, and quoted Iran's parliamentary speaker Mohammad Bagher Ghalibaf telling the semi-official Fars News Agency that if Iran cannot export oil, no one will be able to export oil.
+Oil prices rose nearly 5 percent on Tuesday as the tanker reports circulated. Yonhap reported that WTI for January delivery closed at $86.41 a barrel on the New York Mercantile Exchange, up $4.01 or 4.87 percent, and Brent for February delivery closed at $94.79 on ICE Futures Europe, up $4.35 or 4.81 percent. Yonhap also reported remarks by President Donald Trump ruling out an early agreement with Iran, and quoted Iran's parliamentary speaker Mohammad Bagher Ghalibaf telling the semi-official Fars News Agency that if Iran cannot export oil, no one will be able to export oil.
 
 Iran's Islamic Revolutionary Guard Corps navy said on Tuesday that three oil tankers struck mines off the northern coast of Oman while attempting to leave the Strait of Hormuz, The Hill reported, citing Iranian state media. The Guard said two tankers struck mines early on Tuesday, causing explosions, and Tehran later claimed a third ship had struck a mine and caught fire. No casualties were reported, and the Guard did not name the tankers or their flags, saying only that they were taking a route it considers unauthorized.
 
