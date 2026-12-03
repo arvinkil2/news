@@ -1,16 +1,20 @@
 ---
-title: "More than 100 dead after migrant boat capsizes off Mauritania"
+title: "At least 224 dead after migrant boat capsizes off Mauritania"
 date: 2026-12-01T09:05:28-05:00
-last_updated: 2026-12-01T09:05:28-05:00
+last_updated: 2026-12-02T19:24:42-05:00
 beats: ["politics"]
 regions: ["africa", "europe"]
 status: "developing"
 developing: true
-lede: "More than 100 people died after a boat carrying about 300 migrants from Bargny, Senegal, toward Spain capsized off Mauritania, Al Jazeera reported, citing the mayor of Bargny for the number aboard."
-why_it_matters: "The Atlantic crossing from West Africa to Spain is one of the deadliest migrant routes in the world, and departures from Senegal have surged in recent months amid an economic crisis and dwindling fishing stocks."
+lede: "At least 224 people died after a boat carrying 395 migrants from Bargny, Senegal, toward Spain capsized off Mauritania, a Bargny mayor's office official said, with only 171 people surviving."
+why_it_matters: "The revised toll makes this one of the deadliest sinkings on the Atlantic crossing from West Africa to Spain, a route on which departures from Senegal have surged in recent months."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "More than 220 migrants die after boat capsizes off Mauritania"
+    publisher: "Sababu Online"
+    url: "https://en.sababu.mv/world/75401"
+    published: "2026-12-02"
   - title: "More than 100 killed after boat carrying migrants capsizes off Mauritania"
     publisher: "Al Jazeera (with AP and Reuters)"
     url: "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania"
@@ -20,10 +24,12 @@ sources:
     url: "https://www.arabnews.com/world/boat-carrying-migrants-capsizes-off-mauritania-with-at-least-50-dead-3014762"
     published: "2026-12-01"
 tags: []
-data_as_of: "Al Jazeera report of December 1, 2026, read in full in this run; it gives no survivor count and no named authority for the toll, and Arab News reported at least 50 dead, so the toll is still unsettled. Developing item."
+data_as_of: "Sababu Online report of December 2, 2026, read in full in this run, reporting Babacar Seck of the Bargny mayor's office telling the BBC that 395 people were aboard and 171 survived. That revises the December 1 reporting, which put about 300 people aboard and more than 100 dead. Developing item."
 update_bump: true
 ---
 
-More than 100 people died after a boat carrying migrants capsized off the coast of Mauritania, Al Jazeera reported on Tuesday. The boat had left Bargny, a fishing town in Senegal's Dakar region, bound for Spain, and Bargny's mayor Djibril Faye said about 300 people were on board.
+At least 224 people died after a boat carrying migrants from Senegal toward Spain capsized off the coast of Mauritania, near the port city of Nouadhibou. Babacar Seck, an official in the mayor's office of Bargny, the Senegalese coastal town the boat left, told the BBC that 395 people were on board and only 171 survived.
 
-No survivor count has been reported, and Arab News put the toll at at least 50 dead, so the final figure remains unsettled. Al Jazeera said departures from Senegal have surged in recent months as the country faces an economic crisis, high youth unemployment and dwindling fishing stocks, and that at least 34 people died in a similar sinking off northwestern Senegal earlier in November.
+The new count revises the first reports from December 1, when Bargny's mayor Djibril Faye put about 300 people aboard and Mauritanian authorities put the toll at more than 100 dead, with warnings that it would rise. No final official toll has been published.
+
+The sea crossing from West Africa to Spain's Canary Islands is one of the most dangerous migrant routes in the world. More than 8,200 migrants reached the Canary Islands in the first 12 days of November, about three times the total for the whole of November last year, according to the UN refugee agency, and at least 34 people died in a separate sinking off northwestern Senegal earlier in November.
