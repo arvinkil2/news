@@ -2,14 +2,14 @@
 title: "South Korea"
 date: "2026-12-03"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Korea, refreshed every 15 minutes."
-data_as_of: "Dec 3, 1:52 PM ET"
+data_as_of: "Dec 3, 2:09 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 3, 1:52 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 3, 2:09 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>KOSPI (index)</td><td class="num">5,349 <span class="gm-sub-inline">as of 2026-12-02, stale</span></td><td class="num"><span class="up">+1.22%</span></td><td class="num"><span class="up">+13.87%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.9 4.6,2.0 9.1,9.3 13.7,17.2 18.3,18.2 22.9,12.8 27.4,9.5 32.0,10.3 36.6,11.6 41.1,16.2 45.7,19.4 50.3,17.0 54.9,15.3 59.4,21.8 64.0,25.7 68.6,18.5 73.1,26.0 77.7,25.7 82.3,20.7 86.9,13.3 91.4,11.7 96.0,10.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI South Korea (EWY)</td><td class="num">$154.62 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+4.26%</span></td><td class="num"><span class="up">+19.68%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,4.2 9.1,19.7 13.7,15.6 18.3,11.8 22.9,14.0 27.4,7.5 32.0,9.3 36.6,11.3 41.1,16.0 45.7,16.9 50.3,15.8 54.9,17.4 59.4,26.0 64.0,16.6 68.6,20.4 73.1,21.5 77.7,16.5 82.3,9.8 86.9,6.5 91.4,7.1 96.0,2.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/KRW</td><td class="num">1,320 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+0.59%</span></td><td class="num"><span class="up">+1.74%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.0 4.4,13.0 8.7,14.6 13.1,5.5 17.5,2.0 21.8,12.5 26.2,13.6 30.5,16.7 34.9,18.1 39.3,18.4 43.6,17.1 48.0,18.5 52.4,20.0 56.7,17.6 61.1,12.2 65.5,14.1 69.8,13.2 74.2,13.0 78.5,12.7 82.9,19.4 87.3,23.6 91.6,21.6 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI South Korea (EWY)</td><td class="num">$154.53 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+4.20%</span></td><td class="num"><span class="up">+19.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,4.2 9.1,19.7 13.7,15.6 18.3,11.8 22.9,14.0 27.4,7.5 32.0,9.3 36.6,11.3 41.1,16.0 45.7,16.9 50.3,15.8 54.9,17.4 59.4,26.0 64.0,16.6 68.6,20.4 73.1,21.5 77.7,16.5 82.3,9.8 86.9,6.5 91.4,7.1 96.0,2.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/KRW</td><td class="num">1,319 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+0.61%</span></td><td class="num"><span class="up">+1.76%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.9 4.4,13.0 8.7,14.5 13.1,5.5 17.5,2.0 21.8,12.5 26.2,13.5 30.5,16.7 34.9,18.0 39.3,18.3 43.6,17.0 48.0,18.5 52.4,19.9 56.7,17.5 61.1,12.2 65.5,14.0 69.8,13.1 74.2,12.9 78.5,12.6 82.9,19.3 87.3,23.5 91.6,21.5 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
