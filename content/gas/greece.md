@@ -1,6 +1,6 @@
 ---
 title: "EU Gas: Greece"
-date: "2026-12-01"
+date: "2026-12-02"
 lede: "Greece has no underground gas storage in the banked AGSI data. It is tracked through its LNG terminals in the GIE ALSI data: inventory, send-out and terminal capacity, recomputed from the banked data on each refresh."
 data_as_of: "LNG gas day 2026-11-27. LNG: GIE ALSI. Storage: no underground storage in the banked AGSI data."
 ---
