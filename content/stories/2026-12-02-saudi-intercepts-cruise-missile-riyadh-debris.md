@@ -1,13 +1,13 @@
 ---
 title: "Saudi defences intercept cruise missile bound for Riyadh"
 date: 2026-12-02T20:44:11-05:00
-last_updated: 2026-12-02T20:44:11-05:00
+last_updated: 2026-12-03T00:45:17-05:00
 beats: ["commodities"]
 regions: ["middle-east"]
 status: "developing"
 developing: true
-lede: "Saudi air defences intercepted and destroyed a Houthi cruise missile launched toward Riyadh early Thursday, the Saudi-led coalition said, and debris from the missile fell on an office tower in the capital with no damage or casualties yet reported."
-why_it_matters: "It is the second wave of missiles aimed at the Saudi capital in three days, keeping the renewed Houthi campaign against Saudi cities and energy infrastructure in place even as each launch is reported destroyed."
+lede: "Debris from the Houthi cruise missile Saudi air defences intercepted over Riyadh early Thursday wounded four people, two Saudi nationals and two Egyptians, Saudi Civil Defence said, with injuries ranging from minor to moderate."
+why_it_matters: "The injuries are the first casualties reported in the capital from this wave of the renewed Houthi campaign against Saudi cities, after two days in which each launch aimed at Riyadh was reported destroyed without casualties."
 featured: false
 evidence_grade: "C"
 sources:
@@ -15,10 +15,16 @@ sources:
     publisher: "Arab News"
     url: "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missile-targeting-riyadh-3015004"
     published: "2026-12-02"
+  - title: "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower"
+    publisher: "Al Jazeera"
+    url: "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+    published: "2026-12-03"
 tags: []
-data_as_of: "Arab News report of December 2, 2026 on the Saudi-led coalition statement, read in full via the browser route after the feed's link returned a not-found page; the interception claims are the coalition's, via spokesperson Maj. Gen. Turki Al-Maliki, and no Houthi claim or independent corroboration had been published with the report. Single source, hence grade C. Developing item."
+data_as_of: "Arab News report of December 2, 2026 on the Saudi-led coalition statement, read in full via the browser route after the feed's link returned a not-found page; the interception claims are the coalition's, via spokesperson Maj. Gen. Turki Al-Maliki, and no Houthi claim or independent corroboration had been published with the report. Updated December 3, 2026 with the Al Jazeera report of the same day, read in full via the browser route, carrying the Saudi Civil Defence statement on the four wounded; there was still no Houthi comment. Single official source chain, hence grade C. Developing item."
 update_bump: true
 ---
+
+**Latest:** Saudi Civil Defence said on Thursday that debris from the intercepted missile wounded four people when it fell on an office tower in Riyadh: two Saudi nationals and two Egyptians, with injuries ranging from minor to moderate, Al Jazeera reported. There was no immediate comment from the Houthis on the attack.
 
 Saudi air defences intercepted and destroyed a cruise missile launched toward Riyadh early Thursday, coalition spokesperson Maj. Gen. Turki Al-Maliki announced in a post on X at about 3 a.m. local time, according to Arab News. Debris from the intercepted missile fell on an office tower in the capital, and Saudi authorities had yet to report any damage or casualties.
 
