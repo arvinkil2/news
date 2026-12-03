@@ -2,14 +2,14 @@
 title: "United Kingdom"
 date: "2026-12-03"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Kingdom, refreshed every 15 minutes."
-data_as_of: "Dec 3, 7:31 AM ET"
+data_as_of: "Dec 3, 7:55 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 3, 7:31 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 3, 7:55 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>FTSE 100 (index)</td><td class="num">10,937 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+0.12%</span></td><td class="num"><span class="up">+3.09%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.1 4.4,6.4 8.7,8.3 13.1,12.7 17.5,8.3 21.8,9.5 26.2,6.1 30.5,5.0 34.9,3.4 39.3,4.3 43.6,12.0 48.0,17.7 52.4,21.7 56.7,26.0 61.1,20.5 65.5,21.1 69.8,22.7 74.2,15.3 78.5,11.7 82.9,11.8 87.3,8.2 91.6,2.5 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>FTSE 100 (index)</td><td class="num">10,934 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+0.09%</span></td><td class="num"><span class="up">+3.06%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.1 4.4,6.3 8.7,8.2 13.1,12.6 17.5,8.2 21.8,9.5 26.2,6.0 30.5,4.9 34.9,3.3 39.3,4.2 43.6,12.0 48.0,17.6 52.4,21.7 56.7,26.0 61.1,20.5 65.5,21.1 69.8,22.7 74.2,15.3 78.5,11.6 82.9,11.8 87.3,8.1 91.6,2.4 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$47.4900 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="up">+1.56%</span></td><td class="num"><span class="up">+3.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.3 4.8,2.0 9.6,8.0 14.4,11.8 19.2,5.5 24.0,7.6 28.8,8.4 33.6,8.7 38.4,7.5 43.2,9.7 48.0,13.4 52.8,18.3 57.6,21.9 62.4,26.0 67.2,21.5 72.0,19.5 76.8,18.1 81.6,14.0 86.4,15.1 91.2,14.4 96.0,10.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>GBP/USD</td><td class="num">1.2990 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="down">-0.20%</span></td><td class="num"><span class="down">-0.94%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.3 4.4,4.1 8.7,2.0 13.1,3.0 17.5,7.8 21.8,3.7 26.2,8.3 30.5,11.9 34.9,14.1 39.3,14.9 43.6,16.4 48.0,15.4 52.4,18.3 56.7,21.3 61.1,20.8 65.5,23.8 69.8,20.0 74.2,19.9 78.5,20.2 82.9,20.8 87.3,23.5 91.6,24.8 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>GBP/USD</td><td class="num">1.2982 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="down">-0.25%</span></td><td class="num"><span class="down">-1.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.2 4.4,4.1 8.7,2.0 13.1,3.0 17.5,7.7 21.8,3.7 26.2,8.2 30.5,11.7 34.9,13.9 39.3,14.7 43.6,16.2 48.0,15.2 52.4,18.0 56.7,21.0 61.1,20.5 65.5,23.4 69.8,19.7 74.2,19.6 78.5,19.9 82.9,20.5 87.3,23.1 91.6,24.4 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
