@@ -1,3 +1,4 @@
+---
 title: "Bessent and Katayama discuss yen outlook on call"
 date: 2026-12-03T10:42:47-05:00
 last_updated: 2026-12-03T10:42:47-05:00

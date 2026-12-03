@@ -1,3 +1,4 @@
+---
 title: "Canada labour productivity falls 0.6 percent in third quarter"
 date: 2026-12-03T10:45:03-05:00
 last_updated: 2026-12-03T10:45:03-05:00
