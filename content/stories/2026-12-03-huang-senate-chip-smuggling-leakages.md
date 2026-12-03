@@ -1,7 +1,7 @@
 ---
 title: "Huang tells Senate chips are being smuggled to China"
 date: 2026-12-03T11:43:20-05:00
-last_updated: 2026-12-03T12:02:54-05:00
+last_updated: 2026-12-03T18:43:39-05:00
 beats: ["technology"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"
@@ -23,10 +23,16 @@ sources:
     publisher: "Axios"
     url: "https://www.axios.com/2026/12/03/jensen-huang-hearing"
     published: "2026-12-03"
+  - title: "Warren will 'start the process' of referring Huang to DOJ: 'Demonstrably lied to Congress'"
+    publisher: "The Hill"
+    url: "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/"
+    published: "2026-12-03"
 tags: []
-data_as_of: "Reuters report of the December 3, 2026 Senate Banking Committee hearing, read in full via KWSN; Deutsche Welle, with Reuters, AP and AFP, and Axios carried the same hearing. Developing item."
+data_as_of: "Reuters report of the December 3, 2026 Senate Banking Committee hearing, read in full via KWSN; Deutsche Welle, with Reuters, AP and AFP, and Axios carried the same hearing. Warren referral development from The Hill, December 3, 2026, read in full. Developing item."
 update_bump: true
 ---
+
+Senator Elizabeth Warren said after the hearing that she will start the process with her Banking Committee colleagues of referring Huang to the Department of Justice, telling MS NOW that in her view he demonstrably lied to Congress, which she called a felony, and that the full committee should weigh in before such a serious step. The Hill reported no response from Huang or Nvidia to the referral plan beyond his hearing remarks.
 
 Nvidia chief executive Jensen Huang told the Senate Banking Committee under oath on December 3 that he believes computers containing Nvidia chips are being smuggled into China and that restricted chips reached China through leakages along the company's vast supply chain. He said Nvidia had not knowingly sold restricted chips to any customer it believed was diverting them, and that he had not believed Singapore-based customer Megaspeed was diverting chips, adding that Nvidia would keep investigating and cooperate with the government.
 
