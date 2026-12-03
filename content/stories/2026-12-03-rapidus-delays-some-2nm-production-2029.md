@@ -1,7 +1,7 @@
 ---
 title: "Rapidus pushes some advanced chip production to 2029"
 date: 2026-12-03T02:22:16-05:00
-last_updated: 2026-12-03T02:22:16-05:00
+last_updated: 2026-12-03T07:15:36-05:00
 beats: ["technology"]
 regions: ["asia-pacific"]
 status: "developing"

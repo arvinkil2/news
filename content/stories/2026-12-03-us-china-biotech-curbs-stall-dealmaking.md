@@ -1,7 +1,7 @@
 ---
 title: "Proposed US and Chinese biotech curbs stall dealmaking"
 date: 2026-12-03T04:06:58-05:00
-last_updated: 2026-12-03T04:06:58-05:00
+last_updated: 2026-12-03T07:13:09-05:00
 beats: ["life-sciences"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"

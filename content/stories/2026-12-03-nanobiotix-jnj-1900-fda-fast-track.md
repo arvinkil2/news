@@ -1,7 +1,7 @@
 ---
 title: "FDA grants fast track to J&J's JNJ-1900 lung therapy"
 date: 2026-12-03T04:23:38-05:00
-last_updated: 2026-12-03T04:23:38-05:00
+last_updated: 2026-12-03T07:13:09-05:00
 beats: ["life-sciences"]
 regions: ["north-america", "europe"]
 status: "developing"

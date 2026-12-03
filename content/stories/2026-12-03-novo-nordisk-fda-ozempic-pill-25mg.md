@@ -1,14 +1,14 @@
 ---
 title: "FDA approves higher 25 mg dose of Novo's Ozempic pill"
 date: 2026-12-03T06:41:46-05:00
-last_updated: 2026-12-03T06:41:46-05:00
+last_updated: 2026-12-03T07:13:09-05:00
 beats: ["life-sciences"]
 regions: ["europe", "north-america"]
 status: "developing"
 developing: true
 lede: "The US Food and Drug Administration has approved a 25 mg dose of Novo Nordisk's Ozempic pill, once-daily oral semaglutide, for adults with type 2 diabetes, with a US launch expected in January 2027."
 why_it_matters: "The 25 mg dose is the most effective approved version of the only oral GLP-1 peptide for type 2 diabetes in the US, strengthening Novo Nordisk's pill franchise against injectable rivals."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "Novo Nordisk Form 6-K, Company announcement No. 71/2026 (accession 0001171843-26-007864)"

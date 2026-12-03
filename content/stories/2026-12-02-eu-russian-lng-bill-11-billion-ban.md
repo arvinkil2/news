@@ -1,7 +1,7 @@
 ---
 title: "EU Russian LNG bill reaches 11.2 billion dollars before ban"
 date: 2026-12-02T07:12:37-05:00
-last_updated: 2026-12-02T07:12:37-05:00
+last_updated: 2026-12-03T07:14:14-05:00
 beats: ["commodities"]
 regions: ["europe", "asia-pacific"]
 status: "story"
@@ -14,6 +14,10 @@ sources:
     publisher: "OilPrice.com"
     url: "https://oilprice.com/Latest-Energy-News/World-News/The-EUs-Russian-LNG-Import-Bill-Hits-11-Billion-Ahead-of-Ban.html"
     published: "2026-12-02"
+  - title: "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban"
+    publisher: "OilPrice.com"
+    url: "https://oilprice.com/Latest-Energy-News/World-News/EU-Snaps-Up-44-of-Russian-LNG-Exports-Ahead-of-Landmark-Ban.html"
+    published: "2026-12-03"
 tags: []
 data_as_of: "Urgewald preliminary analysis based on Kpler cargo tracking, reported December 2, 2026; single sourced to that analysis, so evidence is capped at C."
 ---
@@ -25,3 +29,5 @@ EU ports, mostly in France and Belgium, received 18 cargoes carrying 1.30 millio
 The full EU ban on Russian LNG imports takes effect on January 1, 2027. Urgewald sanctions campaigner Sebastian Rotters said losing Europe means losing the market that made the trade lucrative, and the group urged the EU to tighten rules on tanker sales so exemptions cannot keep Russian gas moving.
 
 Novatek, Yamal's majority owner, is nearing completion of a plan to redirect sales to Asia, Deputy CEO Eduard Gudkov said earlier this week, with China the main destination and cooperation with Turkey and India also progressing.
+
+Update, December 3: the EU bought 44 percent of all LNG Russia exported in the first 11 months of 2026, business daily Kommersant reported, with total Russian LNG exports up 12.4 percent on the year to 31.87 million tonnes and China accounting for more than half of the growth. The turn has begun at the margin: November export growth slowed to 1.2 percent year over year and EU purchases fell 9.7 percent in the month. Gudkov said Novatek has almost fully assembled its redirection plan, with most post ban Yamal volumes going to China and some to Turkey, Vietnam and potentially Thailand.
