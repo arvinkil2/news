@@ -1,7 +1,7 @@
 ---
 title: "Nvidia lawyer contradicted Huang in closed-door testimony, lawmakers say"
 date: 2026-12-02T07:24:11-05:00
-last_updated: 2026-12-02T23:04:25-05:00
+last_updated: 2026-12-03T14:05:00-05:00
 beats: ["politics"]
 regions: ["north-america", "asia-pacific"]
 status: "story"
@@ -11,6 +11,14 @@ update_bump: true
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Senate Banking Committee authorizes subpoena to Commerce Secretary Howard Lutnick"
+    publisher: "Associated Press"
+    url: "https://dailyfoxnews.com/news/97344/senate-banking-committee-authorizes-subpoena-to-commerce-secretary-howard"
+    published: "2026-12-03"
+  - title: "Senate panel votes to authorize subpoena for Howard Lutnick"
+    publisher: "Politico"
+    url: "https://biztoc.com/x/d7f513ca7a626798"
+    published: "2026-12-03"
   - title: "Lutnick to testify on Nvidia scandal after Senate GOP's subpoena threat"
     publisher: "Fox News"
     url: "https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat"
@@ -40,8 +48,10 @@ sources:
     url: "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
     published: "2026-12-02"
 tags: []
-data_as_of: "Fox News report of December 2, 2026, read in full, incorporating Associated Press reporting of the White House confirmation; The Hill carried the same reversal the same day (thehill.com is blocked to this reader's direct fetch). Update of December 2: CNBC report of December 2, 2026, read in full via the estate browser, reporting lawmaker statements on Huang's December 1 closed-door testimony; the diversion admission is the lawmakers' account of sworn testimony, not a published transcript. Update of December 2 afternoon: Reuters report of December 2, 2026, read in full via a syndicated copy, carrying the Senate Banking Committee spokesperson's statement on the December 17 transcribed interview; The Hill carried the same agreement the same day (thehill.com is blocked to this reader's direct fetch). Update of December 2 evening: The Guardian report of December 2, 2026 and CNBC report of December 2, 2026, both read in full via the estate browser, on Tim Teter's closed-door testimony and on Huang's written testimony to the Senate Banking Committee; the accounts of both men's testimony are lawmakers' accounts and prepared statements, not published transcripts. Developing item."
+data_as_of: "Fox News report of December 2, 2026, read in full, incorporating Associated Press reporting of the White House confirmation; The Hill carried the same reversal the same day (thehill.com is blocked to this reader's direct fetch). Update of December 2: CNBC report of December 2, 2026, read in full via the estate browser, reporting lawmaker statements on Huang's December 1 closed-door testimony; the diversion admission is the lawmakers' account of sworn testimony, not a published transcript. Update of December 2 afternoon: Reuters report of December 2, 2026, read in full via a syndicated copy, carrying the Senate Banking Committee spokesperson's statement on the December 17 transcribed interview; The Hill carried the same agreement the same day (thehill.com is blocked to this reader's direct fetch). Update of December 2 evening: The Guardian report of December 2, 2026 and CNBC report of December 2, 2026, both read in full via the estate browser, on Tim Teter's closed-door testimony and on Huang's written testimony to the Senate Banking Committee; the accounts of both men's testimony are lawmakers' accounts and prepared statements, not published transcripts. Update of December 3: Associated Press report of December 3, 2026, read in full via a syndicated copy, and Politico report of December 3, 2026, on the committee's voice vote authorizing a subpoena for Lutnick if he does not appear on December 17. Developing item."
 ---
+
+**Latest (Thursday afternoon ET):** The Senate Banking Committee voted on Thursday to subpoena Commerce Secretary Howard Lutnick if he does not voluntarily appear for questioning later this month, the Associated Press reported. The motion, made by Republican Senator Thom Tillis of North Carolina, was approved by a voice vote after the committee finished questioning Nvidia chief executive Jensen Huang, and it authorizes Chairman Tim Scott to issue the subpoena. Lutnick is expected to appear on December 17 to answer questions about Nvidia, and he wrote on social media on Wednesday that he would agree to a public hearing, posting on Thursday, "See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then!" Tillis said, "Mr. Lutnick needs to show this body some respect." Politico described the vote as a remarkable rebuke of a Trump Cabinet secretary by the Republican-controlled Senate.
 
 **Latest (Wednesday evening ET):** Nvidia general counsel Tim Teter testified for about nine hours behind closed doors on Wednesday, and lawmakers said his answers contradicted chief executive Jensen Huang's testimony of the previous day. Representative Brian Mast, the Republican chairman of the House Foreign Affairs Committee, said Teter "absolutely" contradicted Huang, and that questions Huang had answered with "I don't know" or "I don't recall" were questions Teter answered readily, with a broad knowledge of Nvidia's client web and its China relationships. Representative John Moolenaar, chairman of the House Select Committee on China, took the opposite complaint, criticising what he called Teter's cluelessness about China's espionage efforts and his inability to give straight answers on export control compliance. Huang had told lawmakers that Teter was responsible for Nvidia's export control compliance function, customer due diligence and its relationship with Megaspeed.
 
