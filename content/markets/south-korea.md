@@ -2,14 +2,14 @@
 title: "South Korea"
 date: "2026-12-03"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Korea, refreshed every 15 minutes."
-data_as_of: "Dec 3, 2:22 AM ET"
+data_as_of: "Dec 3, 2:37 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 3, 2:22 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 3, 2:37 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>KOSPI (index)</td><td class="num">5,518 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+3.17%</span></td><td class="num"><span class="up">+17.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.9 4.4,2.0 8.7,9.3 13.1,17.2 17.5,18.2 21.8,12.8 26.2,9.5 30.5,10.3 34.9,11.6 39.3,16.2 43.6,19.4 48.0,17.0 52.4,15.3 56.7,21.8 61.1,25.7 65.5,18.5 69.8,26.0 74.2,25.7 78.5,20.7 82.9,13.3 87.3,11.7 91.6,10.2 96.0,6.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Korea (EWY)</td><td class="num">$148.30 <span class="gm-sub-inline">as of 2026-12-02</span></td><td class="num"><span class="down">-0.50%</span></td><td class="num"><span class="up">+13.47%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,4.2 9.6,19.7 14.4,15.6 19.2,11.8 24.0,14.0 28.8,7.5 33.6,9.3 38.4,11.3 43.2,16.0 48.0,16.9 52.8,15.8 57.6,17.4 62.4,26.0 67.2,16.6 72.0,20.4 76.8,21.5 81.6,16.5 86.4,9.8 91.2,6.5 96.0,7.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/KRW</td><td class="num">1,321 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+0.45%</span></td><td class="num"><span class="up">+1.60%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.4 4.4,13.5 8.7,15.2 13.1,5.7 17.5,2.0 21.8,13.0 26.2,14.1 30.5,17.4 34.9,18.8 39.3,19.2 43.6,17.7 48.0,19.3 52.4,20.8 56.7,18.3 61.1,12.7 65.5,14.6 69.8,13.7 74.2,13.5 78.5,13.2 82.9,20.2 87.3,24.5 91.6,22.5 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/KRW</td><td class="num">1,322 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+0.44%</span></td><td class="num"><span class="up">+1.58%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.5 4.4,13.6 8.7,15.2 13.1,5.7 17.5,2.0 21.8,13.0 26.2,14.2 30.5,17.5 34.9,18.9 39.3,19.2 43.6,17.8 48.0,19.4 52.4,20.9 56.7,18.3 61.1,12.8 65.5,14.7 69.8,13.7 74.2,13.5 78.5,13.2 82.9,20.3 87.3,24.7 91.6,22.6 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
