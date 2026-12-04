@@ -1,7 +1,7 @@
 ---
 title: "India raises rates half a point to 6 percent"
 date: 2026-12-04T00:05:40-05:00
-last_updated: 2026-12-04T00:05:40-05:00
+last_updated: 2026-12-04T04:41:20-05:00
 beats: ["rates"]
 regions: ["asia-pacific"]
 status: "story"
@@ -14,12 +14,20 @@ sources:
     publisher: "Reserve Bank of India"
     url: "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
     published: "2026-12-04"
+  - title: "Governor's Statement, December 4, 2026"
+    publisher: "Reserve Bank of India"
+    url: "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+    published: "2026-12-04"
+  - title: "Statement on Developmental and Regulatory Policies, December 4, 2026"
+    publisher: "Reserve Bank of India"
+    url: "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118"
+    published: "2026-12-04"
   - title: "Top Economists See Bigger India Rate Hike on Growth, Inflation"
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation"
     published: "2026-12-01"
 tags: []
-data_as_of: "Reserve Bank of India monetary policy statement, December 4, 2026 (press release prid=64116 and its full statement PDF), read in full. Expectations context from Bloomberg's December 1 reporting of economist forecasts, as covered on this site on December 1."
+data_as_of: "Reserve Bank of India monetary policy statement, December 4, 2026 (press release prid=64116 and its full statement PDF), Governor's statement (prid=64117) and statement on developmental and regulatory policies (prid=64118), each read in full. Expectations context from Bloomberg's December 1 reporting of economist forecasts, as covered on this site on December 1."
 update_bump: true
 ---
 
@@ -31,4 +39,6 @@ The size of the move matches the forecast shift in the days before the meeting. 
 
 The statement's own data explain the pace. Headline CPI inflation rose from 5.5 percent in September to 6.1 percent in October, exceeding the upper tolerance level for the first time in two years, and core inflation firmed to 4.5 percent in October from 4.3 percent in September. Real GDP grew 7.9 percent in the second quarter of 2026-27. The RBI projects real GDP growth of 7.5 percent for 2026-27, with the third quarter at 7.5 percent and the fourth at 7.1 percent, and CPI inflation of 5.3 percent for 2026-27, with the third quarter at 6.3 percent and the fourth at 6.1 percent. Core inflation is projected at 4.3 percent for 2026-27. The committee said its decisions are in consonance with the medium-term target of 4 percent CPI inflation within a band of plus or minus 2 percent, while supporting growth.
 
-The statement announced no liquidity measures or other policy measures beyond the rate increase and the stance decision. The minutes of the meeting will be published on December 18, 2026, and the next meeting of the committee is scheduled for February 3 to 5, 2027.
+The monetary policy statement itself announced no liquidity measures beyond the rate increase and the stance decision. The minutes of the meeting will be published on December 18, 2026, and the next meeting of the committee is scheduled for February 3 to 5, 2027.
+
+Alongside the decision, the Governor's statement and the statement on developmental and regulatory policies announced a liberalisation of foreign investment in Indian debt. A Single Access Route will replace the General Route and the Voluntary Retention Route for fresh foreign portfolio investment in corporate debt securities, with no investment ceilings and no issue-wise limit or minimum residual maturity requirement; existing Voluntary Retention Route investments keep their conditions until their retention period ends. Non-resident Indians and Overseas Citizens of India may invest in all corporate debt securities eligible for foreign portfolio investors without any investment limits, and other individual persons resident outside India may invest in all debt instruments eligible for foreign portfolio investors without investment limits and without registering as a foreign portfolio investor. The Reserve Bank also proposed allowing banks to issue general-purpose bonds in India, subject to guardrails, and said pre-2018 foreign direct investment records digitised from filings made between June 1, 2000 and August 31, 2018 will be accessible electronically from January 1, 2027.
