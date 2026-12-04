@@ -19,6 +19,7 @@ data_as_of: "Dec 4, 3:14 AM ET"
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-kioxia-2-2-trillion-yen-buyback-us-listing/">Kioxia sets 2.2 trillion yen buyback and files for US listing</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-rapidus-delays-some-2nm-production-2029/">Rapidus pushes some advanced chip production to 2029</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-us-china-biotech-curbs-stall-dealmaking/">Proposed US and Chinese biotech curbs stall dealmaking</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-patria-completes-1-billion-unitedhealth-latam-deal/">Patria completes $1 billion UnitedHealth exit from South America</a></p>
@@ -26,5 +27,4 @@ data_as_of: "Dec 4, 3:14 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-vietnam-inflation-slows-november-trade-surplus-narrows/">Vietnam inflation slows sharply as trade surplus narrows</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-innventure-files-chapter-11-bankruptcy/">Innventure files Chapter 11, plans sale of Accelsius stake</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-us-jobless-claims-fall-181000-lowest-since-1969/">US jobless claims fall to 181,000, lowest since 1969</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-eia-natural-gas-generation-summer-record/">US natural gas generation sets summer record at 722 billion kilowatthours</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
