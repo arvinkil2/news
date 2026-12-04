@@ -2,10 +2,10 @@
 title: "United Arab Emirates"
 date: "2026-12-04"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Arab Emirates, refreshed every 15 minutes."
-data_as_of: "Dec 3, 9:08 PM ET"
+data_as_of: "Dec 3, 9:18 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 3, 9:08 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 3, 9:18 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI UAE (UAE)</td><td class="num">$22.8800 <span class="gm-sub-inline">as of 2026-12-02, stale</span></td><td class="num"><span class="up">+0.66%</span></td><td class="num"><span class="up">+5.73%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.0 5.1,26.0 10.1,24.5 15.2,21.3 20.2,20.6 25.3,18.8 30.3,15.2 35.4,16.6 40.4,16.9 45.5,15.1 50.5,14.5 55.6,16.8 60.6,17.4 65.7,13.6 70.7,11.2 75.8,8.1 80.8,7.1 85.9,3.8 90.9,3.1 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/AED</td><td class="num">3.6728 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="up">+0.00%</span></td><td class="num"><span class="down">-0.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,26.0 8.7,26.0 13.1,26.0 17.5,26.0 21.8,26.0 26.2,26.0 30.5,26.0 34.9,26.0 39.3,26.0 43.6,26.0 48.0,26.0 52.4,2.0 56.7,26.0 61.1,26.0 65.5,26.0 69.8,26.0 74.2,26.0 78.5,26.0 82.9,26.0 87.3,26.0 91.6,2.0 96.0,3.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
