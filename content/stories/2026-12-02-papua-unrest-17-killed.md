@@ -1,13 +1,13 @@
 ---
-title: "Papua unrest death toll rises to at least 38, Amnesty says"
+title: "Papua unrest death toll rises to 62, national police say"
 date: 2026-12-02T12:36:16-05:00
-last_updated: 2026-12-03T12:21:52-05:00
+last_updated: 2026-12-04T02:22:19-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "At least 38 people died in the December 2 clashes in Indonesia's Papua region, with 80 injured and 9,172 people seeking refuge, Indonesia's Coordinating Politics and Security Ministry told Amnesty International, more than double the toll regional police had reported."
-why_it_matters: "The revised toll makes the unrest one of the deadliest episodes in Papua's long-running separatist conflict, and the gap between the police and ministry counts shows the official picture is still unsettled."
+lede: "Indonesia's national police put the death toll from the Papua unrest at 62 on December 4, with 69 injured and more than 11,100 people displaced, up from the at least 38 deaths the Coordinating Politics and Security Ministry had reported a day earlier."
+why_it_matters: "The police count is the highest official toll yet for one of the deadliest episodes in Papua's long-running separatist conflict, and the rising figures from successive official sources show the scale of the violence is still being established."
 featured: false
 evidence_grade: "B"
 sources:
@@ -23,10 +23,16 @@ sources:
     publisher: "Amnesty International"
     url: "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/"
     published: "2026-12-03"
+  - title: "Riots over Papua independence kill 62 in Indonesia: police"
+    publisher: "Arab News (Agence France-Presse)"
+    url: "https://www.arabnews.com/world/riots-over-papua-independence-kill-62-in-indonesia-police-3015166"
+    published: "2026-12-04"
 tags: []
-data_as_of: "Updated December 3, 2026 with Amnesty International's December 3, 2026 statement, read in full; the toll of at least 38, the 80 injured and the 9,172 who sought refuge are figures the Indonesian Coordinating Politics and Security Ministry's office gave Amnesty in a statement on Thursday, as of Wednesday evening. Amnesty also reports local media putting the toll at at least 53, which is not verified here. Earlier stages: Yonhap News Agency, in Korean, and Al Jazeera carrying Associated Press reporting, each read in full via the estate browser after direct fetches were blocked. Accounts from Indonesian officials and from the separatist side are each reported as that party's account. Developing item."
+data_as_of: "Updated December 4, 2026 with Arab News carrying Agence France-Presse reporting of the Indonesian national police news conference in Jayapura on December 4, read in full via the estate browser after the direct fetch was blocked; the toll of 62, the 69 injured and the more than 11,100 displaced are national police figures. Earlier stages: Amnesty International statement of December 3, 2026 (ministry figures of at least 38 dead, 80 injured, 9,172 seeking refuge), Yonhap News Agency in Korean, and Al Jazeera carrying Associated Press reporting, each read in full. Accounts from Indonesian officials and from the separatist side are each reported as that party's account. Developing item."
 update_bump: true
 ---
+
+Latest: Indonesia's national police put the death toll at 62 on December 4, spokesman Johnny Isir told a news conference in Jayapura broadcast live, Agence France-Presse reported. The police put the injured at 69, comprising 54 civilians, two military personnel and 13 police personnel, and said more than 11,100 people had been displaced, most of them, more than 8,700, in Wamena, where 39 of the deaths were recorded. Around 277 buildings were damaged and 95 motorcycles and 23 cars were set on fire, the police said, adding that public order was gradually returning to normal in several areas. The police toll supersedes the ministry figure of at least 38 given to Amnesty International a day earlier; counts have risen with each official update.
 
 Latest: At least 38 people died in the December 2 clashes, Indonesia's Coordinating Politics and Security Ministry's office told Amnesty International, in a statement Amnesty published on December 3. The ministry put the injured at 80 and said 9,172 people had sought refuge, as of Wednesday evening, and said the 38 included the one death in Kendari, on Sulawesi. Amnesty reported local media putting the toll higher, at at least 53 dead, a figure not verified here. Amnesty's Indonesia director, Usman Hamid, called for prompt, independent investigations into the deaths and said any use of force must be strictly necessary and proportionate. The ministry figure is more than double the count regional police had given, and the counts in circulation still differ by source and by region.
 
