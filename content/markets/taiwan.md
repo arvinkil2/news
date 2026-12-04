@@ -2,10 +2,10 @@
 title: "Taiwan"
 date: "2026-12-04"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Taiwan, refreshed every 15 minutes."
-data_as_of: "Dec 4, 4:37 AM ET"
+data_as_of: "Dec 4, 6:04 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 4, 4:37 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 4, 6:04 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>TAIEX (index)</td><td class="num">40,963 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-2.57%</span></td><td class="num"><span class="up">+4.21%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 4.4,9.8 8.7,15.3 13.1,9.6 17.5,6.5 21.8,2.0 26.2,5.4 30.5,3.7 34.9,11.4 39.3,14.2 43.6,13.9 48.0,19.0 52.4,26.0 56.7,23.7 61.1,14.1 65.5,19.7 69.8,16.9 74.2,16.4 78.5,11.2 82.9,9.9 87.3,10.8 91.6,8.5 96.0,11.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Taiwan (EWT)</td><td class="num">$93.79 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="up">+2.82%</span></td><td class="num"><span class="up">+12.35%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.9 4.8,15.5 9.6,12.3 14.4,6.3 19.2,7.2 24.0,2.0 28.8,4.8 33.6,4.7 38.4,10.9 43.2,12.9 48.0,12.8 52.8,17.3 57.6,26.0 62.4,13.3 67.2,16.8 72.0,17.8 76.8,14.7 81.6,10.8 86.4,7.8 91.2,10.5 96.0,8.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -20,6 +20,7 @@ data_as_of: "Dec 4, 4:37 AM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-06 (Taipei Exchange (TPEx)), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-ukraine-clears-taiwan-cement-ifcem-deal/">Ukraine clears Taiwan Cement move on Ivano-Frankivskcement</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-png-marape-taiwan-office-china-backing/">Marape says Taiwan office closure was traded for China&#x27;s UN backing</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-taiwan-votes-local-elections/">Taiwan votes in local elections watched in Beijing</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-politics-also-notable/">Politics also notable: OPEC eve, Taiwan nuclear count, EU deal clearance</a></p>
@@ -27,5 +28,4 @@ data_as_of: "Dec 4, 4:37 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-11-27</span> <a href="/stories/2026-11-27-taiwan-votes-nuclear-revival-referendum/">Taiwan voters back nuclear revival in referendum</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-lithuania-taiwan-office-status-revoke-threat/">Lithuania says it could revoke Taiwan office status over name</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-23</span> <a href="/stories/2026-11-23-asia-stocks-rally-taiwan-nine-percent/">Asian stocks rally as Taiwan jumps nine percent</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-22</span> <a href="/stories/2026-11-22-taiwan-bans-below-close-short-sales/">Taiwan bans below-close short sales after worst week since 1991</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
