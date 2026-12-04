@@ -1,7 +1,7 @@
 ---
 title: "Huang tells Senate chips are being smuggled to China"
 date: 2026-12-03T11:43:20-05:00
-last_updated: 2026-12-03T18:43:39-05:00
+last_updated: 2026-12-03T19:22:04-05:00
 beats: ["technology"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"
@@ -27,10 +27,16 @@ sources:
     publisher: "The Hill"
     url: "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/"
     published: "2026-12-03"
+  - title: "Trump backs congressional investigation into Nvidia CEO Jensen Huang"
+    publisher: "TechCrunch"
+    url: "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+    published: "2026-12-03"
 tags: []
-data_as_of: "Reuters report of the December 3, 2026 Senate Banking Committee hearing, read in full via KWSN; Deutsche Welle, with Reuters, AP and AFP, and Axios carried the same hearing. Warren referral development from The Hill, December 3, 2026, read in full. Developing item."
+data_as_of: "Reuters report of the December 3, 2026 Senate Banking Committee hearing, read in full via KWSN; Deutsche Welle, with Reuters, AP and AFP, and Axios carried the same hearing. Warren referral development from The Hill, December 3, 2026, read in full. Trump development from TechCrunch, December 3, 2026, read in full, quoting the president's Truth Social post of December 3 and his comments to The New York Times; The Hill carried the same Trump comments the same day. Developing item."
 update_bump: true
 ---
+
+President Donald Trump, who had previously defended Huang and lobbied for his reinstatement as Nvidia chief executive, backed the congressional investigation after the hearing. In a Truth Social post on Thursday he attacked Senators Elizabeth Warren and Richard Blumenthal, two of Huang's questioners, but wrote that "the investigation of NVIDIA and its leadership should be strong, tough, and concise," adding that if nothing important is found Huang must be allowed to continue his work. He told The New York Times that Republicans should do whatever they want to feel comfortable and that he wants the total truth to come out, and was evasive on a pardon, saying that at this moment he does not have to think about it. Attorney General Todd Blanche said on Wednesday that Nvidia is not under criminal investigation and is not a target, although the Justice Department is investigating illegal chip sales.
 
 Senator Elizabeth Warren said after the hearing that she will start the process with her Banking Committee colleagues of referring Huang to the Department of Justice, telling MS NOW that in her view he demonstrably lied to Congress, which she called a felony, and that the full committee should weigh in before such a serious step. The Hill reported no response from Huang or Nvidia to the referral plan beyond his hearing remarks.
 
