@@ -2,14 +2,14 @@
 title: "Sweden"
 date: "2026-12-04"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Sweden, refreshed every 15 minutes."
-data_as_of: "Dec 4, 10:31 AM ET"
+data_as_of: "Dec 4, 10:42 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 4, 10:31 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 4, 10:42 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>OMX Stockholm 30 (index)</td><td class="num">3,369 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="up">+0.20%</span></td><td class="num"><span class="up">+2.16%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.1 4.4,10.4 8.7,14.5 13.1,9.3 17.5,7.1 21.8,3.1 26.2,3.2 30.5,3.5 34.9,5.4 39.3,12.1 43.6,16.0 48.0,15.9 52.4,26.0 56.7,15.3 61.1,21.2 65.5,24.4 69.8,16.6 74.2,10.8 78.5,9.5 82.9,9.0 87.3,6.2 91.6,2.8 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>OMX Stockholm 30 (index)</td><td class="num">3,371 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="up">+0.25%</span></td><td class="num"><span class="up">+2.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.3 4.4,10.6 8.7,14.6 13.1,9.5 17.5,7.3 21.8,3.3 26.2,3.4 30.5,3.7 34.9,5.5 39.3,12.2 43.6,16.1 48.0,16.0 52.4,26.0 56.7,15.4 61.1,21.2 65.5,24.4 69.8,16.6 74.2,11.0 78.5,9.7 82.9,9.2 87.3,6.4 91.6,3.0 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Sweden (EWD)</td><td class="num">$51.60 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="up">+0.24%</span></td><td class="num"><span class="up">+0.77%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,8.7 9.1,11.7 13.7,4.1 18.3,5.1 22.9,5.4 27.4,8.1 32.0,7.8 36.6,10.9 41.1,14.0 45.7,15.8 50.3,19.5 54.9,26.0 59.4,19.6 64.0,19.6 68.6,18.0 73.1,14.2 77.7,14.5 82.3,14.2 86.9,13.5 91.4,13.0 96.0,12.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/SEK</td><td class="num">10.3724 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.53%</span></td><td class="num"><span class="down">-1.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.5 4.4,26.0 8.7,23.1 13.1,20.0 17.5,23.5 21.8,21.1 26.2,17.3 30.5,14.8 34.9,13.3 39.3,12.3 43.6,11.2 48.0,9.6 52.4,8.6 56.7,7.5 61.1,5.7 65.5,6.8 69.8,7.2 74.2,8.2 78.5,6.1 82.9,4.9 87.3,4.4 91.6,4.0 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/SEK</td><td class="num">10.3673 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.48%</span></td><td class="num"><span class="down">-1.57%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.5 4.4,26.0 8.7,23.0 13.1,20.0 17.5,23.4 21.8,21.1 26.2,17.2 30.5,14.7 34.9,13.2 39.3,12.1 43.6,11.1 48.0,9.5 52.4,8.5 56.7,7.4 61.1,5.6 65.5,6.6 69.8,7.0 74.2,8.0 78.5,5.9 82.9,4.7 87.3,4.2 91.6,3.9 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -19,6 +19,7 @@ data_as_of: "Dec 4, 10:31 AM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-06 (Sveriges Riksbank), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-sweden-new-government-takes-office-kristersson/">Sweden&#x27;s new four-party government takes office under Kristersson</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-sweden-pauses-large-grid-connections-data-centres/">Sweden pauses large grid connections amid data centre demand</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-sweden-kristersson-second-term-investiture/">Sweden&#x27;s Kristersson wins second term as premier</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-23</span> <a href="/stories/2026-11-23-sweden-speaker-christmas-deadline-government/">Sweden faces Christmas deadline to form government or vote again</a></p>
