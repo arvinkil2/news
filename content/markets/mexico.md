@@ -2,14 +2,14 @@
 title: "Mexico"
 date: "2026-12-04"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Mexico, refreshed every 15 minutes."
-data_as_of: "Dec 4, 12:04 AM ET"
+data_as_of: "Dec 4, 12:18 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 4, 12:04 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 4, 12:18 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>IPC (index)</td><td class="num">71,732 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="down">-0.48%</span></td><td class="num"><span class="up">+1.96%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,15.2 4.6,10.8 9.1,8.9 13.7,6.8 18.3,3.6 22.9,3.3 27.4,2.5 32.0,3.9 36.6,8.1 41.1,13.8 45.7,22.3 50.3,25.4 54.9,26.0 59.4,20.9 64.0,21.3 68.6,6.9 73.1,14.0 77.7,4.9 82.3,2.9 86.9,4.7 91.4,2.0 96.0,4.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Mexico (EWW)</td><td class="num">$73.03 <span class="gm-sub-inline">as of 2026-12-03</span></td><td class="num"><span class="down">-1.60%</span></td><td class="num"><span class="down">-0.42%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.6 4.8,8.8 9.6,6.0 14.4,2.6 19.2,3.1 24.0,2.0 28.8,2.4 33.6,4.4 38.4,7.3 43.2,5.6 48.0,18.8 52.8,23.4 57.6,24.8 62.4,22.5 67.2,26.0 72.0,20.0 76.8,18.3 81.6,19.4 86.4,20.4 91.2,16.4 96.0,21.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/MXN</td><td class="num">19.7586 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-1.02%</span></td><td class="num"><span class="down">-0.28%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.8 4.4,22.6 8.7,19.5 13.1,22.0 17.5,23.9 21.8,22.7 26.2,22.4 30.5,22.9 34.9,24.0 39.3,24.2 43.6,26.0 48.0,18.2 52.4,13.9 56.7,14.2 61.1,12.4 65.5,7.6 69.8,4.9 74.2,3.0 78.5,4.1 82.9,3.4 87.3,3.8 91.6,5.5 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/MXN</td><td class="num">19.7685 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-1.07%</span></td><td class="num"><span class="down">-0.33%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.9 4.4,22.6 8.7,19.5 13.1,22.1 17.5,23.9 21.8,22.7 26.2,22.4 30.5,22.9 34.9,24.0 39.3,24.2 43.6,26.0 48.0,18.3 52.4,14.0 56.7,14.3 61.1,12.5 65.5,7.7 69.8,5.0 74.2,3.2 78.5,4.3 82.9,3.6 87.3,4.0 91.6,5.7 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
