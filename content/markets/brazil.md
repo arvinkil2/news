@@ -2,13 +2,13 @@
 title: "Brazil"
 date: "2026-12-04"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 4, 2:54 PM ET"
+data_as_of: "Dec 4, 3:22 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 4, 2:54 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 4, 3:22 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Ibovespa (index)</td><td class="num">170,616 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.05%</span></td><td class="num"><span class="down">-3.37%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.2 4.6,22.5 9.1,18.6 13.7,12.3 18.3,13.8 22.9,12.6 27.4,13.8 32.0,11.9 36.6,17.2 41.1,16.4 45.7,20.2 50.3,22.2 54.9,24.8 59.4,26.0 64.0,21.6 68.6,4.6 73.1,5.0 77.7,2.0 82.3,8.3 86.9,11.6 91.4,14.9 96.0,15.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$31.1400 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.72%</span></td><td class="num"><span class="down">-5.99%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.2 4.6,9.7 9.1,8.5 13.7,5.3 18.3,7.7 22.9,6.2 27.4,9.6 32.0,7.3 36.6,13.9 41.1,13.4 45.7,18.2 50.3,21.1 54.9,26.0 59.4,22.4 64.0,22.1 68.6,17.8 73.1,2.8 77.7,2.0 82.3,5.3 86.9,7.4 91.4,11.7 96.0,12.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Ibovespa (index)</td><td class="num">170,457 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.14%</span></td><td class="num"><span class="down">-3.46%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.2 4.6,22.5 9.1,18.6 13.7,12.3 18.3,13.8 22.9,12.6 27.4,13.8 32.0,11.9 36.6,17.2 41.1,16.4 45.7,20.2 50.3,22.2 54.9,24.8 59.4,26.0 64.0,21.6 68.6,4.6 73.1,5.0 77.7,2.0 82.3,8.3 86.9,11.6 91.4,14.9 96.0,15.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$31.1400 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.70%</span></td><td class="num"><span class="down">-5.98%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.2 4.6,9.7 9.1,8.5 13.7,5.3 18.3,7.7 22.9,6.2 27.4,9.6 32.0,7.3 36.6,13.9 41.1,13.4 45.7,18.2 50.3,21.1 54.9,26.0 59.4,22.4 64.0,22.1 68.6,17.8 73.1,2.8 77.7,2.0 82.3,5.3 86.9,7.4 91.4,11.7 96.0,12.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/BRL</td><td class="num">5.6934 <span class="gm-sub-inline">as of 2026-12-04 (Banco Central do Brasil)</span></td><td class="num"><span class="down">-1.55%</span></td><td class="num"><span class="down">-2.71%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 5.3,22.3 10.7,23.6 16.0,20.8 21.3,18.8 26.7,14.5 32.0,11.8 37.3,10.4 42.7,6.3 48.0,2.0 53.3,8.0 58.7,6.6 64.0,13.9 69.3,24.5 74.7,24.1 80.0,23.2 85.3,22.0 90.7,21.2 96.0,16.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
