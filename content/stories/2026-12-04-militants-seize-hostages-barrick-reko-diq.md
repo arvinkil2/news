@@ -1,7 +1,7 @@
 ---
 title: "Militants seize hostages at Barrick's Reko Diq project in Pakistan"
 date: 2026-12-04T18:05:07-05:00
-last_updated: 2026-12-04T20:45:21-05:00
+last_updated: 2026-12-05T00:42:11-05:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -23,14 +23,23 @@ sources:
     publisher: "CNN, via the Los Angeles Post"
     url: "https://www.lapost.com/articles/foreigners-among-hostages-taken-in-attack-on-pakistan-s-largest-copper-mine"
     published: "2026-12-05"
+  - title: "At least two Australians among miners taken hostage in Pakistan"
+    publisher: "The Guardian, with Agence France-Presse and Reuters"
+    url: "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
+    published: "2026-12-05"
   - title: "Reko Diq attack: hostage crisis and BLF's growing threat"
     publisher: "Pakistan Institute for Conflict and Security Studies"
     url: "https://picss.net/reko-diq-attack-hostage-crisis/"
     published: "2026-12-05"
 tags: []
-data_as_of: "Reuters reporting carried by Mining.com and several US outlets, CNN reporting, and a Pakistan Institute for Conflict and Security Studies account of the Balochistan Liberation Front claim, all read in this run. The hostage count is contested: an unnamed Pakistani military official put it at three or four, while the BLF claims more than 20. Attribution is also contested: the provincial government blames Baloch Liberation Army linked militants, while the BLF has claimed responsibility itself. Neither claim is independently verified."
+data_as_of: "Australia's Department of Foreign Affairs and Trade statement carried by The Guardian (Agence France-Presse and Reuters) on December 5, 2026, read in full in this run; Reuters reporting carried by Mining.com and several US outlets, CNN reporting, and a Pakistan Institute for Conflict and Security Studies account of the Balochistan Liberation Front claim, all read in this run. The hostage count is contested: an unnamed Pakistani military official put it at three or four, while the BLF claims more than 20. Attribution is also contested: the provincial government blames Baloch Liberation Army linked militants, while the BLF has claimed responsibility itself. Neither claim is independently verified."
 update_bump: true
 ---
+
+## Latest
+
+Australia's Department of Foreign Affairs and Trade said early Saturday that it understands at least two Australians are among 30 miners reportedly taken hostage at the Reko Diq project, that it is urgently working to establish the circumstances, and that it is in close contact with local authorities and Barrick Mining, with the safety and welfare of the Australians involved as its immediate priority. The reported figure of 30 hostages is a third, conflicting count alongside the unnamed Pakistani military official's three or four and the Balochistan Liberation Front's claim of more than 20, and it has not been independently verified.
+
 
 Militants attacked a camp at the Reko Diq copper-gold project in Pakistan's Balochistan province on Friday, December 4, and took several people hostage, including foreign nationals. Balochistan Chief Minister Sarfraz Bugti said a security operation for the safe release of the hostages was ongoing. Barrick Mining, which holds 50 percent of the roughly $9 billion project, confirmed the attack and said the safety of its people was its utmost priority and that it was working closely with local government authorities to respond.
 
