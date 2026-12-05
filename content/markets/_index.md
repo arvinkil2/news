@@ -2,10 +2,10 @@
 title: "Global Markets"
 date: "2026-12-05"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 5, 12:59 AM ET"
+data_as_of: "Market data as of Dec 5, 1:14 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 5, 12:59 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 5, 1:14 AM ET - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">21.67</span><span class="gm-sub">1d <span class="up">+17.39%</span> / 1w <span class="down">-8.99%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.35%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
@@ -108,6 +108,7 @@ data_as_of: "Market data as of Dec 5, 12:59 AM ET"
 <colgroup><col style="width:170px"><col style="width:80px"><col style="width:80px"><col style="width:80px"><col style="width:92px"><col style="width:130px"></colgroup>
 <thead><tr><th>Country</th><th data-num="1">2Y %</th><th data-num="1">10Y %</th><th data-num="1">30Y %</th><th data-num="1">10Y 1d, bp</th><th data-num="1">Spread to UST, bp</th></tr></thead>
 <tbody>
+<tr><td data-v="Japan"><a href="/markets/japan/">Japan</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="2.81">2.81</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="2.7"><span class="up">+2.7</span></td><td class="num" data-v="-227">-227</td></tr>
 <tr><td data-v="China"><a href="/markets/china/">China</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="1.56">1.56</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="0.0"><span class="up">+0.0</span></td><td class="num" data-v="-352">-352</td></tr>
 <tr><td data-v="Hong Kong"><a href="/markets/hong-kong/">Hong Kong</a></td><td class="num" data-v="3.35">3.35</td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="Taiwan"><a href="/markets/taiwan/">Taiwan</a></td><td class="num" data-v="1.54">1.54</td><td class="num" data-v="2.03">2.03</td><td class="num" data-v="1.89">1.89</td><td class="num" data-v="0.0"><span class="up">+0.0</span></td><td class="num"><span class="blank">-</span></td></tr>
