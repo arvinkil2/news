@@ -2,10 +2,10 @@
 title: "Canada"
 date: "2026-12-05"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Canada, refreshed every 15 minutes."
-data_as_of: "Dec 4, 8:40 PM ET"
+data_as_of: "Dec 4, 9:19 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 4, 8:40 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 4, 9:19 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/TSX Composite (index)</td><td class="num">35,459 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.04%</span></td><td class="num"><span class="up">+1.78%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.8 4.4,8.2 8.7,6.8 13.1,2.0 17.5,4.0 21.8,2.3 26.2,4.3 30.5,4.5 34.9,7.3 39.3,10.3 43.6,15.8 48.0,19.8 52.4,26.0 56.7,19.4 61.1,20.3 65.5,18.7 69.8,16.9 74.2,13.8 78.5,13.0 82.9,12.7 87.3,9.7 91.6,9.2 96.0,9.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Canada (EWC)</td><td class="num">$58.62 <span class="gm-sub-inline">as of 2026-12-03, stale</span></td><td class="num"><span class="down">-0.19%</span></td><td class="num"><span class="up">+3.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.2 5.1,6.1 10.1,2.0 15.2,4.7 20.2,4.0 25.3,5.3 30.3,5.4 35.4,8.8 40.4,11.0 45.5,16.7 50.5,20.6 55.6,26.0 60.6,20.8 65.7,20.0 70.7,18.1 75.8,14.7 80.8,15.2 85.9,14.2 90.9,10.9 96.0,11.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
