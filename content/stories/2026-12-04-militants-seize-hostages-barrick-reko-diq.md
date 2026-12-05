@@ -1,25 +1,41 @@
 ---
 title: "Militants seize hostages at Barrick's Reko Diq project in Pakistan"
 date: 2026-12-04T18:05:07-05:00
-last_updated: 2026-12-04T18:05:07-05:00
+last_updated: 2026-12-04T20:45:21-05:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "Militants attacked a camp at Barrick Mining's Reko Diq copper-gold project in Balochistan on Friday and took several people hostage, including foreign nationals, and a security operation to free them is under way."
-why_it_matters: "Reko Diq is one of the world's largest undeveloped copper and gold resources and the centrepiece of a US-backed resources push in Balochistan, so an attack on its camp lands directly on the project's security case."
+lede: "Militants attacked a camp at Barrick Mining's Reko Diq copper-gold project in Balochistan and took hostages including foreign nationals, a security operation is under way, and the number held and the group responsible are both disputed."
+why_it_matters: "Reko Diq is one of the world's largest undeveloped copper and gold resources and the centrepiece of a US-backed resources push in Balochistan, so a hostage attack on its camp lands directly on the project's security case, which Barrick had already cited in slowing development and extending its review to mid-2027."
 featured: false
-evidence_grade: "C"
+evidence_grade: "B"
 sources:
   - title: "Militants attack Barrick Mining's Reko Diq project in Pakistan"
     publisher: "Mining.com, with files from Reuters"
     url: "https://www.mining.com/militants-attack-barrick-minings-reko-diq-project-in-pakistan/"
     published: "2026-12-04"
+  - title: "Militants attack Barrick's Reko Diq project in Pakistan, take hostages"
+    publisher: "Reuters"
+    url: "https://wtbx.com/2026/12/04/militants-attack-barricks-reko-diq-project-in-pakistan-take-hostages/"
+    published: "2026-12-05"
+  - title: "Foreigners among hostages taken in attack on Pakistan's largest copper mine"
+    publisher: "CNN, via the Los Angeles Post"
+    url: "https://www.lapost.com/articles/foreigners-among-hostages-taken-in-attack-on-pakistan-s-largest-copper-mine"
+    published: "2026-12-05"
+  - title: "Reko Diq attack: hostage crisis and BLF's growing threat"
+    publisher: "Pakistan Institute for Conflict and Security Studies"
+    url: "https://picss.net/reko-diq-attack-hostage-crisis/"
+    published: "2026-12-05"
 tags: []
-data_as_of: "Single-source reporting via Mining.com (with files from Reuters), read in full in this run; hostage numbers rest on an anonymous military official and no group has claimed responsibility, so details may change as the operation continues."
+data_as_of: "Reuters reporting carried by Mining.com and several US outlets, CNN reporting, and a Pakistan Institute for Conflict and Security Studies account of the Balochistan Liberation Front claim, all read in this run. The hostage count is contested: an unnamed Pakistani military official put it at three or four, while the BLF claims more than 20. Attribution is also contested: the provincial government blames Baloch Liberation Army linked militants, while the BLF has claimed responsibility itself. Neither claim is independently verified."
 update_bump: true
 ---
 
-Militants attacked a camp at the Reko Diq copper-gold project in Pakistan's Balochistan province on Friday, December 4, and took several people hostage, including foreign nationals. Balochistan Chief Minister Sarfraz Bugti said a security operation for the safe release of the hostages was ongoing, and an unnamed military official put the number held at three or four, with no civilian or foreign casualties reported.
+Militants attacked a camp at the Reko Diq copper-gold project in Pakistan's Balochistan province on Friday, December 4, and took several people hostage, including foreign nationals. Balochistan Chief Minister Sarfraz Bugti said a security operation for the safe release of the hostages was ongoing. Barrick Mining, which holds 50 percent of the roughly $9 billion project, confirmed the attack and said the safety of its people was its utmost priority and that it was working closely with local government authorities to respond.
 
-Barrick Mining, which holds 50 percent of the roughly $9 billion project, said the safety of its people was its utmost priority and that it was working closely with local government authorities to respond. No group has claimed responsibility for the attack.
+How many people are held is disputed. Bugti's statement gave no number or nationalities, and an unnamed Pakistani military official put the number held at three or four, with no civilian or foreign casualties. The Balochistan Liberation Front, which has claimed responsibility for the attack, says it is holding more than 20 engineers and workers, and it has released footage in which three people reportedly identify themselves as foreign nationals, two from South Africa and one from Australia. Those identities have not been officially confirmed.
+
+Attribution is disputed as well. The provincial government says the attack was carried out by militants linked to the Baloch Liberation Army, which it accuses of acting as a proxy for India. India denies backing Baloch separatists. The chief minister's statement did not address the Balochistan Liberation Front's own claim of responsibility, and which group carried out the attack has not been independently established.
+
+Reko Diq, in Balochistan's Chagai district near the borders with Afghanistan and Iran, ranks among the world's largest undeveloped copper and gold resources. Barrick had already slowed development at the project and extended its review of it until mid-2027, citing worsening security in Pakistan and the region. The project produces no metal yet, so the attack interrupts no copper or gold supply, but it strikes the security case on which the development schedule and its financing rest.
