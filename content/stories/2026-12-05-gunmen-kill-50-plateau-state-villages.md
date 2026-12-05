@@ -1,13 +1,13 @@
 ---
-title: "Gunmen kill more than 50 in Plateau State villages"
+title: "Death toll in Plateau State village attacks rises to 62"
 date: 2026-12-05T11:22:06-05:00
-last_updated: 2026-12-05T11:22:06-05:00
+last_updated: 2026-12-05T14:45:54-05:00
 beats: ["politics"]
 regions: ["africa"]
 status: "developing"
 developing: true
-lede: "More than 50 people were killed in attacks on five villages in Plateau State's Barkin Ladi area over Thursday and Friday, according to a Red Cross worker who said more than 50 bodies had been evacuated."
-why_it_matters: "Plateau State sits in Nigeria's Middle Belt, where competition over farmland and grazing land repeatedly turns into communal killing, and a toll above 50 in two days is among the deadliest outbreaks there this year."
+lede: "The death toll from the attacks on communities in Plateau State's Barkin Ladi area has risen to 62, including four security personnel, the Berom Youth Moulders-Association said on Saturday, and both major parties have suspended campaign activities in the state."
+why_it_matters: "Plateau State sits in Nigeria's Middle Belt, where competition over farmland and grazing land repeatedly turns into communal killing, and a toll of 62 in two days is among the deadliest outbreaks there this year; the suspension of governorship campaigning by both the APC and the PDP shows the attacks have shut down normal politics in the state."
 featured: false
 evidence_grade: "C"
 sources:
@@ -19,10 +19,16 @@ sources:
     publisher: "News Central TV"
     url: "https://newscentraltv.com/red-cross-evacuates-over-50-bodies-in-plateau/"
     published: "2026-12-05"
+  - title: "Plateau Attacks: Death toll hits 62 as APC, PDP suspend political activities"
+    publisher: "Premium Times"
+    url: "https://www.premiumtimesng.com/regional/north-central/930361-plateau-attacks-death-toll-hits-62-as-apc-pdp-suspend-political-activities.html"
+    published: "2026-12-05"
 tags: []
-data_as_of: "AFP reporting carried by Arab News and News Central TV on December 5, 2026, read via News Central TV after the Arab News page itself was blocked to this reader. The toll rests on a single wire source: an unnamed Red Cross worker and a community organiser speaking to AFP. The Plateau State government and police confirmed an attack but gave no toll."
+data_as_of: "Premium Times, December 5, 2026, read in full, reporting the Berom Youth Moulders-Association's December 5 casualty figures and the APC and PDP campaign suspensions; AFP reporting carried by Arab News and News Central TV on December 5, 2026, read via News Central TV after the Arab News page itself was blocked to this reader. The toll rests on community and wire sources: the BYM's count of 62 and, earlier, an unnamed Red Cross worker and a community organiser speaking to AFP. The Plateau State government and police confirmed an attack but gave no toll."
 update_bump: true
 ---
+
+The Berom Youth Moulders-Association said on Saturday that the death toll had risen to 62: 58 residents and four security personnel, with several residents still missing. Its earlier Friday statement had put the dead at more than 30 and said over 1,000 houses, including places of worship, were burnt. Both major parties have suspended campaigning in the state: the PDP called off Saturday's launch of its governorship campaign in Jos, and the APC campaign council halted its political activities indefinitely, citing a state government directive and public safety.
 
 Gunmen killed more than 50 people in attacks on five villages in the Barkin Ladi area of Plateau State, in central Nigeria, over Thursday and Friday. A local Red Cross worker told AFP that more than 50 bodies had so far been evacuated from the communities, and a community organiser gave a breakdown of 54 deaths, including at least 30 along the Gindin Akwati axis and 11 in Rakok village.
 
