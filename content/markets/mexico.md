@@ -2,10 +2,10 @@
 title: "Mexico"
 date: "2026-12-05"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Mexico, refreshed every 15 minutes."
-data_as_of: "Dec 5, 6:36 AM ET"
+data_as_of: "Dec 5, 8:13 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 5, 6:36 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 5, 8:13 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>IPC (index)</td><td class="num">71,556 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.25%</span></td><td class="num"><span class="down">-0.14%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.8 4.6,8.9 9.1,6.8 13.7,3.6 18.3,3.3 22.9,2.5 27.4,3.9 32.0,8.1 36.6,13.8 41.1,22.3 45.7,25.4 50.3,26.0 54.9,20.9 59.4,21.3 64.0,6.9 68.6,14.0 73.1,4.9 77.7,2.9 82.3,4.7 86.9,2.0 91.4,4.4 96.0,5.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Mexico (EWW)</td><td class="num">$72.63 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.55%</span></td><td class="num"><span class="down">-1.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,8.8 4.8,6.0 9.6,2.6 14.4,3.1 19.2,2.0 24.0,2.4 28.8,4.4 33.6,7.3 38.4,5.6 43.2,18.8 48.0,23.4 52.8,24.8 57.6,22.5 62.4,26.0 67.2,20.0 72.0,18.3 76.8,19.4 81.6,20.4 86.4,16.4 91.2,21.3 96.0,22.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -19,6 +19,7 @@ data_as_of: "Dec 5, 6:36 AM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-17 (Banco de México), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-05</span> <a href="/stories/2026-12-05-mexico-investment-consumption-rise-september/">Mexico investment and consumption rise in September</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-cip-la-alegria-990-million-mexico-close/">CIP closes $990 million financing for Mexico solar storage</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-dish-mexico-bankruptcy-restructuring/">Dish Mexico files for bankruptcy protection to restructure debts</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-vinfast-buys-compas-mexico-plant-370-million/">VinFast buys Mercedes and Nissan Mexico plant for $370 million</a></p>
@@ -26,5 +27,4 @@ data_as_of: "Dec 5, 6:36 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-mexico-files-complaint-us-dea-tip-line/">Mexico files formal complaint over DEA cartel tip line</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-torex-morelos-mill-expansions-mexico-growth/">Torex weighs two mill expansions in Mexico growth bid</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-24</span> <a href="/stories/2026-11-24-mexico-gdp-grows-3-3-percent-third-quarter/">Mexico GDP grows 3.3 percent in third quarter</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-21</span> <a href="/stories/2026-11-21-mexico-captures-el-chapo-isidro-sinaloa/">Mexico captures FBI most wanted cartel boss El Chapo Isidro</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
