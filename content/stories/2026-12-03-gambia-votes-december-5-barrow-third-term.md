@@ -1,7 +1,7 @@
 ---
 title: "Gambia votes December 5 with Barrow seeking third term"
 date: 2026-12-03T07:13:03-05:00
-last_updated: 2026-12-03T07:13:03-05:00
+last_updated: 2026-12-05T16:08:32+04:00
 beats: ["politics"]
 regions: ["africa"]
 status: "story"
@@ -18,6 +18,10 @@ sources:
     publisher: "QNC News"
     url: "https://qncnews.com/2026/12/03/ecowas-deploys-66-member-election-observation-mission-to-gambia-for-december-5-presidential-vote/"
     published: "2026-12-03"
+  - title: "Incumbent Barrow seeks third term as Gambia votes for president"
+    publisher: "Reuters"
+    url: "https://srnnews.com/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president/"
+    published: "2026-12-05"
 tags: []
 data_as_of: "Election scheduled December 5, 2026; Associated Press preview of December 2, 2026 and the ECOWAS mission report of December 3, 2026, read in this run. Voter and polling figures are the electoral commission's, as reported."
 ---
@@ -31,3 +35,5 @@ The observer architecture is the story's centre of gravity. ECOWAS has deployed 
 The precautions follow friction. Violence between NPP and UDP supporters in Brikama on November 30 drew a joint ECOWAS and Commonwealth call for restraint, and the electoral commission reminded parties of the peace pact most candidates signed in November. Results are expected the day after the vote, announced constituency by constituency.
 
 Barrow is widely predicted to win. The question the observers are there for is the one that decided 2016: whether a result is accepted without the regional intervention that was needed to remove Jammeh.
+
+Voting update, December 5: Gambians are voting today, with polls open from 8 a.m. to 5 p.m. GMT at more than 1,700 polling stations, and the electoral commission is expected to announce results on Sunday night. Reuters reported Barrow telling the agency this week that he plans to revive the push for term limits if he wins a third mandate. A pre-vote survey by the Centre for Policy, Research and Strategic Studies put Barrow at 37.9 percent against 24.2 percent for Darboe, enough to win a single-round vote in which the opposition vote is split.

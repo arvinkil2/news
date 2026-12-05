@@ -1,7 +1,7 @@
 ---
 title: "Oil falls for third session on oversupply concern"
 date: 2026-12-04T07:08:47-05:00
-last_updated: 2026-12-04T07:08:47-05:00
+last_updated: 2026-12-05T16:07:36+04:00
 beats: ["commodities"]
 regions: ["global"]
 status: "story"
@@ -33,3 +33,5 @@ The move extends the reversal from December 2, when Brent traded above 96 dollar
 The demand and stocks side is doing the work. The EIA's official count for the week ending November 27 showed a US crude build of 3.3 million barrels against an expected draw, and OilPrice.com reported OPEC+ members fighting over market share before the expected glut has even arrived.
 
 The balance of risks has therefore flipped within a week: supply disruption is real but chronic, while the surplus is prospective and growing. That is the setup OPEC+ ministers inherit, with the group's capacity consultations running to the end of March 2027.
+
+Update, December 5: the slide extended into a fourth session in the closing tables. Brent settled at 91.63 dollars a barrel, down 1.41 percent on the day and 3.99 percent on the week, and WTI settled at 83.15 dollars, down 1.43 percent, according to the December 4 market tables. Saudi Aramco's third straight monthly cut to January prices for Asia, covered separately today, reinforced the surplus signal behind the fall.

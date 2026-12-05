@@ -1,7 +1,7 @@
 ---
 title: "Projectile strikes tanker off Fujairah, second in two days"
 date: 2026-12-05T05:27:15-05:00
-last_updated: 2026-12-05T05:27:15-05:00
+last_updated: 2026-12-05T16:07:36+04:00
 beats: ["commodities"]
 regions: ["middle-east"]
 status: "developing"
