@@ -1,12 +1,12 @@
 ---
 title: "US F-16 goes down over Strait of Hormuz, pilot rescued"
 date: 2026-12-04T19:47:47-05:00
-last_updated: 2026-12-05T02:42:42-05:00
+last_updated: 2026-12-05T04:58:51-05:00
 beats: ["politics"]
 regions: ["middle-east", "north-america"]
 status: "story"
-lede: "Iran's semi-official Mehr news agency said on Saturday that Iranian army air defences shot down the US F-16 that went down near the Strait of Hormuz on Friday, a claim no Iranian official has been named for and that the US military, which says the cause is under investigation, has not confirmed."
-why_it_matters: "If Iranian fire brought the jet down, it would be the second US aircraft shootdown of the war and the kind of incident that drew US airstrikes on Iran in June; Tehran's claim, now on the record through its semi-official press, raises the stakes of the US investigation's finding even though the claim itself is uncorroborated."
+lede: "Iran's military headquarters said on Saturday that the US F-16 that went down near the Strait of Hormuz on Friday was mistakenly shot down by another US F-16, and the semi-official Mehr news agency withdrew its earlier report that Iranian air defences had downed the jet, saying the information was inaccurate."
+why_it_matters: "Tehran has now withdrawn the one Iranian claim that the jet was shot down by Iran and replaced it with a friendly-fire account that the US military has not confirmed; the cause still rests on the US investigation, and a confirmed Iranian shootdown remains the outcome that drew US airstrikes in June."
 featured: false
 evidence_grade: "B"
 sources:
@@ -26,14 +26,20 @@ sources:
     publisher: "Reuters, via Arab News"
     url: "https://www.arabnews.com/middle-east/iran-air-defenses-shot-down-us-f-16-jet-mehr-news-agency-says-3015288"
     published: "2026-12-05"
+  - title: "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet"
+    publisher: "Reuters"
+    url: "https://northlandnewsradio.com/2026/12/05/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet/"
+    published: "2026-12-05"
 tags: []
-data_as_of: "Associated Press report of December 4, 2026, read in full, corroborated by Military Times and Reuters reporting the same evening; updated December 5 with the Reuters report, via Arab News and read in full, of Mehr news agency's claim that Iranian air defences shot the jet down. Mehr is Iran's semi-official news agency; no Iranian official is named for the claim, it is uncorroborated, and the US military says the cause is under investigation."
+data_as_of: "Associated Press report of December 4, 2026, read in full, corroborated by Military Times and Reuters reporting the same evening; updated December 5 with the Reuters report, via Arab News and read in full, of Mehr news agency's claim that Iranian air defences shot the jet down, and again the same morning with Reuters reporting, read in full via syndication, that Iran's military headquarters attributed the crash to US friendly fire and that Mehr had withdrawn its shootdown report as inaccurate. Both Iranian accounts are claims by a party to the conflict, neither is corroborated, CENTCOM did not immediately respond to Reuters' request for comment, and the US military says the cause is under investigation."
 update_bump: true
 ---
 
 ## Latest
 
-Iran's semi-official Mehr news agency reported on Saturday, December 5, that Iranian army air defences shot down the F-16, saying the aircraft had been targeted by the 15 Khordad air defence system, a surface-to-air missile system Iran unveiled in June 2019. No Iranian official is named or quoted for the claim, and it has not been independently corroborated. US Central Command said late Friday that its forces had rescued the pilot after an emergency ejection near the coast of Oman and that the pilot remains in good condition; the US military has said the cause of the incident is under investigation and has not confirmed any shootdown.
+Iran's military headquarters said on Saturday, December 5, that the F-16 was mistakenly shot down by another US F-16. A spokesperson for the Khatam al-Anbiya Central Headquarters said the incident was caused by an operational error and misidentification by US Central Command, citing information received from Iranian air defence systems, Reuters reported. CENTCOM did not immediately respond to Reuters' request for comment. In the same reporting, Mehr news agency withdrew its earlier report that the aircraft had been downed by Iranian air defences, saying the information was inaccurate. The friendly-fire account is an Iranian claim, uncorroborated, and replaces rather than confirms the shootdown claim carried below.
+
+Iran's semi-official Mehr news agency reported earlier on Saturday, December 5, that Iranian army air defences shot down the F-16, saying the aircraft had been targeted by the 15 Khordad air defence system, a surface-to-air missile system Iran unveiled in June 2019. Mehr later withdrew that report, as noted above. No Iranian official is named or quoted for the claim, and it has not been independently corroborated. US Central Command said late Friday that its forces had rescued the pilot after an emergency ejection near the coast of Oman and that the pilot remains in good condition; the US military has said the cause of the incident is under investigation and has not confirmed any shootdown.
 
 A US F-16 fighter jet went down over the Strait of Hormuz on Friday, December 4, and the pilot was rescued after a US drone boat made the initial pickup, a US official told the Associated Press. President Donald Trump said the pilot is "fine" and in "great shape," and said it is not yet known what brought the aircraft down: "It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough every once in a while you hit something."
 
