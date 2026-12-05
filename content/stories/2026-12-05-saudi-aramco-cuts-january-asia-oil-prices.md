@@ -1,7 +1,7 @@
 ---
 title: "Saudi Aramco cuts January crude prices for Asia again"
 date: 2026-12-05T04:43:08-05:00
-last_updated: 2026-12-05T04:43:08-05:00
+last_updated: 2026-12-05T16:07:36+04:00
 beats: ["commodities"]
 regions: ["middle-east", "asia-pacific"]
 status: "developing"
@@ -27,3 +27,5 @@ update_bump: true
 Saudi Aramco has cut its January crude prices for Asian customers from December levels, according to the company's pricing document reviewed by Reuters. The January official selling price for Arab Light, the flagship grade, was set at $8 a barrel below the average of the Oman and Dubai benchmarks, down $1 from December's $7 discount.
 
 Bloomberg reported that Aramco lowered prices for all grades sold to Asia, its largest market, making January the third consecutive month of cuts. The pricing extends a run of discounts in place since August, which reporting has linked to higher freight costs and competition from other Gulf producers for Asian buyers.
+
+The cut landed as benchmarks kept sliding. Brent crude closed at 91.63 dollars a barrel in the December 4 market tables, down 1.41 percent on the day and 3.99 percent on the week, while WTI closed at 83.15 dollars, down 1.43 percent. Interfax reported Brent changing hands near 90 dollars during Friday trade, extending the oversupply-driven fall covered in Thursday's edition.

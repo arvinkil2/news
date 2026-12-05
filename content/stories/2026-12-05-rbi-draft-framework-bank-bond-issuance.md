@@ -1,7 +1,7 @@
 ---
 title: "RBI drafts framework for general purpose bank bonds"
 date: 2026-12-05T06:08:13-05:00
-last_updated: 2026-12-05T06:08:13-05:00
+last_updated: 2026-12-05T16:07:45+04:00
 beats: ["rates"]
 regions: ["asia-pacific"]
 status: "developing"
