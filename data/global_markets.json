@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:14:31.778458-05:00",
+ "updated": "2026-12-05T01:24:48.818502-05:00",
  "volatility": {
   "vix": {
    "value": 21.67,
@@ -4762,10 +4762,9 @@
   }
  ],
  "errors": [
-  "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
-  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
-  "Saudi Arabia index (^TASI.SR): not enough data",
-  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
+  "Poland index (^WIG20): yahoo ^WIG20: <urlopen error timed out>",
+  "Saudi Arabia index (^TASI.SR): yahoo ^TASI.SR: <urlopen error timed out>",
+  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: <urlopen error timed out>"
  ],
  "sofr": {
   "overnight": {
