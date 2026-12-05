@@ -1,13 +1,13 @@
 ---
 title: "Militants seize hostages at Barrick's Reko Diq project in Pakistan"
 date: 2026-12-04T18:05:07-05:00
-last_updated: 2026-12-05T00:42:11-05:00
+last_updated: 2026-12-05T05:46:45-05:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "Militants attacked a camp at Barrick Mining's Reko Diq copper-gold project in Balochistan and took hostages including foreign nationals, a security operation is under way, and the number held and the group responsible are both disputed."
-why_it_matters: "Reko Diq is one of the world's largest undeveloped copper and gold resources and the centrepiece of a US-backed resources push in Balochistan, so a hostage attack on its camp lands directly on the project's security case, which Barrick had already cited in slowing development and extending its review to mid-2027."
+lede: "Five people were killed and 14 wounded in the militant attack on Barrick Mining's Reko Diq project in Balochistan, the provincial chief minister said on Saturday, with about two dozen hostages still held and more than 950 people secured by security forces."
+why_it_matters: "Reko Diq is one of the world's largest undeveloped copper and gold resources and the centrepiece of a US-backed resources push in Balochistan, so a deadly hostage attack on its camp lands directly on the project's security case, which Barrick had already cited in slowing development and extending its review to mid-2027."
 featured: false
 evidence_grade: "B"
 sources:
@@ -31,12 +31,18 @@ sources:
     publisher: "Pakistan Institute for Conflict and Security Studies"
     url: "https://picss.net/reko-diq-attack-hostage-crisis/"
     published: "2026-12-05"
+  - title: "Pakistan mine attack: Five killed as militants seize hostages"
+    publisher: "Finwire, reporting Balochistan Chief Minister Sarfraz Bugti's December 5 update"
+    url: "https://finwire.io/news/world-news/pakistan-mine-attack-five-killed-as-militants-seize-hostages"
+    published: "2026-12-05"
 tags: []
-data_as_of: "Australia's Department of Foreign Affairs and Trade statement carried by The Guardian (Agence France-Presse and Reuters) on December 5, 2026, read in full in this run; Reuters reporting carried by Mining.com and several US outlets, CNN reporting, and a Pakistan Institute for Conflict and Security Studies account of the Balochistan Liberation Front claim, all read in this run. The hostage count is contested: an unnamed Pakistani military official put it at three or four, while the BLF claims more than 20. Attribution is also contested: the provincial government blames Baloch Liberation Army linked militants, while the BLF has claimed responsibility itself. Neither claim is independently verified."
+data_as_of: "Balochistan Chief Minister Sarfraz Bugti's December 5, 2026 update, reported by Finwire and corroborated by Associated Press reporting carried by other outlets, read in full in this run; Australia's Department of Foreign Affairs and Trade statement carried by The Guardian (Agence France-Presse and Reuters) on December 5, 2026; Reuters reporting carried by Mining.com and several US outlets, CNN reporting, and a Pakistan Institute for Conflict and Security Studies account of the Balochistan Liberation Front claim. The remaining hostage count is now put at about two dozen by provincial authorities; earlier counts ranged from three or four (an unnamed Pakistani military official) to more than 20 (the BLF) and about 30 (the figure in Australia's statement). Attribution remains contested: the provincial government blames Baloch Liberation Army linked militants, while the BLF has claimed responsibility itself. Neither claim is independently verified."
 update_bump: true
 ---
 
 ## Latest
+
+Balochistan Chief Minister Sarfraz Bugti said on Saturday that five people were killed in the attack and the subsequent exchange of fire: four civilians and one member of the security forces. Fourteen people were wounded, 10 civilians and four security personnel, and three militants were also killed, he said. Security forces have safely secured more than 950 people, including foreign nationals, and cleared major areas of the camp, while about two dozen hostages, including a few foreigners, remain held in one part of the camp and the clearance operation continues. The South African High Commission in Islamabad told the BBC that at least two South Africans are among those taken, alongside at least two Australians confirmed earlier.
 
 Australia's Department of Foreign Affairs and Trade said early Saturday that it understands at least two Australians are among 30 miners reportedly taken hostage at the Reko Diq project, that it is urgently working to establish the circumstances, and that it is in close contact with local authorities and Barrick Mining, with the safety and welfare of the Australians involved as its immediate priority. The reported figure of 30 hostages is a third, conflicting count alongside the unnamed Pakistani military official's three or four and the Balochistan Liberation Front's claim of more than 20, and it has not been independently verified.
 
