@@ -2,10 +2,10 @@
 title: "Hong Kong"
 date: "2026-12-05"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Hong Kong, refreshed every 15 minutes."
-data_as_of: "Dec 4, 9:19 PM ET"
+data_as_of: "Dec 4, 9:13 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 4, 9:19 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 4, 9:13 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Hang Seng (index)</td><td class="num">22,537 <span class="gm-sub-inline">as of 2026-12-03, stale</span></td><td class="num"><span class="down">-0.56%</span></td><td class="num"><span class="up">+1.39%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.4 4.6,2.0 9.1,4.7 13.7,5.0 18.3,4.0 22.9,6.1 27.4,8.7 32.0,11.8 36.6,10.8 41.1,12.9 45.7,14.7 50.3,18.6 54.9,22.2 59.4,22.5 64.0,23.8 68.6,26.0 73.1,23.8 77.7,19.8 82.3,18.1 86.9,18.9 91.4,20.1 96.0,21.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Hong Kong (EWH)</td><td class="num">$22.5400 <span class="gm-sub-inline">as of 2026-12-03, stale</span></td><td class="num"><span class="down">-0.57%</span></td><td class="num"><span class="up">+1.76%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.0 5.1,3.1 10.1,2.0 15.2,3.9 20.2,7.6 25.3,5.7 30.3,7.6 35.4,9.9 40.4,12.2 45.5,14.4 50.5,18.1 55.6,26.0 60.6,21.8 65.7,20.2 70.7,23.7 75.8,18.9 80.8,20.0 85.9,17.5 90.9,14.5 96.0,16.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>

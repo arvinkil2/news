@@ -2,10 +2,10 @@
 title: "Turkey"
 date: "2026-12-05"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Turkey, refreshed every 15 minutes."
-data_as_of: "Dec 4, 9:19 PM ET"
+data_as_of: "Dec 4, 9:13 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 4, 9:19 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 4, 9:13 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>BIST 100 (index)</td><td class="num">10,888 <span class="gm-sub-inline">as of 2026-12-03, stale</span></td><td class="num"><span class="down">-1.98%</span></td><td class="num"><span class="up">+1.35%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.4 4.6,12.3 9.1,9.3 13.7,4.6 18.3,5.7 22.9,5.6 27.4,2.6 32.0,2.0 36.6,2.0 41.1,5.7 45.7,9.4 50.3,11.0 54.9,16.4 59.4,16.9 64.0,19.7 68.6,26.0 73.1,24.2 77.7,19.5 82.3,20.2 86.9,16.2 91.4,16.9 96.0,21.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Turkey (TUR)</td><td class="num">$29.3000 <span class="gm-sub-inline">as of 2026-12-03, stale</span></td><td class="num"><span class="down">-1.61%</span></td><td class="num"><span class="up">+0.76%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,15.2 5.1,9.6 10.1,2.0 15.2,5.7 20.2,4.7 25.3,3.5 30.3,2.4 35.4,3.1 40.4,6.5 45.5,10.3 50.5,14.8 55.6,22.2 60.6,19.0 65.7,23.4 70.7,26.0 75.8,21.2 80.8,24.2 85.9,19.1 90.9,20.7 96.0,24.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
