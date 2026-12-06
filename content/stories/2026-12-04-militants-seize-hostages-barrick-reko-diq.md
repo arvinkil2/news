@@ -1,12 +1,12 @@
 ---
 title: "Militants seize hostages at Barrick's Reko Diq project in Pakistan"
 date: 2026-12-04T18:05:07-05:00
-last_updated: 2026-12-05T14:22:06-05:00
+last_updated: 2026-12-06T16:10:15+04:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "Pakistan's Special Service Group has completed the rescue operation at Barrick Mining's Reko Diq project, evacuating more than 1,000 employees and killing all seven attackers, the government said on Saturday; the attackers killed eight people, three foreign employees and five Pakistani workers, and one soldier died in the initial exchange of fire."
+lede: "Barrick Mining has suspended all operations at its Reko Diq copper and gold project in Pakistan, with no timeline for resuming work, after militants killed eight hostages, four employees and four contractors, and security forces killed all seven attackers."
 why_it_matters: "Reko Diq is one of the world's largest undeveloped copper and gold resources and the centrepiece of a US-backed resources push in Balochistan, so a hostage attack that ends with foreign employees dead lands directly on the project's security case, which Barrick had already cited in slowing development and extending its review to mid-2027."
 featured: false
 evidence_grade: "B"
@@ -43,12 +43,22 @@ sources:
     publisher: "ORF, in German, reporting the Pakistan government and Foreign Ministry"
     url: "https://orf.at/stories/3450215/"
     published: "2026-12-05"
+  - title: "Canada's Barrick suspends Pakistan mining operations after militants kill 8"
+    publisher: "Associated Press, via WCMU Public Media"
+    url: "https://www.wcmu.org/national-world-news/2026-12-06/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+    published: "2026-12-06"
+  - title: "8 killed in terrorist attack on Pakistan's mining camp"
+    publisher: "Xinhua, via People.cn"
+    url: "http://en.people.cn/n3/2026/1206/c90000-20526436.html"
+    published: "2026-12-06"
 tags: []
 data_as_of: "Pakistan government statement of December 5, 2026 announcing the end of the rescue operation, reported in full by The News International and by ORF (in German) the same day, both read in full in this run; Balochistan Chief Minister Sarfraz Bugti's December 5, 2026 update, reported by Finwire and corroborated by Associated Press reporting carried by other outlets; Australia's Department of Foreign Affairs and Trade statement carried by The Guardian (Agence France-Presse and Reuters) on December 5, 2026; Reuters reporting carried by Mining.com and several US outlets, CNN reporting, and a Pakistan Institute for Conflict and Security Studies account of the Balochistan Liberation Front claim. Earlier hostage counts ranged from three or four (an unnamed Pakistani military official) to more than 20 (the BLF) and about 30 (the figure in Australia's statement). Attribution remains contested: the government attributes the attack to India-sponsored militants it calls Fitna al-Hindustan, while the BLF has claimed responsibility itself. Neither claim is independently verified."
 update_bump: true
 ---
 
 ## Latest
+
+Barrick Mining has suspended all operations at Reko Diq and gave no timeline for resuming work, the Associated Press reported on December 6. Barrick said in a statement late on Saturday that four of its employees and four contractors were killed and their families had been notified. President and chief executive Mark Hill said the company condemned the attack and was doing everything it could to support the families. Local authorities said work was temporarily suspended while security forces conducted a search operation to trace and arrest any facilitators of the attack, and officials were weighing how to increase security at mining sites in the region and elsewhere in Pakistan. The Balochistan government said more than 1,300 employees were rescued and relocated to safer places, and some of the injured were being treated at a local hospital. Analyst Pearl Pandya of ACLED told the Associated Press the attack, which came weeks after Pakistan hosted a two day forum in Islamabad to attract foreign investment in its Balochistan reserves, was aimed at deterring investment in the province.
 
 Pakistan's government said on Saturday that the Army's Special Service Group had completed the hostage rescue and clearance operation at Reko Diq, evacuating more than 1,000 employees without casualties during the operation itself, and that all seven attackers were killed. The attackers killed eight people before and during the crisis: three foreign employees and five Pakistani workers. One soldier was killed in the initial exchange of fire. The Foreign Ministry said the dead were one Australian, two South African and five Pakistani nationals, and Foreign Minister Ishaq Dar expressed condolences to the governments of Australia and South Africa. Fourteen people were wounded in the attack, on the provincial government's earlier count.
 
