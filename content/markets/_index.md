@@ -2,10 +2,10 @@
 title: "Global Markets"
 date: "2026-12-06"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 6, 12:07 PM ET"
+data_as_of: "Market data as of Dec 6, 12:09 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 6, 12:07 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 6, 12:09 PM ET - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">21.67</span><span class="gm-sub">1d <span class="up">+17.39%</span> / 1w <span class="down">-8.99%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.35%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
@@ -44,7 +44,7 @@ data_as_of: "Market data as of Dec 6, 12:07 PM ET"
 <tr><td data-v="Netherlands"><a href="/markets/netherlands/">Netherlands</a></td><td data-v="AEX">AEX</td><td class="num" data-v="1118.39">1,118</td><td class="num" data-v="0.11"><span class="up">+0.11%</span></td><td class="num" data-v="1.98"><span class="up">+1.98%</span></td><td data-v="iShares MSCI Netherlands (EWN)">iShares MSCI Netherlands (EWN)</td><td class="num" data-v="61.17">61.17</td><td class="num" data-v="-0.78"><span class="down">-0.78%</span></td><td data-v="EUR/USD">EUR/USD</td><td class="num" data-v="1.0813">1.0813</td><td class="num" data-v="-0.29"><span class="down">-0.29%</span></td></tr>
 <tr><td data-v="Switzerland"><a href="/markets/switzerland/">Switzerland</a></td><td data-v="SMI">SMI</td><td class="num" data-v="15175.42">15,175</td><td class="num" data-v="0.31"><span class="up">+0.31%</span></td><td class="num" data-v="1.99"><span class="up">+1.99%</span></td><td data-v="iShares MSCI Switzerland (EWL)">iShares MSCI Switzerland (EWL)</td><td class="num" data-v="63.6">63.60</td><td class="num" data-v="-0.11"><span class="down">-0.11%</span></td><td data-v="USD/CHF">USD/CHF</td><td class="num" data-v="0.8529">0.8529</td><td class="num" data-v="-0.53"><span class="down">-0.53%</span></td></tr>
 <tr><td data-v="Sweden"><a href="/markets/sweden/">Sweden</a></td><td data-v="OMX Stockholm 30">OMX Stockholm 30</td><td class="num" data-v="3359.21">3,359</td><td class="num" data-v="-0.1"><span class="down">-0.10%</span></td><td class="num" data-v="1.87"><span class="up">+1.87%</span></td><td data-v="iShares MSCI Sweden (EWD)">iShares MSCI Sweden (EWD)</td><td class="num" data-v="51.29">51.29</td><td class="num" data-v="-0.37"><span class="down">-0.37%</span></td><td data-v="USD/SEK">USD/SEK</td><td class="num" data-v="10.3654">10.3654</td><td class="num" data-v="-0.07"><span class="down">-0.07%</span></td></tr>
-<tr><td data-v="Poland"><a href="/markets/poland/">Poland</a></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td data-v="iShares MSCI Poland (EPOL)">iShares MSCI Poland (EPOL)</td><td class="num" data-v="41.43">41.43</td><td class="num" data-v="-0.24"><span class="down">-0.24%</span></td><td data-v="USD/PLN">USD/PLN</td><td class="num" data-v="4.1039">4.1039</td><td class="num" data-v="-0.07"><span class="down">-0.07%</span></td></tr>
+<tr><td data-v="Poland"><a href="/markets/poland/">Poland</a></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td data-v="iShares MSCI Poland (EPOL)">iShares MSCI Poland (EPOL)</td><td class="num" data-v="41.43">41.43</td><td class="num" data-v="-0.24"><span class="down">-0.24%</span></td><td data-v="USD/PLN">USD/PLN</td><td class="num" data-v="4.1042">4.1042</td><td class="num" data-v="-0.08"><span class="down">-0.08%</span></td></tr>
 </tbody></table></div>
 <h3>Asia-Pacific</h3>
  <button type="button" class="bw-reset" data-reset-for="gm-eq-asia-pacific">Reset layout</button>
