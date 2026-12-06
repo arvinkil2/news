@@ -1,12 +1,12 @@
 ---
 title: "US F-16 goes down over Strait of Hormuz, pilot rescued"
 date: 2026-12-04T19:47:47-05:00
-last_updated: 2026-12-05T04:58:51-05:00
+last_updated: 2026-12-05T20:41:23-05:00
 beats: ["politics"]
 regions: ["middle-east", "north-america"]
 status: "story"
-lede: "Iran's military headquarters said on Saturday that the US F-16 that went down near the Strait of Hormuz on Friday was mistakenly shot down by another US F-16, and the semi-official Mehr news agency withdrew its earlier report that Iranian air defences had downed the jet, saying the information was inaccurate."
-why_it_matters: "Tehran has now withdrawn the one Iranian claim that the jet was shot down by Iran and replaced it with a friendly-fire account that the US military has not confirmed; the cause still rests on the US investigation, and a confirmed Iranian shootdown remains the outcome that drew US airstrikes in June."
+lede: "The downing of the US F-16 near the Strait of Hormuz on Friday is believed to be the result of friendly fire from another American fighter, people familiar with the initial US review told Air & Space Forces Magazine, though the Air Force chief of staff said it was premature to confirm anything."
+why_it_matters: "The US-side initial review now points the same way as Tehran's account, away from an Iranian shootdown, the outcome that drew US airstrikes in June; CENTCOM has still not confirmed a cause, so the finding rests on anonymous sourcing from the initial review, not an official conclusion."
 featured: false
 evidence_grade: "B"
 sources:
@@ -30,12 +30,18 @@ sources:
     publisher: "Reuters"
     url: "https://northlandnewsradio.com/2026/12/05/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet/"
     published: "2026-12-05"
+  - title: "Friendly Fire Believed Responsible for Downed F-16 Near Iran"
+    publisher: "Air & Space Forces Magazine"
+    url: "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+    published: "2026-12-05"
 tags: []
-data_as_of: "Associated Press report of December 4, 2026, read in full, corroborated by Military Times and Reuters reporting the same evening; updated December 5 with the Reuters report, via Arab News and read in full, of Mehr news agency's claim that Iranian air defences shot the jet down, and again the same morning with Reuters reporting, read in full via syndication, that Iran's military headquarters attributed the crash to US friendly fire and that Mehr had withdrawn its shootdown report as inaccurate. Both Iranian accounts are claims by a party to the conflict, neither is corroborated, CENTCOM did not immediately respond to Reuters' request for comment, and the US military says the cause is under investigation."
+data_as_of: "Associated Press report of December 4, 2026, read in full, corroborated by Military Times and Reuters reporting the same evening; updated December 5 with the Reuters report, via Arab News and read in full, of Mehr news agency's claim that Iranian air defences shot the jet down, and again the same morning with Reuters reporting, read in full via syndication, that Iran's military headquarters attributed the crash to US friendly fire and that Mehr had withdrawn its shootdown report as inaccurate. Updated December 5 evening with Air & Space Forces Magazine, read in full, reporting that people familiar with the initial US review believe friendly fire from another American fighter caused the downing; that sourcing is anonymous, CENTCOM did not respond to the magazine's request for comment, and Air Force Chief of Staff Gen. Ken Wilsbach said on December 5 that it was premature to confirm anything."
 update_bump: true
 ---
 
 ## Latest
+
+The downing is believed to be the result of friendly fire from another American fighter aircraft, people familiar with the initial US review of the incident told Air & Space Forces Magazine. The Air Force and the Pentagon's press office referred questions to US Central Command, which did not respond to the magazine's request for comment. Asked at the Reagan National Defense Forum on December 5 about the magazine's reporting, Air Force Chief of Staff Gen. Ken Wilsbach said it would be "premature to confirm anything" because the incident was under investigation, and said the pilot was in stable condition and expected to recover. The US-side account is anonymous sourcing from an initial review, not an official finding, and it aligns with the Iranian friendly-fire claim carried below rather than with the earlier US suspicion of an Iranian missile.
 
 Iran's military headquarters said on Saturday, December 5, that the F-16 was mistakenly shot down by another US F-16. A spokesperson for the Khatam al-Anbiya Central Headquarters said the incident was caused by an operational error and misidentification by US Central Command, citing information received from Iranian air defence systems, Reuters reported. CENTCOM did not immediately respond to Reuters' request for comment. In the same reporting, Mehr news agency withdrew its earlier report that the aircraft had been downed by Iranian air defences, saying the information was inaccurate. The friendly-fire account is an Iranian claim, uncorroborated, and replaces rather than confirms the shootdown claim carried below.
 
