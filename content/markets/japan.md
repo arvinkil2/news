@@ -2,10 +2,10 @@
 title: "Japan"
 date: "2026-12-05"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Japan, refreshed every 15 minutes."
-data_as_of: "Dec 5, 6:28 PM ET"
+data_as_of: "Dec 5, 6:52 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 5, 6:28 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 5, 6:52 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Nikkei 225 (index)</td><td class="num">59,945 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-2.70%</span></td><td class="num"><span class="up">+2.10%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,6.6 9.1,21.8 13.7,16.2 18.3,9.2 22.9,5.9 27.4,7.7 32.0,6.4 36.6,12.5 41.1,15.9 45.7,15.2 50.3,13.5 54.9,26.0 59.4,16.8 64.0,23.6 68.6,21.6 73.1,16.5 77.7,10.8 82.3,9.6 86.9,8.5 91.4,4.4 96.0,11.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Japan (EWJ)</td><td class="num">$90.76 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-1.21%</span></td><td class="num"><span class="up">+1.90%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.7 4.8,12.7 9.6,3.8 14.4,6.8 19.2,2.0 24.0,3.8 28.8,3.0 33.6,8.3 38.4,11.5 43.2,13.3 48.0,16.1 52.8,26.0 57.6,16.4 62.4,17.1 67.2,15.4 72.0,10.4 76.8,8.0 81.6,5.4 86.4,4.5 91.2,2.7 96.0,5.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
