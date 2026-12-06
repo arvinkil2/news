@@ -47,6 +47,24 @@ zone and Netherlands zone aggregates, where ENTSOG publishes
 them.</p>
 <p>Flow balance is injection divided by withdrawal, seven-day
 mean. Below 1, storage is draining.</p>
+<p>Position against history: each market page also prints the
+deviation of the latest fill from the five-year average for the
+same calendar date, in percentage points, and the deviation of
+the stock in TWh from the mean stock on that date across the
+same five years. It also prints a standardized anomaly against
+the ten-year distribution for the same date: the current fill
+minus the ten-year mean, divided by the standard deviation of
+the ten reference values, shown with the share of those years
+at or below the current fill, stated as a percentile, and with
+the ten-year range for the date. Where a year has no value on
+the exact date, the nearest available day within three days is
+used. The deviation prints only when at least four of the five
+reference years are present, and the anomaly, percentile and
+range only when at least eight of the ten are; otherwise the
+page prints a dash. In the injection season, April 1 to
+October 31, each market page also prints cumulative net
+injections from April 1 to the latest gas day against the
+five-year mean of the same span, in TWh.</p>
 <p>Days of cover, plain: stock divided by the mean daily net
 withdrawal for the rest of the season, where the mean is taken
 over the same calendar span in the last five winters.</p>
