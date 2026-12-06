@@ -1673,7 +1673,7 @@
    "up_1d": false,
    "now": 450.0,
    "now_time": "2026-12-04T16:00:00-05:00",
-   "now_change_1d": -3.67,
+   "now_change_1d": -3.65,
    "now_change_1w": -7.43,
    "now_up_1d": false
   },
@@ -1944,5 +1944,5 @@
    "now_up_1d": false
   }
  ],
- "quotes_updated": "2026-12-05T23:16:27.406357-05:00"
+ "quotes_updated": "2026-12-05T23:22:50.721395-05:00"
 }
