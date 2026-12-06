@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-06T03:58:19.470255-05:00",
+ "updated": "2026-12-06T04:34:58.720593-05:00",
  "volatility": {
-  "implied_daily_pct": null
+  "vix": {
+   "value": 21.67,
+   "change_1d": 17.39,
+   "change_1w": -8.99,
+   "change_unit": "%",
+   "history": [
+    16.61,
+    28.18,
+    25.64,
+    19.92,
+    19.46,
+    17.49,
+    18.7,
+    19.3,
+    22.91,
+    25.46,
+    24.56,
+    28.44,
+    35.89,
+    26.62,
+    26.36,
+    28.29,
+    26.8,
+    23.81,
+    21.96,
+    19.26,
+    18.38,
+    18.46,
+    21.67
+   ],
+   "spark": "0.0,26.0 4.4,11.6 8.7,14.8 13.1,21.9 17.5,22.5 21.8,24.9 26.2,23.4 30.5,22.7 34.9,18.2 39.3,15.0 43.6,16.1 48.0,11.3 52.4,2.0 56.7,13.5 61.1,13.9 65.5,11.5 69.8,13.3 74.2,17.0 78.5,19.3 82.9,22.7 87.3,23.8 91.6,23.7 96.0,19.7",
+   "up_1d": true,
+   "move_flag": "suspect_break",
+   "as_of": "2026-12-04"
+  },
+  "implied_daily_pct": 1.35
  },
  "countries": [
   {
@@ -73,8 +108,6 @@
     ],
     "spark": "0.0,11.7 4.8,9.5 9.6,3.8 14.4,5.4 19.2,2.0 24.0,2.8 28.8,4.8 33.6,10.1 38.4,11.6 43.2,10.7 48.0,15.4 52.8,26.0 57.6,13.6 62.4,16.6 67.2,17.8 72.0,13.3 76.8,10.3 81.6,7.6 86.4,8.5 91.2,7.8 96.0,12.8",
     "up_1d": false,
-    "source": "nasdaq",
-    "publisher": "Nasdaq, near-real-time",
     "as_of": "2026-12-04",
     "label": "Nasdaq Composite",
     "symbol": "^IXIC"
@@ -492,7 +525,41 @@
    "name": "Brazil",
    "group": "americas",
    "region_tag": "latin-america",
-   "index": null,
+   "index": {
+    "value": 170285.0,
+    "change_1d": -0.24,
+    "change_1w": -3.56,
+    "change_unit": "%",
+    "history": [
+     167564.0,
+     166192.0,
+     168499.0,
+     172236.0,
+     171337.0,
+     172060.0,
+     171324.0,
+     172458.0,
+     169295.0,
+     169817.0,
+     167538.0,
+     166376.0,
+     164796.0,
+     164090.0,
+     166685.0,
+     176800.0,
+     176573.0,
+     178348.0,
+     174631.0,
+     172625.0,
+     170703.0,
+     170285.0
+    ],
+    "spark": "0.0,20.2 4.6,22.5 9.1,18.6 13.7,12.3 18.3,13.8 22.9,12.6 27.4,13.8 32.0,11.9 36.6,17.2 41.1,16.4 45.7,20.2 50.3,22.2 54.9,24.8 59.4,26.0 64.0,21.6 68.6,4.6 73.1,5.0 77.7,2.0 82.3,8.3 86.9,11.6 91.4,14.9 96.0,15.6",
+    "up_1d": false,
+    "as_of": "2026-12-04",
+    "label": "Ibovespa",
+    "symbol": "^BVSP"
+   },
    "index2": null,
    "etf": {
     "value": 31.15,
@@ -4692,11 +4759,9 @@
   }
  ],
  "errors": [
-  "vix: yahoo ^VIX: <urlopen error timed out>",
-  "Brazil index (^BVSP): yahoo ^BVSP: <urlopen error timed out>",
-  "Poland index (^WIG20): yahoo ^WIG20: <urlopen error timed out>",
-  "Saudi Arabia index (^TASI.SR): yahoo ^TASI.SR: <urlopen error timed out>",
-  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: <urlopen error timed out>"
+  "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
+  "Saudi Arabia index (^TASI.SR): not enough data",
+  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
  "sofr": {
   "overnight": {
