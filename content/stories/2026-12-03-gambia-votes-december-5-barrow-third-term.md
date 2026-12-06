@@ -1,12 +1,12 @@
 ---
-title: "Gambia votes December 5 with Barrow seeking third term"
+title: "Barrow wins third term in Gambia with 39.31 percent"
 date: 2026-12-03T07:13:03-05:00
-last_updated: 2026-12-06T16:08:45+04:00
+last_updated: 2026-12-06T13:02:55-05:00
 beats: ["politics"]
 regions: ["africa"]
 status: "story"
-lede: "With 64.15 percent of results reported by 10 a.m. GMT on Sunday, Adama Barrow leads the Gambia count with 164,694 votes, or 49.90 percent, ahead of Ousainou Darboe on 27.94 percent, with no official declaration yet made."
-why_it_matters: "The vote tests whether the democratic transition that began with Jammeh's 2016 defeat can survive an incumbent's third term bid, and regional observers are deployed in force because the result's acceptance is the live risk."
+lede: "Adama Barrow has won a third term as president of the Gambia, taking 309,674 votes, or 39.31 percent, against Ousainou Darboe's 271,822 votes, or 34.50 percent, with all 53 constituencies reporting."
+why_it_matters: "Barrow wins by plurality in a single round with no runoff, so a fragmented opposition hands the incumbent five more years despite his earlier pledge to introduce term limits; whether Darboe's party accepts a 37,852 vote margin is now the live question for the transition that began with Jammeh's 2016 defeat."
 featured: false
 evidence_grade: "B"
 sources:
@@ -30,9 +30,22 @@ sources:
     publisher: "3News, tallying Independent Electoral Commission constituency sheets"
     url: "https://www.ghanamma.com/2026/12/06/gambia-election-barrow-leads-after-eight-of-53-constituencies/"
     published: "2026-12-06"
+  - title: "Gambia Leader Wins New Term in Face-off Against Split Opposition"
+    publisher: "Bloomberg"
+    url: "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"
+    published: "2026-12-06"
+  - title: "President Adama Barrow Wins Third Term in The Gambia's 2026 Presidential Election"
+    publisher: "Sunu Gambia"
+    url: "https://www.sunugambia.app/news/president-adama-barrow-wins-third-term-in-the-gambia-s-2026-presidential-electio"
+    published: "2026-12-06"
 tags: []
-data_as_of: "Election held December 5, 2026; count update as of 10 a.m. GMT, December 6, 2026, from declared constituency results compiled by The Alkamba Times and tallied from electoral commission sheets by 3News. These are reported partial results, not the official declaration, which only the commission chairman can make."
+data_as_of: "Election held December 5, 2026; final count with all 53 constituencies reporting as of 17:08 GMT, December 6, 2026: Sunu Gambia report of December 6, 2026, read in full, giving the full constituency totals, corroborated by Bloomberg's December 6, 2026 report that Barrow won a new term. Earlier count updates were from declared constituency results compiled by The Alkamba Times and tallied from electoral commission sheets by 3News."
+update_bump: true
 ---
+
+## Latest
+
+Adama Barrow has won re-election to a third term. With all 53 constituencies reporting from Saturday's vote, Barrow, of the National People's Party, took 309,674 votes, or 39.31 percent, against 271,822 votes, or 34.50 percent, for Ousainou Darboe of the United Democratic Party, a margin of 37,852 votes. Talib Ahmed Bensouda of UNITE placed third with 104,499 votes, or 13.26 percent, and independent Almameh Gibba fourth with 88,784 votes, or 11.27 percent. A total of 787,851 valid votes were recorded from 1,146,474 registered voters, a turnout of 68.72 percent. The presidency is decided in a single round by simple plurality, with no runoff, so Barrow's 39.31 percent is enough to win outright against a split opposition field. The count was collated manually across 1,773 polling stations after the electoral commission suspended its digital results transmission system before the vote.
 
 The Gambia holds its presidential election on Saturday, December 5, and the campaign closes today under an unusual weight of regional supervision. President Adama Barrow of the National People's Party is seeking a third five year term. He faces six challengers, led by Ousainou Darboe of the United Democratic Party, his former vice president, and Talib Ahmed Bensouda, the former mayor of Kanifing running for the UNITE coalition.
 

@@ -1,7 +1,7 @@
 ---
 title: "Death toll in Plateau State village attacks rises to 80"
 date: 2026-12-05T11:22:06-05:00
-last_updated: 2026-12-06T10:44:48-05:00
+last_updated: 2026-12-06T13:02:55-05:00
 beats: ["politics"]
 regions: ["africa"]
 status: "developing"
@@ -35,12 +35,18 @@ sources:
     publisher: "Deutsche Welle"
     url: "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-xml-mrss"
     published: "2026-12-06"
+  - title: "Dozens killed in attacks in Nigerian plateau, local group says"
+    publisher: "BBC, with Reuters"
+    url: "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+    published: "2026-12-06"
 tags: []
-data_as_of: "Premium Times, December 5, 2026, read in full, reporting the Berom Youth Moulders-Association's December 5 casualty figures and the APC and PDP campaign suspensions; AFP reporting carried by Arab News and News Central TV on December 5, 2026, read via News Central TV after the Arab News page itself was blocked to this reader. The toll rests on community and wire sources: the BYM's count of 62 and, earlier, an unnamed Red Cross worker and a community organiser speaking to AFP. The Plateau State government and police confirmed an attack but gave no toll. Updated December 6, 2026 with AFP reporting carried by Arab News, read via a syndicated copy after the Arab News page itself was blocked to this reader, in which a Red Cross official put the toll at at least 64; the count remains unconfirmed by the Plateau State government or police. Updated again December 6, 2026 with BusinessDay NG, read in full, reporting the BYM's statement that the toll had risen to 80 with many still missing and that fresh attacks were launched on Bet and Zargwok on Sunday; Deutsche Welle carried the same 80 toll the same day. The count remains the BYM's and has not been confirmed by the Plateau State government or police."
+data_as_of: "Premium Times, December 5, 2026, read in full, reporting the Berom Youth Moulders-Association's December 5 casualty figures and the APC and PDP campaign suspensions; AFP reporting carried by Arab News and News Central TV on December 5, 2026, read via News Central TV after the Arab News page itself was blocked to this reader. The toll rests on community and wire sources: the BYM's count of 62 and, earlier, an unnamed Red Cross worker and a community organiser speaking to AFP. The Plateau State government and police confirmed an attack but gave no toll. Updated December 6, 2026 with AFP reporting carried by Arab News, read via a syndicated copy after the Arab News page itself was blocked to this reader, in which a Red Cross official put the toll at at least 64; the count remains unconfirmed by the Plateau State government or police. Updated again December 6, 2026 with BusinessDay NG, read in full, reporting the BYM's statement that the toll had risen to 80 with many still missing and that fresh attacks were launched on Bet and Zargwok on Sunday; Deutsche Welle carried the same 80 toll the same day. The count remains the BYM's and has not been confirmed by the Plateau State government or police. Updated again December 6, 2026 with the BBC report of December 6, 2026, read in full via the browser route after the direct fetch was blocked, carrying the Miyetti Allah regional chair's counter-claim of 40 herders killed and the governor's motorcycle ban; the two community tolls conflict and neither is official."
 update_bump: true
 ---
 
 ## Latest
+
+A second community count now conflicts with the first. Ibrahim Babayo, regional chair of the Miyetti Allah Cattle Breeders Association of Nigeria, told the BBC that 40 herders had also been killed, with houses burned and people still missing, and accused Berom youths of attacking his community; the BYM alleges the perpetrators were Fulani herders. The BBC reported the attacks spread across at least 11 villages, that no official death toll has been given, and that Governor Caleb Mutfwang, who alleged without evidence that hundreds of armed men had come from neighbouring states, has indefinitely banned motorcycle movement after 5 p.m. across the state to deter armed groups. Each side's toll is that community's own claim and neither has been confirmed by the Plateau State government or police.
 
 The death toll has risen to 80, with many people still missing, the Berom Youth Moulders-Association (BYM) said in a statement reported by BusinessDay NG on Sunday, December 6. The association said fresh attacks were launched on the Bet and Zargwok communities on Sunday despite assurances of security deployments, with the attack on Zargwok, which it said claimed three lives, occurring while the governor of Plateau State was in Barkin Ladi. It said residents of Gashish District remained trapped, with the road in and out reportedly under the control of armed attackers, and called for immediate security deployments, search-and-rescue operations and humanitarian assistance. Deutsche Welle carried the same toll of at least 80 the same day.
 
