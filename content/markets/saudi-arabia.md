@@ -2,10 +2,10 @@
 title: "Saudi Arabia"
 date: "2026-12-06"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 6, 10:09 AM ET"
+data_as_of: "Dec 6, 10:22 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 6, 10:09 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 6, 10:22 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$35.6700 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.31%</span></td><td class="num"><span class="up">+2.21%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,23.6 4.8,22.2 9.6,14.3 14.4,12.1 19.2,3.6 24.0,2.0 28.8,4.2 33.6,7.5 38.4,5.8 43.2,11.7 48.0,20.0 52.8,23.4 57.6,23.6 62.4,26.0 67.2,24.2 72.0,24.5 76.8,14.6 81.6,13.0 86.4,9.7 91.2,8.4 96.0,10.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.7532 <span class="gm-sub-inline">as of 2026-12-06</span></td><td class="num"><span class="down">-3.17%</span></td><td class="num"><span class="down">-3.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,21.9 4.2,22.5 8.3,24.0 12.5,23.0 16.7,22.6 20.9,22.5 25.0,21.9 29.2,16.2 33.4,2.2 37.6,22.4 41.7,22.9 45.9,24.9 50.1,24.4 54.3,24.6 58.4,26.0 62.6,24.8 66.8,24.6 71.0,24.8 75.1,22.6 79.3,22.6 83.5,22.7 87.7,23.2 91.8,23.8 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
