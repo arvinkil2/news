@@ -2,13 +2,13 @@
 title: "Global Markets"
 date: "2026-12-06"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 6, 5:28 AM ET"
+data_as_of: "Market data as of Dec 6, 5:53 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 6, 5:28 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 6, 5:53 AM ET - refreshed every 15 minutes</p>
 <div class="gm-strip">
-<div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value"><span class="blank">-</span></span></div>
-<div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value"><span class="blank">-</span></span></div>
+<div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">21.67</span><span class="gm-sub">1d <span class="up">+17.39%</span> / 1w <span class="down">-8.99%</span></span></div>
+<div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.35%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
 <div class="gm-strip-item"><span class="stat-label">SOFR</span><span class="stat-value">3.91%</span><span class="gm-sub">overnight Nov 19 / swaps Dec 4: 2Y 4.67% / 5Y 4.59% / 10Y 4.64%</span></div>
 </div>
 <p class="gm-note">Implied daily move: VIX divided by 16, the market's priced one-day swing in the S&amp;P 500.</p>
@@ -24,7 +24,7 @@ data_as_of: "Market data as of Dec 6, 5:28 AM ET"
 <colgroup><col style="width:150px"><col style="width:170px"><col style="width:90px"><col style="width:66px"><col style="width:66px"><col style="width:190px"><col style="width:84px"><col style="width:72px"><col style="width:86px"><col style="width:92px"><col style="width:70px"></colgroup>
 <thead><tr><th>Country</th><th>Index</th><th data-num="1">Last</th><th data-num="1">1d %</th><th data-num="1">1w %</th><th>Country ETF</th><th data-num="1">ETF last $</th><th data-num="1">ETF 1d %</th><th>Currency</th><th data-num="1">Rate</th><th data-num="1">FX 1d %</th></tr></thead>
 <tbody>
-<tr><td data-v="United States"><a href="/markets/united-states/">United States</a></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td></tr>
+<tr><td data-v="United States"><a href="/markets/united-states/">United States</a></td><td data-v="S&amp;P 500">S&amp;P 500</td><td class="num" data-v="7297.07">7,297</td><td class="num" data-v="-1.47"><span class="down">-1.47%</span></td><td class="num" data-v="-0.01"><span class="down">-0.01%</span></td><td data-v="SPDR S&amp;P 500 (SPY)">SPDR S&amp;P 500 (SPY)</td><td class="num" data-v="728.08">728.08</td><td class="num" data-v="-1.5"><span class="down">-1.50%</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td></tr>
 <tr><td data-v="Canada"><a href="/markets/canada/">Canada</a></td><td data-v="S&amp;P/TSX Composite">S&amp;P/TSX Composite</td><td class="num" data-v="35458.8">35,459</td><td class="num" data-v="-0.04"><span class="down">-0.04%</span></td><td class="num" data-v="1.78"><span class="up">+1.78%</span></td><td data-v="iShares MSCI Canada (EWC)">iShares MSCI Canada (EWC)</td><td class="num" data-v="58.85">58.85</td><td class="num" data-v="0.39"><span class="up">+0.39%</span></td><td data-v="USD/CAD">USD/CAD</td><td class="num" data-v="1.4234">1.4234</td><td class="num" data-v="0.27"><span class="up">+0.27%</span></td></tr>
 <tr><td data-v="Brazil"><a href="/markets/brazil/">Brazil</a></td><td data-v="Ibovespa">Ibovespa</td><td class="num" data-v="170285.0">170,285</td><td class="num" data-v="-0.24"><span class="down">-0.24%</span></td><td class="num" data-v="-3.56"><span class="down">-3.56%</span></td><td data-v="iShares MSCI Brazil (EWZ)">iShares MSCI Brazil (EWZ)</td><td class="num" data-v="31.15">31.15</td><td class="num" data-v="-0.67"><span class="down">-0.67%</span></td><td data-v="USD/BRL">USD/BRL</td><td class="num" data-v="5.6934">5.6934</td><td class="num" data-v="-1.55"><span class="down">-1.55%</span></td></tr>
 <tr><td data-v="Mexico"><a href="/markets/mexico/">Mexico</a></td><td data-v="IPC">IPC</td><td class="num" data-v="71555.67">71,556</td><td class="num" data-v="-0.25"><span class="down">-0.25%</span></td><td class="num" data-v="-0.14"><span class="down">-0.14%</span></td><td data-v="iShares MSCI Mexico (EWW)">iShares MSCI Mexico (EWW)</td><td class="num" data-v="72.63">72.63</td><td class="num" data-v="-0.55"><span class="down">-0.55%</span></td><td data-v="USD/MXN">USD/MXN</td><td class="num" data-v="19.7033">19.7033</td><td class="num" data-v="-0.73"><span class="down">-0.73%</span></td></tr>
