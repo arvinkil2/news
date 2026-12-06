@@ -1,12 +1,12 @@
 ---
 title: "US F-16 goes down over Strait of Hormuz, pilot rescued"
 date: 2026-12-04T19:47:47-05:00
-last_updated: 2026-12-05T20:41:23-05:00
+last_updated: 2026-12-06T16:03:07-05:00
 beats: ["politics"]
 regions: ["middle-east", "north-america"]
 status: "story"
-lede: "The downing of the US F-16 near the Strait of Hormuz on Friday is believed to be the result of friendly fire from another American fighter, people familiar with the initial US review told Air & Space Forces Magazine, though the Air Force chief of staff said it was premature to confirm anything."
-why_it_matters: "The US-side initial review now points the same way as Tehran's account, away from an Iranian shootdown, the outcome that drew US airstrikes in June; CENTCOM has still not confirmed a cause, so the finding rests on anonymous sourcing from the initial review, not an official conclusion."
+lede: "US Central Command said on Sunday that the F-16 that went down near the Strait of Hormuz on Friday was downed by fire from its own side, which the Pentagon will now call 'incorrect targeting', the first official US confirmation of the cause."
+why_it_matters: "The official finding settles the question that had rested on anonymous sourcing from an initial US review and on an Iranian claim: the jet was not shot down by Iran, the outcome that drew US airstrikes in June, though the military did not clarify whether the aircraft was actually struck by fire."
 featured: false
 evidence_grade: "B"
 sources:
@@ -34,12 +34,18 @@ sources:
     publisher: "Air & Space Forces Magazine"
     url: "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
     published: "2026-12-05"
+  - title: "US military says F-16 went down in Hormuz Strait after 'incorrect targeting' by another US aircraft"
+    publisher: "Associated Press, via Arab News"
+    url: "https://www.arabnews.com/middle-east/us-military-says-f-16-went-down-in-hormuz-strait-after-incorrect-targeting-by-another-us-aircraft-3015486"
+    published: "2026-12-06"
 tags: []
-data_as_of: "Associated Press report of December 4, 2026, read in full, corroborated by Military Times and Reuters reporting the same evening; updated December 5 with the Reuters report, via Arab News and read in full, of Mehr news agency's claim that Iranian air defences shot the jet down, and again the same morning with Reuters reporting, read in full via syndication, that Iran's military headquarters attributed the crash to US friendly fire and that Mehr had withdrawn its shootdown report as inaccurate. Updated December 5 evening with Air & Space Forces Magazine, read in full, reporting that people familiar with the initial US review believe friendly fire from another American fighter caused the downing; that sourcing is anonymous, CENTCOM did not respond to the magazine's request for comment, and Air Force Chief of Staff Gen. Ken Wilsbach said on December 5 that it was premature to confirm anything."
+data_as_of: "Associated Press report of December 4, 2026, read in full, corroborated by Military Times and Reuters reporting the same evening; updated December 5 with the Reuters report, via Arab News and read in full, of Mehr news agency's claim that Iranian air defences shot the jet down, and again the same morning with Reuters reporting, read in full via syndication, that Iran's military headquarters attributed the crash to US friendly fire and that Mehr had withdrawn its shootdown report as inaccurate. Updated December 5 evening with Air & Space Forces Magazine, read in full, reporting that people familiar with the initial US review believe friendly fire from another American fighter caused the downing; that sourcing is anonymous, CENTCOM did not respond to the magazine's request for comment, and Air Force Chief of Staff Gen. Ken Wilsbach said on December 5 that it was premature to confirm anything. Updated December 6 with an Associated Press report via Arab News, read in full via the browser route: CENTCOM's Sunday social-media statement that the jet was downed by fire from its own side, its account of the operating environment, and chief Pentagon spokesman Sean Parnell's statement that the Department will use 'incorrect targeting' for such engagements; the AP report says the military did not clarify whether the jet was actually struck by fire."
 update_bump: true
 ---
 
 ## Latest
+
+US Central Command said on Sunday that the F-16 that went down near Iran on Friday was downed by fire from its own side. In a social-media statement reported by the Associated Press, CENTCOM said the downing "occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz." The pilot ejected and is in good condition, according to the military. The military did not clarify whether the jet was actually struck by fire. In a separate social-media post, chief Pentagon spokesman Sean Parnell said the Department will no longer use the term friendly fire: "Going forward, the Department will use 'Incorrect Targeting' to describe the engagement of US or allied forces by friendly units." The statement is the first official US confirmation of the cause, replacing the anonymous sourcing and the Iranian claim carried below.
 
 The downing is believed to be the result of friendly fire from another American fighter aircraft, people familiar with the initial US review of the incident told Air & Space Forces Magazine. The Air Force and the Pentagon's press office referred questions to US Central Command, which did not respond to the magazine's request for comment. Asked at the Reagan National Defense Forum on December 5 about the magazine's reporting, Air Force Chief of Staff Gen. Ken Wilsbach said it would be "premature to confirm anything" because the incident was under investigation, and said the pilot was in stable condition and expected to recover. The US-side account is anonymous sourcing from an initial review, not an official finding, and it aligns with the Iranian friendly-fire claim carried below rather than with the earlier US suspicion of an Iranian missile.
 
