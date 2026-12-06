@@ -1,12 +1,12 @@
 ---
 title: "Pentagon confirms China tested a space-based weapon in October"
 date: 2026-12-02T20:24:25-05:00
-last_updated: 2026-12-05T09:44:50-05:00
+last_updated: 2026-12-05T21:21:12-05:00
 beats: ["politics"]
 regions: ["asia-pacific", "north-america"]
 status: "developing"
 developing: true
-lede: "Reuters now reports that the projectile China's Shiyan-33 satellite fired in late October was aimed at a missile launched from Earth, the first publicly known attempt to intercept a missile from orbit, and that whether it hit is unclear."
+lede: "Admiral Samuel Paparo, the US Indo-Pacific commander, gave the first public US comments on China's October orbital weapon test on Saturday, saying Beijing tried to mask the firing and that the test has removed the veil on space-based weapons."
 why_it_matters: "A space-based interceptor is the capability Washington is spending heavily to build under Golden Dome and has not yet tested on orbit, so a Chinese attempt, successful or not, moves the competition from anti-satellite weapons to orbital missile defence, and US officials also see the same technology as a threat to American satellites."
 featured: false
 evidence_grade: "B"
@@ -23,16 +23,22 @@ sources:
     publisher: "Breaking Defense"
     url: "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/"
     published: "2026-12-04"
+  - title: "China's 'brazen' weapon test lifts veil on space warfare, US admiral says"
+    publisher: "Arab News / Reuters"
+    url: "https://www.arabnews.com/world/chinas-brazen-weapon-test-lifts-veil-on-space-warfare-us-admiral-says-3015387"
+    published: "2026-12-06"
   - title: "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report"
     publisher: "The War Zone"
     url: "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
     published: "2026-12-04"
 tags: []
-data_as_of: "Updated December 5, 2026 with Breaking Defense's account, read in full in this run, of Reuters' December 4, 2026 report citing three people familiar with the test; the Tom's Hardware version of the same Reuters report was blocked to this reader (HTTP 403) and the second route above was used instead. Original sourcing: Ars Technica report of December 2, 2026, read in full through the estate browser route after direct fetches were blocked; the underlying test was first reported by Reuters on December 1, 2026 citing four people familiar with the matter. The Pentagon confirms a Chinese space weapon test but not the interceptor detail or its outcome; LeoLabs told Breaking Defense its tracking data cannot confirm a projectile deployment. Developing item."
+data_as_of: "Updated December 5, 2026 (Toronto) with Reuters reporting carried by Arab News on December 6, 2026, read in full through the estate browser route after a direct fetch was blocked, covering Admiral Paparo's December 5 remarks at the Reagan National Defense Forum. Earlier updates: Breaking Defense's account of Reuters' December 4, 2026 report citing three people familiar with the test; original sourcing Ars Technica, December 2, 2026. The Pentagon confirms a Chinese space weapon test but not its outcome; LeoLabs told Breaking Defense its tracking data cannot confirm a projectile deployment. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+Admiral Samuel Paparo, commander of US Indo-Pacific Command, said on Saturday at the Reagan National Defense Forum in California that he was surprised by the brazenness of China's employment of a weapon in space, in what Reuters described as the first public comments by a US official on the test. Paparo said China attempted to mask the operation, which he characterised as the employment of a space-based payload for integrated air and missile defence, by simultaneously launching a surface-to-air missile. Air Force Secretary Troy Meink told Reuters on the sidelines of the same forum that the test showed China is making rapid progress and that the United States needs to maintain its urgency to stay ahead, and said the US was launching more than 200 satellites over three months. Defence Secretary Pete Hegseth said in his keynote that the Golden Dome programme remained on track and had carried out a live fire event demonstrating key aspects of its command and control, without giving details. China's foreign ministry did not respond to requests for comment, and the report does not state whether the October intercept succeeded.
 
 Reuters reported on December 4, citing three people familiar with the test, that Shiyan-33 fired its projectile toward a missile launched from Earth in late October, an attempt to shoot down a missile with a weapon fired from orbit, and that it is unclear whether the intercept worked. A Pentagon spokesperson confirmed to Breaking Defense that the department is aware of China's recent space weapon test and declined to give further details, and President Trump, asked about the report this week, said, "We test weapons in space. We're leading in space right now." LeoLabs, which tracks the satellite, told Breaking Defense it found minor indications of potentially anomalous behaviour around September 2 and October 27 but does not have enough evidence to establish a clear link to the reported test, and Reuters could not verify details of the ground-launched missile involved.
 
