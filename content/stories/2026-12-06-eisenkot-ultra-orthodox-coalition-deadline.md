@@ -1,16 +1,24 @@
 ---
-title: "Eisenkot gains six Bennett defectors ahead of government announcement"
+title: "Eisenkot tells Herzog he has formed a government"
 date: 2026-12-06T06:41:23-05:00
-last_updated: 2026-12-06T08:44:53-05:00
+last_updated: 2026-12-06T14:41:18-05:00
 beats: ["politics"]
 regions: ["middle-east"]
 status: "developing"
 developing: true
-lede: "Six lawmakers who left Naftali Bennett's party have joined Gadi Eisenkot's Yashar, taking it to 27 seats, and Israeli public television Kan reports Eisenkot will announce a new government on Sunday afternoon, hours before his mandate expires at midnight."
-why_it_matters: "On the arithmetic reported on Sunday, 47 Change Bloc votes plus Ra'am's eight would beat the Netanyahu bloc's 46 in a confidence vote, ending Benjamin Netanyahu's time as caretaker prime minister; United Torah Judaism's reply is still pending and at least five Change Bloc lawmakers oppose a minority government."
+lede: "Gadi Eisenkot has notified President Isaac Herzog that he has formed a government, three hours before his 28-day mandate expired, starting with a minority coalition of four parties holding 47 of 120 Knesset seats and a confidence vote due within seven days."
+why_it_matters: "Eisenkot needs only more votes in favour than against, and with Ra'am's eight seats announced in support and the Joint List's 11 available through abstention or support, he is positioned to become Israel's 15th prime minister and move Benjamin Netanyahu into opposition; United Torah Judaism remains outside, with its draft-exemption demands unresolved."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Israel's Eisenkot announces he's formed a government, vote expected this week"
+    publisher: "Axios"
+    url: "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
+    published: "2026-12-06"
+  - title: "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu"
+    publisher: "El Pais, in Spanish"
+    url: "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html"
+    published: "2026-12-06"
   - title: "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline"
     publisher: "The Guardian"
     url: "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline"
@@ -24,11 +32,15 @@ sources:
     url: "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html"
     published: "2026-12-06"
 tags: []
-data_as_of: "The Guardian report of December 6, 2026, read in full via the browser route after the direct fetch was blocked; the reported agreement with United Torah Judaism is attributed there to Israeli media and had not been confirmed by either party. Developing item. ANSA report of December 6, 2026, in Italian, read in full via the browser route: Yashar's announcement welcoming the six former Bennett lawmakers is attributed there to The Times of Israel, the 27-seat figure to Al Jazeera, the Sunday afternoon announcement timing to Kan, and the Ra'am and United Arab List voting intentions to Channel 12; the government posts reported for the six are attributed to unnamed Israeli media and had not been confirmed."
+data_as_of: "El Pais report of December 6, 2026, in Spanish, read in full: Eisenkot's notification to President Herzog, the 47-seat minority coalition, Ra'am and Joint List support arithmetic, the seven-day confidence vote timetable and United Torah Judaism's unresolved position are from that report. Axios headline and report of December 6, 2026 corroborate that Eisenkot announced he has formed a government with a vote expected this week; the Axios article itself was blocked to the direct fetch, so no figure is taken from it alone. Earlier context from The Guardian and ANSA reports of December 6, 2026, read in full via the browser route."
 update_bump: true
 ---
 
 ## Latest
+
+Gadi Eisenkot notified President Isaac Herzog on Sunday that he has formed a government, in a statement issued three hours before the last of his 28 days to do so expired. He did not seek the available two-week extension, even though that means starting with a minority government. The coalition initially comprises four Jewish parties holding 47 of the Knesset's 120 seats, down from 48 after Naftali Bennett, left alone by his lawmakers' defections, announced he will vote against an investiture he says endangers Israel. El Pais reports that Ra'am, with eight seats, has announced it will vote in favour, and that the Joint List, with 11 seats, will abstain or vote in favour as needed to remove Netanyahu. The Knesset speaker will now formally notify lawmakers that a government has been formed and call a confidence vote within seven days; Eisenkot needs only more votes in favour than against, not 61, and would present his ministers at that same session. If the vote carries as expected, he will be sworn in as Israel's 15th prime minister and Netanyahu will move into opposition.
+
+United Torah Judaism is not in the government. The ultra-Orthodox party said on Sunday morning that the central issues in its talks with Eisenkot, military draft exemptions for ultra-Orthodox men and preservation of its education system, remain unresolved, and that ministerial portfolios had not even been discussed. Eisenkot hopes that bringing United Torah Judaism in later would open the door to Shas, Netanyahu's other ultra-Orthodox partner. Netanyahu made a final appeal to Eisenkot's allies not to be complicit in what he called the greatest deception in Israel's history.
 
 Yashar announced on Sunday that all six lawmakers who left Naftali Bennett's Beyachad party have joined its ranks, and Eisenkot welcomed them in a post on X, calling their decision courageous. With the six, Yashar holds 27 Knesset seats, matching Netanyahu's Likud, according to Al Jazeera's count reported by ANSA. Israeli media report that all six will receive government posts, among them Liran Avisar Ben Horin as finance minister, Eitan Ginzburg as health minister and Keren Terner as transport minister, with the youngest lawmaker, 24-year-old Yonatan Shalev, as a deputy minister in the Prime Minister's Office responsible for youth affairs. Those appointments had not been confirmed.
 
