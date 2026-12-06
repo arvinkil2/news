@@ -1,25 +1,31 @@
 ---
 title: "China fires water cannon at Philippine coast guard ship"
 date: 2026-12-05T15:04:26-05:00
-last_updated: 2026-12-05T15:04:26-05:00
+last_updated: 2026-12-05T22:20:56-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "China's coast guard said it used a water cannon on Saturday against a Philippine coast guard ship that approached a Chinese research vessel east of Dongsha in the South China Sea."
+lede: "The Philippine coast guard says a Chinese coast guard vessel fired its water cannon at the BRP Teresa Magbanua a second time on Saturday, from about 30 metres, after crossing its bow at least 11 times in under two hours; all Philippine personnel were reported safe."
 why_it_matters: "Water-cannon confrontations between Chinese and Philippine vessels are the most frequent flashpoint in the South China Sea dispute, and each one tests whether the pattern stays at harassment or escalates."
 featured: false
-evidence_grade: "C"
+evidence_grade: "B"
 sources:
+  - title: "China Coast Guard fires water cannon at BRP Teresa Magbanua twice, crosses bow 11 times"
+    publisher: "The Chronicle (Philippines), reporting the Philippine Coast Guard statement"
+    url: "https://thechronicle.com.ph/china-coast-guard-fires-water-cannon-at-brp-teresa-magbanua-twice-crosses-bow-11-times/"
+    published: "2026-12-06"
   - title: "China Fires Water Cannon At Philippine Vessel In South China Sea"
     publisher: "Bloomberg, via gCaptain"
     url: "https://gcaptain.com/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/"
     published: "2026-12-05"
 tags: []
-data_as_of: "Bloomberg reporting of December 5, 2026, read in full via gCaptain, carrying only the China coast guard's statement; no Philippine account, and no report of injuries or damage, appears in the report, so this item is graded C. Developing item."
+data_as_of: "Philippine Coast Guard statement reported by The Chronicle on December 6, 2026, read in full, and China coast guard statement carried by Bloomberg on December 5, 2026 via gCaptain. Both sides agree a water cannon was used; each side's account of fault is its own narrative and is attributed as such. Developing item."
 update_bump: true
 ---
 
-China's coast guard said it used a water cannon on Saturday against the Philippine coast guard ship 9701 after it approached China's Tansuo-2 research vessel, which was conducting marine surveys in waters east of Dongsha in the South China Sea. Coast guard spokesperson Jiang Lue said the Philippine ship deliberately approached despite repeated warnings, threatening the safety of the research vessel's operations.
+**Latest:** The Philippine coast guard said a Chinese coast guard vessel, CCG-4304, fired its water cannon at the BRP Teresa Magbanua for a second time on Saturday, December 5, from approximately 30 metres away, targeting the port side of the Philippine vessel in rough seas. The Philippine coast guard said the Chinese vessel crossed the Teresa Magbanua's bow at least 11 times in less than two hours, closing to about 110 metres at speeds up to 14 knots, and at one point placed itself on a direct collision course and stopped ahead of the Philippine ship. All Philippine personnel aboard were reported safe, and the Teresa Magbanua remains on station.
 
-The Chinese coast guard said it also issued verbal warnings and imposed route restrictions, describing its actions as lawful and professional, and urged the Philippines to stop what it called provocations and false narratives. No Philippine account of the incident, and no report of injuries or damage, appears in the Bloomberg report.
+The Philippine coast guard placed the confrontation about 118 nautical miles northwest of Dalupiri Island in Calayan, Cagayan, inside the Philippine exclusive economic zone, and said the Chinese research vessel Tan Suo Er Hao had been conducting marine scientific research there without Philippine consent for 10 consecutive days. It said the maneuvers violated the 1972 International Regulations for Preventing Collisions at Sea and that foreign marine research in the zone requires Philippine government consent under the UN Convention on the Law of the Sea and the Philippine Maritime Zones Act, which it said had not been granted.
+
+China's coast guard said it used a water cannon on Saturday against the Philippine coast guard ship 9701 after it approached China's Tansuo-2 research vessel, which was conducting marine surveys in waters east of Dongsha in the South China Sea. Coast guard spokesperson Jiang Lue said the Philippine ship deliberately approached despite repeated warnings, threatening the safety of the research vessel's operations. The Chinese coast guard said it also issued verbal warnings and imposed route restrictions, describing its actions as lawful and professional, and urged the Philippines to stop what it called provocations and false narratives.
