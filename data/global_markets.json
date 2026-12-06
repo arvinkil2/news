@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:05:18.529610-05:00",
+ "updated": "2026-12-06T13:10:45.081162-05:00",
  "volatility": {
   "vix": {
    "value": 21.67,
@@ -4453,7 +4453,7 @@
     "symbol": "TUR"
    },
    "fx": {
-    "value": 50.9688,
+    "value": 50.9689,
     "change_1d": 0.03,
     "change_1w": -0.35,
     "change_unit": "%",
@@ -4481,7 +4481,7 @@
      50.8555,
      50.8845,
      50.9838,
-     50.9688
+     50.9689
     ],
     "spark": "0.0,26.0 4.2,25.3 8.3,22.5 12.5,23.2 16.7,20.9 20.9,21.1 25.0,20.0 29.2,19.3 33.4,17.9 37.6,15.9 41.7,15.4 45.9,14.9 50.1,12.4 54.3,12.1 58.4,11.4 62.6,9.8 66.8,9.6 71.0,7.2 75.1,6.7 79.3,5.8 83.5,5.2 87.7,4.4 91.8,2.0 96.0,2.4",
     "up_1d": true,
@@ -4770,7 +4770,6 @@
  ],
  "errors": [
   "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
-  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
   "Saudi Arabia index (^TASI.SR): not enough data",
   "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
