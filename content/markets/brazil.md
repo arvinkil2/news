@@ -2,12 +2,12 @@
 title: "Brazil"
 date: "2026-12-07"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 7, 8:06 AM ET"
+data_as_of: "Dec 7, 8:17 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 7, 8:06 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 7, 8:17 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Ibovespa (index)</td><td class="num">170,285 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.24%</span></td><td class="num"><span class="down">-3.56%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.3 5.3,13.8 10.7,12.6 16.0,13.8 21.3,11.9 26.7,17.2 32.0,16.4 37.3,20.2 42.7,22.2 48.0,24.8 53.3,26.0 58.7,21.6 64.0,4.6 69.3,5.0 74.7,2.0 80.0,8.3 85.3,11.6 90.7,14.9 96.0,15.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Ibovespa (index)</td><td class="num">170,380 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="up">+0.06%</span></td><td class="num"><span class="down">-4.47%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.3 5.1,13.8 10.1,12.6 15.2,13.8 20.2,11.9 25.3,17.2 30.3,16.4 35.4,20.2 40.4,22.2 45.5,24.8 50.5,26.0 55.6,21.6 60.6,4.6 65.7,5.0 70.7,2.0 75.8,8.3 80.8,11.6 85.9,14.9 90.9,15.6 96.0,15.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$31.1500 <span class="gm-sub-inline">as of 2026-12-04</span></td><td class="num"><span class="down">-0.67%</span></td><td class="num"><span class="down">-5.95%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.7 4.8,8.5 9.6,5.3 14.4,7.7 19.2,6.2 24.0,9.6 28.8,7.3 33.6,13.9 38.4,13.4 43.2,18.2 48.0,21.1 52.8,26.0 57.6,22.4 62.4,22.1 67.2,17.8 72.0,2.8 76.8,2.0 81.6,5.3 86.4,7.4 91.2,11.7 96.0,12.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/BRL</td><td class="num">5.6934 <span class="gm-sub-inline">as of 2026-12-04 (Banco Central do Brasil)</span></td><td class="num"><span class="down">-1.55%</span></td><td class="num"><span class="down">-2.71%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.0 6.4,19.9 12.8,15.4 19.2,12.4 25.6,11.0 32.0,6.6 38.4,2.0 44.8,8.4 51.2,7.0 57.6,14.7 64.0,26.0 70.4,25.6 76.8,24.6 83.2,23.3 89.6,22.4 96.0,17.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
