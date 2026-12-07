@@ -1,12 +1,12 @@
 ---
-title: "Barrow wins third term in Gambia with 39.31 percent"
+title: "Electoral commission declares Barrow winner of third term"
 date: 2026-12-03T07:13:03-05:00
-last_updated: 2026-12-06T13:02:55-05:00
+last_updated: 2026-12-07T16:08:53+04:00
 beats: ["politics"]
 regions: ["africa"]
 status: "story"
-lede: "Adama Barrow has won a third term as president of the Gambia, taking 309,674 votes, or 39.31 percent, against Ousainou Darboe's 271,822 votes, or 34.50 percent, with all 53 constituencies reporting."
-why_it_matters: "Barrow wins by plurality in a single round with no runoff, so a fragmented opposition hands the incumbent five more years despite his earlier pledge to introduce term limits; whether Darboe's party accepts a 37,852 vote margin is now the live question for the transition that began with Jammeh's 2016 defeat."
+lede: "The Gambia's Independent Electoral Commission has formally declared Adama Barrow duly elected to a third term, with final totals of 309,774 votes, or 39.25 percent, against Ousainou Darboe's 272,222 votes, or 34.50 percent."
+why_it_matters: "The declaration closes the count on a single-round plurality win with no runoff, handing the incumbent five more years despite his earlier pledge to introduce term limits; acceptance of a 37,552 vote margin by Darboe's party is now the live question for the transition that began with Jammeh's 2016 defeat."
 featured: false
 evidence_grade: "B"
 sources:
@@ -38,14 +38,22 @@ sources:
     publisher: "Sunu Gambia"
     url: "https://www.sunugambia.app/news/president-adama-barrow-wins-third-term-in-the-gambia-s-2026-presidential-electio"
     published: "2026-12-06"
+  - title: "Gambia's Barrow holds off six challengers to win third term as president"
+    publisher: "Reuters"
+    url: "https://dukecountry.fm/2026/12/06/gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president/"
+    published: "2026-12-06"
+  - title: "Gambian President Adama Barrow re-elected for third term"
+    publisher: "Xinhua"
+    url: "https://peoplesdaily.pdnews.cn/world/er/30053714887"
+    published: "2026-12-06"
 tags: []
-data_as_of: "Election held December 5, 2026; final count with all 53 constituencies reporting as of 17:08 GMT, December 6, 2026: Sunu Gambia report of December 6, 2026, read in full, giving the full constituency totals, corroborated by Bloomberg's December 6, 2026 report that Barrow won a new term. Earlier count updates were from declared constituency results compiled by The Alkamba Times and tallied from electoral commission sheets by 3News."
+data_as_of: "Election held December 5, 2026; Independent Electoral Commission declaration by Chairman Joseph Colley on December 6, 2026, with final totals as reported by Reuters and Xinhua on December 6, 2026. The commission's declared totals (309,774 votes for Barrow, 789,134 valid votes) supersede the slightly different constituency-compilation figures carried in this story's December 6 update."
 update_bump: true
 ---
 
 ## Latest
 
-Adama Barrow has won re-election to a third term. With all 53 constituencies reporting from Saturday's vote, Barrow, of the National People's Party, took 309,674 votes, or 39.31 percent, against 271,822 votes, or 34.50 percent, for Ousainou Darboe of the United Democratic Party, a margin of 37,852 votes. Talib Ahmed Bensouda of UNITE placed third with 104,499 votes, or 13.26 percent, and independent Almameh Gibba fourth with 88,784 votes, or 11.27 percent. A total of 787,851 valid votes were recorded from 1,146,474 registered voters, a turnout of 68.72 percent. The presidency is decided in a single round by simple plurality, with no runoff, so Barrow's 39.31 percent is enough to win outright against a split opposition field. The count was collated manually across 1,773 polling stations after the electoral commission suspended its digital results transmission system before the vote.
+The Independent Electoral Commission has formally declared Adama Barrow duly elected. Announcing the final results on Sunday in the presence of representatives of all seven candidates, IEC Chairman Joseph Colley gave Barrow, of the National People's Party, 309,774 votes, or 39.25 percent, against 272,222 votes, or 34.50 percent, for Ousainou Darboe of the United Democratic Party, a margin of 37,552 votes. Talib Ahmed Bensouda of UNITE placed third with 104,499 votes, or 13.24 percent, and independent Almameh Gibba fourth with 89,594 votes, or 11.35 percent. A total of 789,134 valid votes were recorded from 1,146,474 registered voters, a turnout of 68.8 percent, and the commission described the voting as peaceful and orderly. The presidency is decided in a single round by simple plurality, with no runoff, so Barrow's plurality is enough to win outright against a split opposition field. The declared totals differ slightly from the constituency compilations carried earlier in this story; the commission's declaration is the figure of record.
 
 The Gambia holds its presidential election on Saturday, December 5, and the campaign closes today under an unusual weight of regional supervision. President Adama Barrow of the National People's Party is seeking a third five year term. He faces six challengers, led by Ousainou Darboe of the United Democratic Party, his former vice president, and Talib Ahmed Bensouda, the former mayor of Kanifing running for the UNITE coalition.
 

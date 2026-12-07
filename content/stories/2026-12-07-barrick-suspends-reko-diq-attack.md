@@ -1,7 +1,7 @@
 ---
 title: "Barrick suspends Reko Diq after militants kill eight hostages"
 date: 2026-12-07T02:02:53-05:00
-last_updated: 2026-12-07T02:02:53-05:00
+last_updated: 2026-12-07T16:06:35+04:00
 beats: ["mining"]
 regions: ["asia-pacific", "north-america"]
 status: "developing"
@@ -23,8 +23,16 @@ sources:
     publisher: "Mining.com"
     url: "https://www.mining.com/reko-diq-hostage-crisis-puts-pakistans-mining-security-pledge-on-trial-at-barricks-gate/"
     published: "2026-12-05"
+  - title: "Barrick halts Reko Diq after eight workers killed"
+    publisher: "The Northern Miner"
+    url: "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/"
+    published: "2026-12-06"
+  - title: "Barrick confirms eight fatalities at Reko Diq after terrorist attack"
+    publisher: "Mining Weekly"
+    url: "https://www.engineeringnews.co.za/article/barrick-confirms-eight-fatalities-at-reko-diq-after-terrorist-attack-2026-12-07"
+    published: "2026-12-07"
 tags: []
-data_as_of: "Associated Press report of December 6, 2026, updated 10:25 PM EST, read in full: the attack sequence, the death toll and nationalities, Barrick's suspension and statement, and the rescue figures are from that report, which draws on Pakistani officials and the governments of Australia and South Africa. Pakistan's accusation that India's intelligence agency orchestrated the attack is the Pakistani government's claim, denied by India as baseless, and is not independently corroborated. Mining.com analysis of December 5, 2026, read in full, for the project's review status."
+data_as_of: "Associated Press report of December 6, 2026, updated 10:25 PM EST, read in full: the attack sequence, the death toll and nationalities, Barrick's suspension and statement, and the rescue figures are from that report, which draws on Pakistani officials and the governments of Australia and South Africa. Fatality reconciliation (December 7): early reporting on December 5 put the toll at at least five dead (The Northern Miner, first version); Barrick's own statement, carried by The Northern Miner in its updated report, Mining Weekly on December 7 and the Associated Press, confirms eight hostages killed, four employees and four contractors, comprising five Pakistanis, one Australian and two South Africans; one Pakistani soldier and all seven attackers were also killed. The confirmed figure of eight is used throughout. Pakistan's accusation that India's intelligence agency orchestrated the attack is the Pakistani government's claim, denied by India as baseless, and is not independently corroborated. Mining.com analysis of December 5, 2026, read in full, for the project's review status."
 update_bump: true
 ---
 
