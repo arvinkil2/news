@@ -1,7 +1,7 @@
 ---
 title: "Taiwan stocks fall 5 percent as Asia extends AI selloff"
 date: 2026-12-06T21:02:16-05:00
-last_updated: 2026-12-06T21:02:16-05:00
+last_updated: 2026-12-07T01:41:49-05:00
 beats: ["technology"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -19,10 +19,18 @@ sources:
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
     published: "2026-12-07"
+  - title: "Taiwan stocks lower at close of trade; Taiwan Weighted down 4.71%"
+    publisher: "Investing.com"
+    url: "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-471-5069971"
+    published: "2026-12-07"
 tags: []
-data_as_of: "investingLive report of December 7, 2026, read in full: index moves, Friday's US session figures and the November payrolls miss are from that report. Bloomberg headline of December 7, 2026, corroborates the Taiex falling as much as 5 percent early with TSMC and Foxconn down more than 4 percent; the Bloomberg article itself is paywalled, so no figure is taken from it alone."
+data_as_of: "investingLive report of December 7, 2026, read in full: index moves, Friday's US session figures and the November payrolls miss are from that report. Bloomberg headline of December 7, 2026, corroborates the Taiex falling as much as 5 percent early with TSMC and Foxconn down more than 4 percent; the Bloomberg article itself is paywalled, so no figure is taken from it alone. Updated with the Investing.com close report of December 7, 2026, read in full via the browser route: the Taiwan Weighted close of down 4.71 percent and the 999-to-92 breadth are from that report."
 update_bump: true
 ---
+
+## Latest
+
+The Taiwan Weighted closed down 4.71 percent on Monday, with falling stocks outnumbering advancers 999 to 92 on the Taiwan Stock Exchange, Investing.com's close report says. The close confirms the intraday slide reported below, with electronic parts and components among the sectors leading shares lower.
 
 Taiwan's Taiex fell as much as 5 percent in early Monday trading before paring the loss to more than 4 percent, as Asian markets picked up where Wall Street left off on Friday. TSMC and Foxconn each fell more than 4 percent early. South Korea's Kospi dropped 2 percent, while Japan's Nikkei slipped about 0.5 percent, a split that suggests investors are separating direct AI hardware exposure from the wider market rather than selling indiscriminately.
 
