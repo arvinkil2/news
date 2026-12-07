@@ -1,7 +1,7 @@
 ---
 title: "Militants seize hostages at Barrick's Reko Diq project in Pakistan"
 date: 2026-12-04T18:05:07-05:00
-last_updated: 2026-12-06T08:44:53-05:00
+last_updated: 2026-12-06T19:38:50-05:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -55,12 +55,18 @@ sources:
     publisher: "Reuters, via SRN News"
     url: "https://srnnews.com/huge-car-bomb-was-used-in-pakistan-gold-mine-attack-regional-minister-says/"
     published: "2026-12-06"
+  - title: "Car bomb used in attack on Pakistani mine, officials say"
+    publisher: "Deutsche Welle, with Reuters and AP"
+    url: "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476"
+    published: "2026-12-06"
 tags: []
-data_as_of: "Pakistan government statement of December 5, 2026 announcing the end of the rescue operation, reported in full by The News International and by ORF (in German) the same day, both read in full in this run; Balochistan Chief Minister Sarfraz Bugti's December 5, 2026 update, reported by Finwire and corroborated by Associated Press reporting carried by other outlets; Australia's Department of Foreign Affairs and Trade statement carried by The Guardian (Agence France-Presse and Reuters) on December 5, 2026; Reuters reporting carried by Mining.com and several US outlets, CNN reporting, and a Pakistan Institute for Conflict and Security Studies account of the Balochistan Liberation Front claim. Earlier hostage counts ranged from three or four (an unnamed Pakistani military official) to more than 20 (the BLF) and about 30 (the figure in Australia's statement). Attribution remains contested: the government attributes the attack to India-sponsored militants it calls Fitna al-Hindustan, while the BLF has claimed responsibility itself. Neither claim is independently verified. Reuters report of December 6, 2026, read in full, reporting a Sunday press conference by Balochistan Chief Minister Sarfraz Bugti and Interior Minister Mohsin Naqvi: a car bomb of 2,000 kg of explosives, 347 foreigners and 1,356 Pakistanis in the camp, and 23 workers taken hostage of whom 19 were rescued and four, including three foreigners, were killed on the first night."
+data_as_of: "Pakistan government statement of December 5, 2026 announcing the end of the rescue operation, reported in full by The News International and by ORF (in German) the same day, both read in full in this run; Balochistan Chief Minister Sarfraz Bugti's December 5, 2026 update, reported by Finwire and corroborated by Associated Press reporting carried by other outlets; Australia's Department of Foreign Affairs and Trade statement carried by The Guardian (Agence France-Presse and Reuters) on December 5, 2026; Reuters reporting carried by Mining.com and several US outlets, CNN reporting, and a Pakistan Institute for Conflict and Security Studies account of the Balochistan Liberation Front claim. Earlier hostage counts ranged from three or four (an unnamed Pakistani military official) to more than 20 (the BLF) and about 30 (the figure in Australia's statement). Attribution remains contested: the government attributes the attack to India-sponsored militants it calls Fitna al-Hindustan, while the BLF has claimed responsibility itself. Neither claim is independently verified. Reuters report of December 6, 2026, read in full, reporting a Sunday press conference by Balochistan Chief Minister Sarfraz Bugti and Interior Minister Mohsin Naqvi: a car bomb of 2,000 kg of explosives, 347 foreigners and 1,356 Pakistanis in the camp, and 23 workers taken hostage of whom 19 were rescued and four, including three foreigners, were killed on the first night. Update: Deutsche Welle report of December 6, 2026, with Reuters and AP, read in full: Bugti's statement that the militants planned to take more than 1,700 people hostage, the site workforce of more than 1,700 including 341 foreigners, and India's Foreign Ministry rejection on Sunday."
 update_bump: true
 ---
 
 ## Latest
+
+Bugti told the same Sunday news conference that the militants had planned to take more than 1,700 people hostage and kill them, Deutsche Welle reported, citing Pakistan's Dawn newspaper; more than 1,700 people work at the site, including 341 foreigners. India's Foreign Ministry said on Sunday that it categorically rejects what it called the baseless allegations that India was behind the attack.
 
 Balochistan Chief Minister Sarfraz Bugti told a press conference on Sunday that the attackers detonated a car bomb carrying 2,000 kg (4,500 lb) of explosives near the Reko Diq project before taking hostages, Reuters reported. The camp held 347 foreigners and 1,356 Pakistanis at the time and was attacked from different sides, Bugti said. Interior Minister Mohsin Naqvi, speaking at the same press conference, put the hostage count at 23 workers, of whom security forces rescued 19; the militants killed the other four, including three foreigners, on the first night of the attack, he said. The United States embassy in Islamabad praised the Pakistani army's handling of the attack on Sunday, saying its swift action saved many lives, including that of a US citizen.
 
