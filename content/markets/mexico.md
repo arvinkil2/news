@@ -2,14 +2,14 @@
 title: "Mexico"
 date: "2026-12-07"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Mexico, refreshed every 15 minutes."
-data_as_of: "Dec 7, 4:37 PM ET"
+data_as_of: "Dec 7, 4:52 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 7, 4:37 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 7, 4:52 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>IPC (index)</td><td class="num">71,023 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.74%</span></td><td class="num"><span class="down">-1.29%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.6 5.1,3.3 10.1,2.5 15.2,3.9 20.2,8.1 25.3,13.8 30.3,22.3 35.4,25.4 40.4,26.0 45.5,20.9 50.5,21.3 55.6,6.9 60.6,14.0 65.7,4.9 70.7,2.9 75.8,4.7 80.8,2.0 85.9,4.4 90.9,5.6 96.0,9.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>IPC (index)</td><td class="num">70,972 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.81%</span></td><td class="num"><span class="down">-1.36%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.6 5.1,3.3 10.1,2.5 15.2,3.9 20.2,8.1 25.3,13.8 30.3,22.3 35.4,25.4 40.4,26.0 45.5,20.9 50.5,21.3 55.6,6.9 60.6,14.0 65.7,4.9 70.7,2.9 75.8,4.7 80.8,2.0 85.9,4.4 90.9,5.6 96.0,9.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Mexico (EWW)</td><td class="num">$72.07 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.77%</span></td><td class="num"><span class="down">-1.95%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.6 5.1,3.1 10.1,2.0 15.2,2.4 20.2,4.4 25.3,7.3 30.3,5.6 35.4,18.8 40.4,23.4 45.5,24.8 50.5,22.5 55.6,26.0 60.6,20.0 65.7,18.3 70.7,19.4 75.8,20.4 80.8,16.4 85.9,21.3 90.9,22.9 96.0,25.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/MXN</td><td class="num">19.8340 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.66%</span></td><td class="num"><span class="down">-0.99%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.2 4.8,24.0 9.6,22.9 14.4,22.6 19.2,23.0 24.0,24.1 28.8,24.3 33.6,26.0 38.4,18.6 43.2,14.6 48.0,14.8 52.8,13.2 57.6,8.6 62.4,6.0 67.2,4.2 72.0,5.3 76.8,4.6 81.6,5.0 86.4,6.6 91.2,4.2 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/MXN</td><td class="num">19.8259 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.62%</span></td><td class="num"><span class="down">-0.95%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.2 4.8,24.0 9.6,22.9 14.4,22.6 19.2,23.0 24.0,24.1 28.8,24.3 33.6,26.0 38.4,18.6 43.2,14.5 48.0,14.7 52.8,13.1 57.6,8.5 62.4,5.9 67.2,4.1 72.0,5.2 76.8,4.5 81.6,4.9 86.4,6.5 91.2,4.1 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -20,11 +20,11 @@ data_as_of: "Dec 7, 4:37 PM ET"
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-politics-also-notable/">Politics also notable: Japan reserves, Mexico protests, Cyprus follow</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-mexico-raises-minimum-wage-10-5-percent-2027/">Mexico raises minimum wage 10.5 percent for 2027</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-05</span> <a href="/stories/2026-12-05-mexico-investment-consumption-rise-september/">Mexico investment and consumption rise in September</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-cip-la-alegria-990-million-mexico-close/">CIP closes $990 million financing for Mexico solar storage</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-dish-mexico-bankruptcy-restructuring/">Dish Mexico files for bankruptcy protection to restructure debts</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-vinfast-buys-compas-mexico-plant-370-million/">VinFast buys Mercedes and Nissan Mexico plant for $370 million</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-mexico-trade-surplus-october-inegi/">Mexico posts October trade surplus as exports jump 30 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-mexico-files-complaint-us-dea-tip-line/">Mexico files formal complaint over DEA cartel tip line</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-torex-morelos-mill-expansions-mexico-growth/">Torex weighs two mill expansions in Mexico growth bid</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
