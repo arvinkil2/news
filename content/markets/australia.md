@@ -2,14 +2,14 @@
 title: "Australia"
 date: "2026-12-07"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Australia, refreshed every 15 minutes."
-data_as_of: "Dec 7, 12:15 PM ET"
+data_as_of: "Dec 7, 12:33 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 7, 12:15 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 7, 12:33 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/ASX 200 (index)</td><td class="num">9,142 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.22%</span></td><td class="num"><span class="up">+2.39%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.4 4.8,3.3 9.6,2.4 14.4,2.6 19.2,5.2 24.0,6.8 28.8,13.3 33.6,15.8 38.4,19.5 43.2,25.1 48.0,26.0 52.8,19.7 57.6,21.1 62.4,18.2 67.2,15.3 72.0,11.5 76.8,8.6 81.6,5.9 86.4,3.6 91.2,2.0 96.0,2.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Australia (EWA)</td><td class="num">$28.6200 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.16%</span></td><td class="num"><span class="up">+2.49%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,4.1 10.1,4.2 15.2,5.8 20.2,6.7 25.3,10.9 30.3,14.3 35.4,17.6 40.4,22.2 45.5,26.0 50.5,22.0 55.6,21.4 60.6,20.8 65.7,16.6 70.7,16.2 75.8,13.5 80.8,9.5 85.9,10.1 90.9,10.2 96.0,10.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>AUD/USD</td><td class="num">0.6592 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.42%</span></td><td class="num"><span class="down">-0.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 4.8,2.0 9.6,5.7 14.4,7.7 19.2,10.3 24.0,12.4 28.8,15.4 33.6,15.2 38.4,17.2 43.2,21.3 48.0,22.4 52.8,23.2 57.6,22.9 62.4,23.4 67.2,22.8 72.0,21.9 76.8,24.4 81.6,23.7 86.4,22.8 91.2,24.0 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Australia (EWA)</td><td class="num">$28.5800 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.30%</span></td><td class="num"><span class="up">+2.35%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,4.1 10.1,4.2 15.2,5.8 20.2,6.7 25.3,10.9 30.3,14.3 35.4,17.6 40.4,22.2 45.5,26.0 50.5,22.0 55.6,21.4 60.6,20.8 65.7,16.6 70.7,16.2 75.8,13.5 80.8,9.5 85.9,10.1 90.9,10.2 96.0,10.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>AUD/USD</td><td class="num">0.6587 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.51%</span></td><td class="num"><span class="down">-0.92%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.7 4.8,2.0 9.6,5.7 14.4,7.6 19.2,10.2 24.0,12.2 28.8,15.2 33.6,15.0 38.4,16.9 43.2,21.0 48.0,22.1 52.8,22.9 57.6,22.6 62.4,23.1 67.2,22.5 72.0,21.6 76.8,24.1 81.6,23.4 86.4,22.5 91.2,23.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -19,6 +19,7 @@ data_as_of: "Dec 7, 12:15 PM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-04 (Reserve Bank of Australia), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-australian-gold-output-falls-8-percent-september-quarter/">Australian gold output falls 8 percent in September quarter</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-meta-removes-15-million-australia-under-16-accounts/">Meta removes 1.5 million Australian under-16 accounts in ban&#x27;s first year</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-australia-gdp-september-quarter-mining-profits/">Australia grows 0.3 percent as mining profits jump</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-australia-filled-jobs-largest-fall-five-years/">Australia filled jobs post largest fall in five years</a></p>
@@ -26,5 +27,4 @@ data_as_of: "Dec 7, 12:15 PM ET"
 <p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-australia-clears-saipem-subsea7-merger/">Australia clears Saipem and Subsea 7 offshore merger</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-australia-gdp-grows-0-3-percent-september-quarter/">Australia GDP grows 0.3 percent in September quarter</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-bhp-copper-south-australia-27-billion-plan/">BHP outlines $27 billion South Australian copper expansion plan</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-caravel-copper-dfs-27-year-mine/">Caravel DFS prices 27-year Western Australian copper mine at A$2.78 billion</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
