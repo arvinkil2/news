@@ -1,7 +1,7 @@
 ---
 title: "Tesla and SpaceX end merger talks over valuation"
 date: 2026-12-07T07:43:51-05:00
-last_updated: 2026-12-07T08:03:14-05:00
+last_updated: 2026-12-07T18:48:58-05:00
 beats: ["infra-deals"]
 regions: ["north-america"]
 status: "story"
@@ -30,10 +30,16 @@ sources:
     publisher: "Morningstar, reporting Dow Jones"
     url: "https://www.morningstar.com/news/marketwatch/2026120729/teslas-stock-slides-as-spacex-merger-talks-are-called-off"
     published: "2026-12-07"
+  - title: "Stock Market Today, Dec. 7: Tesla and SpaceX Call Off Historic Merger, Sending Tesla Stock Tumbling 10%"
+    publisher: "The Motley Fool"
+    url: "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/"
+    published: "2026-12-07"
 tags: []
 data_as_of: "SpaceX Form 8-K (accession 0001628280-26-077534, filed December 7, 2026) and Tesla Form 8-K (accession 0001628280-26-077532, filed December 7, 2026), both read in full from SEC EDGAR. Market values as of Friday's close, per Dow Jones via Morningstar; share moves per CNBC and Dow Jones reporting."
 update_bump: true
 ---
+
+**Latest:** Tesla shares closed down 10.36 percent at $368.08 on Monday, their full-day reaction to the terminated talks, while SpaceX shares closed down 2.89 percent, according to The Motley Fool's market wrap. The close left Tesla below its October 20 close, the day Musk confirmed the talks.
 
 Tesla and SpaceX have ended discussions over a potential merger after failing to agree on key terms, including valuation, Tesla disclosed in a filing with the U.S. Securities and Exchange Commission on Monday. The special committees established by both companies had negotiated the terms of a potential business combination but were unable to reach an agreement, particularly over valuation, and the discussions have now been terminated.
 
