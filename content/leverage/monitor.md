@@ -1,6 +1,6 @@
 ---
 title: "AI Infrastructure Leverage Monitor"
-date: "2026-12-06"
+date: "2026-12-07"
 lede: "The debt behind the AI infrastructure buildout, priced against FINRA TRACE and SEC filings."
 data_as_of: "Data to 04 Dec 2026"
 ---
