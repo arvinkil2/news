@@ -1,12 +1,12 @@
 ---
 title: "Projectile strikes tanker off Fujairah, second in two days"
 date: 2026-12-05T05:27:15-05:00
-last_updated: 2026-12-06T08:22:00-05:00
+last_updated: 2026-12-06T21:49:49-05:00
 beats: ["commodities"]
 regions: ["middle-east"]
 status: "developing"
 developing: true
-lede: "A tanker anchored 13 nautical miles east of Khor Fakkan was struck by an unknown projectile on Sunday, UK Maritime Trade Operations said, the latest in a run of strikes on tankers in UAE east-coast waters after two off Fujairah in the previous two days."
+lede: "India's shipping minister has confirmed that the Indian-flagged VLCC Desh Viraat was attacked at the Fujairah anchorage on December 5 with all 33 crew safe, and a maritime intelligence service counts six tanker attacks off the UAE's east coast within about 48 hours."
 why_it_matters: "Fujairah, on the UAE's Gulf of Oman coast outside the Strait of Hormuz, is one of the world's largest bunkering and oil storage hubs, so repeated strikes on tankers in its anchorage waters extend the shipping risk beyond the strait itself."
 featured: false
 evidence_grade: "C"
@@ -27,10 +27,18 @@ sources:
     publisher: "Arab News, reporting Reuters and UK Maritime Trade Operations"
     url: "https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
     published: "2026-12-06"
+  - title: "India supertanker among vessels attacked off UAE over the weekend"
+    publisher: "Arab News, reporting Reuters"
+    url: "https://www.arabnews.com/middle-east/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend-3015501"
+    published: "2026-12-07"
 tags: []
-data_as_of: "UK Maritime Trade Operations report of the December 6, 2026 Khor Fakkan strike, via Reuters, published by Arab News on December 6, 2026 and read in full in this run; UKMTO reports as relayed by The Times of Israel and read via Israel.com on December 5, 2026; Deutsche Welle report of the Revolutionary Guard statement, published December 5, 2026. The Iranian claim of five tankers is unverified and no ship is named in any of the strikes, so this item is graded C. Developing item."
+data_as_of: "UK Maritime Trade Operations report of the December 6, 2026 Khor Fakkan strike, via Reuters, published by Arab News on December 6, 2026 and read in full in this run; UKMTO reports as relayed by The Times of Israel and read via Israel.com on December 5, 2026; Deutsche Welle report of the Revolutionary Guard statement, published December 5, 2026. The Iranian claim of five tankers is unverified and no ship is named in any of the strikes, so this item is graded C. Developing item. Update: Reuters report published by Arab News on December 7, 2026, read in full via the browser route: Indian shipping minister Sarbananda Sonowal's confirmation that the Desh Viraat was targeted on December 5, the safety of its 33 crew, and maritime intelligence service Marisks' count of six tanker attacks off the UAE east coast within about 48 hours; Marisks says the attacks potentially occurred, and no attacker is named."
 update_bump: true
 ---
+
+## Latest
+
+India's shipping minister Sarbananda Sonowal said the Indian-flagged very large crude carrier Desh Viraat was targeted on December 5 in an unknown projectile attack at the Fujairah anchorage, Reuters reported. All 33 Indian crew members were safe and accounted for, with no injuries reported, and no damage assessment for the vessel was given. Maritime intelligence service Marisks said late on Sunday that a total of six tanker attacks potentially occurred off the UAE's eastern coastline within about 48 hours, spanning the Fujairah, Khor Fakkan and Dibba anchorage areas, and called the concentration a significant deterioration of the maritime security environment there. Of the six, Marisks counted two tankers carrying crude oil, one carrying oil products and one carrying liquefied petroleum gas; the oil-products and LPG tankers are sanctioned by the United States, according to LSEG and OpenSanctions data. No attacker was named.
 
 Latest: A tanker anchored 13 nautical miles east of Khor Fakkan, on the UAE's east coast north of Fujairah, was struck by an unknown projectile on Sunday, UK Maritime Trade Operations said, in a report carried by Reuters and published by Arab News. All crew members are safe and no environmental impact has been reported, the authority added, and the authorities are investigating. The vessel has not been named, no damage beyond the strike itself was described, and no one has been reported as responsible.
 
