@@ -1,13 +1,13 @@
 ---
 title: "Iran says five tankers caught fire east of Hormuz"
 date: 2026-12-06T10:23:11-05:00
-last_updated: 2026-12-06T15:47:30-05:00
+last_updated: 2026-12-07T00:22:45-05:00
 beats: ["commodities"]
 regions: ["middle-east"]
 status: "developing"
 developing: true
-lede: "US Central Command said on Sunday that a US military aircraft disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman with precision munitions after its crew ignored repeated directives, while Iran's Revolutionary Guard claim of five tankers on fire east of Hormuz remains unconfirmed."
-why_it_matters: "Hormuz is the world's main oil chokepoint; a US strike that disables a commercial tanker accused of running the blockade against Iran is a step up in enforcement, and it lands alongside an unconfirmed Iranian claim of five burning tankers that leaves the actual state of transit in dispute."
+lede: "US Central Command says its blockade forces have redirected 166 commercial vessels and disabled seven since July, blocking more than $35 billion in Iranian crude exports, while Iran's foreign minister says Tehran is awaiting a US response and could reopen Hormuz within two days if its demands are met."
+why_it_matters: "Hormuz is the world's main oil chokepoint. CENTCOM's enforcement totals put a scale on the blockade for the first time, and Foreign Minister Abbas Araghchi's conditional two-day reopening offer, made on Sunday, sits against Gulf mediators' assessment the same day that an earlier two-day opening proposal is dead, leaving the terms of any reopening in dispute."
 featured: false
 evidence_grade: "C"
 sources:
@@ -19,10 +19,20 @@ sources:
     publisher: "Arab News, reporting Reuters"
     url: "https://www.arabnews.com/middle-east/commercial-tanker-in-gulf-of-oman-disabled-by-us-military-3015481"
     published: "2026-12-06"
+  - title: "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
+    publisher: "CNBC, reporting CENTCOM statements and Associated Press"
+    url: "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+    published: "2026-12-06"
 tags: []
-data_as_of: "DW report of December 6, 2026, in Spanish, read in full via the browser route after the direct fetch was blocked. The tanker claim is Iran's Revolutionary Guard Navy as reported by Tasnim and is not independently confirmed; no vessel names, damage extent or casualties were given. Update: Reuters report carried by Arab News on December 6, 2026, read in full via the browser route: the M/T Fogas disabling, the blockade-violation account and the absence of crew injuries are US Central Command's own statements as reported by Reuters. Developing item."
+data_as_of: "DW report of December 6, 2026, in Spanish, read in full via the browser route after the direct fetch was blocked. The tanker claim is Iran's Revolutionary Guard Navy as reported by Tasnim and is not independently confirmed; no vessel names, damage extent or casualties were given. Update: Reuters report carried by Arab News on December 6, 2026, read in full via the browser route: the M/T Fogas disabling, the blockade-violation account and the absence of crew injuries are US Central Command's own statements as reported by Reuters. Update December 7: CNBC report of December 6, 2026, read in full via the browser route after the direct fetch was blocked: the enforcement totals (166 vessels redirected, seven disabled since July, more than $35 billion in crude exports blocked) are CENTCOM's own figures, and the reopening remarks are Foreign Minister Abbas Araghchi's, given to Al Araby TV and at the Doha forum as reported by Associated Press; neither side's figures are independently verified. Developing item."
 update_bump: true
 ---
+
+## Latest
+
+US Central Command put totals on its blockade enforcement on Sunday: American forces have redirected 166 commercial vessels and disabled seven that refused to comply since July, and the blockade has prevented Iran from exporting more than $35 billion worth of crude oil this year, according to CENTCOM statements reported by CNBC. The figures are the US military's own and are not independently verified. CENTCOM said the Fogas had left an Iranian port before it was disabled.
+
+Iranian Foreign Minister Abbas Araghchi told Al Araby TV on Sunday that Iran is awaiting a response from the US regarding the reopening of the Strait of Hormuz and is ready to open the waterway within two days if its demands are met; the report does not specify the demands. At the Doha forum on Saturday, Araghchi said the situation remained dangerous unless a level of confidence can be established, and that Iran's attacks are focused on US assets rather than neighbouring countries. A Qatari adviser, Majed al-Ansari, told Associated Press on Sunday that Vice President JD Vance was still in contact with mediators after meeting Qatari and Emirati officials at the White House last Thursday. Gulf mediators said the same day that an earlier proposal to open the strait within two days is dead and that a new interim framework is at least a week away.
 
 US Central Command said on Sunday that a US military aircraft disabled the Angola-flagged commercial tanker M/T Fogas in the Gulf of Oman with precision munitions, after warning the civilian crew, and that no crew injuries were reported. CENTCOM said the crew had repeatedly disregarded directions from US forces while trying to violate the naval blockade against Iran, according to a Reuters report carried by Arab News.
 
