@@ -1,6 +1,6 @@
 ---
 title: "CMBS monthly changes"
-date: "2026-12-06"
+date: "2026-12-07"
 lede: "New delinquencies, special servicing transfers, modifications, liquidations, maturities and rating downgrades for November 2026."
 data_as_of: "loan data through November 2026; ratings as held in the dataset at 2026-11-01"
 ---
