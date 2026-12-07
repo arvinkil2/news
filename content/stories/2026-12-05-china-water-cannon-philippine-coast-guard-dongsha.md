@@ -1,7 +1,7 @@
 ---
 title: "China fires water cannon at Philippine coast guard ship"
 date: 2026-12-05T15:04:26-05:00
-last_updated: 2026-12-06T16:08:45+04:00
+last_updated: 2026-12-07T09:42:55-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -31,6 +31,10 @@ sources:
     publisher: "Bloomberg, via gCaptain"
     url: "https://gcaptain.com/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/"
     published: "2026-12-05"
+  - title: "China Coast Guard fires water cannon twice at Philippine ship challenging Chinese research vessel"
+    publisher: "Marine Insight, reporting Philippine and Chinese coast guard statements"
+    url: "https://www.marineinsight.com/china-coast-guard-water-cannon-brp-teresa-magbanua/"
+    published: "2026-12-07"
 tags: []
 data_as_of: "Philippine Coast Guard statement reported by The Chronicle on December 6, 2026, read in full, and China coast guard statement carried by Bloomberg on December 5, 2026 via gCaptain. Both sides agree a water cannon was used; each side's account of fault is its own narrative and is attributed as such. Developing item."
 update_bump: true
@@ -43,3 +47,5 @@ The Philippine coast guard placed the confrontation about 118 nautical miles nor
 China's coast guard said it used a water cannon on Saturday against the Philippine coast guard ship 9701 after it approached China's Tansuo-2 research vessel, which was conducting marine surveys in waters east of Dongsha in the South China Sea. Coast guard spokesperson Jiang Lue said the Philippine ship deliberately approached despite repeated warnings, threatening the safety of the research vessel's operations. The Chinese coast guard said it also issued verbal warnings and imposed route restrictions, describing its actions as lawful and professional, and urged the Philippines to stop what it called provocations and false narratives.
 
 Update, December 6: the Philippines' National Task Force for the West Philippine Sea condemned the China Coast Guard vessel CCG-4304 in a statement carried by the Philippine News Agency, saying it repeatedly crossed the Teresa Magbanua's bow, approached to within about 80 yards and fired its water cannon, creating a serious risk of collision. The task force said the Department of Foreign Affairs had received no application for the research vessel's marine scientific research, which it said made the nine days of operations inside the Philippine exclusive economic zone illegal under the UN Convention on the Law of the Sea and the Philippine Maritime Zones Act. BusinessWorld reported that the United States joined the Philippines in denouncing the coast guard's actions on December 6. China's account remains that its measures, including warnings, route control and water cannon, were necessary and lawful after the Philippine vessel approached the Tan Suo Er Hao despite warnings. Each side's account of fault is its own and is attributed as such.
+
+Update, December 7: Manila's Department of Foreign Affairs lodged a formal diplomatic protest with the Chinese Embassy in Manila on Sunday night and made direct representations in Beijing, demanding that China immediately stop its unauthorised research and coercive manoeuvres, Marine Insight reported on December 7 in an account drawn from the Philippine and Chinese coast guard statements. The protest is the first formal diplomatic step Manila has taken over the December 5 confrontation.
