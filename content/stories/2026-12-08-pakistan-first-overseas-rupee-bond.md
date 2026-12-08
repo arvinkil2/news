@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Pakistan has priced its first international rupee-denominated sovereign bond, raising Rs130 billion, about $471 million, at a fixed 12.5 percent coupon for three years, with all payments settled in US dollars."
 why_it_matters: "The deal gives foreign investors direct exposure to Pakistani rupee rates while shifting the currency risk to them, and it opens a funding channel for Islamabad that does not add hard-currency debt."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "Pakistan launches first overseas rupee bond with 12.5% coupon"

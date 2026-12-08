@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "The European Commission has designated Amazon Web Services and Microsoft Azure as the first gatekeepers for cloud computing services under the Digital Markets Act, giving both companies six months to comply with its obligations."
 why_it_matters: "The designation extends the EU's Big Tech rulebook to the cloud layer that underpins AI services, and it sets compliance duties on switching and interoperability for the two largest providers in Europe."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act"

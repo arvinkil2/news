@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "About 73.4 crore Adani Power shares, roughly 3.8 percent of the company, changed hands in block deals worth about 13,650 crore rupees on Tuesday, and the stock fell as much as 8.9 percent in early trade."
 why_it_matters: "Bloomberg reported that GQG Partners, the US fund that backed the Adani group in 2023, sold most of its Adani Power stake, which would mark a significant foreign investor exit from one of India's most watched utilities."
-featured: false
+featured: true
 evidence_grade: "C"
 sources:
   - title: "GQG Dumps Most of Its Adani Power Shares in $1.35 Billion India Sale"

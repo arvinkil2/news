@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Northern Star Resources said its board unanimously rejected Gold Fields' revised A$42.3 billion takeover proposal, judging it not sufficiently compelling to warrant further engagement."
 why_it_matters: "The rejection leaves the largest proposed combination in the gold sector in the hands of shareholders, with Gold Fields now weighing whether to go over the board's head after six months of talks."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "Northern Star Resources board unanimously rejects Gold Fields takeover bid"

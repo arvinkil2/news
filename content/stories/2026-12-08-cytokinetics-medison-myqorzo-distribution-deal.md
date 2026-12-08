@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Cytokinetics granted Medison Pharma exclusive rights to commercialize its cardiac drug Myqorzo (aficamten) in about 50 countries, for a $100 million upfront payment and up to $485 million in milestone payments."
 why_it_matters: "The deal hands Cytokinetics a funded route to market outside the United States, Japan and China for its lead heart drug, with royalties in the low thirties percent range on sales in the territory."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "Cytokinetics, Incorporated Form 8-K, Item 1.01, filed December 8, 2026"

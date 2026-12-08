@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Attackers breached a hypervisor at the Gwangju facility designated as South Korea's national AI datacenter, which operator NHN Cloud attributes to Nvidia drivers that were known to be insecure and had not been updated, with data leaked but no personal information taken."
 why_it_matters: "The facility is a sovereign resource meant for local companies to train models on Korean content, and a breach of its operator embarrasses a government that has grown intolerant of security incidents at national infrastructure."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "Korea's national AI datacenter cracked through an insecure Nvidia driver"

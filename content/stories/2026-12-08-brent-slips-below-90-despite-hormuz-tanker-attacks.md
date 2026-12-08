@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Brent crude fell below 90 dollars a barrel to 89.81 dollars, with West Texas Intermediate at 81.42 dollars, as traders judged supply ample despite Iran reporting three vessels caught fire after a tanker mine hit in the Strait of Hormuz."
 why_it_matters: "Oil falling through 90 dollars while tankers burn in Hormuz shows the market now prices an actual loss of supply, not headline risk, as the trigger for a sustained move, a shift from the 93.05 dollars Brent printed on December 7."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks"

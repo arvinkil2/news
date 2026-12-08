@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Three Afghan soldiers were killed and four wounded in a Pakistani air attack on an intelligence service building in Nimroz province early on Tuesday, an Afghan government official told Al Jazeera, with no immediate comment from Pakistan."
 why_it_matters: "The strike adds to border tensions that have stayed high since deadly clashes in February, in a dispute where Islamabad accuses Kabul of sheltering armed groups and the Taliban authorities deny it."
-featured: false
+featured: true
 evidence_grade: "C"
 sources:
   - title: "Pakistani air strike kills three Afghan soldiers in Nimroz, official says"
