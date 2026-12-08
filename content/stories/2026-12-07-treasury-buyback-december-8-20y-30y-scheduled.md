@@ -1,13 +1,13 @@
 ---
-title: "Treasury schedules $6 billion buyback in 20 to 30 year bucket"
+title: "Treasury takes $910 million of $6 billion maximum in 20 to 30 year buyback"
 date: 2026-12-07T11:21:08-05:00
-last_updated: 2026-12-07T11:21:08-05:00
+last_updated: 2026-12-08T14:22:22-05:00
 beats: ["rates"]
 regions: ["north-america"]
 status: "developing"
 developing: true
-lede: "The US Treasury has scheduled a liquidity support buyback of up to $6 billion in 20 to 30 year nominal coupons for Tuesday, December 8, with 35 issues eligible."
-why_it_matters: "The 20 to 30 year bucket is the long end of the curve, where Treasury's liquidity support operations are watched for how much off-the-run paper holders offer and how much Treasury takes."
+lede: "The US Treasury accepted $910 million in its December 8 liquidity support buyback in the 20 to 30 year bucket, 15 percent of the $6 billion maximum, against $15.971 billion offered."
+why_it_matters: "The 20 to 30 year bucket is the long end of the curve, and a take-up this far below the maximum and below the recent pattern for the bucket is a read on how much off-the-run long paper holders were willing to part with at Treasury's prices."
 featured: false
 evidence_grade: "A"
 sources:
@@ -16,10 +16,10 @@ sources:
     url: "https://fiscaldata.treasury.gov/datasets/treasury-securities-buybacks/"
     published: "2026-12-08"
 tags: []
-data_as_of: "US Treasury Fiscal Data, Treasury Securities Buybacks; operation treasury-buybacks:2026-12-08|01:40 PM|Liquidity Support|20Y to 30Y. All operation figures are the Fiscal Data record's own, surfaced by this site's buybacks lane; the operation is scheduled, and offered and accepted amounts have not been announced. Developing item."
+data_as_of: "US Treasury Fiscal Data, Treasury Securities Buybacks; operation treasury-buybacks:2026-12-08|01:40 PM|Liquidity Support|20Y to 30Y. All operation figures are the Fiscal Data record's own, surfaced by this site's buybacks lane; results published after the operation, updating this site's December 7 schedule note. Developing item."
 update_bump: true
 ---
 
-The US Treasury has scheduled a liquidity support buyback for Tuesday, December 8, in the 20 to 30 year maturity bucket of nominal coupon securities, with a maximum purchase amount of $6 billion. The operation runs at 1:40 p.m. Eastern and settles on December 9, with 35 issues eligible.
+The US Treasury accepted $910 million in its liquidity support buyback on Tuesday, December 8, in the 20 to 30 year maturity bucket of nominal coupon securities, against a maximum purchase amount of $6 billion. Holders offered $15.971 billion, an offered cover of 17.55 times the amount accepted, and Treasury took paper from 6 of the 36 eligible issues. The operation ran at 1:40 p.m. Eastern and settles on December 9.
 
-Offered and accepted amounts have not been announced; they are published after the operation. The results will show how much long-dated paper holders put up and whether Treasury takes the full maximum.
+The accepted amount is 15 percent of the maximum and, on the buybacks lane's comparison, 79 percent below the $4.315 billion mean of the previous four operations in the same bucket. A take-up that light, against offers of nearly $16 billion, points to holders offering mainly paper Treasury did not want at the prices bid, rather than a shortage of paper put up for sale.
