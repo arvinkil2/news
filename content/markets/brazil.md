@@ -2,10 +2,10 @@
 title: "Brazil"
 date: "2026-12-08"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 8, 5:53 AM ET"
+data_as_of: "Dec 8, 6:10 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 8, 5:53 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 8, 6:10 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Ibovespa (index)</td><td class="num">168,867 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.83%</span></td><td class="num"><span class="down">-5.32%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.3 5.1,13.8 10.1,12.6 15.2,13.8 20.2,11.9 25.3,17.2 30.3,16.4 35.4,20.2 40.4,22.2 45.5,24.8 50.5,26.0 55.6,21.6 60.6,4.6 65.7,5.0 70.7,2.0 75.8,8.3 80.8,11.6 85.9,14.9 90.9,15.6 96.0,18.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$31.0100 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.45%</span></td><td class="num"><span class="down">-6.79%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.3 5.1,7.7 10.1,6.2 15.2,9.6 20.2,7.3 25.3,13.9 30.3,13.4 35.4,18.2 40.4,21.1 45.5,26.0 50.5,22.4 55.6,22.1 60.6,17.8 65.7,2.8 70.7,2.0 75.8,5.3 80.8,7.4 85.9,11.7 90.9,12.8 96.0,13.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -13,10 +13,10 @@ data_as_of: "Dec 8, 5:53 AM ET"
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>2Y benchmark yield</td><td class="num">14.02 <span class="unit">%</span></td><td class="num"><span class="up">+27.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+27.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 3.3,25.9 6.6,2.3 9.9,7.0 13.2,7.1 16.6,7.3 19.9,6.4 23.2,3.5 26.5,4.1 29.8,5.7 33.1,7.2 36.4,7.8 39.7,8.9 43.0,8.3 46.3,8.4 49.7,6.6 53.0,7.4 56.3,5.3 59.6,5.8 62.9,4.8 66.2,2.0 69.5,4.2 72.8,6.1 76.1,9.5 79.4,16.7 82.8,16.8 86.1,17.9 89.4,17.6 92.7,16.7 96.0,14.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>10Y benchmark yield</td><td class="num">14.73 <span class="unit">%</span></td><td class="num"><span class="up">+34.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+59.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.4 3.3,26.0 6.6,2.9 9.9,7.4 13.2,8.0 16.6,6.8 19.9,4.7 23.2,2.2 26.5,2.9 29.8,4.8 33.1,5.9 36.4,6.8 39.7,6.7 43.0,6.3 46.3,5.9 49.7,4.0 53.0,4.8 56.3,4.1 59.6,4.7 62.9,3.5 66.2,2.0 69.5,3.7 72.8,4.7 76.1,7.6 79.4,15.7 82.8,14.1 86.1,13.8 89.4,13.7 92.7,13.5 96.0,10.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>2Y benchmark yield</td><td class="num">13.94 <span class="unit">%</span></td><td class="num"><span class="down">-8.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+21.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 3.3,2.3 6.6,7.1 9.9,7.1 13.2,7.3 16.6,6.4 19.9,3.5 23.2,4.1 26.5,5.7 29.8,7.2 33.1,7.9 36.4,8.9 39.7,8.3 43.0,8.4 46.3,6.6 49.7,7.4 53.0,5.3 56.3,5.8 59.6,4.8 62.9,2.0 66.2,4.3 69.5,6.2 72.8,9.5 76.1,16.7 79.4,16.9 82.8,18.0 86.1,17.6 89.4,16.7 92.7,14.3 96.0,15.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">14.69 <span class="unit">%</span></td><td class="num"><span class="down">-4.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+37.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 3.3,2.9 6.6,7.4 9.9,8.0 13.2,6.8 16.6,4.7 19.9,2.2 23.2,2.9 26.5,4.8 29.8,5.9 33.1,6.8 36.4,6.7 39.7,6.3 43.0,5.9 46.3,4.0 49.7,4.8 53.0,4.1 56.3,4.7 59.6,3.5 62.9,2.0 66.2,3.7 69.5,4.7 72.8,7.6 76.1,15.7 79.4,14.1 82.8,13.8 86.1,13.7 89.4,13.5 92.7,10.3 96.0,10.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-12-04 (Tesouro Nacional), the publisher's latest daily observation.</p>
+<p class="gm-method">10Y benchmark yield as of 2026-12-07 (Tesouro Nacional), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-technology-also-notable/">Technology also notable: emergency networks, Brazil fiber and a $75 ring</a></p>
