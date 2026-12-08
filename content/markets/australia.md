@@ -1,15 +1,15 @@
 ---
 title: "Australia"
-date: "2026-12-07"
+date: "2026-12-08"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Australia, refreshed every 15 minutes."
-data_as_of: "Dec 7, 5:56 PM ET"
+data_as_of: "Dec 7, 7:01 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 7, 5:56 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 7, 7:01 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>S&amp;P/ASX 200 (index)</td><td class="num">9,162 <span class="gm-sub-inline">as of 2026-12-04, stale</span></td><td class="num"><span class="up">+0.44%</span></td><td class="num"><span class="up">+3.72%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.4 5.1,3.3 10.1,2.4 15.2,2.6 20.2,5.2 25.3,6.8 30.3,13.3 35.4,15.8 40.4,19.5 45.5,25.1 50.5,26.0 55.6,19.7 60.6,21.1 65.7,18.2 70.7,15.3 75.8,11.5 80.8,8.6 85.9,5.9 90.9,3.6 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>S&amp;P/ASX 200 (index)</td><td class="num">9,162 <span class="gm-sub-inline">as of 2026-12-08</span></td><td class="num"><span class="up">+0.00%</span></td><td class="num"><span class="up">+2.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.4 4.8,3.4 9.6,2.4 14.4,2.6 19.2,5.2 24.0,6.8 28.8,13.3 33.6,15.8 38.4,19.5 43.2,25.1 48.0,26.0 52.8,19.7 57.6,21.1 62.4,18.2 67.2,15.3 72.0,11.5 76.8,8.7 81.6,5.9 86.4,3.7 91.2,2.0 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Australia (EWA)</td><td class="num">$28.6500 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.07%</span></td><td class="num"><span class="up">+2.58%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,4.1 10.1,4.2 15.2,5.8 20.2,6.7 25.3,10.9 30.3,14.3 35.4,17.6 40.4,22.2 45.5,26.0 50.5,22.0 55.6,21.4 60.6,20.8 65.7,16.6 70.7,16.2 75.8,13.5 80.8,9.5 85.9,10.1 90.9,10.2 96.0,10.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>AUD/USD</td><td class="num">0.6585 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.53%</span></td><td class="num"><span class="down">-0.94%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.7 4.8,2.0 9.6,5.6 14.4,7.6 19.2,10.1 24.0,12.1 28.8,15.1 33.6,14.9 38.4,16.9 43.2,20.9 48.0,22.0 52.8,22.8 57.6,22.5 62.4,22.9 67.2,22.4 72.0,21.5 76.8,23.9 81.6,23.3 86.4,22.4 91.2,23.5 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>AUD/USD</td><td class="num">0.6579 <span class="gm-sub-inline">as of 2026-12-08</span></td><td class="num"><span class="down">-0.12%</span></td><td class="num"><span class="down">-0.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.6 4.6,2.0 9.1,5.6 13.7,7.5 18.3,10.0 22.9,12.0 27.4,14.9 32.0,14.7 36.6,16.6 41.1,20.6 45.7,21.6 50.3,22.4 54.9,22.1 59.4,22.6 64.0,22.0 68.6,21.2 73.1,23.5 77.7,22.9 82.3,22.0 86.9,23.1 91.4,25.5 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -20,11 +20,11 @@ data_as_of: "Dec 7, 5:56 PM ET"
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-australian-gold-output-falls-8-percent-september-quarter/">Australian gold output falls 8 percent in September quarter</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-albemarle-kemerton-lithium-plant-closure/">Albemarle will not restart Kemerton lithium plant in Australia</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-meta-removes-15-million-australia-under-16-accounts/">Meta removes 1.5 million Australian under-16 accounts in ban&#x27;s first year</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-australia-gdp-september-quarter-mining-profits/">Australia grows 0.3 percent as mining profits jump</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-australia-filled-jobs-largest-fall-five-years/">Australia filled jobs post largest fall in five years</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-zip-proposes-split-australian-us-businesses-nasdaq/">Zip proposes splitting Australian and US businesses for Nasdaq listing</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-australia-clears-saipem-subsea7-merger/">Australia clears Saipem and Subsea 7 offshore merger</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-australia-gdp-grows-0-3-percent-september-quarter/">Australia GDP grows 0.3 percent in September quarter</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-bhp-copper-south-australia-27-billion-plan/">BHP outlines $27 billion South Australian copper expansion plan</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

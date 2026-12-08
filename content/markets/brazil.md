@@ -1,14 +1,15 @@
 ---
 title: "Brazil"
-date: "2026-12-07"
+date: "2026-12-08"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 7, 5:56 PM ET"
+data_as_of: "Dec 7, 7:01 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 7, 5:56 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 7, 7:01 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Ibovespa (index)</td><td class="num">168,867 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.83%</span></td><td class="num"><span class="down">-5.32%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.3 5.1,13.8 10.1,12.6 15.2,13.8 20.2,11.9 25.3,17.2 30.3,16.4 35.4,20.2 40.4,22.2 45.5,24.8 50.5,26.0 55.6,21.6 60.6,4.6 65.7,5.0 70.7,2.0 75.8,8.3 80.8,11.6 85.9,14.9 90.9,15.6 96.0,18.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$31.0100 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.45%</span></td><td class="num"><span class="down">-6.79%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.3 5.1,7.7 10.1,6.2 15.2,9.6 20.2,7.3 25.3,13.9 30.3,13.4 35.4,18.2 40.4,21.1 45.5,26.0 50.5,22.4 55.6,22.1 60.6,17.8 65.7,2.8 70.7,2.0 75.8,5.3 80.8,7.4 85.9,11.7 90.9,12.8 96.0,13.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/BRL</td><td class="num">5.6706 <span class="gm-sub-inline">as of 2026-12-07 (Banco Central do Brasil)</span></td><td class="num"><span class="up">+0.40%</span></td><td class="num"><span class="down">-2.17%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.9 6.4,15.4 12.8,12.4 19.2,11.0 25.6,6.6 32.0,2.0 38.4,8.4 44.8,7.0 51.2,14.7 57.6,26.0 64.0,25.6 70.4,24.6 76.8,23.3 83.2,22.4 89.6,17.6 96.0,18.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
