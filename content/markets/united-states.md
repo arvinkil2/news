@@ -2,10 +2,10 @@
 title: "United States"
 date: "2026-12-08"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 8, 8:30 AM ET"
+data_as_of: "Dec 8, 8:42 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 8, 8:30 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 8, 8:42 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,223 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-1.02%</span></td><td class="num"><span class="down">-1.66%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.4 5.1,5.3 10.1,2.0 15.2,2.9 20.2,4.0 25.3,8.9 30.3,11.4 35.4,12.0 40.4,17.0 45.5,26.0 50.5,14.9 55.6,16.2 60.6,16.8 65.7,12.9 70.7,11.3 75.8,9.3 80.8,9.4 85.9,9.2 90.9,12.9 96.0,15.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">23,826 <span class="gm-sub-inline">as of 2026-12-07 (Nasdaq, near-real-time)</span></td><td class="num"><span class="down">-1.49%</span></td><td class="num"><span class="down">-2.67%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.8 5.1,5.4 10.1,2.0 15.2,2.8 20.2,4.8 25.3,10.1 30.3,11.6 35.4,10.7 40.4,15.4 45.5,26.0 50.5,13.6 55.6,16.6 60.6,17.8 65.7,13.3 70.7,10.3 75.8,7.6 80.8,8.5 85.9,7.8 90.9,12.8 96.0,15.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -19,6 +19,7 @@ data_as_of: "Dec 8, 8:30 AM ET"
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-08</span> <a href="/stories/2026-12-08-us-trade-deficit-widens-october-120-billion/">US trade deficit widens to $120.3 billion in October</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-us-lifts-north-korea-intelligence-curbs-south-korea/">US lifts most North Korea intelligence curbs on South Korea</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-us-disables-fogas-lpg-tanker-gulf-of-oman/">US aircraft disables LPG tanker Fogas in Gulf of Oman</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-north-cyprus-ctp-wins-most-seats/">Pro-reunification party wins most seats in North Cyprus vote</a></p>
@@ -26,5 +27,4 @@ data_as_of: "Dec 8, 8:30 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-politics-also-notable/">Politics also notable: Japan reserves, Mexico protests, Cyprus follow</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-accenture-fires-americas-ceo-walsh/">Accenture fires Americas chief executive John Walsh for cause</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-equinix-dollar-senior-notes-offering/">Equinix files preliminary prospectus for dollar senior notes offering</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-terawulf-bond-88080tab0-prints-at-147-6/">TeraWulf notes due 2030 print at 147.5843, below previous print</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
