@@ -2,14 +2,14 @@
 title: "United States"
 date: "2026-12-08"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 7, 9:13 PM ET"
+data_as_of: "Dec 7, 9:23 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 7, 9:13 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 7, 9:23 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,223 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-1.02%</span></td><td class="num"><span class="down">-1.66%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.4 5.1,5.3 10.1,2.0 15.2,2.9 20.2,4.0 25.3,8.9 30.3,11.4 35.4,12.0 40.4,17.0 45.5,26.0 50.5,14.9 55.6,16.2 60.6,16.8 65.7,12.9 70.7,11.3 75.8,9.3 80.8,9.4 85.9,9.2 90.9,12.9 96.0,15.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">23,826 <span class="gm-sub-inline">as of 2026-12-07 (Nasdaq, near-real-time)</span></td><td class="num"><span class="down">-1.49%</span></td><td class="num"><span class="down">-2.67%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.8 5.1,5.4 10.1,2.0 15.2,2.8 20.2,4.8 25.3,10.1 30.3,11.6 35.4,10.7 40.4,15.4 45.5,26.0 50.5,13.6 55.6,16.6 60.6,17.8 65.7,13.3 70.7,10.3 75.8,7.6 80.8,8.5 85.9,7.8 90.9,12.8 96.0,15.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>SPDR S&amp;P 500 (SPY)</td><td class="num">$728.08 <span class="gm-sub-inline">as of 2026-12-04, stale</span></td><td class="num"><span class="down">-1.50%</span></td><td class="num"><span class="down">-0.03%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.4 5.3,5.4 10.7,2.0 16.0,2.9 21.3,3.9 26.7,8.8 32.0,11.4 37.3,12.2 42.7,17.1 48.0,26.0 53.3,14.9 58.7,16.1 64.0,16.8 69.3,12.8 74.7,11.2 80.0,9.1 85.3,9.2 90.7,9.1 96.0,12.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>SPDR S&amp;P 500 (SPY)</td><td class="num">$721.14 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-0.95%</span></td><td class="num"><span class="down">-1.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.4 5.1,5.4 10.1,2.0 15.2,2.9 20.2,3.9 25.3,8.8 30.3,11.4 35.4,12.2 40.4,17.1 45.5,26.0 50.5,14.9 55.6,16.1 60.6,16.8 65.7,12.8 70.7,11.2 75.8,9.1 80.8,9.2 85.9,9.1 90.9,12.9 96.0,15.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
