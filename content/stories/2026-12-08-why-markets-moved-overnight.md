@@ -1,13 +1,13 @@
 ---
-title: "Why markets moved overnight"
+title: "Why markets are moving today"
 date: 2026-12-08T16:12:24+04:00
-last_updated: 2026-12-08T16:12:24+04:00
-kicker: "Overnight markets"
+last_updated: 2026-12-08T21:29:43+04:00
+kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "Tesla fell 10.36 percent after the collapse of the SpaceX merger talks, leading a broad AI sell-off while wheat, corn and natural gas rallied."
-why_it_matters: "The split tape, equities down and commodities up, sets up a cautious session into Wednesday's FOMC decision."
+lede: "Wheat rose 4.66 percent and natural gas rose 4.54 percent, the largest moves in the midday tables, while Tesla fell a further 3.16 percent and the broad equity indexes were little changed ahead of the FOMC decision."
+why_it_matters: "Grains and gas are leading a second day while equity risk stays selective, with the 10-year Treasury yield holding at 4.99 percent on the first day of the FOMC meeting."
 evidence_grade: "B"
 sources:
   - title: "Yahoo Finance market data"
@@ -15,19 +15,19 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-12-08"
 tags: []
-data_as_of: "Market close December 7, 2026"
+data_as_of: "Midday December 8, 2026"
 ---
 
-Tesla fell 10.36 percent to 368.12 dollars, the largest move in the tables by a wide margin. The fall is the market's verdict on the end of the Tesla and SpaceX merger talks over valuation, published on this site on December 7; see that story for the terms dispute behind it.
+Wheat rose 4.66 percent to 578.5 cents and corn rose 2.88 percent to 456.0 cents, the strongest gains in the commodity tables. No story published today on this site explains the grain move, and no grain-specific catalyst was published today.
 
-Nvidia fell 5.72 percent to 130.87 dollars and the semiconductor group fell 4.17 percent, dragging the Nasdaq 100 down 1.64 percent and the S and P 500 down 1.02 percent. No single company story in this morning's reporting explains the chip move; it reads as part of the same de-rating of the AI complex that took Tesla down, and this morning's technology brief carries the day's related news, including the breach of South Korea's national AI datacenter.
+Natural gas rose 4.54 percent to 3.63 dollars per million Btu. No story published today explains the move; today's commodities reporting is led by Brent crude slipping below 90 dollars despite the Hormuz tanker attacks, in the story "Brent slips below 90 dollars despite Hormuz tanker attacks", and Brent itself was little changed at midday, up 0.12 percent to 90.00 dollars.
 
-Wheat rose 5.02 percent to 580.5 cents and corn rose 3.44 percent to 458.5 cents, the strongest gains in the commodity tables. No clear single driver appears in this morning's reporting; no grain-specific catalyst was published today.
+Tesla fell 3.16 percent to 356.50 dollars, extending the fall that followed the end of the Tesla and SpaceX merger talks over valuation. That story was published on this site on December 7 and was carried in this morning's market note; no new Tesla story was published today.
 
-Natural gas rose 4.66 percent to 3.64 dollars per million Btu. No clear single driver in this morning's reporting; the move is not explained by today's commodities stories.
+Microsoft rose 2.58 percent to 470.40 dollars and Meta rose 2.06 percent to 663.99 dollars. Today's technology reporting includes "EU designates AWS and Azure as first cloud gatekeepers", which names Microsoft Azure, but that designation does not explain Microsoft's rise, and no story published today explains Meta's move.
 
-Meta rose 3.98 percent to 650.60 dollars against the falling tape, the only mega-cap gainer of size in the technology table. No clear single driver in this morning's reporting.
+Rare earth miners fell 2.03 percent to 44.50 dollars. Today's story "EU names 19 new critical raw materials projects abroad" covers rare earth projects in Australia, Canada and Norway, but it does not explain the fall in the miners index.
 
-Copper rose 2.59 percent to 5.61 dollars and silver rose 2.34 percent to 45.68 dollars, while Brent crude added only 0.63 percent to 90.46 dollars despite the Hormuz tanker attacks in today's lead commodities story. The US yield curve eased slightly, with the 10-year at 5.00 percent, down 1.8 basis points.
+Copper rose 1.98 percent to 5.58 dollars. Today's story "Washington in talks on Alabama copper smelter with Glencore, First Quantum" covers United States talks on a third domestic copper smelter, and the EU raw materials story also lists copper projects in Argentina; neither story by itself explains the price move.
 
-The cross-market read is a split tape: equity risk came off hard in the AI names while grains, gas and the industrial metals bid, and oil refused to price the geopolitical headline. That combination is risk-off in growth stocks without a flight into crude or duration, one day before the FOMC decision.
+The cross-market read is selective rather than broad risk-off. Grains, gas and copper bid while rare earth miners and Tesla fell, the S and P 500 rose only 0.15 percent to 7,234, and the 10-year Treasury yield eased 1.7 basis points to 4.99 percent. That is a commodity-led tape with equity indexes waiting, one day before the FOMC decision.
