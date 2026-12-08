@@ -2,14 +2,14 @@
 title: "Turkey"
 date: "2026-12-08"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Turkey, refreshed every 15 minutes."
-data_as_of: "Dec 7, 10:23 PM ET"
+data_as_of: "Dec 7, 10:39 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 7, 10:23 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 7, 10:39 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>BIST 100 (index)</td><td class="num">10,692 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-2.11%</span></td><td class="num"><span class="down">-2.31%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.6 4.8,5.7 9.6,5.6 14.4,2.6 19.2,2.0 24.0,2.0 28.8,5.7 33.6,9.4 38.4,11.0 43.2,16.4 48.0,16.9 52.8,19.7 57.6,26.0 62.4,24.2 67.2,19.5 72.0,20.2 76.8,16.2 81.6,16.9 86.4,21.3 91.2,20.6 96.0,25.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Turkey (TUR)</td><td class="num">$28.6700 <span class="gm-sub-inline">as of 2026-12-07</span></td><td class="num"><span class="down">-1.71%</span></td><td class="num"><span class="down">-2.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,5.3 10.1,4.4 15.2,3.3 20.2,2.3 25.3,3.0 30.3,6.0 35.4,9.4 40.4,13.3 45.5,19.9 50.5,17.1 55.6,21.0 60.6,23.3 65.7,19.0 70.7,21.6 75.8,17.2 80.8,18.6 85.9,21.8 90.9,22.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/TRY</td><td class="num">51.02 <span class="gm-sub-inline">as of 2026-12-08</span></td><td class="num"><span class="down">-0.09%</span></td><td class="num"><span class="down">-0.38%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,23.5 9.1,23.7 13.7,22.5 18.3,21.8 22.9,20.2 27.4,18.1 32.0,17.6 36.6,17.0 41.1,14.3 45.7,13.9 50.3,13.3 54.9,11.5 59.4,11.3 64.0,8.6 68.6,8.1 73.1,7.2 77.7,6.5 82.3,5.7 86.9,3.0 91.4,3.2 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/TRY</td><td class="num">51.03 <span class="gm-sub-inline">as of 2026-12-08</span></td><td class="num"><span class="down">-0.09%</span></td><td class="num"><span class="down">-0.39%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,23.5 9.1,23.7 13.7,22.5 18.3,21.8 22.9,20.2 27.4,18.2 32.0,17.6 36.6,17.0 41.1,14.3 45.7,14.0 50.3,13.3 54.9,11.6 59.4,11.3 64.0,8.7 68.6,8.2 73.1,7.3 77.7,6.6 82.3,5.8 86.9,3.1 91.4,3.3 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
