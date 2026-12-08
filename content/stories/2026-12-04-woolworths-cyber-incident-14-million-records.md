@@ -1,12 +1,12 @@
 ---
 title: "Woolworths restricts loyalty app after cyber incident hits member database"
 date: 2026-12-04T02:44:31-05:00
-last_updated: 2026-12-07T00:02:32-05:00
+last_updated: 2026-12-08T00:03:09-05:00
 beats: ["technology"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "A seller on the dark web is offering personal data said to come from the Woolworths breach, claiming 10.3 million records with email addresses and phone numbers, while Woolworths says a sample of data claimed to relate to its customers has been published online and has not been verified."
+lede: "Woolworths has shut online shopping and Everyday Rewards services across its Australian and New Zealand supermarkets, BIG W and Milkrun after detecting potential further unauthorised activity, days after its customer database breach was disclosed."
 why_it_matters: "Names, addresses, phone numbers, dates of birth and loyalty card numbers in circulation would expose affected customers to targeted scams, even though Woolworths says card, banking, password and identity document data were not in the database."
 featured: false
 evidence_grade: "A"
@@ -23,10 +23,18 @@ sources:
     publisher: "The Guardian"
     url: "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb"
     published: "2026-12-07"
+  - title: "Woolworths shuts online shopping, rewards services after further cyber incident"
+    publisher: "Investing.com, with Reuters"
+    url: "https://www.investing.com/news/stock-market-news/woolworths-shuts-online-shopping-rewards-services-after-further-cyber-incident-5072471"
+    published: "2026-12-08"
 tags: []
-data_as_of: "Woolworths Group statement, December 4, 2026, read in full, with The Register's December 4 report. Updated December 7 with The Guardian report of December 7, 2026, read in full via the browser route: the seller's claims, the 10.3 million record figure and Woolworths' statement that a sample of claimed customer data has been published online and has not been verified are from that report. The database holds about 14 million records; the number of members and customers actually impacted is still being assessed. Developing item."
+data_as_of: "Woolworths Group statement of December 4, 2026 and The Guardian report of December 7, 2026, as previously reported, updated December 8, 2026 with the Investing.com report of December 8, 2026, read in full via the browser route after the direct fetch was blocked: the further activity, the service shutdowns and the share move are from that report, citing Woolworths. Woolworths has not said whether further customer information was accessed in the latest activity. Developing item."
 update_bump: true
 ---
+
+## Latest
+
+Woolworths said on Tuesday it had detected potential further unauthorised activity across additional systems and had isolated those systems as a precaution, temporarily shutting online shopping and Everyday Rewards services for Woolworths Supermarkets in Australia and New Zealand, BIG W and Milkrun, while in store shopping continues. The company did not specify which additional systems were affected, whether further customer information was accessed, or how long the shutdowns would last, and said it is working with the Australian Signals Directorate, the National Office of Cyber Security and external specialists. Woolworths shares fell 2.04 percent to A$40.87, their lowest since November 5.
 
 ## Latest
 
