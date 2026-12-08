@@ -85,6 +85,15 @@
   ],
   "amazon": [
    {
+    "date": "2026-12-04",
+    "form": "8-K",
+    "title": "$13.0B 0.75% convertible senior notes due 2030 completed",
+    "detail": "Amazon completed its private unregistered offering of $13,000M aggregate principal of 0.75% convertible senior notes due 2030 on December 4, 2026. Estimated net proceeds were approximately $12,960M after initial purchasers' discounts. The notes were issued under an indenture dated December 4, 2026 with Computershare Trust Company, National Association, as trustee.",
+    "accession": "0001104659-26-134848",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/0001104659-26-134848-index.htm",
+    "grade": "A"
+   },
+   {
     "accession": "0001018724-26-000040",
     "date": "2026-10-30",
     "detail": "Long-term debt of $173,125M at September 30, 2026 against $65,648M at December 31, 2025, after the year's note issuance. Leases not yet commenced total $164,922M of future payments; unconditional purchase obligations total $94,759M and property and equipment commitments $159,640M. Long-term lease liabilities were $98,824M.",
@@ -291,12 +300,43 @@
   ],
   "applied-digital": [
    {
+    "date": "2026-12-07",
+    "form": "8-K",
+    "title": "APLD ComputeCo 4 to offer $1,490M senior secured notes due 2031 for Delta Forge 1 (Meta-leased)",
+    "detail": "Applied Digital's subsidiary APLD ComputeCo 4 LLC intends to offer $1,490M aggregate principal of senior secured notes due 2031 in a Rule 144A / Regulation S private placement (Item 8.01, press release at Exhibit 99.2). Proceeds fund development and construction of a 150 MW critical IT load data center building at Delta Forge 1 in Boyce, Louisiana, leased to a subsidiary of Meta Platforms, repay in full any balance under the secured bridge loan facility entered into on November 20, 2026, fund the project accounts including the Debt Service Reserve Account, and pay fees and expenses.",
+    "accession": "0001493152-26-055548",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/0001493152-26-055548-index.htm",
+    "grade": "A"
+   },
+   {
     "date": "2026-11-24",
     "form": "8-K",
     "title": "Preferred equity commitment raised to $2,500M; new 150 MW hyperscaler lease; $300M bridge facility for Delta Forge 1",
     "detail": "Applied Digital raised the aggregate commitment under its Preferred Equity Purchase Agreement with B. Riley investors from $2,000M to $2,500M for its Series G Convertible Preferred Stock, leaving $1,035M of availability (Item 1.01, Exhibit 10.1 letter agreement dated November 24, 2026). Item 7.01 furnished two November 23, 2026 releases: an 18-year lease with an unnamed tier-one investment-grade hyperscaler for 150 MW, about $5,400M of base-term contracted revenue (about $12,700M with renewals), taking total contracted base-term lease revenue above $41,000M, with delivery from the first half of 2028; and the closing by an indirect subsidiary of a $300M senior secured bridge facility, a delayed draw term loan at SOFR plus 300 basis points with a 364-day maturity, funding construction of the Delta Forge 1 campus in Louisiana and secured by the project assets.",
     "accession": "0001493152-26-054002",
     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/0001493152-26-054002-index.htm",
+    "grade": "A"
+   }
+  ],
+  "spacex": [
+   {
+    "date": "2026-12-04",
+    "form": "8-K",
+    "title": "Master Equipment Lease Agreement with Apollo-managed lessor: GPU pods up to about $51.3B",
+    "detail": "Definitive Master Equipment Lease Agreement signed December 1, 2026 with an entity managed by an affiliate of Apollo Global Management. The lessor will acquire and lease GPU pods and related equipment for SpaceX data centers for an aggregate purchase price of up to approximately $51.3 billion. Tranches run about five years each at a weighted-average rate of approximately 8.28 percent; the financed-cost portion of rent totals approximately $43.6 billion, and SpaceX pays initial rent of 15 percent of each tranche (approximately $7.7 billion in total) before acquisition.",
+    "accession": "0001628280-26-077444",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/0001628280-26-077444-index.htm",
+    "grade": "A"
+   }
+  ],
+  "coreweave": [
+   {
+    "date": "2026-12-07",
+    "form": "424B2",
+    "title": "Equity and warrants offering: net proceeds about $2,960M",
+    "detail": "CoreWeave filed a preliminary prospectus supplement (under its December 7, 2026 automatic shelf, S-3ASR accession 0001628280-26-077535) offering 7,000,000 Class A shares and 43,000,000 pre-funded warrants, each unit with one detachable warrant, at a combined price of $60.00; the 50,000,000 detachable warrants are exercisable at $95.00 per share through December 19, 2031. Estimated net proceeds are about $2,960.4M excluding any warrant exercise proceeds, for general corporate purposes. This is permanent equity capital, not debt.",
+    "accession": "0001628280-26-077540",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/0001628280-26-077540-index.htm",
     "grade": "A"
    }
   ]
