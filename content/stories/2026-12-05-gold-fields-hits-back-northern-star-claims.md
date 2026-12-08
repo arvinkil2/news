@@ -1,15 +1,19 @@
 ---
-title: "Gold Fields hits back at Northern Star takeover claims"
+title: "Northern Star rejects Gold Fields sweetened bid as well short"
 date: 2026-12-05T16:07:50+04:00
-last_updated: 2026-12-05T16:07:50+04:00
+last_updated: 2026-12-07T19:04:48-05:00
 beats: ["mining"]
 regions: ["asia-pacific", "africa"]
 status: "story"
-lede: "Gold Fields said on Friday it had sought engagement with Northern Star at least three times since September 13, rejecting the target's claim that it made no effort to discuss its revised A$26.83 a share proposal."
-why_it_matters: "With activist Elliott Management pressing Northern Star to talk, the public dispute over process, not price, is now what stands between the parties and diligence on a deal that would create the world's second largest gold producer."
+lede: "Northern Star's board has unanimously rejected Gold Fields' revised proposal, now implying A$27.62 a share, calling it well short of the company's fundamental value and refusing due diligence access."
+why_it_matters: "The rejection closes the door on engagement at the current price, so Gold Fields must raise its offer, go hostile, or walk away from a deal that would create the world's second largest gold producer."
 featured: true
 evidence_grade: "B"
 sources:
+  - title: "'Well short': Northern Star rebuffs Gold Fields' sweetened bid"
+    publisher: "Australian Mining"
+    url: "https://www.australianmining.com.au/well-short-northern-star-rebuffs-gold-fields-sweetened-bid/"
+    published: "2026-12-08"
   - title: "Gold Fields hits back at Northern Star's takeover claims"
     publisher: "Mining.com"
     url: "https://www.mining.com/gold-fields-hits-back-at-northern-stars-takeover-claims/"
@@ -19,8 +23,13 @@ sources:
     url: "https://www.northernminer.com/news/gold-fields-hits-back-at-northern-stars-deal-claims/1003898670/"
     published: "2026-12-04"
 tags: []
-data_as_of: "Gold Fields statement of December 4, 2026 (Friday); revised proposal A$26.83 a share, cash component raised by A$3.6 billion on December 2."
+data_as_of: "Northern Star board statement of December 8, 2026 (Australia), as reported by Australian Mining; revised proposal A$9.75 cash a share plus 0.3125 Gold Fields shares, implying A$27.62 a share. Earlier: Gold Fields statement of December 4, 2026."
+update_bump: true
 ---
+
+## Latest
+
+Northern Star Resources has unanimously rejected Gold Fields' revised takeover proposal, with chairman Michael Ashforth saying the board's unanimous position is that it "continues to fall well short of recognising the fundamental value of Northern Star." The revised proposal added A$2.50 in cash, taking the cash component to A$9.75 a share alongside the unchanged exchange ratio of 0.3125 Gold Fields shares, implying A$27.62 a share. Northern Star described the proposal as "not sufficiently compelling," refused Gold Fields access to non-public information for due diligence, and said it will not engage further on the revised proposal, arguing that engagement would place significant demands on management while the company completes the KCGM expansion and ramp-up.
 
 Gold Fields has accused takeover target Northern Star Resources of making inaccurate claims about its efforts to engage, saying it sought meetings at least three times since September 13. Northern Star had said, in its response to the improved offer, that Gold Fields made no effort to discuss its intentions or propose alternative terms.
 
