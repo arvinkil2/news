@@ -19,6 +19,7 @@ data_as_of: "Dec 9, 7:11 AM ET"
 <p class="gm-method">10Y benchmark yield as of 2026-11-04 (Reserve Bank of Australia), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-tiktok-first-fined-australia-social-media-ban/">TikTok first company fined under Australia&#x27;s social media ban</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-08</span> <a href="/stories/2026-12-08-australia-business-conditions-weakest-since-gfc-nab/">Australia business conditions fall to weakest since financial crisis</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-australian-gold-output-falls-8-percent-september-quarter/">Australian gold output falls 8 percent in September quarter</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-albemarle-kemerton-lithium-plant-closure/">Albemarle will not restart Kemerton lithium plant in Australia</a></p>
@@ -26,5 +27,4 @@ data_as_of: "Dec 9, 7:11 AM ET"
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-rba-holds-cash-rate-4-85-percent/">Australia&#x27;s central bank holds cash rate at 4.85 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-australia-charges-man-china-foreign-interference/">Australia charges Sydney man over alleged spying for China</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-meta-removes-15-million-australia-under-16-accounts/">Meta removes 1.5 million Australian under-16 accounts in ban&#x27;s first year</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-03</span> <a href="/stories/2026-12-03-australia-gdp-september-quarter-mining-profits/">Australia grows 0.3 percent as mining profits jump</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
