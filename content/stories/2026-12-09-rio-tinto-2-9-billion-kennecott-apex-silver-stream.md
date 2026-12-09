@@ -20,7 +20,7 @@ sources:
     url: "https://im-mining.com/2026/12/09/rio-tinto-to-invest-2-9-billion-in-kennecott-copper-extension/"
     published: "2026-12-09"
 tags: []
-data_as_of: "Canadian Mining Journal and International Mining reports of December 9, 2026, both read in full in this run, reporting Rio Tinto's late Tuesday release and the Franco-Nevada streaming agreement. Developing item."
+data_as_of: "Canadian Mining Journal report of December 9, 2026, read in full in this run, reporting Rio Tinto's late Tuesday release and the Franco-Nevada streaming agreement; International Mining and the Northern Miner carried the same announcement. Developing item."
 update_bump: true
 ---
 
