@@ -1,7 +1,7 @@
 ---
 title: "CoreWeave launches $3 billion share and warrant offering"
 date: 2026-12-07T08:28:03-05:00
-last_updated: 2026-12-07T09:01:51-05:00
+last_updated: 2026-12-09T17:10:36-05:00
 beats: ["infra-deals"]
 regions: ["north-america"]
 status: "story"
@@ -14,6 +14,10 @@ sources:
     publisher: "CoreWeave, Inc., via SEC EDGAR"
     url: "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm"
     published: "2026-12-07"
+  - title: "CoreWeave, Inc. Form 8-K (accession 0001769628-26-000490)"
+    publisher: "CoreWeave, Inc., via SEC EDGAR"
+    url: "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm"
+    published: "2026-12-09"
   - title: "CoreWeave preliminary prospectus supplement, Form 424B2 (accession 0001628280-26-077540)"
     publisher: "CoreWeave, Inc., via SEC EDGAR"
     url: "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm"
@@ -24,6 +28,8 @@ update_bump: true
 ---
 
 ## Latest
+
+CoreWeave confirmed in a Form 8-K filed on December 9 that the offering closed that day, with net proceeds of about $2,960.4 million, matching the figure expected in the final prospectus supplement.
 
 CoreWeave filed the final prospectus supplement for the offering on Monday, confirming every term of the preliminary supplement unchanged: the same $60.00 unit price, the same share and warrant counts, the same $95.00 detachable warrant exercise price and the same expected net proceeds. The final supplement is no longer marked subject to completion.
 
