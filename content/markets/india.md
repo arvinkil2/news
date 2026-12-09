@@ -2,13 +2,13 @@
 title: "India"
 date: "2026-12-09"
 lede: "Benchmark index, country ETF, currency and sovereign yields for India, refreshed every 15 minutes."
-data_as_of: "Dec 9, 3:57 PM ET"
+data_as_of: "Dec 9, 4:15 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 9, 3:57 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 9, 4:15 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Nifty 50 (index)</td><td class="num">25,935 <span class="gm-sub-inline">as of 2026-12-08, stale</span></td><td class="num"><span class="up">+0.05%</span></td><td class="num"><span class="up">+0.16%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 5.1,21.4 10.1,20.5 15.2,23.8 20.2,20.7 25.3,18.6 30.3,22.0 35.4,15.8 40.4,9.6 45.5,19.4 50.5,9.2 55.6,7.8 60.6,13.8 65.7,2.0 70.7,7.6 75.8,12.4 80.8,12.9 85.9,11.8 90.9,7.0 96.0,6.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI India (INDA)</td><td class="num">$53.08 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="down">-0.28%</span></td><td class="num"><span class="up">+0.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.7 4.8,24.3 9.6,24.8 14.4,26.0 19.2,24.7 24.0,20.5 28.8,25.9 33.6,19.2 38.4,8.4 43.2,17.6 48.0,10.4 52.8,4.8 57.6,10.0 62.4,2.0 67.2,7.6 72.0,9.6 76.8,13.0 81.6,12.2 86.4,7.5 91.2,4.4 96.0,6.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI India (INDA)</td><td class="num">$53.09 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="down">-0.26%</span></td><td class="num"><span class="up">+0.55%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.7 4.8,24.3 9.6,24.8 14.4,26.0 19.2,24.7 24.0,20.5 28.8,25.9 33.6,19.2 38.4,8.4 43.2,17.6 48.0,10.4 52.8,4.8 57.6,10.0 62.4,2.0 67.2,7.6 72.0,9.6 76.8,13.0 81.6,12.2 86.4,7.5 91.2,4.4 96.0,6.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/INR</td><td class="num">92.43 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="up">+0.32%</span></td><td class="num"><span class="up">+0.11%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.0 4.4,5.5 8.7,5.8 13.1,8.5 17.5,4.4 21.8,2.0 26.2,5.3 30.5,11.2 34.9,11.3 39.3,13.3 43.6,20.8 48.0,17.9 52.4,19.2 56.7,26.0 61.1,23.5 65.5,17.0 69.8,25.6 74.2,22.5 78.5,17.0 82.9,25.9 87.3,17.2 91.6,20.1 96.0,23.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
