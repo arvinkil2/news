@@ -2,14 +2,14 @@
 title: "Germany"
 date: "2026-12-09"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Germany, refreshed every 15 minutes."
-data_as_of: "Dec 9, 8:12 AM ET"
+data_as_of: "Dec 9, 8:19 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 9, 8:12 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 9, 8:19 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>DAX (index)</td><td class="num">25,888 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="up">+0.50%</span></td><td class="num"><span class="up">+0.34%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.9 4.4,6.9 8.7,3.3 13.1,2.0 17.5,2.3 21.8,4.0 26.2,10.4 30.5,14.0 34.9,17.2 39.3,24.8 43.6,18.6 48.0,22.3 52.4,26.0 56.7,20.0 61.1,17.4 65.5,18.2 69.8,16.1 74.2,13.3 78.5,13.1 82.9,11.9 87.3,13.3 91.6,13.7 96.0,12.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>DAX (index)</td><td class="num">25,885 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="up">+0.49%</span></td><td class="num"><span class="up">+0.33%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.9 4.4,6.9 8.7,3.3 13.1,2.0 17.5,2.3 21.8,4.0 26.2,10.4 30.5,14.0 34.9,17.2 39.3,24.8 43.6,18.6 48.0,22.3 52.4,26.0 56.7,20.0 61.1,17.4 65.5,18.2 69.8,16.1 74.2,13.3 78.5,13.1 82.9,11.9 87.3,13.3 91.6,13.7 96.0,12.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Germany (EWG)</td><td class="num">$40.8700 <span class="gm-sub-inline">as of 2026-12-08</span></td><td class="num"><span class="up">+0.07%</span></td><td class="num"><span class="up">+1.11%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.2 4.8,2.4 9.6,2.0 14.4,3.3 19.2,2.7 24.0,6.4 28.8,10.4 33.6,14.4 38.4,19.6 43.2,26.0 48.0,20.3 52.8,20.4 57.6,20.3 62.4,17.6 67.2,19.5 72.0,18.2 76.8,17.5 81.6,17.4 86.4,17.5 91.2,15.6 96.0,15.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0889 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="up">+0.16%</span></td><td class="num"><span class="up">+0.28%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.4 4.4,2.0 8.7,5.1 13.1,9.5 17.5,12.1 21.8,13.6 26.2,15.1 30.5,15.4 34.9,16.7 39.3,16.8 43.6,16.7 48.0,20.4 52.4,17.3 56.7,16.8 61.1,16.7 65.5,19.0 69.8,21.9 74.2,23.4 78.5,24.2 82.9,26.0 87.3,25.5 91.6,22.6 96.0,21.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0886 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="up">+0.13%</span></td><td class="num"><span class="up">+0.25%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.4 4.4,2.0 8.7,5.1 13.1,9.5 17.5,12.1 21.8,13.6 26.2,15.1 30.5,15.4 34.9,16.7 39.3,16.8 43.6,16.7 48.0,20.4 52.4,17.3 56.7,16.8 61.1,16.7 65.5,19.0 69.8,21.9 74.2,23.4 78.5,24.2 82.9,26.0 87.3,25.5 91.6,22.6 96.0,21.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
