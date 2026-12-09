@@ -2,10 +2,10 @@
 title: "Canada"
 date: "2026-12-09"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Canada, refreshed every 15 minutes."
-data_as_of: "Dec 9, 8:53 AM ET"
+data_as_of: "Dec 9, 9:19 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 9, 8:53 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 9, 9:19 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/TSX Composite (index)</td><td class="num">35,425 <span class="gm-sub-inline">as of 2026-12-08</span></td><td class="num"><span class="up">+0.36%</span></td><td class="num"><span class="up">+1.24%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,4.0 9.1,2.3 13.7,4.3 18.3,4.5 22.9,7.3 27.4,10.3 32.0,15.8 36.6,19.8 41.1,26.0 45.7,19.4 50.3,20.3 54.9,18.7 59.4,16.9 64.0,13.8 68.6,13.0 73.1,12.7 77.7,9.7 82.3,9.2 86.9,9.3 91.4,10.5 96.0,9.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Canada (EWC)</td><td class="num">$58.73 <span class="gm-sub-inline">as of 2026-12-08</span></td><td class="num"><span class="up">+0.46%</span></td><td class="num"><span class="up">+1.45%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,4.7 9.6,4.0 14.4,5.3 19.2,5.4 24.0,8.8 28.8,11.0 33.6,16.7 38.4,20.6 43.2,26.0 48.0,20.8 52.8,20.0 57.6,18.1 62.4,14.7 67.2,15.2 72.0,14.2 76.8,10.9 81.6,11.3 86.4,10.4 91.2,11.9 96.0,10.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -13,9 +13,9 @@ data_as_of: "Dec 9, 8:53 AM ET"
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>10Y benchmark yield</td><td class="num">3.75 <span class="unit">%</span></td><td class="num"><span class="down">-2.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+5.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.0 3.3,6.0 6.6,2.0 9.9,5.0 13.2,11.0 16.6,15.0 19.9,12.0 23.2,19.0 26.5,22.0 29.8,24.0 33.1,26.0 36.4,17.0 39.7,11.0 43.0,4.0 46.3,8.0 49.7,8.0 53.0,9.0 56.3,8.0 59.6,20.0 62.9,21.0 66.2,22.0 69.5,24.0 72.8,25.0 76.1,20.0 79.4,19.0 82.8,10.0 86.1,5.0 89.4,5.0 92.7,12.0 96.0,14.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">3.71 <span class="unit">%</span></td><td class="num"><span class="down">-4.0</span> <span class="unit">bp</span></td><td class="num"><span class="down">-8.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.0 3.3,2.0 6.6,5.0 9.9,11.0 13.2,15.0 16.6,12.0 19.9,19.0 23.2,22.0 26.5,24.0 29.8,26.0 33.1,17.0 36.4,11.0 39.7,4.0 43.0,8.0 46.3,8.0 49.7,9.0 53.0,8.0 56.3,20.0 59.6,21.0 62.9,22.0 66.2,24.0 69.5,25.0 72.8,20.0 76.1,19.0 79.4,10.0 82.8,5.0 86.1,5.0 89.4,12.0 92.7,14.0 96.0,18.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-12-07 (Bank of Canada), the publisher's latest daily observation.</p>
+<p class="gm-method">10Y benchmark yield as of 2026-12-08 (Bank of Canada), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-canada-merchandise-trade-surplus-narrows-october/">Canada&#x27;s merchandise trade surplus narrows to $4.5 billion in October</a></p>
