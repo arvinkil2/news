@@ -2,12 +2,12 @@
 title: "Saudi Arabia"
 date: "2026-12-09"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 9, 9:50 AM ET"
+data_as_of: "Dec 9, 10:02 AM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 9, 9:50 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 9, 10:02 AM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$35.4200 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="down">-0.28%</span></td><td class="num"><span class="down">-0.81%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.3 4.6,12.1 9.1,3.6 13.7,2.0 18.3,4.2 22.9,7.5 27.4,5.8 32.0,11.7 36.6,20.0 41.1,23.4 45.7,23.6 50.3,26.0 54.9,24.2 59.4,24.5 64.0,14.6 68.6,13.0 73.1,9.7 77.7,8.4 82.3,10.4 86.9,12.4 91.4,13.2 96.0,15.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$35.3800 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="down">-0.39%</span></td><td class="num"><span class="down">-0.92%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.3 4.6,12.1 9.1,3.6 13.7,2.0 18.3,4.2 22.9,7.5 27.4,5.8 32.0,11.7 36.6,20.0 41.1,23.4 45.7,23.6 50.3,26.0 54.9,24.2 59.4,24.5 64.0,14.6 68.6,13.0 73.1,9.7 77.7,8.4 82.3,10.4 86.9,12.4 91.4,13.2 96.0,15.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.7535 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="down">-3.46%</span></td><td class="num"><span class="down">-3.02%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.3 4.4,21.9 8.7,21.8 13.1,21.2 17.5,15.7 21.8,2.2 26.2,21.7 30.5,22.1 34.9,24.1 39.3,23.6 43.6,23.8 48.0,25.2 52.4,24.0 56.7,23.8 61.1,24.0 65.5,21.9 69.8,21.9 74.2,22.0 78.5,22.5 82.9,23.0 87.3,26.0 91.6,24.8 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
