@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "An assistant to President Donald Trump emailed Federal Reserve governors over the weekend demanding lower interest rates, days before a decision at which the Fed is widely expected to raise its policy rate by a quarter point."
 why_it_matters: "Direct White House contact with Fed governors inside the pre-meeting blackout period is an escalation of Trump's pressure campaign and lands hours before Chair Kevin Warsh's first expected hike."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts"

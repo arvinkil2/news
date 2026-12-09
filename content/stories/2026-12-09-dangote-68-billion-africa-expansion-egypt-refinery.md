@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Dangote Industries plans to invest at least $68 billion by 2030 across Africa, including a new 700,000 barrel a day refinery in Egypt and a doubling of its Lagos refinery to 1.4 million barrels a day, senior executives said on Tuesday."
 why_it_matters: "More than two thirds of the programme is refining, which would extend the Lagos refinery's reshaping of West African fuel supply across the continent, funded mostly from the group's own cash a week after its refinery listing in Africa's biggest initial public offering to date."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "Dangote plans $68 billion Africa expansion, including Egypt refinery"

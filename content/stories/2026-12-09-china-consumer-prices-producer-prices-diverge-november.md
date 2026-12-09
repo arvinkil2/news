@@ -9,7 +9,7 @@ developing: true
 update_bump: true
 lede: "China's consumer prices rose 0.6 percent in November from a year earlier and fell 0.2 percent on the month, while producer prices rose 5.3 percent year on year, the National Bureau of Statistics said."
 why_it_matters: "The split between near-flat consumer inflation and a 5.3 percent rise in factory-gate prices, led by mining and energy, shows price pressure building upstream in China without reaching households, whose food prices fell 3.7 percent."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "Consumer prices rose 0.6 percent year on year in November 2026"

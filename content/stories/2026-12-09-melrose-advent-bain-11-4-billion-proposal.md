@@ -9,7 +9,7 @@ developing: true
 update_bump: true
 lede: "Melrose Industries has received a conditional proposal from an Advent International and Bain Capital consortium worth up to 705.4 pence a share, valuing the GKN Aerospace owner at about 8.79 billion pounds, and its board said it would be minded to recommend a firm offer on those terms."
 why_it_matters: "A firm offer would take one of Britain's largest aerospace suppliers private in an 11.44 billion dollar deal, and the board's early support, plus access to confirmatory due diligence, makes a formal bid by the January 6 deadline more likely than a walk-away."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "Possible Offer for Melrose Industries PLC"
