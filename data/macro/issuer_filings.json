@@ -300,6 +300,15 @@
   ],
   "applied-digital": [
    {
+    "date": "2026-12-08",
+    "form": "8-K",
+    "title": "APLD ComputeCo 4 prices $1,490M of 8.500% senior secured notes due 2031 at 95.607%",
+    "detail": "Applied Digital's subsidiary APLD ComputeCo 4 LLC priced $1,490M aggregate principal of 8.500% senior secured notes due 2031 at an issue price of 95.607% in a Rule 144A / Regulation S offering (Item 8.01, press release at Exhibit 99.1). The offering is expected to close on or around December 11, 2026. Proceeds fund development and construction of the 150 MW critical IT load building at Delta Forge 1 in Boyce, Louisiana, leased to a subsidiary of Meta Platforms, repay in full any balance under the secured bridge loan facility entered into on November 20, 2026, fund the project accounts including the Debt Service Reserve Account, and pay fees and expenses.",
+    "accession": "0001493152-26-055870",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/0001493152-26-055870-index.htm",
+    "grade": "A"
+   },
+   {
     "date": "2026-12-07",
     "form": "8-K",
     "title": "APLD ComputeCo 4 to offer $1,490M senior secured notes due 2031 for Delta Forge 1 (Meta-leased)",
