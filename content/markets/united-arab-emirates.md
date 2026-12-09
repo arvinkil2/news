@@ -2,12 +2,12 @@
 title: "United Arab Emirates"
 date: "2026-12-09"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Arab Emirates, refreshed every 15 minutes."
-data_as_of: "Dec 9, 11:50 AM ET"
+data_as_of: "Dec 9, 12:02 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 9, 11:50 AM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 9, 12:02 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>iShares MSCI UAE (UAE)</td><td class="num">$23.0000 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="up">+0.26%</span></td><td class="num"><span class="up">+0.52%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,25.2 9.1,23.1 13.7,18.7 18.3,20.4 22.9,20.8 27.4,18.6 32.0,17.9 36.6,20.7 41.1,21.4 45.7,16.8 50.3,14.0 54.9,10.3 59.4,9.2 64.0,5.2 68.6,4.4 73.1,3.1 77.7,2.1 82.3,3.5 86.9,2.2 91.4,2.5 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI UAE (UAE)</td><td class="num">$23.0300 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="up">+0.39%</span></td><td class="num"><span class="up">+0.66%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,25.2 9.1,23.1 13.7,18.8 18.3,20.5 22.9,20.8 27.4,18.7 32.0,18.0 36.6,20.7 41.1,21.4 45.7,16.9 50.3,14.2 54.9,10.5 59.4,9.4 64.0,5.4 68.6,4.6 73.1,3.3 77.7,2.4 82.3,3.8 86.9,2.4 91.4,2.8 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/AED</td><td class="num">3.6725 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="down">-0.03%</span></td><td class="num"><span class="down">-0.03%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,26.0 8.7,26.0 13.1,26.0 17.5,26.0 21.8,26.0 26.2,26.0 30.5,26.0 34.9,26.0 39.3,2.0 43.6,26.0 48.0,26.0 52.4,26.0 56.7,26.0 61.1,26.0 65.5,26.0 69.8,26.0 74.2,26.0 78.5,2.0 82.9,2.0 87.3,26.0 91.6,26.0 96.0,8.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
