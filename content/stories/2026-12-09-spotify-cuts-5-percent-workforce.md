@@ -1,3 +1,4 @@
+---
 title: "Spotify cuts 5 percent of workforce, about 400 jobs"
 date: 2026-12-09T05:41:17-05:00
 last_updated: 2026-12-09T05:41:17-05:00
