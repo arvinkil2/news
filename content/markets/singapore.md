@@ -2,10 +2,10 @@
 title: "Singapore"
 date: "2026-12-09"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Singapore, refreshed every 15 minutes."
-data_as_of: "Dec 8, 11:19 PM ET"
+data_as_of: "Dec 8, 11:23 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 8, 11:19 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 8, 11:23 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Straits Times (index)</td><td class="num">4,896 <span class="gm-sub-inline">as of 2026-12-09</span></td><td class="num"><span class="down">-0.91%</span></td><td class="num"><span class="down">-1.55%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.9 4.6,2.0 9.1,2.4 13.7,5.5 18.3,8.5 22.9,13.0 27.4,16.3 32.0,14.8 36.6,21.1 41.1,22.4 45.7,22.1 50.3,23.8 54.9,21.9 59.4,19.9 64.0,20.3 68.6,19.7 73.1,21.3 77.7,18.7 82.3,19.1 86.9,23.2 91.4,23.3 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Singapore (EWS)</td><td class="num">$28.0200 <span class="gm-sub-inline">as of 2026-12-08</span></td><td class="num"><span class="up">+0.18%</span></td><td class="num"><span class="down">-1.62%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.8 4.8,3.2 9.6,2.0 14.4,3.9 19.2,5.1 24.0,10.0 28.8,14.0 33.6,17.1 38.4,19.5 43.2,26.0 48.0,20.3 52.8,23.0 57.6,23.3 62.4,19.5 67.2,20.8 72.0,20.0 76.8,20.3 81.6,19.9 86.4,21.2 91.2,24.5 96.0,24.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
