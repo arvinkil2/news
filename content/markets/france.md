@@ -2,10 +2,10 @@
 title: "France"
 date: "2026-12-09"
 lede: "Benchmark index, country ETF, currency and sovereign yields for France, refreshed every 15 minutes."
-data_as_of: "Dec 8, 8:06 PM ET"
+data_as_of: "Dec 8, 8:10 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 8, 8:06 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 8, 8:10 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>CAC 40 (index)</td><td class="num">8,347 <span class="gm-sub-inline">as of 2026-12-07, stale</span></td><td class="num"><span class="down">-0.01%</span></td><td class="num"><span class="up">+2.41%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.4 4.8,6.9 9.6,4.0 14.4,2.4 19.2,2.0 24.0,2.9 28.8,10.3 33.6,14.1 38.4,17.7 43.2,26.0 48.0,19.6 52.8,19.9 57.6,23.1 62.4,16.2 67.2,13.6 72.0,13.9 76.8,10.2 81.6,2.5 86.4,2.2 91.2,3.2 96.0,3.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI France (EWQ)</td><td class="num">$43.3200 <span class="gm-sub-inline">as of 2026-12-07, stale</span></td><td class="num"><span class="up">+0.77%</span></td><td class="num"><span class="up">+2.48%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.3 5.1,2.0 10.1,3.4 15.2,4.3 20.2,3.8 25.3,7.1 30.3,10.6 35.4,14.4 40.4,18.6 45.5,26.0 50.5,20.3 55.6,17.6 60.6,16.5 65.7,15.0 70.7,15.7 75.8,14.6 80.8,9.8 85.9,9.8 90.9,10.4 96.0,8.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
