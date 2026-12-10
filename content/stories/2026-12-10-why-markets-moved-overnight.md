@@ -1,22 +1,30 @@
 ---
 title: "Why markets are moving today"
 date: 2026-12-10T15:13:40+03:00
-last_updated: 2026-12-10T20:36:31+03:00
+last_updated: 2026-12-10T17:22:32-05:00
+regions: ["north-america", "global"]
 kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "Equities and miners sold off at midday while natural gas jumped 7.4 percent and wheat rose 5.8 percent, a split tape the day after the Fed's rate hike and a soft November CPI print."
-why_it_matters: "The falls in equities and miners, against bid grains and gas and a firmer dollar, show a market taking risk down after the hike even though headline inflation fell, because core prices are still up 2.9 percent on the year."
+lede: "US stocks closed sharply lower on Thursday, the Dow down 1,586.58 points or 3.1 percent to 49,148.59, the S&P 500 down 2.9 percent and the Nasdaq down 3.0 percent, as the Fed's signal of more rate hikes met fresh doubt over AI data centre financing."
+why_it_matters: "The selloff, the Dow's worst day since November 5, puts the S&P 500 close to a 10 percent fall from its record and links the two risks now driving markets: borrowing costs still rising into 3.7 percent inflation, and an AI building programme whose financing depends on those same borrowing costs."
 evidence_grade: "B"
 sources:
   - title: "Yahoo Finance market data"
     publisher: "Yahoo Finance"
     url: "https://finance.yahoo.com"
     published: "2026-12-10"
+  - title: "Dow Tumbles 1,500+ Thursday"
+    publisher: "Baystreet.ca"
+    url: "https://baystreet.ca/amp/articles/market_updates_us.aspx?id=15610"
+    published: "2026-12-10"
 tags: []
-data_as_of: "Midday December 10, 2026"
+data_as_of: "Closing prices for December 10, 2026, from the Baystreet.ca close report read in full; midday figures below are the earlier Yahoo Finance snapshot. Updated with the close."
+update_bump: true
 ---
+
+**Latest:** US stocks fell sharply into the close on Thursday. The Dow Jones Industrial Average plunged 1,586.58 points, or 3.1 percent, to 49,148.59, its worst day since November 5, the S&P 500 fell 211.53 points, or 2.9 percent, to 7,046.54, and the Nasdaq Composite fell 729.04 points, or 3.0 percent, to 23,334.34. Two worries combined: the Federal Reserve, which raised its policy rate a quarter point on Wednesday to a range of 4.00 to 4.25 percent, indicated at least two more increases in 2027, and Nscale halted construction on its West Virginia data centre campus linked to Anthropic, saying it needed to secure funding, which weighed on Caterpillar, down more than 6 percent, and on chipmakers, with Nvidia down about 5 percent, Advanced Micro Devices down 6 percent and Intel down 7 percent. November consumer prices fell 0.1 percent on the month but were up 3.7 percent on the year, in line with expectations, giving the Fed no reason to change course. The 10-year Treasury yield eased to 4.93 percent from 4.96 percent, oil lost 36 cents to 81.65 dollars a barrel and gold fell 80.10 dollars to 3,721.90 dollars an ounce.
 
 Natural gas was the day's biggest mover, up 7.4 percent to 3.92 dollars per mmBtu, extending its weekly gain to 7.08 percent. No story in today's reporting explains the jump; today's commodities roundup had recorded gas falling at the previous close, so the move is a midday reversal with no confirmed catalyst in today's reporting.
 
