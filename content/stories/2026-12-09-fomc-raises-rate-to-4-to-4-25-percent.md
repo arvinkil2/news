@@ -1,7 +1,7 @@
 ---
 title: "Fed raises rate to 4 to 4.25 percent, projects a higher path in 2027"
 date: 2026-12-09T15:41:25-05:00
-last_updated: 2026-12-09T15:41:25-05:00
+last_updated: 2026-12-09T19:22:28-05:00
 update_bump: true
 beats: ["rates"]
 regions: ["north-america"]
@@ -19,9 +19,15 @@ sources:
     publisher: "Federal Reserve"
     url: "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
     published: "2026-12-09"
+  - title: "Trump blasts Fed for trying to 'kill' the economy"
+    publisher: "The Hill"
+    url: "https://thehill.com/homenews/administration/6270191-trump-slams-fed-rate-hike/"
+    published: "2026-12-09"
 tags: []
-data_as_of: "Federal Reserve FOMC statement and Summary of Economic Projections released at 2:00 p.m. EST on December 9, 2026, both read in full from federalreserve.gov in this run. Expectations going in are from this site's pre-meeting calendar pricing of roughly 90 percent for a 25 basis point hike."
+data_as_of: "Federal Reserve FOMC statement and Summary of Economic Projections released at 2:00 p.m. EST on December 9, 2026, both read in full from federalreserve.gov in this run. Expectations going in are from this site's pre-meeting calendar pricing of roughly 90 percent for a 25 basis point hike. Latest paragraph: The Hill's report of December 9, 2026 on President Trump's Truth Social post reacting to the decision, read in full via the browser route after the direct fetch was blocked."
 ---
+
+Latest: President Trump attacked the decision in a Truth Social post on Wednesday evening, his first reaction to the move. He wrote that the Federal Reserve is "doing everything possible to kill the potentially Greatest Economy in the History of America," argued that the Committee should have lowered rates instead and used the interest-cost saving to pay down debt, and said the Fed has the inflation "yips." The post follows a weekend pressure campaign in which a Trump aide emailed Board governors demanding cuts, reported by CNBC and covered separately in this edition, and the unanimous vote gave that campaign nothing.
 
 The Federal Open Market Committee raised the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent at the close of its December 8 to 9 meeting. The statement was approved by a 12 to 0 vote. The Committee said it is continuing its policy of maintaining ample reserves in the banking system.
 
