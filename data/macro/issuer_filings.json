@@ -340,6 +340,15 @@
   ],
   "coreweave": [
    {
+    "date": "2026-12-09",
+    "form": "8-K",
+    "title": "Equity and warrants offering closes: net proceeds $2,960.4M",
+    "detail": "CoreWeave's underwritten offering priced on December 7 closed on December 9, 2026: 7,000,000 Class A shares and 43,000,000 pre-funded warrants, each with one detachable warrant, at a combined public price of $60.00; net proceeds were about $2,960.4M after underwriting discounts and estimated expenses. The 50,000,000 detachable warrants are exercisable at $95.00 per share through December 19, 2031 under warrant agreements dated December 9, 2026 with Computershare as warrant agent. This is permanent equity capital, not debt.",
+    "accession": "0001769628-26-000490",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/0001769628-26-000490-index.htm",
+    "grade": "A"
+   },
+   {
     "date": "2026-12-07",
     "form": "424B2",
     "title": "Equity and warrants offering: net proceeds about $2,960M",
