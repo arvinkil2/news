@@ -1,7 +1,7 @@
 ---
 title: "Nscale pauses West Virginia AI campus work over financing delays"
 date: 2026-12-09T21:23:25-05:00
-last_updated: 2026-12-09T21:23:25-05:00
+last_updated: 2026-12-10T11:05:37-05:00
 beats: ["infra-deals"]
 regions: ["north-america"]
 status: "developing"
@@ -15,10 +15,16 @@ sources:
     publisher: "Reuters, via Investing.com"
     url: "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
     published: "2026-12-09"
+  - title: "UK firm Nscale halts work on Anthropic datacentre amid financing pressures"
+    publisher: "The Guardian"
+    url: "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+    published: "2026-12-10"
 tags: []
-data_as_of: "Reuters reporting published December 9, 2026, read in full. Single wire source, evidence grade C. The report gives no campus capacity, total project cost or financing shortfall figure."
+data_as_of: "Reuters reporting published December 9, 2026, read in full; updated December 10, 2026 with The Guardian's report of the same day, read in full, which adds the November SEC filing detail on the Nvidia loans and the Essex position. Evidence grade C."
 update_bump: true
 ---
+
+Latest: The Guardian reported on Thursday that a November SEC filing shows Nscale agreed a $1 billion loan from Nvidia in September and was anticipating a further $1 billion, which has not materialised, and that Nvidia holds more than 5 percent of Nscale's shares. The paper also reported that Microsoft dropped its contract to rent capacity from the supercomputer Nscale is building in Essex several months ago, leaving Nscale to fund a development projected to cost more than £1 billion without a major client.
 
 Nvidia backed Nscale said on Wednesday that it was beginning to ramp down construction at its Monarch Compute Campus in West Virginia, with work pausing in stages rather than through an immediate sitewide shutdown. Full financing for the campus is not yet secured and current market conditions are making it take longer, the company said, and a spokesperson said construction is expected to resume after financing closes, which the company anticipates in the first quarter of 2027.
 
