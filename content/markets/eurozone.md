@@ -2,14 +2,14 @@
 title: "Eurozone"
 date: "2026-12-10"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Eurozone, refreshed every 15 minutes."
-data_as_of: "Dec 10, 1:38 PM ET"
+data_as_of: "Dec 10, 1:53 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 10, 1:38 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 10, 1:53 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>EURO STOXX 50 (index)</td><td class="num">6,121 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-1.44%</span></td><td class="num"><span class="down">-1.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.4 4.4,2.3 8.7,2.0 13.1,2.6 17.5,4.4 21.8,10.9 26.2,13.6 30.5,15.6 34.9,23.7 39.3,17.4 43.6,20.8 48.0,26.0 52.4,20.3 56.7,16.7 61.1,16.6 65.5,14.4 69.8,11.0 74.2,10.5 78.5,11.4 82.9,12.0 87.3,12.7 91.6,11.0 96.0,15.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>SPDR EURO STOXX 50 (FEZ)</td><td class="num">$62.56 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-3.04%</span></td><td class="num"><span class="down">-2.46%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.2 4.6,2.0 9.1,3.7 13.7,3.3 18.3,7.7 22.9,11.4 27.4,14.6 32.0,18.9 36.6,26.0 41.1,19.4 45.7,19.4 50.3,20.5 54.9,17.3 59.4,18.5 64.0,17.6 68.6,15.3 73.1,15.2 77.7,16.6 82.3,14.4 86.9,14.7 91.4,13.7 96.0,21.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0789 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-0.71%</span></td><td class="num"><span class="down">-0.51%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,4.9 8.7,9.0 13.1,11.5 17.5,12.9 21.8,14.4 26.2,14.7 30.5,15.9 34.9,16.0 39.3,15.9 43.6,19.4 48.0,16.4 52.4,16.0 56.7,15.9 61.1,18.0 65.5,20.8 69.8,22.2 74.2,23.0 78.5,24.7 82.9,24.2 87.3,21.5 91.6,21.7 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>SPDR EURO STOXX 50 (FEZ)</td><td class="num">$62.58 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-3.01%</span></td><td class="num"><span class="down">-2.44%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.2 4.6,2.0 9.1,3.7 13.7,3.3 18.3,7.7 22.9,11.4 27.4,14.6 32.0,18.9 36.6,26.0 41.1,19.4 45.7,19.4 50.3,20.5 54.9,17.3 59.4,18.5 64.0,17.6 68.6,15.3 73.1,15.2 77.7,16.6 82.3,14.4 86.9,14.7 91.4,13.7 96.0,21.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0790 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-0.70%</span></td><td class="num"><span class="down">-0.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,4.9 8.7,9.1 13.1,11.6 17.5,12.9 21.8,14.4 26.2,14.7 30.5,15.9 34.9,16.0 39.3,15.9 43.6,19.4 48.0,16.4 52.4,16.0 56.7,15.9 61.1,18.1 65.5,20.8 69.8,22.2 74.2,23.0 78.5,24.7 82.9,24.2 87.3,21.5 91.6,21.8 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
