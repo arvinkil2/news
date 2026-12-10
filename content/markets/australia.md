@@ -2,14 +2,14 @@
 title: "Australia"
 date: "2026-12-10"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Australia, refreshed every 15 minutes."
-data_as_of: "Dec 10, 12:08 PM ET"
+data_as_of: "Dec 10, 12:21 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 10, 12:08 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 10, 12:21 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/ASX 200 (index)</td><td class="num">9,096 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="up">+0.13%</span></td><td class="num"><span class="down">-0.28%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.3 4.4,2.4 8.7,2.6 13.1,5.2 17.5,6.8 21.8,13.3 26.2,15.8 30.5,19.5 34.9,25.1 39.3,26.0 43.6,19.7 48.0,21.1 52.4,18.2 56.7,15.3 61.1,11.5 65.5,8.6 69.8,5.9 74.2,3.6 78.5,2.0 82.9,2.8 87.3,3.1 91.6,5.1 96.0,4.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Australia (EWA)</td><td class="num">$27.8200 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-2.23%</span></td><td class="num"><span class="down">-3.02%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,2.1 9.1,3.8 13.7,4.9 18.3,9.4 22.9,13.2 27.4,16.8 32.0,21.9 36.6,26.0 41.1,21.6 45.7,21.0 50.3,20.3 54.9,15.7 59.4,15.3 64.0,12.3 68.6,7.9 73.1,8.5 77.7,8.6 82.3,8.8 86.9,10.7 91.4,10.6 96.0,16.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>AUD/USD</td><td class="num">0.6529 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-0.73%</span></td><td class="num"><span class="down">-1.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,5.1 8.7,6.8 13.1,9.0 17.5,10.7 21.8,13.3 26.2,13.1 30.5,14.7 34.9,18.2 39.3,19.1 43.6,19.8 48.0,19.6 52.4,19.9 56.7,19.4 61.1,18.7 65.5,20.8 69.8,20.2 74.2,19.4 78.5,20.4 82.9,22.5 87.3,22.9 91.6,23.1 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Australia (EWA)</td><td class="num">$27.8100 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-2.26%</span></td><td class="num"><span class="down">-3.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,2.1 9.1,3.8 13.7,4.9 18.3,9.4 22.9,13.2 27.4,16.8 32.0,21.9 36.6,26.0 41.1,21.6 45.7,21.0 50.3,20.3 54.9,15.7 59.4,15.3 64.0,12.3 68.6,7.9 73.1,8.5 77.7,8.6 82.3,8.8 86.9,10.7 91.4,10.6 96.0,16.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>AUD/USD</td><td class="num">0.6530 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-0.72%</span></td><td class="num"><span class="down">-1.60%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,5.1 8.7,6.8 13.1,9.0 17.5,10.7 21.8,13.3 26.2,13.1 30.5,14.8 34.9,18.3 39.3,19.2 43.6,19.9 48.0,19.6 52.4,20.0 56.7,19.5 61.1,18.8 65.5,20.8 69.8,20.3 74.2,19.5 78.5,20.5 82.9,22.6 87.3,22.9 91.6,23.1 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
