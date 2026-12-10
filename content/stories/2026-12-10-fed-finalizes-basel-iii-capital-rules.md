@@ -1,7 +1,7 @@
 ---
 title: "US regulators finalize Basel III rules, cutting big-bank capital"
 date: 2026-12-10T11:47:33-05:00
-last_updated: 2026-12-10T11:47:33-05:00
+last_updated: 2026-12-10T14:03:19-05:00
 beats: ["rates"]
 regions: ["north-america"]
 status: "story"
@@ -10,6 +10,10 @@ why_it_matters: "The final rules close a fight that began with a 2023 proposal t
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system"
+    publisher: "Federal Reserve Board, Federal Deposit Insurance Corporation and Office of the Comptroller of the Currency"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    published: "2026-12-10"
   - title: "Wall Street banks set to win capital relief as Fed finalizes overhaul"
     publisher: "Reuters"
     url: "https://www.investing.com/news/stock-market-news/wall-street-banks-set-to-win-capital-relief-as-fed-finalizes-overhaul-5078810"
@@ -23,9 +27,13 @@ sources:
     url: "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1"
     published: "2026-12-10"
 tags: []
-data_as_of: "Reuters report of December 10, 2026 by Pete Schroeder, read in full through the estate browser route after the direct fetch was blocked, and Bloomberg News reporting of December 10, 2026 citing the Federal Reserve's own memo and fact sheet figures. The Federal Reserve's press release itself had not been read directly when this story was written; the capital estimates, the January 1, 2028 effective date and Vice Chair Bowman's statement are the Fed's as reported by Reuters and Bloomberg. The reported 4 to 3 vote tally rests on wire and aggregator reporting of the board meeting, not on the Fed's published vote record."
+data_as_of: "The agencies' joint press release of December 10, 2026 (Federal Reserve release bcreg20261210a), read in full in this update; it confirms the final rule, the second final rule on the systemic risk surcharge, the January 1, 2028 effective date and the agencies' expectation of a modest capital decrease for large banks and a moderate decrease for smaller banks. The percentage capital estimates and Vice Chair Bowman's statement are the Fed's as reported by Reuters (December 10, 2026, by Pete Schroeder, read in full through the estate browser route) and Bloomberg News reporting of December 10, 2026. The reported 4 to 3 vote tally rests on wire and aggregator reporting of the board meeting, not on the Fed's published vote record."
 update_bump: true
 ---
+
+## Latest
+
+The agencies' joint release, published after this story first appeared, confirms the package in their own words: the rule streamlines the framework, has the largest banks use one set of risk-based calculations instead of two, requires banks with $100 billion or more in assets to reflect unrealized gains and losses on certain securities in regulatory capital subject to a transition, and reduces disincentives for mortgage lending. A second final rule issued the same day recalibrates how systemic risk is measured for the surcharge on the largest bank holding companies. The agencies say large banks have more than doubled their pre-crisis capital, an increase of more than $1 trillion, and that they expect requirements to fall modestly for large banks and moderately for smaller banks.
 
 US bank regulators finalized the Basel III capital rules on Thursday, completing the American version of the post-crisis framework and reversing the direction of the 2023 proposal that would have raised requirements sharply. The Federal Reserve Board voted 4 to 3 to adopt the package, according to wire reports of the open meeting, with Governors Michael Barr and Lisa Cook and Vice Chair Philip Jefferson dissenting.
 
