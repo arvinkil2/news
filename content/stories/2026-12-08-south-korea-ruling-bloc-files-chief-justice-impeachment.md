@@ -1,7 +1,7 @@
 ---
 title: "South Korea ruling bloc files impeachment motion against chief justice"
 date: 2026-12-08T22:41:42-05:00
-last_updated: 2026-12-08T22:41:42-05:00
+last_updated: 2026-12-09T22:44:20-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -19,10 +19,16 @@ sources:
     publisher: "Seoul Economic Daily"
     url: "https://en.sedaily.com/politics/2026/12/09/five-liberal-parties-file-impeachment-motion-against-chief"
     published: "2026-12-09"
+  - title: "National Assembly to hold plenary session at 4 p.m.; vote scheduled on impeachment motion against Jo Hee-de"
+    publisher: "Yonhap News Agency"
+    url: "https://www.yna.co.kr/view/AKR20261210104900001"
+    published: "2026-12-10"
 tags: []
-data_as_of: "Aju Press report of December 9, 2026, read in full in this run, corroborated by the Seoul Economic Daily's December 9 report of the joint filing and its six grounds; this site covered the drafting stage on November 26. Developing item."
+data_as_of: "Aju Press report of December 9, 2026, read in full in this run, corroborated by the Seoul Economic Daily's December 9 report of the joint filing and its six grounds; this site covered the drafting stage on November 26. Updated December 10 with Yonhap News Agency's report of December 10, 2026 (in Korean, read in full via the browser route after the direct fetch was blocked) that the vote is scheduled for the 4 p.m. plenary session that day. Developing item."
 update_bump: true
 ---
+
+Latest: The National Assembly will vote on the motion at a plenary session at 4 p.m. on Thursday, December 10, Yonhap reported. The motion was reported to the plenary at about 3 p.m. on December 9, and under the Assembly's rules it is automatically discarded if it is not voted on within 24 to 72 hours of being reported. People Power Party lawmakers ended a sit-in protest against the impeachment on December 9, surrounding a party colleague who was filibustering the motion.
 
 South Korea's ruling Democratic Party and four minor parties submitted an impeachment motion against Supreme Court Chief Justice Jo Hee-de on Wednesday, December 9, the first attempt to impeach a chief justice since a 1985 motion against Yu Tae-heung was voted down. The motion, running to roughly 260 pages, cites six grounds including failure to defend judicial authority during the December 3 emergency martial law declaration and the unusual handling of President Lee Jae-myung's election law case.
 
