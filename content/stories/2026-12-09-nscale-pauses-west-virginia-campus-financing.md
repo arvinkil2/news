@@ -1,0 +1,25 @@
+---
+title: "Nscale pauses West Virginia AI campus work over financing delays"
+date: 2026-12-09T21:23:25-05:00
+last_updated: 2026-12-09T21:23:25-05:00
+beats: ["infra-deals"]
+regions: ["north-america"]
+status: "developing"
+developing: true
+lede: "Nscale is ramping down construction at its Monarch Compute Campus in West Virginia in stages, pausing work while it secures full financing for the site, and expects building to resume once financing closes, which it anticipates in the first quarter of 2027."
+why_it_matters: "The campus carries a reported $45 billion Anthropic compute deal from August, so a financing pause at one of the largest neocloud builds is a direct read on how much scrutiny debt funded AI infrastructure now faces."
+featured: false
+evidence_grade: "C"
+sources:
+  - title: "Nscale to temporarily pause work at West Virginia AI campus over financing delays"
+    publisher: "Reuters, via Investing.com"
+    url: "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+    published: "2026-12-09"
+tags: []
+data_as_of: "Reuters reporting published December 9, 2026, read in full. Single wire source, evidence grade C. The report gives no campus capacity, total project cost or financing shortfall figure."
+update_bump: true
+---
+
+Nvidia backed Nscale said on Wednesday that it was beginning to ramp down construction at its Monarch Compute Campus in West Virginia, with work pausing in stages rather than through an immediate sitewide shutdown. Full financing for the campus is not yet secured and current market conditions are making it take longer, the company said, and a spokesperson said construction is expected to resume after financing closes, which the company anticipates in the first quarter of 2027.
+
+The pause lands on a site with a large committed tenant: in August, Anthropic struck a $45 billion deal to rent AI cloud computing power from Nscale's West Virginia campus, Reuters reported. The company is also reported to be considering delaying its planned $35 billion US stock market listing until 2027.
