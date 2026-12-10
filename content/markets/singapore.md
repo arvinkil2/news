@@ -2,14 +2,14 @@
 title: "Singapore"
 date: "2026-12-10"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Singapore, refreshed every 15 minutes."
-data_as_of: "Dec 10, 5:38 PM ET"
+data_as_of: "Dec 10, 5:45 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 10, 5:38 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 10, 5:45 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Straits Times (index)</td><td class="num">4,906 <span class="gm-sub-inline">as of 2026-12-09, stale</span></td><td class="num"><span class="down">-0.69%</span></td><td class="num"><span class="down">-1.34%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.9 4.6,2.0 9.1,2.4 13.7,5.6 18.3,8.7 22.9,13.3 27.4,16.7 32.0,15.2 36.6,21.7 41.1,23.0 45.7,22.7 50.3,24.5 54.9,22.5 59.4,20.4 64.0,20.8 68.6,20.2 73.1,21.8 77.7,19.2 82.3,19.6 86.9,23.7 91.4,23.9 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Singapore (EWS)</td><td class="num">$27.6100 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-2.09%</span></td><td class="num"><span class="down">-3.09%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,3.7 9.6,4.9 14.4,9.5 19.2,13.2 24.0,16.1 28.8,18.4 33.6,24.4 38.4,19.1 43.2,21.6 48.0,21.9 52.8,18.4 57.6,19.6 62.4,18.8 67.2,19.1 72.0,18.7 76.8,19.9 81.6,23.0 86.4,22.6 91.2,21.1 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/SGD</td><td class="num">1.2959 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-0.21%</span></td><td class="num"><span class="down">-0.16%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,22.1 8.7,19.0 13.1,14.8 17.5,13.4 21.8,11.7 26.2,12.2 30.5,11.3 34.9,8.0 39.3,11.0 43.6,8.7 48.0,11.1 52.4,10.3 56.7,10.0 61.1,9.7 65.5,10.0 69.8,6.1 74.2,4.9 78.5,4.5 82.9,2.0 87.3,6.5 91.6,5.8 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/SGD</td><td class="num">1.2962 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-0.24%</span></td><td class="num"><span class="down">-0.19%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,22.1 8.7,19.1 13.1,15.0 17.5,13.6 21.8,11.9 26.2,12.5 30.5,11.5 34.9,8.3 39.3,11.2 43.6,9.0 48.0,11.4 52.4,10.6 56.7,10.3 61.1,10.0 65.5,10.3 69.8,6.4 74.2,5.3 78.5,4.9 82.9,2.4 87.3,6.8 91.6,6.1 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
