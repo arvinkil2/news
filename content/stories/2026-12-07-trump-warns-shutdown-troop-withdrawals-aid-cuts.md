@@ -1,7 +1,7 @@
 ---
 title: "Trump warns shutdown would force troop withdrawals, aid cuts"
 date: 2026-12-07T14:42:54-05:00
-last_updated: 2026-12-07T14:42:54-05:00
+last_updated: 2026-12-10T12:24:37-05:00
 beats: ["politics"]
 regions: ["north-america", "europe"]
 status: "developing"
@@ -19,10 +19,16 @@ sources:
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/articles/2026-12-07/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down"
     published: "2026-12-07"
+  - title: "US troops could leave Europe even if shutdown crisis is averted, Rubio says"
+    publisher: "Fox News Digital, via BlinkNews"
+    url: "https://blinknews.org/news/us-troops-could-leave-europe-even-if-shutdown-crisis-is-averted-rubio-says"
+    published: "2026-12-10"
 tags: []
 data_as_of: "The Hill report of December 7, 2026, read in full via the browser route after the direct fetch was blocked: the troop and aid warnings are President Trump's own Truth Social posts as reported there, and the stopgap state of play is as reported by The Hill, citing Politico reporting on House leadership remarks. Bloomberg reported the same warning on December 7, 2026. No Democratic response is quoted in the reporting read. Developing item."
 update_bump: true
 ---
+
+Latest: Secretary of State Marco Rubio declined on Wednesday to rule out withdrawing thousands of US troops from Europe even if Congress averts a shutdown, saying President Trump "wasn't talking just about shutdown" and pointing to the military's munitions funding needs. A Pentagon shutdown contingency memo obtained by Fox News Digital calls for implementing a troop withdrawal option that US European Command presented in September, before the current funding fight, alongside suspending support for Ukraine; Rubio declined to characterise the plan and referred questions to the Pentagon. The House passed a stopgap funding bill through March 19 on Wednesday, but it does not carry the broader supplemental military funding the administration is seeking.
 
 President Trump warned on Monday that a government shutdown forced by Democrats would force the United States to move its troops from Asia, Europe, including Ukraine and NATO, and Africa, and that no further foreign aid, including to Ukraine, would be given. The warning, in Truth Social posts reported by The Hill and Bloomberg, also said no money would be available for aid to people who entered the country illegally.
 
