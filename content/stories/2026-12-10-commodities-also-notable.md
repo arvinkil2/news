@@ -1,7 +1,7 @@
 ---
 title: "Commodities also notable: Alaska refining, North Sea wind, grains jump"
 date: 2026-12-10T15:10:05+03:00
-last_updated: 2026-12-10T15:10:05+03:00
+last_updated: 2026-12-10T20:34:21+03:00
 beats: ["commodities"]
 regions: ["north-america", "europe", "global"]
 status: "story"
@@ -23,7 +23,7 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-12-10"
 tags: []
-data_as_of: "EIA Alaska analysis published December 9, 2026; North Seas Energy Cooperation ministerial held December 10, 2026; market table prices as of the December 10, 2026 morning fetch (previous trading day close)."
+data_as_of: "EIA Alaska analysis published December 9, 2026; North Seas Energy Cooperation ministerial held December 10, 2026; market table prices as of the December 10, 2026 morning fetch (previous trading day close), with the natural gas price updated at the December 10, 2026 midday fetch."
 ---
 
 ### Alaska refineries supply most of the state's transport fuel
@@ -36,7 +36,7 @@ Energy ministers from the North Seas Energy Cooperation countries, meeting with 
 
 ### Wheat and corn jump in the market tables
 
-Wheat futures rose 6.3 percent to 573.5 cents a bushel and corn rose 3.07 percent to 452.8 cents a bushel in the latest market tables, the two largest one-day gains in the commodity complex, while soybeans rose 0.14 percent to 1,271.2 cents. No single driver for the grains move appears in this morning's reporting, and the move is recorded here as price action only. Brent crude rose 0.3 percent to 89.97 dollars a barrel and WTI rose 0.24 percent to 82.21 dollars, while natural gas fell 0.69 percent to 3.62 dollars per mmBtu.
+Wheat futures rose 6.3 percent to 573.5 cents a bushel and corn rose 3.07 percent to 452.8 cents a bushel in the latest market tables, the two largest one-day gains in the commodity complex, while soybeans rose 0.14 percent to 1,271.2 cents. No single driver for the grains move appears in this morning's reporting, and the move is recorded here as price action only. Brent crude rose 0.3 percent to 89.97 dollars a barrel and WTI rose 0.24 percent to 82.21 dollars, while natural gas jumped 7.54 percent to 3.92 dollars per mmBtu by midday, reversing its 0.69 percent fall to 3.62 dollars at the previous close.
 
 ### Freight rates fall on both bulk and tanker measures
 

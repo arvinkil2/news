@@ -1,13 +1,13 @@
 ---
-title: "Why markets moved overnight"
+title: "Why markets are moving today"
 date: 2026-12-10T15:13:40+03:00
-last_updated: 2026-12-10T15:13:40+03:00
-kicker: "Overnight markets"
+last_updated: 2026-12-10T20:34:28+03:00
+kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "US yields fell across the curve the day after the Fed raised rates, while wheat jumped 6.3 percent and freight rates slid."
-why_it_matters: "The bond rally against a hawkish dot plot, with grains bid and freight offered, sets a mixed tape for the December 11 US CPI print."
+lede: "Equities and miners sold off at midday while natural gas jumped 7.5 percent and wheat rose 6 percent, a split tape the day after the Fed's rate hike and a soft November CPI print."
+why_it_matters: "The falls in equities and miners, against bid grains and gas and a firmer dollar, show a market taking risk down after the hike even though headline inflation fell, because core prices are still up 2.9 percent on the year."
 evidence_grade: "B"
 sources:
   - title: "Yahoo Finance market data"
@@ -15,17 +15,15 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-12-10"
 tags: []
-data_as_of: "Market close December 9, 2026"
+data_as_of: "Midday December 10, 2026"
 ---
 
-Wheat was the day's biggest mover, up 6.3 percent to 573.5 cents a bushel, with corn up 3.07 percent to 452.8 cents. No clear single driver appears in this morning's reporting for the grain bid; the commodities roundup records the moves without a confirmed catalyst.
+Natural gas was the day's biggest mover, up 7.54 percent to 3.92 dollars per mmBtu, extending its weekly gain to 7.22 percent. No story in today's reporting explains the jump; today's commodities roundup had recorded gas falling at the previous close, so the move is a midday reversal with no confirmed catalyst in today's reporting.
 
-US Treasury yields fell after the Federal Reserve's decision. The 5-year yield dropped 7.0 basis points to 4.78 percent, the 10-year fell 6.7 basis points to 4.94 percent, and the 30-year fell 5.5 basis points to 5.31 percent. The rally came the day after the Fed raised its target range by 25 basis points to 4.00 to 4.25 percent with a median end-2027 projection of 4.6 percent, a bull flattening that sits oddly against the dots (see yesterday's Federal Reserve story and today's rates brief).
+Wheat rose 6.02 percent to 572.0 cents a bushel and corn rose 2.96 percent to 452.2 cents. Today's commodities roundup records the grains strength without a single confirmed driver, and nothing in today's reporting since has supplied one.
 
-Freight fell hard. Dry bulk freight dropped 5.58 percent and tanker freight fell 3.12 percent, extending the tanker measure's weekly decline to 5.16 percent even as the Hormuz disruption continues (see today's commodities roundup).
+Miners fell hard across the complex. Gold miners dropped 5.62 percent to 79.53 dollars and silver miners fell 5.44 percent to 71.80 dollars, alongside falls in the metals themselves, with gold futures down 1.25 percent and silver futures down 2.16 percent. No story in today's reporting explains the miner selloff; today's mining roundup covers a Nigerian transparency audit, Aldebaran's copper resource upgrade and Eldorado's first concentrate shipments, none of which accounts for it. Copper miners fell 4.30 percent to 61.68 dollars while copper itself was down only 0.47 percent, and uranium miners fell 3.09 percent; today's nuclear story, France's plan for eight more EDF reactors, does not explain a fall in uranium miners.
 
-Precious metals miners were bid with the bond rally: silver miners rose 3.59 percent and gold miners 3.41 percent, with rare earth miners up 2.50 percent and copper miners up 1.70 percent (see today's mining brief).
+Technology split again. Nvidia fell 4.10 percent to 127.38 dollars, taking its weekly decline to 15.4 percent, and semiconductors fell 2.64 percent; today's only Nvidia story covers Jensen Huang's one-dollar salary and forfeited compensation, not the share price, and no story in today's reporting explains the fall. Broadcom rose 3.58 percent to 327.71 dollars against the sector tape, and no story in today's reporting explains that move either.
 
-Technology split. Semiconductors rose 3.51 percent and Nvidia added 2.28 percent to 132.82 dollars, still down 12.46 percent on the week, while Tesla fell 4.3 percent to 349.02 dollars and Microsoft fell 3.98 percent to 457.89 dollars. No story in this morning's reporting explains the Tesla or Microsoft moves.
-
-The cross-market read is not a clean risk-on or risk-off. Bonds rallied on a day the Fed tightened, miners and grains were bid, and the week's losers kept diverging: crude steadied (Brent up 0.3 percent to 89.97 dollars, still down 3.2 percent on the week) while freight and the largest technology names fell. The next hard test is the US CPI print for November on December 11.
+The cross-market read is risk-off with commodity exceptions. The S&P 500 fell 1.78 percent, the Russell 2000 fell 2.14 percent and the Dow Jones fell 2.13 percent, the dollar index rose 0.69 percent to 105.38, and Treasury yields edged lower, the 10-year down 2.2 basis points to 4.91 percent. November CPI, published today, fell 0.1 percent on the month as gasoline dropped 8.6 percent, but core prices were still up 2.9 percent on the year a day after the Fed raised its target range to 4.00 to 4.25 percent, and the tape reads as investors cutting risk into that combination rather than celebrating the soft headline print.
