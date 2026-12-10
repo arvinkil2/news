@@ -1,12 +1,12 @@
 ---
 title: "Eisenkot says he has formed a government, faces confidence vote"
 date: 2026-12-07T04:10:05-05:00
-last_updated: 2026-12-09T07:43:32-05:00
+last_updated: 2026-12-10T04:46:24-05:00
 beats: ["politics"]
 regions: ["middle-east"]
 status: "story"
-lede: "Israel's Knesset has repealed a central part of Benjamin Netanyahu's judicial overhaul, voting 65 to 44 to cancel the 2025 law that changed the makeup of the committee that selects judges, one day before the confidence vote that could end his premiership."
-why_it_matters: "The repeal is the first major legislative act of Eisenkot's bloc and restores the previous judicial selection system before it ever took effect. It lands one day before Thursday's confidence vote, and the bloc has further repeal bills queued against measures weakening the attorney general and expanding government control over media regulation."
+lede: "Israel's Knesset votes on Thursday on Gadi Eisenkot's minority government, a confidence vote he is expected to win after United Torah Judaism joined his bloc, which would end Benjamin Netanyahu's premiership."
+why_it_matters: "Passage would make Eisenkot prime minister at the head of a minority government backed from outside by Arab-led parties, the first such government formed after an Israeli election, and would close Netanyahu's tenure with a coalition that has already begun repealing his judicial overhaul."
 featured: false
 evidence_grade: "B"
 sources:
@@ -26,12 +26,22 @@ sources:
     publisher: "Al Jazeera"
     url: "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss"
     published: "2026-12-07"
+  - title: "Eisenkot's minority government set for confidence vote"
+    publisher: "Al Jazeera"
+    url: "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote"
+    published: "2026-12-10"
+  - title: "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM"
+    publisher: "BBC"
+    url: "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo"
+    published: "2026-12-10"
 tags: []
-data_as_of: "Associated Press report of December 7, 2026, read in full via its Sen Times syndication: the formation announcement, the seat counts, the quotes and the negotiating positions are from that report. Bloomberg's December 7 report of the planned confidence vote corroborates the announcement. The Al Jazeera item is cited for the reaction of Netanyahu's allies only. Updated December 9, 2026: the repeal vote, the 65 to 44 count and the reaction quotes are from CNN's December 9 report, read in full via its Scottsdale Herald syndication; Al Jazeera's December 9 headline independently records the Knesset overturning the reforms."
+data_as_of: "Associated Press report of December 7, 2026, read in full via its Sen Times syndication: the formation announcement, the seat counts, the quotes and the negotiating positions are from that report. Bloomberg's December 7 report of the planned confidence vote corroborates the announcement. The Al Jazeera item is cited for the reaction of Netanyahu's allies only. Updated December 9, 2026: the repeal vote, the 65 to 44 count and the reaction quotes are from CNN's December 9 report, read in full via its Scottsdale Herald syndication; Al Jazeera's December 9 headline independently records the Knesset overturning the reforms. Updated December 10, 2026: the vote-day position, the United Torah Judaism deal and the expectation of passage are from Al Jazeera's December 10 newsfeed item, read in full via the browser route, corroborated by the BBC's December 10 report that parliament is expected to approve the new government and by Bloomberg's December 10 report that Eisenkot is set to replace Netanyahu as the vote nears."
 update_bump: true
 ---
 
 ## Latest
+
+Eisenkot presents his minority government to the Knesset on Thursday, December 10, for a confidence vote that Al Jazeera reported is all but certain to pass, after which the government would be sworn in immediately. The arithmetic turned in his favour when United Torah Judaism, the ultra-Orthodox party whose seven seats he had been courting since the weekend, reached a deal with his bloc, a step the Washington Post and Anadolu also reported on December 9 and 10. The government would be a minority one backed by Arab-led parties, and Eisenkot said he would leave the door open to expanding it after the swearing-in.
 
 The Knesset voted 65 to 44 on Wednesday to repeal the 2025 law that changed the makeup of the Judicial Selection Committee, cancelling a central part of the judicial overhaul launched in 2023 by Justice Minister Yariv Levin. The repealed law had never taken effect in practice, because its implementation was postponed until the current Knesset, and the vote restores the previous composition of the nine-member committee, including Israel Bar Association representation. Efrat Rayten of the Democrats, a sponsor of the repeal, called it "the start of healing and repair." Levin called the fast-tracked process "scandalous" and has vowed the overhaul will return. The repeal is the first major step by Eisenkot's bloc to reverse the outgoing government's legacy, and it comes one day before the Thursday afternoon confidence vote on his proposed government.
 
