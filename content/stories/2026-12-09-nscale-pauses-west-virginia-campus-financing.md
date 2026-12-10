@@ -1,7 +1,7 @@
 ---
 title: "Nscale pauses West Virginia AI campus work over financing delays"
 date: 2026-12-09T21:23:25-05:00
-last_updated: 2026-12-10T11:05:37-05:00
+last_updated: 2026-12-10T15:23:00-05:00
 beats: ["infra-deals"]
 regions: ["north-america"]
 status: "developing"
@@ -19,12 +19,18 @@ sources:
     publisher: "The Guardian"
     url: "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
     published: "2026-12-10"
+  - title: "Nscale weighs sale of flagship data center following IPO delay, FT reports"
+    publisher: "Investing.com"
+    url: "https://www.investing.com/news/stock-market-news/nscale-weighs-sale-of-flagship-data-center-following-ipo-delay-ft-reports-5080208"
+    published: "2026-12-10"
 tags: []
-data_as_of: "Reuters reporting published December 9, 2026, read in full; updated December 10, 2026 with The Guardian's report of the same day, read in full, which adds the November SEC filing detail on the Nvidia loans and the Essex position. Evidence grade C."
+data_as_of: "Reuters reporting published December 9, 2026, read in full; updated December 10, 2026 with The Guardian's report of the same day, read in full, which adds the November SEC filing detail on the Nvidia loans and the Essex position, and with the Financial Times reporting of December 10, 2026, read in full via Investing.com, on the board's financing options including a possible Monarch sale; the sale discussion is attributed by the FT to people familiar with the matter and Nscale made no statement on it. Evidence grade C."
 update_bump: true
 ---
 
-Latest: The Guardian reported on Thursday that a November SEC filing shows Nscale agreed a $1 billion loan from Nvidia in September and was anticipating a further $1 billion, which has not materialised, and that Nvidia holds more than 5 percent of Nscale's shares. The paper also reported that Microsoft dropped its contract to rent capacity from the supercomputer Nscale is building in Essex several months ago, leaving Nscale to fund a development projected to cost more than £1 billion without a major client.
+Latest: The Financial Times reported on Thursday that Nscale's board is expected to discuss selling the Monarch Compute Campus this week among several financing options, as the company seeks capital after delays to its planned $35 billion listing. A sale of the 2,250-acre West Virginia site would be a last resort, the FT reported, with bridge financing and a possible new credit backstop from Nvidia, which has invested more than $2 billion in Nscale, also under consideration. Nscale expects to spend at least $31 billion on the first Monarch building and its computing equipment, and Anthropic can terminate its $45 billion lease agreement if financing or delivery deadlines are missed, the FT reported. Nscale has also abandoned its planned $1.65 billion acquisition of the AI software company Anyscale.
+
+The Guardian reported on Thursday that a November SEC filing shows Nscale agreed a $1 billion loan from Nvidia in September and was anticipating a further $1 billion, which has not materialised, and that Nvidia holds more than 5 percent of Nscale's shares. The paper also reported that Microsoft dropped its contract to rent capacity from the supercomputer Nscale is building in Essex several months ago, leaving Nscale to fund a development projected to cost more than £1 billion without a major client.
 
 Nvidia backed Nscale said on Wednesday that it was beginning to ramp down construction at its Monarch Compute Campus in West Virginia, with work pausing in stages rather than through an immediate sitewide shutdown. Full financing for the campus is not yet secured and current market conditions are making it take longer, the company said, and a spokesperson said construction is expected to resume after financing closes, which the company anticipates in the first quarter of 2027.
 
