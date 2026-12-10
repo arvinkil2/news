@@ -1,7 +1,7 @@
 ---
 title: "Knesset approves Eisenkot government, ousting Netanyahu"
 date: 2026-12-10T13:45:51-05:00
-last_updated: 2026-12-10T16:03:11-05:00
+last_updated: 2026-12-10T17:10:19-05:00
 beats: ["politics"]
 regions: ["middle-east"]
 status: "developing"
@@ -27,11 +27,17 @@ sources:
     publisher: "Associated Press, via Netscape News"
     url: "https://connect.netscape.com/news/world/story/0001/20261210/8058feabbbbea403437d9d1872545ffa"
     published: "2026-12-10"
+  - title: "UAE invites Israel's new foreign minister to visit after Eisenkot ousts Netanyahu"
+    publisher: "Arab News"
+    url: "https://www.arabnews.com/middle-east/uae-invites-israels-new-foreign-minister-to-visit-after-eisenkot-ousts-netanyahu-3016048"
+    published: "2026-12-11"
 tags: []
 data_as_of: "Jewish News Syndicate report of December 10, 2026, read in full after the vote, reporting a 58-50 confidence vote; Yonhap's flash reporting (in Korean) carried the same result, and multiple outlets reported Eisenkot sworn in as Israel's 15th prime minister. Yonhap's own article page was blocked to this reader; the result was verified from the JNS report and cross-checked against search results from several outlets. Developing item, updated with the result."
 update_bump: true
 ---
 
-**Latest:** The Knesset approved Gadi Eisenkot's government by 58 votes to 50 on Thursday evening, and Eisenkot was sworn in as Israel's 15th prime minister, heading the country's 38th government. The coalition — Yashar, B'Yachad, Yesh Atid, The Democrats, Yisrael Beiteinu and United Torah Judaism — holds no 61-seat majority and passed on outside support: the Arab Ra'am party's eight lawmakers voted in favour without a coalition agreement, while the 11-seat Joint List was absent from the initial vote and then abstained. Four coalition lawmakers voted against (Yashar's Elyasaf Peretz, United Torah Judaism's Eliakim Stark and Meir Porush, and Yisrael Beiteinu's Sharon Sharabi), former prime minister Naftali Bennett also voted no, and Likud's Nir Barkat skipped the vote after calling on Netanyahu to resign earlier in the day. Before the vote Eisenkot said his government would advance a conscription framework requiring anyone not studying Torah full-time to enlist, establish a state commission of inquiry into the October 7, 2023 massacres, repeal the laws passed under Netanyahu's judicial overhaul and uphold President Trump's 20-point plan for Gaza.
+**Latest:** The new government's first diplomatic move came within an hour of the swearing-in: UAE Foreign Minister Sheikh Abdullah bin Zayed Al-Nahyan congratulated Yair Lapid on becoming foreign minister and invited him to visit the Emirates, and Lapid said on X that he accepted and would go soon. Lapid, the Yesh Atid leader and a former prime minister, served as foreign minister from 2021 to 2022 and made the first official Israeli ministerial visit to the UAE after the Abraham Accords. Avigdor Lieberman takes the defence portfolio in the new cabinet.
+
+**Earlier:** The Knesset approved Gadi Eisenkot's government by 58 votes to 50 on Thursday evening, and Eisenkot was sworn in as Israel's 15th prime minister, heading the country's 38th government. The coalition — Yashar, B'Yachad, Yesh Atid, The Democrats, Yisrael Beiteinu and United Torah Judaism — holds no 61-seat majority and passed on outside support: the Arab Ra'am party's eight lawmakers voted in favour without a coalition agreement, while the 11-seat Joint List was absent from the initial vote and then abstained. Four coalition lawmakers voted against (Yashar's Elyasaf Peretz, United Torah Judaism's Eliakim Stark and Meir Porush, and Yisrael Beiteinu's Sharon Sharabi), former prime minister Naftali Bennett also voted no, and Likud's Nir Barkat skipped the vote after calling on Netanyahu to resign earlier in the day. Before the vote Eisenkot said his government would advance a conscription framework requiring anyone not studying Torah full-time to enlist, establish a state commission of inquiry into the October 7, 2023 massacres, repeal the laws passed under Netanyahu's judicial overhaul and uphold President Trump's 20-point plan for Gaza.
 
 Former army chief Gadi Eisenkot presented his proposed government to a special session of the Knesset on Thursday ahead of a confidence vote that would make him prime minister and move Benjamin Netanyahu, in office for 19 of the last 30 years, into opposition. His coalition runs across the political spectrum and includes the ultra-Orthodox United Torah Judaism party, former Netanyahu allies who pledged their support on Wednesday, while the two Arab-led parties, Ra'am and the Joint List, hold a record 19 seats between them. Eisenkot pledged an official inquiry into the security failures around the October 7, 2023 attack, a crackdown on settler violence in the West Bank, and continued war against Hamas, and President Donald Trump told reporters ahead of the session that he expected Eisenkot to be "excellent"; Netanyahu called the proposed government a "government of disaster" and vowed fierce opposition.
