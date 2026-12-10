@@ -8,6 +8,7 @@ status: "developing"
 developing: true
 lede: "Giga Energy secured $465 million in financing, led by an equity round from CIV, to scale manufacturing of its factory-built AI data center systems and develop powered land sites across the United States."
 why_it_matters: "The raise is another marker of how much private capital is moving into the physical buildout behind AI demand, with Giga claiming exclusive rights to 14 utility-approved powered sites and more than 7 gigawatts planned over four years."
+featured: false
 evidence_grade: "C"
 sources:
   - title: "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio"
