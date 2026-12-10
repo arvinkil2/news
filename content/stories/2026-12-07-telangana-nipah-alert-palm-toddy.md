@@ -1,7 +1,7 @@
 ---
 title: "Nipah outbreak in Telangana kills five, 692 quarantined"
 date: 2026-12-07T04:23:30-05:00
-last_updated: 2026-12-09T16:06:07-05:00
+last_updated: 2026-12-10T01:37:39-05:00
 beats: ["life-sciences"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -11,6 +11,10 @@ why_it_matters: "Nipah has no approved vaccine or treatment and kills between 40
 featured: false
 evidence_grade: "C"
 sources:
+  - title: "Nipah virus kills five in India, puts nearly 700 in quarantine"
+    publisher: "CNBC"
+    url: "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html"
+    published: "2026-12-10"
   - title: "Nipah virus outbreak kills five people in southern India"
     publisher: "Al Jazeera"
     url: "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
@@ -28,11 +32,13 @@ sources:
     url: "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"
     published: "2026-12-07"
 tags: []
-data_as_of: "Al Jazeera report of December 9, 2026 on the Telangana state health bulletin, read in full via a syndicated copy after the direct Al Jazeera fetch was blocked; earlier Al Jazeera and Reuters reporting of December 7-9, 2026. The bulletin puts confirmed deaths at at least five and quarantined people at 692; two further suspected deaths are unconfirmed. Developing item."
+data_as_of: "CNBC report of December 10, 2026, read in full, for the toddy sale ban and the unchanged state figures; Al Jazeera report of December 9, 2026 on the Telangana state health bulletin, read in full via a syndicated copy after the direct Al Jazeera fetch was blocked; earlier Al Jazeera and Reuters reporting of December 7-9, 2026. The bulletin puts confirmed deaths at at least five and quarantined people at 692; two further suspected deaths are unconfirmed. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+Telangana has banned the sale of toddy, the raw date palm sap drink officials suspect contaminated the gathering behind the outbreak, CNBC reported on Thursday, citing media reports. The state's figures were unchanged at five deaths and 692 people quarantined, 398 of them at home and 294 in hospital isolation, with one person under treatment.
 
 At least five people have died in the Telangana Nipah outbreak, a state health bulletin said on Wednesday, with the deaths reported in Jagtial and Karimnagar districts, Al Jazeera reported. A total of 692 people had been quarantined, including 294 isolated in hospitals, and the bulletin recorded two more suspected deaths with similar symptoms in Jagtial district, with Nipah infection not confirmed. Federal health authorities have deployed an outbreak response team and set up a mobile laboratory near Hyderabad for rapid testing.
 
