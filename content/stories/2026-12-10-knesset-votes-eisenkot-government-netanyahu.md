@@ -1,12 +1,12 @@
 ---
 title: "Knesset approves Eisenkot government, ousting Netanyahu"
 date: 2026-12-10T13:45:51-05:00
-last_updated: 2026-12-10T17:10:19-05:00
+last_updated: 2026-12-10T19:44:47-05:00
 beats: ["politics"]
 regions: ["middle-east"]
 status: "developing"
 developing: true
-lede: "Israel's Knesset approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday, making the former army chief Israel's 15th prime minister and ending Benjamin Netanyahu's tenure, with the Arab Ra'am party's eight votes from outside the coalition supplying the margin."
+lede: "Israel's Knesset approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday, making the former army chief Israel's 15th prime minister and ending Benjamin Netanyahu's tenure, and President Trump then congratulated Eisenkot by phone and invited him to the White House."
 why_it_matters: "Netanyahu, in office for 19 of the last 30 years, goes into opposition. Eisenkot heads a minority government spanning right, centrist, left and ultra-Orthodox parties that depends on outside Arab support, and has pledged a state inquiry into the October 7 failures, a new conscription framework and repeal of the judicial overhaul laws."
 featured: false
 evidence_grade: "B"
@@ -27,6 +27,10 @@ sources:
     publisher: "Associated Press, via Netscape News"
     url: "https://connect.netscape.com/news/world/story/0001/20261210/8058feabbbbea403437d9d1872545ffa"
     published: "2026-12-10"
+  - title: "Trump invites Eisenkot to White House, he tells Axios"
+    publisher: "Axios"
+    url: "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit"
+    published: "2026-12-10"
   - title: "UAE invites Israel's new foreign minister to visit after Eisenkot ousts Netanyahu"
     publisher: "Arab News"
     url: "https://www.arabnews.com/middle-east/uae-invites-israels-new-foreign-minister-to-visit-after-eisenkot-ousts-netanyahu-3016048"
@@ -36,7 +40,9 @@ data_as_of: "Jewish News Syndicate report of December 10, 2026, read in full aft
 update_bump: true
 ---
 
-**Latest:** The new government's first diplomatic move came within an hour of the swearing-in: UAE Foreign Minister Sheikh Abdullah bin Zayed Al-Nahyan congratulated Yair Lapid on becoming foreign minister and invited him to visit the Emirates, and Lapid said on X that he accepted and would go soon. Lapid, the Yesh Atid leader and a former prime minister, served as foreign minister from 2021 to 2022 and made the first official Israeli ministerial visit to the UAE after the Abraham Accords. Avigdor Lieberman takes the defence portfolio in the new cabinet.
+**Latest:** President Trump spoke with Eisenkot after the swearing-in and invited him to meet at the White House, telling Axios it was a great call and that the two would see each other very soon, though no date has been set. Eisenkot's office said the two discussed the US-Israel strategic alliance and agreed to keep regular, close contact. Secretary of State Marco Rubio also spoke on Thursday with Foreign Minister Yair Lapid, in Lapid's first call in the post.
+
+**Earlier:** The new government's first diplomatic move came within an hour of the swearing-in: UAE Foreign Minister Sheikh Abdullah bin Zayed Al-Nahyan congratulated Yair Lapid on becoming foreign minister and invited him to visit the Emirates, and Lapid said on X that he accepted and would go soon. Lapid, the Yesh Atid leader and a former prime minister, served as foreign minister from 2021 to 2022 and made the first official Israeli ministerial visit to the UAE after the Abraham Accords. Avigdor Lieberman takes the defence portfolio in the new cabinet.
 
 **Earlier:** The Knesset approved Gadi Eisenkot's government by 58 votes to 50 on Thursday evening, and Eisenkot was sworn in as Israel's 15th prime minister, heading the country's 38th government. The coalition — Yashar, B'Yachad, Yesh Atid, The Democrats, Yisrael Beiteinu and United Torah Judaism — holds no 61-seat majority and passed on outside support: the Arab Ra'am party's eight lawmakers voted in favour without a coalition agreement, while the 11-seat Joint List was absent from the initial vote and then abstained. Four coalition lawmakers voted against (Yashar's Elyasaf Peretz, United Torah Judaism's Eliakim Stark and Meir Porush, and Yisrael Beiteinu's Sharon Sharabi), former prime minister Naftali Bennett also voted no, and Likud's Nir Barkat skipped the vote after calling on Netanyahu to resign earlier in the day. Before the vote Eisenkot said his government would advance a conscription framework requiring anyone not studying Torah full-time to enlist, establish a state commission of inquiry into the October 7, 2023 massacres, repeal the laws passed under Netanyahu's judicial overhaul and uphold President Trump's 20-point plan for Gaza.
 
