@@ -1,13 +1,13 @@
 ---
-title: "Why markets moved overnight"
+title: "Why markets are moving today"
 date: 2026-12-11T07:11:54-05:00
-last_updated: 2026-12-11T07:11:54-05:00
-kicker: "Overnight markets"
+last_updated: 2026-12-11T20:41:57+03:00
+kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "Brent crude fell 7.76 percent to $83.18 a barrel, the largest single move on the board, in a broad risk-off session that also knocked 5 to 7 percent off miners and AI hardware names."
-why_it_matters: "The selloff was led by energy and the AI complex rather than rates, with Treasury yields nearly flat, so the day ahead turns on whether crude and chip stocks find buyers rather than on any policy signal."
+lede: "Tanker freight fell 13.88 percent and Brent crude fell 7.6 percent to $83.33 a barrel as the energy and shipping selloff deepened into midday, even as US technology shares rebounded from the Asia AI selloff."
+why_it_matters: "The tape split in two: crude and tanker freight kept falling on no established cause in today's reporting, while the AI hardware names sold off in Asia were bought back in New York, and Treasury yields eased only about 5 basis points, so the day is a repricing of energy and shipping risk rather than a rates move."
 evidence_grade: "B"
 sources:
   - title: "Yahoo Finance market data"
@@ -15,15 +15,21 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-12-11"
 tags: []
-data_as_of: "Market close December 10, 2026"
+data_as_of: "Midday December 11, 2026"
 ---
 
-Brent crude fell 7.76 percent to $83.18 a barrel and WTI fell 5.95 percent to $77.04. No clear single driver for the crude fall appears in this morning's reporting: today's Brent story records the slide through the morning with no cause established, and the move ran against the IEA's December report, which cut the 2027 supply forecast by 1.3 million barrels a day (see today's IEA story). Cheaper crude also fits the pattern in yesterday's US inflation print, where an 8.6 percent fall in gasoline prices pulled November CPI down 0.1 percent on the month.
+Tanker freight fell 13.88 percent to $689.0, taking its weekly loss to 16.59 percent, the largest move on the board. No story in today's file explains the drop. Today's commodities roundup had tanker freight up 0.64 percent at the December 10 close but down on the week, a soft read on physical shipping demand, and today's Hormuz items, the Guards' claim that two tankers struck mines and Iran's two-year ban on ships that call at Israel, point to more disruption, not less (see today's Hormuz and commodities stories).
 
-The miner complex sold off harder than the metals underneath it. Silver miners fell 7.06 percent, gold miners 6.86 percent, copper miners 5.76 percent and uranium miners 5.32 percent, while gold futures rose 0.21 percent to $3,753.7 an ounce and copper rose 1.06 percent to $5.53 a pound. BHP fell 4.48 percent and Rio Tinto 3.80 percent. No company news in this morning's mining reporting explains the gap; the miners moved with the broad equity tape, not with their own commodities.
+Brent crude fell 7.6 percent to $83.33 a barrel and WTI fell 5.9 percent to $77.08. Today's Brent story records the slide through the morning, Brent passing $88, $87 and $86 in stages to $85.65 by late morning Moscow time, with no cause established in the reporting, and the midday prints extend that fall. The move also ran against today's IEA story, in which the agency cut its 2027 supply forecast by 1.3 million barrels a day (see today's Brent and IEA stories).
 
-AI hardware led the equity decline. Nvidia fell 5.46 percent to $125.57 and the semiconductor basket fell 5.02 percent, with the tech sector down 4.15 percent; Broadcom rose 1.99 percent against the tape. The regional leg is in today's Taiwan story: the Taiwan Weighted fell 5.06 percent in the Asia AI selloff. The S&P 500 fell 2.91 percent, the Nasdaq 100 3.25 percent and the Nikkei 225 3.76 percent.
+Broadcom rose 7.37 percent to $346.44, the largest gain on the board. No story in today's file explains the move.
 
-Wheat was the main gainer, up 4.25 percent to 564.0 cents a bushel, with corn up 3.59 percent; no single reported driver for the grain moves appears in this morning's reporting. Natural gas rose 1.66 percent to $4.04 per mmBtu, up 12.72 percent on the week.
+Meta rose 5.16 percent to $682.83. Today's technology roundup carries only a routine Meta filing, the December 3 determination that its chief technology officer is no longer a designated officer, which does not explain a move of this size (see today's technology story).
 
-The cross-market read is risk-off concentrated in the year's crowded trades rather than a rates shock: the US 10-year yield eased just 0.8 basis points to 4.93 percent and the 30-year 0.9 basis points to 5.30 percent, while the dollar index softened 0.54 percent to 105.1. Energy, miners and AI hardware took the losses, defensives and the underlying precious metals did not follow, and private AI funding kept accelerating through it, with Exa's $500 million Series D closing at a $7 billion valuation (see today's Exa story).
+The semiconductor basket rose 3.74 percent to $133.55 and the Nasdaq 100 rose 1.55 percent, a New York rebound that ran against the morning's Asia session. Today's Taiwan story records the other side of that tape: the Taiwan Weighted closed 5.06 percent lower in an AI-driven selloff that swept Asia's technology-heavy markets (see today's Taiwan story). No story in today's file explains the US rebound.
+
+Wheat rose 3.7 percent to 561.0 cents a bushel and corn rose 3.01 percent to 444.8 cents. Today's commodities roundup had grains leading the commodity board at the December 10 close, wheat up 4.25 percent and corn up 3.59 percent, with no single reported driver for the grain moves, and the midday prints extend that strength (see today's commodities story).
+
+Dry bulk freight rose 3.04 percent to $13.89, reversing the 2.88 percent fall today's commodities roundup recorded at the December 10 close. No story in today's file explains today's rise.
+
+The cross-market read is a split tape rather than a single risk-off move. Energy and tanker freight sold off hard while US technology was bought, the S&P 500 rose 0.72 percent, and the haven bid in bonds stayed modest, with the US 10-year yield down 5.2 basis points to 4.88 percent and the 30-year down 4.5 basis points to 5.26 percent. The dollar index eased 0.11 percent to 105.56 and the yen held near its four-month low at 161.36 per dollar, inside the range in today's yen story. What is being repriced is the energy and shipping complex, not the policy outlook.
