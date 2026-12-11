@@ -2,11 +2,11 @@
 title: "China"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 11, 7:08 AM ET"
-updated_iso: "2026-12-11T07:08:13.461820-05:00"
+data_as_of: "Dec 11, 7:32 AM ET"
+updated_iso: "2026-12-11T07:32:33.345156-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T07:08:13.461820-05:00">Dec 11, 7:08 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T07:32:33.345156-05:00">Dec 11, 7:32 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,629 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.65%</span></td><td class="num"><span class="up">+0.29%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,4.9 8.7,7.4 13.1,11.2 17.5,13.3 21.8,12.9 26.2,14.1 30.5,19.3 34.9,18.7 39.3,17.5 43.6,26.0 48.0,26.0 52.4,10.7 56.7,2.7 61.1,5.2 65.5,3.5 69.8,4.0 74.2,9.3 78.5,11.4 82.9,6.8 87.3,7.4 91.6,5.3 96.0,8.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI China (MCHI)</td><td class="num">$46.6600 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-1.12%</span></td><td class="num"><span class="down">-0.87%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,6.8 9.6,7.8 14.4,10.4 19.2,13.7 24.0,16.9 28.8,20.9 33.6,26.0 38.4,20.7 43.2,23.0 48.0,23.9 52.8,15.9 57.6,17.1 62.4,17.3 67.2,17.5 72.0,20.6 76.8,23.1 81.6,21.0 86.4,19.6 91.2,20.0 96.0,22.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
