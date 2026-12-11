@@ -1,13 +1,13 @@
 ---
 title: "Nikkei plunges over 3 percent at Tokyo open"
 date: 2026-12-10T19:44:47-05:00
-last_updated: 2026-12-10T19:44:47-05:00
+last_updated: 2026-12-10T22:04:45-05:00
 beats: ["rates"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "Japan's Nikkei fell 1,864.37 points, or 3.12 percent, to 57,949.67 in the first 15 minutes of Friday trading in Tokyo, tracking Wall Street's overnight tumble on renewed concern over the scale of AI investment."
-why_it_matters: "The drop extends Thursday's US selloff, in which the Dow fell 3.1 percent, into the Asia-Pacific session, with chip and AI-linked shares leading Tokyo lower as investors question how the data centre building programme will be financed."
+lede: "The Asia-Pacific selloff deepened on Friday: South Korea's Kospi was down 4.48 percent at 5,111.34 late in the Seoul morning after a sell sidecar halted program selling seven minutes after the open, and Japan's Nikkei fell 3.12 percent at the Tokyo open, both tracking Wall Street's overnight tumble."
+why_it_matters: "The falls extend Thursday's US selloff, in which the Dow fell 3.1 percent, across the region, with chip and AI-linked shares leading lower as investors question how the data centre building programme will be financed; Seoul's sidecar trigger marks the move as disorderly rather than a routine gap down."
 featured: false
 evidence_grade: "B"
 sources:
@@ -19,10 +19,16 @@ sources:
     publisher: "TASS (in Russian)"
     url: "https://tass.ru/ekonomika/28406413"
     published: "2026-12-11"
+  - title: "불안한 美증시에 코스피 속수무책…업종 불문 하락에 4%대 급락"
+    publisher: "Yonhap News Agency (in Korean)"
+    url: "https://www.yna.co.kr/view/AKR20261211077100008"
+    published: "2026-12-11"
 tags: []
-data_as_of: "Kyodo News report of the Tokyo open on Friday, December 11, 2026, read in full; opening figures are for the first 15 minutes of trade. TASS carried the same development in Russian; its article page was blocked to this reader, so the figures here come from Kyodo. Developing item."
+data_as_of: "Kyodo News report of the Tokyo open on Friday, December 11, 2026, read in full; opening figures are for the first 15 minutes of trade. TASS carried the same development in Russian; its article page was blocked to this reader, so the figures here come from Kyodo. Seoul figures from the Yonhap News Agency report of December 11, 2026, in Korean, read in full; the Kospi figure is as of 11:14 a.m. Seoul time. Developing item."
 update_bump: true
 ---
+
+**Latest:** Seoul fell harder than Tokyo. The Kospi opened down 211.33 points, or 3.95 percent, at 5,139.76 and was down 4.48 percent at 5,111.34 as of 11:14 a.m. local time, Yonhap reported; a sell sidecar, which suspends program sell orders, was triggered seven minutes after the open. The fall was broad, with electrical and electronics shares down 4.96 percent, Samsung Electronics down 5.08 percent and SK hynix down 6.23 percent, and the Kosdaq down 3.92 percent at the open. Yonhap attributed the drop to the breadth of the overnight US fall, the first since April in which every US sector fell more than 1 percent, and to concern that AI investment risk has moved to the funding side.
 
 Tokyo stocks opened sharply lower on Friday, with the Nikkei Stock Average down 1,864.37 points, or 3.12 percent, at 57,949.67 in the first 15 minutes of trading, and the broader Topix index down 84.07 points, or 2.16 percent, at 3,810.54. Kyodo attributed the fall to the overnight drop on Wall Street and renewed concern over the outlook for the massive investment being made in AI-related businesses.
 
