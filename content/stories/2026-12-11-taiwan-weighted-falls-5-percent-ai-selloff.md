@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Taiwan's benchmark index closed 5.06 percent lower on Friday as an AI-driven selloff swept Asia's technology-heavy markets, with falling stocks outnumbering advancers 1,037 to 50 in Taipei."
 why_it_matters: "Taiwan sits at the centre of the advanced chip supply chain, so a 5 percent single-session fall, matched by steep losses in Seoul and Tokyo, marks a broad repricing of AI exposure across the region rather than a local move."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "Taiwan stocks lower at close of trade; Taiwan Weighted down 5.06%"

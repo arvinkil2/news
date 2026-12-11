@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "The International Energy Agency cut its 2027 global oil supply forecast by 1.3 million barrels a day to 106.9 million, after global supply fell almost 2.3 million barrels a day in November and Russian crude output dropped 760,000 barrels a day as Ukrainian attacks pushed refining to post-Soviet-era lows."
 why_it_matters: "The revision narrows the surplus the agency expects in 2027 and ties it directly to attacks on tankers, refineries and export infrastructure in the Middle East and Russia, at a moment when inventories sit 419 million barrels below pre-war levels."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "Oil Market Report - December 2026"

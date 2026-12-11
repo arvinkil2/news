@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Universal Music Group and Singapore's Temasek will form Strait Music, a joint venture with an initial commitment of $800 million to buy and develop music catalogues from Greater China and the Chinese diaspora."
 why_it_matters: "The venture pairs a sovereign-scale investor with the world's largest music label to compete for Chinese catalogue rights, a fast-growing royalty asset class, with UMG managing and distributing whatever the venture acquires."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "Universal Music Group and Temasek to establish joint venture"

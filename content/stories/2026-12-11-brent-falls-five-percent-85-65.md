@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Brent crude futures for February 2027 delivery fell 5.02 percent to $85.65 a barrel on London's ICE exchange by late Friday morning Moscow time, with WTI down 5.21 percent to $77.64, in a slide that had carried Brent through $88, $87 and $86 in stages during the morning."
 why_it_matters: "A one-session fall of more than 5 percent is the sharpest oil move in weeks and reprices energy costs and producer revenues worldwide, though no cause for the slide has been established in the reporting so far."
-featured: false
+featured: true
 evidence_grade: "C"
 sources:
   - title: "Brent price falls by more than 5 percent (in Russian)"
