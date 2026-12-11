@@ -2,10 +2,10 @@
 title: "United States"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 10, 8:22 PM ET"
+data_as_of: "Dec 10, 8:37 PM ET"
 ---
 
-<p class="market-table-updated">Updated as of Dec 10, 8:22 PM ET - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of Dec 10, 8:37 PM ET - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,047 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-2.91%</span></td><td class="num"><span class="down">-4.85%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,2.9 9.6,4.0 14.4,8.9 19.2,11.4 24.0,12.0 28.8,17.0 33.6,26.0 38.4,14.9 43.2,16.2 48.0,16.8 52.8,12.9 57.6,11.3 62.4,9.3 67.2,9.4 72.0,9.2 76.8,12.9 81.6,15.4 86.4,14.3 91.2,14.2 96.0,21.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">23,334 <span class="gm-sub-inline">as of 2026-12-10 (Nasdaq, near-real-time)</span></td><td class="num"><span class="down">-3.03%</span></td><td class="num"><span class="down">-5.81%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,2.8 9.6,4.8 14.4,10.1 19.2,11.6 24.0,10.7 28.8,15.4 33.6,26.0 38.4,13.6 43.2,16.6 48.0,17.8 52.8,13.3 57.6,10.3 62.4,7.6 67.2,8.5 72.0,7.8 76.8,12.8 81.6,15.8 86.4,14.1 91.2,13.8 96.0,20.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
