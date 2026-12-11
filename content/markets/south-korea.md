@@ -2,11 +2,11 @@
 title: "South Korea"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Korea, refreshed every 15 minutes."
-data_as_of: "Dec 11, 3:37 AM ET"
-updated_iso: "2026-12-11T03:37:58.494381-05:00"
+data_as_of: "Dec 11, 3:52 AM ET"
+updated_iso: "2026-12-11T03:52:47.247688-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T03:37:58.494381-05:00">Dec 11, 3:37 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T03:52:47.247688-05:00">Dec 11, 3:52 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>KOSPI (index)</td><td class="num">5,064 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-5.36%</span></td><td class="num"><span class="down">-3.38%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.2 4.4,7.1 8.7,8.7 13.1,14.2 17.5,18.1 21.8,15.2 26.2,13.1 30.5,21.0 34.9,25.7 39.3,17.0 43.6,26.0 48.0,25.6 52.4,19.6 56.7,10.7 61.1,8.8 65.5,7.0 69.8,2.0 74.2,10.1 78.5,10.6 82.9,7.6 87.3,9.5 91.6,6.9 96.0,15.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Korea (EWY)</td><td class="num">$142.93 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-5.26%</span></td><td class="num"><span class="down">-7.90%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.5 4.8,9.4 9.6,11.3 14.4,16.0 19.2,16.9 24.0,15.9 28.8,17.5 33.6,26.0 38.4,16.6 43.2,20.4 48.0,21.5 52.8,16.5 57.6,9.8 62.4,6.6 67.2,7.2 72.0,2.0 76.8,7.3 81.6,10.3 86.4,8.5 91.2,5.3 96.0,11.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
