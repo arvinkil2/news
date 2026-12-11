@@ -2091,6 +2091,91 @@ def _median_path_svg(monthly, name):
     return "".join(el)
 
 
+CDS_TENOR_YEARS = [1, 2, 3, 5, 7, 10]
+
+
+def _cds_curve_svg(cds, name):
+    """No-JS fallback inside the CDS chart container: the latest
+    fitted curve as a line across the six tenor slots, equally
+    spaced. A tenor with no fitted value breaks the line. Replaced
+    by the interactive chart (cds_chart.js) when JS runs."""
+    vals = {t["tenor_years"]: t["par_cds_bp"]
+            for t in cds.get("tenors") or []}
+    pts = [(i, vals[y]) for i, y in enumerate(CDS_TENOR_YEARS)
+           if vals.get(y) is not None]
+    if len(pts) < 2:
+        return ""
+    W, H, L, R, T, B = 720, 260, 52, 14, 14, 26
+    n = len(CDS_TENOR_YEARS)
+    ys = [v for _, v in pts]
+    pad = max((max(ys) - min(ys)) * 0.08, 2)
+    y0, y1 = min(ys) - pad, max(ys) + pad
+    X = lambda i: L + i / max(n - 1, 1) * (W - L - R)
+    Y = lambda v: T + (y1 - v) / (y1 - y0) * (H - T - B)
+    el = [f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" '
+          f'aria-label="Latest model-implied CDS curve, '
+          f'{esc(name)}">']
+    for i in range(5):
+        v = y0 + (y1 - y0) * i / 4
+        el.append(f'<line x1="{L}" y1="{Y(v):.0f}" x2="{W - R}" '
+                  f'y2="{Y(v):.0f}" stroke="#e5e2d8"/>')
+        el.append(f'<text x="{L - 6}" y="{Y(v) + 3:.0f}" '
+                  f'font-size="9.5" text-anchor="end" '
+                  f'fill="#6b675c">{v:.0f}</text>')
+    segs, cur = [], []
+    prev = None
+    for i, v in pts:
+        if prev is not None and i - prev > 1 and cur:
+            segs.append(cur)
+            cur = []
+        cur.append(f"{X(i):.1f},{Y(v):.1f}")
+        prev = i
+    if cur:
+        segs.append(cur)
+    for s in segs:
+        if len(s) > 1:
+            el.append(f'<polyline points="{" ".join(s)}" '
+                      f'fill="none" stroke="#3f4750" '
+                      f'stroke-width="1.4"/>')
+    for i, v in pts:
+        el.append(f'<circle cx="{X(i):.1f}" cy="{Y(v):.1f}" '
+                  f'r="2.4" fill="#1a1a1a"/>')
+    for i, y in enumerate(CDS_TENOR_YEARS):
+        el.append(f'<text x="{X(i):.0f}" y="{H - 8}" font-size="9.5" '
+                  f'text-anchor="middle" fill="#6b675c">{y}Y</text>')
+    el.append("</svg>")
+    return "".join(el)
+
+
+def _cds_chart_embed(cds):
+    """Compact per-issuer chart data embedded in the page for
+    cds_chart.js: the latest and previous displayable curves plus
+    the full displayable fit history from implied_cds.json. Values
+    align to CDS_TENOR_YEARS; a missing value stays null so the
+    chart breaks there instead of inventing a point."""
+    by_tenor = {t["tenor_years"]: t["par_cds_bp"]
+                for t in cds.get("tenors") or []}
+    latest = {"date": cds["fit_date"],
+              "values": [by_tenor.get(y) for y in CDS_TENOR_YEARS]}
+    hist = cds.get("history") or []
+    prev = None
+    if cds.get("prev_date"):
+        for e in hist:
+            if e["date"] == cds["prev_date"]:
+                prev = {"date": e["date"],
+                        "values": [e["tenors"].get(str(y))
+                                   for y in CDS_TENOR_YEARS]}
+    return {
+        "tenors": CDS_TENOR_YEARS,
+        "latest": latest,
+        "prev": prev,
+        "history": [{"d": e["date"],
+                     "v": [e["tenors"].get(str(y))
+                           for y in CDS_TENOR_YEARS]}
+                    for e in hist],
+    }
+
+
 ISSUER_BOND_COLS = [("Bond", 300, 180, False),
                     ("Issued ($M)", 104, 72, False),
                     ("Last print (% of par)", 124, 76, False),
@@ -2118,6 +2203,9 @@ ISSUER_FUND_COLS = [("Fund complex", 320, 180, False),
 ISSUER_FILING_COLS = [("Filed", 104, 84, False),
                       ("Filing", 168, 120, False),
                       ("What it shows", 660, 240, False)]
+ISSUER_CDS_COLS = [("Tenor", 92, 76, False),
+                   ("Par CDS (bp)", 124, 92, False),
+                   ("Change (bp)", 110, 84, False)]
 
 
 def _issuer_filings():
@@ -2127,6 +2215,21 @@ def _issuer_filings():
     filings with financing, lease, commitment or capital-structure
     content are entered."""
     p = os.path.join(DATA, "issuer_filings.json")
+    if not os.path.exists(p):
+        return {}
+    try:
+        return json.load(open(p)).get("issuers", {})
+    except Exception:
+        return {}
+
+
+def _implied_cds():
+    """Model-implied CDS curves per issuer group key, maintained by
+    the implied-CDS refit lane (cds_refit.py) in
+    data/macro/implied_cds.json and rendered as the Model-implied
+    CDS section on issuer pages. Only issuers whose latest fit
+    passed the publication gate are present in the file."""
+    p = os.path.join(DATA, "implied_cds.json")
     if not os.path.exists(p):
         return {}
     try:
@@ -2244,7 +2347,17 @@ def activity_page():
         u = _dt.fromisoformat(act.get("updated") or "")
         day = "Today" if u.date() == _dt.now(u.tzinfo).date() \
             else _fmt_date(u.date().isoformat())
-        upd = f"{day}, {u:%H:%M} ET"
+        label = f"{day}, {u:%H:%M} ET"
+        if u.tzinfo is not None:
+            # Emit a <time> element carrying the raw timestamp so
+            # static/js/local-times.js can rewrite the stamp into the
+            # reader's local timezone; the Eastern text is the
+            # fallback. Takes effect on the next scheduled macro
+            # build, which regenerates this page.
+            upd = (f'<time class="tz-time" data-tzfmt="datetz24" '
+                   f'datetime="{u.isoformat()}">{label}</time>')
+        else:
+            upd = label
     except Exception:
         upd = ""
 
@@ -3123,6 +3236,87 @@ def issuer_pages():
             out.append(_grid(f'iss-fil-{g["key"]}',
                              ISSUER_FILING_COLS, frows,
                              sortable=False))
+        _cds = _implied_cds().get(g["key"])
+        if _cds:
+            out.append("<h2>Model-implied CDS</h2>")
+            _gate_note = ("" if _cds["gate_status"] == "published"
+                          else " Fit status: published, volatile.")
+            _chg_note = (
+                f' Change is against the previous fitted date, '
+                f'{_fmt_date(_cds["prev_date"])}.'
+                if _cds.get("prev_date") else "")
+            out.append(
+                f'<p class="src">Par CDS spreads model-implied from '
+                f'this issuer&rsquo;s own bond trades on the FINRA '
+                f'tape: a hazard curve fitted jointly to the bond '
+                f'prices of {_fmt_date(_cds["fit_date"])}, SOFR '
+                f'discounting, 40% recovery. These are model '
+                f'estimates, not traded CDS spreads. Fitted to '
+                f'{_cds["n_bonds"]} bonds on {_cds["n_prints"]:,} '
+                f'clean prints; repricing error '
+                f'{_cds["rmse_pts"]:.2f} points.{_gate_note}'
+                f'{_chg_note}</p>')
+            out.append(
+                '<p class="chart-toggle cds-view-toggle" '
+                'role="group" aria-label="Implied CDS chart view">'
+                '<button type="button" data-view="curve" '
+                'aria-pressed="true">Curve</button> '
+                '<button type="button" data-view="history" '
+                'aria-pressed="false">History</button></p>')
+            _tenor_btns = [
+                '<button type="button" data-tenor="all" '
+                'aria-pressed="true">All tenors</button>']
+            for _ty in CDS_TENOR_YEARS:
+                _tenor_btns.append(
+                    f'<button type="button" data-tenor="{_ty}" '
+                    f'aria-pressed="false">{_ty}Y</button>')
+            out.append(
+                '<p class="chart-toggle cds-tenor-toggle" '
+                'role="group" aria-label="History tenor" hidden>'
+                + " ".join(_tenor_btns) + '</p>')
+            out.append(
+                f'<div class="cds-chart-e" role="img" '
+                f'aria-label="Model-implied CDS chart: '
+                f'{esc(g["name"])}">'
+                f'{_cds_curve_svg(_cds, g["name"])}</div>')
+            out.append(
+                '<p class="src">Curve shows the latest fit against '
+                'the previous fitted date. History shows daily '
+                'fits: the recent daily fits from the live tape '
+                'and, before them, one fit per trading day from '
+                'the FINRA backfill tape where the tape supports '
+                'them; the line breaks where fits are more than a '
+                'month apart. Fits before October 2024 are '
+                'discounted on Treasury yields rather than SOFR '
+                'swap rates, so that part of the history reads '
+                'lower. A point appears only for a day the '
+                'issuer&rsquo;s bonds traded enough to fit; thin '
+                'days are omitted. The series is model-implied '
+                'from bond prices, not traded CDS.</p>')
+            out.append(
+                '<script type="application/json" '
+                'class="cds-chart-data">'
+                + json.dumps(_cds_chart_embed(_cds),
+                             separators=(",", ":"))
+                + "</script>")
+            crows = []
+            for t in _cds["tenors"]:
+                chg = t.get("change_bp")
+                if chg is None:
+                    chg_html = '<td data-v="-999">n/a</td>'
+                else:
+                    ccls = ' class="neg"' if chg >= 5 else (
+                        ' class="pos"' if chg <= -5 else "")
+                    chg_html = (f'<td{ccls} data-v="{chg}">'
+                                f'{chg:+.1f}</td>')
+                crows.append(
+                    f'<tr><td data-v="{t["tenor_years"]}">'
+                    f'{t["tenor_years"]}Y</td>'
+                    f'<td data-v="{t["par_cds_bp"]}">'
+                    f'{t["par_cds_bp"]:.1f}</td>{chg_html}</tr>')
+            out.append(_grid(f'iss-cds-{g["key"]}',
+                             ISSUER_CDS_COLS, crows,
+                             sortable=False))
         out.append("<h2>Bonds</h2>")
 
         def brow(b, sec_marks):
@@ -3284,6 +3478,9 @@ def issuer_pages():
         out.append('<script defer src="/js/echarts.min.js"></script>')
         out.append('<script defer '
                    'src="/js/issuer_chart.js"></script>')
+        if _cds:
+            out.append('<script defer '
+                       'src="/js/cds_chart.js"></script>')
         out.append(TABLE_ENGINE_JS)
         pages[g["key"]] = "\n".join(out)
     return pages
@@ -3444,6 +3641,12 @@ def leverage_monitor_page():
         '<p>Working paper: <a href="https://research.kilambi.com/'
         'paper-27.html">KR-WP-2026-27, Visible Money, Invisible '
         'Counterparties</a>. Weekly issues (PDF): '
+        '<a href="/files/ai-leverage-monitor-2026-12-06.pdf">'
+        '6 December 2026</a> / '
+        '<a href="/files/ai-leverage-monitor-2026-11-29.pdf">'
+        '29 November 2026</a> / '
+        '<a href="/files/ai-leverage-monitor-2026-11-22.pdf">'
+        '22 November 2026</a> / '
         '<a href="/files/ai-leverage-monitor-2026-11-15.pdf">'
         '15 November 2026</a> / '
         '<a href="/files/ai-leverage-monitor-2026-11-08.pdf">'

@@ -1,6 +1,6 @@
 {{ define "main" }}
 <h1 class="page-title">{{ .Title }}</h1>
-{{ with .Params.data_as_of }}<p class="data-vintage">{{ . }}</p>{{ end }}
+{{ if .Params.updated_iso }}<p class="data-vintage">Market data as of {{ partial "tz-time.html" (dict "t" .Params.updated_iso "style" "datetz" "fallback" "Jan 2, 3:04 PM" "suffix" " ET") }}</p>{{ else }}{{ with .Params.data_as_of }}<p class="data-vintage">{{ . }}</p>{{ end }}{{ end }}
 {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
 <article class="prose">
 {{ .Content }}

@@ -12,22 +12,22 @@
 
 {{ if $latest.Pages }}
 {{ $freshest := (index (sort $latest.Pages "Params.last_updated" "desc") 0).Params.last_updated | time.AsTime }}
-<div class="dateline">Today - latest update {{ $freshest.Format "3:04 PM" }} - {{ $latest.Key | time.Format "Monday, January 2, 2006" }}</div>
+<div class="dateline">Today - latest update {{ partial "tz-time.html" (dict "t" $freshest "style" "time" "fallback" "3:04 PM") }} - {{ $latest.Key | time.Format "Monday, January 2, 2006" }} (ET)</div>
 
 <h2 class="river-head">Today's updates</h2>
 <ol class="top-stories">
 {{ range $bumped }}
 <li>
-  <div class="kicker">{{ with .Params.beats }}{{ partial "beat-name.html" (index . 0) }}{{ end }} - <span class="updated-tag">Updated {{ (.Params.last_updated | time.AsTime).Format "3:04 PM" }}</span></div>
+  <div class="kicker">{{ with .Params.beats }}{{ partial "beat-name.html" (index . 0) }}{{ end }} - <span class="updated-tag">Updated {{ partial "tz-time.html" (dict "t" .Params.last_updated "style" "time" "fallback" "3:04 PM") }}</span></div>
   <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
   {{ with .Params.lede }}<p class="dek">{{ . }}</p>{{ end }}
 </li>
 {{ end }}
 </ol>
 {{ else }}
-<div class="dateline">Today's briefing - {{ $latest.Key | time.Format "Monday, January 2, 2006" }}</div>
+<div class="dateline">Today's briefing - {{ $latest.Key | time.Format "Monday, January 2, 2006" }} (ET)</div>
 {{ end }}
-{{ with .Site.Data.newsroom }}{{ with .last_checked }}<div class="dateline">Last checked {{ (. | time.AsTime).Format "3:04 PM" }}</div>{{ end }}{{ end }}
+{{ with .Site.Data.newsroom }}{{ with .last_checked }}<div class="dateline">Last checked {{ partial "tz-time.html" (dict "t" . "style" "time" "fallback" "3:04 PM") }}</div>{{ end }}{{ end }}
 {{ $top := where (where $ordered "Params.featured" true) "Params.movers_note" "!=" true }}
 {{ if $bumped }}{{ $top = where $top "Params.update_bump" "!=" true }}{{ end }}
 {{ if $top }}
@@ -35,7 +35,7 @@
 <ol class="top-stories">
 {{ range $top }}
 <li>
-  <div class="kicker">{{ with .Params.beats }}{{ partial "beat-name.html" (index . 0) }}{{ end }}{{ if .Params.update_bump }} - <span class="updated-tag">Updated {{ (.Params.last_updated | time.AsTime).Format "3:04 PM" }}</span>{{ end }}</div>
+  <div class="kicker">{{ with .Params.beats }}{{ partial "beat-name.html" (index . 0) }}{{ end }}{{ if .Params.update_bump }} - <span class="updated-tag">Updated {{ partial "tz-time.html" (dict "t" .Params.last_updated "style" "time" "fallback" "3:04 PM") }}</span>{{ end }}</div>
   <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
   {{ with .Params.lede }}<p class="dek">{{ . }}</p>{{ end }}
   {{ with .Params.why_it_matters }}<p class="why"><span>Why it matters:</span> {{ . }}</p>{{ end }}
@@ -49,7 +49,7 @@
 {{ $m := index $moversPages 0 }}
 {{ if eq ($m.Date.Format "2006-01-02") $latest.Key }}
 <section class="movers-note">
-  <div class="kicker">{{ $m.Params.kicker | default "Overnight markets" }} - {{ $m.Date.Format "Monday, January 2, 2006" }}{{ with $m.Params.last_updated }} - <span class="updated-tag">Updated {{ (. | time.AsTime).Format "3:04 PM" }}</span>{{ end }}</div>
+  <div class="kicker">{{ $m.Params.kicker | default "Overnight markets" }} - {{ $m.Date.Format "Monday, January 2, 2006" }}{{ with $m.Params.last_updated }} - <span class="updated-tag">Updated {{ partial "tz-time.html" (dict "t" . "style" "time" "fallback" "3:04 PM") }}</span>{{ end }}</div>
   <h2 class="river-head"><a href="{{ $m.RelPermalink }}">{{ $m.Title }}</a></h2>
   {{ with $m.Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
   <div class="lead-body">{{ $m.Content }}</div>
@@ -66,7 +66,7 @@
 <h2 class="river-head">{{ $beatName }}</h2>
 {{ range $items }}
 <article class="river-item">
-  <div class="kicker">{{ if .Params.update_bump }}<span class="updated-tag">Updated {{ (.Params.last_updated | time.AsTime).Format "3:04 PM" }}</span>{{ end }}</div>
+  <div class="kicker">{{ if .Params.update_bump }}<span class="updated-tag">Updated {{ partial "tz-time.html" (dict "t" .Params.last_updated "style" "time" "fallback" "3:04 PM") }}</span>{{ end }}</div>
   <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
   {{ with .Params.lede }}<p>{{ . }}</p>{{ end }}
 </article>
