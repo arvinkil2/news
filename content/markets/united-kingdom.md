@@ -2,11 +2,11 @@
 title: "United Kingdom"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Kingdom, refreshed every 15 minutes."
-data_as_of: "Dec 11, 12:41 AM ET"
-updated_iso: "2026-12-11T00:41:43.811643-05:00"
+data_as_of: "Dec 11, 1:08 AM ET"
+updated_iso: "2026-12-11T01:08:28.569173-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T00:41:43.811643-05:00">Dec 11, 12:41 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T01:08:28.569173-05:00">Dec 11, 1:08 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE 100 (index)</td><td class="num">10,877 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-0.92%</span></td><td class="num"><span class="down">-0.45%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.6 4.4,7.4 8.7,6.4 13.1,4.9 17.5,5.7 21.8,12.9 26.2,18.2 30.5,22.0 34.9,26.0 39.3,20.9 43.6,21.4 48.0,22.9 52.4,16.0 56.7,12.6 61.1,12.7 65.5,9.3 69.8,4.1 74.2,4.0 78.5,2.1 82.9,2.0 87.3,3.0 91.6,2.0 96.0,5.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$46.6800 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-2.83%</span></td><td class="num"><span class="down">-1.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.6 4.8,4.0 9.6,2.5 14.4,5.3 19.2,10.0 24.0,16.2 28.8,20.8 33.6,26.0 38.4,20.3 43.2,17.8 48.0,16.0 52.8,10.7 57.6,12.2 62.4,11.3 67.2,6.0 72.0,6.7 76.8,4.8 81.6,4.1 86.4,3.6 91.2,2.0 96.0,11.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
