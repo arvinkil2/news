@@ -2,11 +2,11 @@
 title: "Indonesia"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Indonesia, refreshed every 15 minutes."
-data_as_of: "Dec 11, 12:33 PM ET"
-updated_iso: "2026-12-11T12:33:55.151435-05:00"
+data_as_of: "Dec 11, 12:46 PM ET"
+updated_iso: "2026-12-11T12:46:57.125304-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T12:33:55.151435-05:00">Dec 11, 12:33 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T12:46:57.125304-05:00">Dec 11, 12:46 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Jakarta Composite (index)</td><td class="num">5,312 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="up">+0.95%</span></td><td class="num"><span class="down">-1.86%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,17.0 9.1,10.8 13.7,12.3 18.3,13.4 22.9,17.2 27.4,20.7 32.0,23.9 36.6,19.3 41.1,17.6 45.7,20.5 50.3,17.6 54.9,11.2 59.4,7.4 64.0,2.0 68.6,4.8 73.1,6.2 77.7,6.4 82.3,9.9 86.9,10.2 91.4,16.2 96.0,12.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$10.4000 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.91%</span></td><td class="num"><span class="down">-3.39%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,23.3 4.6,16.4 9.1,12.9 13.7,15.3 18.3,14.0 22.9,15.9 27.4,21.5 32.0,26.0 36.6,12.4 41.1,12.7 45.7,15.6 50.3,8.1 54.9,6.5 59.4,2.0 64.0,3.9 68.6,10.8 73.1,8.7 77.7,11.3 82.3,10.8 86.9,14.8 91.4,15.9 96.0,18.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
