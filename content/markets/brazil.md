@@ -2,11 +2,11 @@
 title: "Brazil"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 11, 5:53 AM ET"
-updated_iso: "2026-12-11T05:53:26.257668-05:00"
+data_as_of: "Dec 11, 6:08 AM ET"
+updated_iso: "2026-12-11T06:08:09.581623-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T05:53:26.257668-05:00">Dec 11, 5:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T06:08:09.581623-05:00">Dec 11, 6:08 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Ibovespa (index)</td><td class="num">165,566 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-1.51%</span></td><td class="num"><span class="down">-3.01%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,13.8 4.6,12.6 9.1,13.8 13.7,11.9 18.3,17.2 22.9,16.4 27.4,20.2 32.0,22.2 36.6,24.8 41.1,26.0 45.7,21.6 50.3,4.6 54.9,5.0 59.4,2.0 64.0,8.3 68.6,11.6 73.1,14.9 77.7,15.6 82.3,18.0 86.9,19.9 91.4,19.2 96.0,23.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$30.1600 <span class="gm-sub-inline">as of 2026-12-10</span></td><td class="num"><span class="down">-3.27%</span></td><td class="num"><span class="down">-3.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.2 4.8,9.6 9.6,7.3 14.4,13.9 19.2,13.4 24.0,18.2 28.8,21.1 33.6,26.0 38.4,22.4 43.2,22.1 48.0,17.8 52.8,2.8 57.6,2.0 62.4,5.3 67.2,7.4 72.0,11.7 76.8,12.8 81.6,13.5 86.4,15.1 91.2,12.6 96.0,17.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -14,10 +14,10 @@ updated_iso: "2026-12-11T05:53:26.257668-05:00"
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>2Y benchmark yield</td><td class="num">13.96 <span class="unit">%</span></td><td class="num"><span class="down">-15.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+31.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.6 3.3,9.7 6.6,10.0 9.9,8.6 13.2,4.3 16.6,5.1 19.9,7.6 23.2,9.9 26.5,10.8 29.8,12.4 33.1,11.5 36.4,11.6 39.7,8.9 43.0,10.1 46.3,7.0 49.7,7.7 53.0,6.2 56.3,2.0 59.6,5.4 62.9,8.2 66.2,13.3 69.5,24.1 72.8,24.4 76.1,26.0 79.4,25.5 82.8,24.1 86.1,20.4 89.4,21.5 92.7,19.2 96.0,21.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>10Y benchmark yield</td><td class="num">14.62 <span class="unit">%</span></td><td class="num"><span class="down">-18.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+26.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.4 3.3,12.4 6.6,10.3 9.9,6.6 13.2,2.3 16.6,3.6 19.9,7.0 23.2,8.9 26.5,10.3 29.8,10.2 33.1,9.5 36.4,8.9 39.7,5.5 43.0,7.0 46.3,5.7 49.7,6.8 53.0,4.6 56.3,2.0 59.6,5.0 62.9,6.8 66.2,11.8 69.5,26.0 72.8,23.1 76.1,22.6 79.4,22.5 82.8,22.0 86.1,16.6 89.4,17.2 92.7,15.4 96.0,18.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>2Y benchmark yield</td><td class="num">13.86 <span class="unit">%</span></td><td class="num"><span class="down">-10.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+11.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.7 3.3,10.0 6.6,8.6 9.9,4.3 13.2,5.1 16.6,7.6 19.9,9.9 23.2,10.8 26.5,12.4 29.8,11.5 33.1,11.6 36.4,8.9 39.7,10.1 43.0,7.0 46.3,7.7 49.7,6.2 53.0,2.0 56.3,5.4 59.6,8.2 62.9,13.3 66.2,24.1 69.5,24.4 72.8,26.0 76.1,25.5 79.4,24.1 82.8,20.4 86.1,21.5 89.4,19.2 92.7,21.3 96.0,22.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">14.65 <span class="unit">%</span></td><td class="num"><span class="up">+3.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+26.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.4 3.3,10.3 6.6,6.6 9.9,2.3 13.2,3.6 16.6,7.0 19.9,8.9 23.2,10.3 26.5,10.2 29.8,9.5 33.1,8.9 36.4,5.5 39.7,7.0 43.0,5.7 46.3,6.8 49.7,4.6 53.0,2.0 56.3,5.0 59.6,6.8 62.9,11.8 66.2,26.0 69.5,23.1 72.8,22.6 76.1,22.5 79.4,22.0 82.8,16.6 86.1,17.2 89.4,15.4 92.7,18.3 96.0,17.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-12-09 (Tesouro Nacional), the publisher's latest daily observation.</p>
+<p class="gm-method">10Y benchmark yield as of 2026-12-10 (Tesouro Nacional), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-brazil-raises-4-5-billion-yuan-debut-panda-bond/">Brazil raises 4.5 billion yuan in debut panda bond</a></p>
