@@ -2,14 +2,14 @@
 title: "China"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 11, 2:46 PM ET"
-updated_iso: "2026-12-11T14:46:51.514735-05:00"
+data_as_of: "Dec 11, 2:59 PM ET"
+updated_iso: "2026-12-11T14:59:33.837244-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T14:46:51.514735-05:00">Dec 11, 2:46 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T14:59:33.837244-05:00">Dec 11, 2:59 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,653 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="up">+0.49%</span></td><td class="num"><span class="down">-0.31%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,4.9 9.1,7.4 13.7,11.2 18.3,13.3 22.9,12.9 27.4,14.1 32.0,19.3 36.6,18.7 41.1,17.5 45.7,26.0 50.3,26.0 54.9,10.7 59.4,2.7 64.0,5.2 68.6,3.5 73.1,4.0 77.7,9.3 82.3,11.4 86.9,6.8 91.4,7.4 96.0,5.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.5300 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+1.85%</span></td><td class="num"><span class="up">+2.03%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,6.8 9.1,7.8 13.7,10.4 18.3,13.7 22.9,16.9 27.4,20.9 32.0,26.0 36.6,20.7 41.1,23.0 45.7,23.9 50.3,15.9 54.9,17.1 59.4,17.3 64.0,17.5 68.6,20.6 73.1,23.1 77.7,21.0 82.3,19.6 86.9,20.0 91.4,22.7 96.0,18.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.4900 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+1.77%</span></td><td class="num"><span class="up">+1.94%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,6.8 9.1,7.8 13.7,10.4 18.3,13.7 22.9,16.9 27.4,20.9 32.0,26.0 36.6,20.7 41.1,23.0 45.7,23.9 50.3,15.9 54.9,17.1 59.4,17.3 64.0,17.5 68.6,20.6 73.1,23.1 77.7,21.0 82.3,19.6 86.9,20.0 91.4,22.7 96.0,18.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/CNY</td><td class="num">6.6803 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.10%</span></td><td class="num"><span class="down">-0.30%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,13.8 4.4,13.8 8.7,13.7 13.1,13.0 17.5,21.0 21.8,19.0 26.2,17.0 30.5,18.3 34.9,5.9 39.3,20.9 43.6,21.3 48.0,21.3 52.4,21.3 56.7,21.3 61.1,21.3 65.5,22.1 69.8,25.3 74.2,26.0 78.5,14.1 82.9,18.8 87.3,9.1 91.6,9.6 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
@@ -24,7 +24,7 @@ updated_iso: "2026-12-11T14:46:51.514735-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-temasek-universal-strait-music-venture/">Temasek and Universal launch $800 million China music venture</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-china-led-digital-currency-iso-standard/">China-led ISO standard published for digital currency wallets</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-openai-first-mainland-china-subsidiary-shanghai/">OpenAI sets up first mainland China subsidiary in Shanghai</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-sinopec-record-drop-china-oil-demand/">Sinopec forecasts record drop in China&#x27;s oil demand</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-sinopec-record-drop-china-oil-demand/">Sinopec says China&#x27;s oil demand peaked in 2025</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-pboc-financial-sector-assets-567-trillion-yuan/">China financial sector assets reach 567.17 trillion yuan</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-china-economic-work-conference-pledges-easing/">China&#x27;s economic work conference pledges rate and reserve cuts</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

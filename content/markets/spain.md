@@ -2,14 +2,14 @@
 title: "Spain"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Spain, refreshed every 15 minutes."
-data_as_of: "Dec 11, 2:46 PM ET"
-updated_iso: "2026-12-11T14:46:51.514735-05:00"
+data_as_of: "Dec 11, 2:59 PM ET"
+updated_iso: "2026-12-11T14:59:33.837244-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T14:46:51.514735-05:00">Dec 11, 2:46 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T14:59:33.837244-05:00">Dec 11, 2:59 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>IBEX 35 (index)</td><td class="num">19,042 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-1.04%</span></td><td class="num"><span class="down">-2.18%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,3.1 8.7,2.1 13.1,3.4 17.5,8.9 21.8,13.3 26.2,16.5 30.5,21.9 34.9,16.6 39.3,19.4 43.6,26.0 48.0,18.7 52.4,13.1 56.7,12.9 61.1,11.6 65.5,8.6 69.8,9.5 74.2,11.7 78.5,11.1 82.9,12.8 87.3,11.7 91.6,15.5 96.0,19.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Spain (EWP)</td><td class="num">$55.41 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.48%</span></td><td class="num"><span class="down">-2.69%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,3.5 9.1,2.6 13.7,6.0 18.3,9.9 22.9,14.7 27.4,20.7 32.0,26.0 36.6,20.5 41.1,19.8 45.7,21.6 50.3,14.6 54.9,16.1 59.4,16.2 64.0,13.4 68.6,16.2 73.1,17.9 77.7,14.3 82.3,14.8 86.9,14.7 91.4,24.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Spain (EWP)</td><td class="num">$55.35 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.59%</span></td><td class="num"><span class="down">-2.79%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,3.5 9.1,2.6 13.7,6.0 18.3,9.8 22.9,14.6 27.4,20.4 32.0,25.7 36.6,20.2 41.1,19.6 45.7,21.4 50.3,14.4 54.9,15.9 59.4,16.0 64.0,13.2 68.6,16.0 73.1,17.6 77.7,14.1 82.3,14.6 86.9,14.6 91.4,24.3 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>EUR/USD</td><td class="num">1.0786 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.97%</span></td><td class="num"><span class="down">-0.25%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,6.6 8.7,9.5 13.1,11.0 17.5,12.7 21.8,13.0 26.2,14.3 30.5,14.5 34.9,14.3 39.3,18.4 43.6,15.0 48.0,14.5 52.4,14.3 56.7,16.8 61.1,19.9 65.5,21.5 69.8,22.4 74.2,24.3 78.5,23.7 82.9,20.7 87.3,21.0 91.6,19.4 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
