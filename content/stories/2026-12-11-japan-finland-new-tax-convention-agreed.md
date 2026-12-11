@@ -1,7 +1,7 @@
 ---
 title: "Japan and Finland agree new tax convention in principle"
-date: 2026-12-11T15:11:09+03:00
-last_updated: 2026-12-11T15:11:09+03:00
+date: 2026-12-11T07:11:09-05:00
+last_updated: 2026-12-11T07:11:09-05:00
 beats: ["politics"]
 regions: ["asia-pacific", "europe"]
 status: "story"

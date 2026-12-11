@@ -1,7 +1,7 @@
 ---
 title: "Politics also notable: GAO port funding, Plateau toll, exchange notices"
-date: 2026-12-10T15:10:34+03:00
-last_updated: 2026-12-10T15:10:34+03:00
+date: 2026-12-10T07:10:34-05:00
+last_updated: 2026-12-10T07:10:34-05:00
 beats: ["politics"]
 regions: ["north-america", "africa", "global"]
 status: "story"

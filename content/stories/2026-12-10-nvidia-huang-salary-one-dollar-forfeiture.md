@@ -1,7 +1,7 @@
 ---
 title: "Nvidia cuts Huang salary to one dollar after forfeiture"
-date: 2026-12-10T15:09:06+03:00
-last_updated: 2026-12-10T15:09:06+03:00
+date: 2026-12-10T07:09:06-05:00
+last_updated: 2026-12-10T07:09:06-05:00
 beats: ["technology"]
 regions: ["north-america"]
 status: "story"

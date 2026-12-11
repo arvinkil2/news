@@ -1,7 +1,7 @@
 ---
 title: "Why markets are moving today"
 date: 2026-12-09T16:01:01+04:00
-last_updated: 2026-12-09T20:37:06+03:00
+last_updated: 2026-12-09T12:37:06-05:00
 kicker: "Markets today"
 movers_note: true
 status: "story"

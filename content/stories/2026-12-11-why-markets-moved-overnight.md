@@ -1,7 +1,7 @@
 ---
 title: "Why markets moved overnight"
-date: 2026-12-11T15:11:54+03:00
-last_updated: 2026-12-11T15:11:54+03:00
+date: 2026-12-11T07:11:54-05:00
+last_updated: 2026-12-11T07:11:54-05:00
 kicker: "Overnight markets"
 movers_note: true
 status: "story"

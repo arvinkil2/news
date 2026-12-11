@@ -1,7 +1,7 @@
 ---
 title: "Mining also notable: NEITI audit gaps, Altar resource, Skouries shipments"
-date: 2026-12-10T15:10:02+03:00
-last_updated: 2026-12-10T15:10:02+03:00
+date: 2026-12-10T07:10:02-05:00
+last_updated: 2026-12-10T07:10:02-05:00
 beats: ["mining"]
 regions: ["africa", "europe", "latin-america"]
 status: "story"

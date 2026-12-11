@@ -1,7 +1,7 @@
 ---
 title: "Exa raises $500 million Series D at $7 billion valuation"
-date: 2026-12-11T15:11:09+03:00
-last_updated: 2026-12-11T15:11:09+03:00
+date: 2026-12-11T07:11:09-05:00
+last_updated: 2026-12-11T07:11:09-05:00
 beats: ["technology"]
 regions: ["north-america"]
 status: "story"

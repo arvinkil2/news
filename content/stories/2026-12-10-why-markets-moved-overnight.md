@@ -1,6 +1,6 @@
 ---
 title: "Why markets are moving today"
-date: 2026-12-10T15:13:40+03:00
+date: 2026-12-10T07:13:40-05:00
 last_updated: 2026-12-10T17:22:32-05:00
 regions: ["north-america", "global"]
 kicker: "Markets today"

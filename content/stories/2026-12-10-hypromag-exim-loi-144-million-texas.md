@@ -1,7 +1,7 @@
 ---
 title: "EXIM lifts HyProMag Texas magnet plant interest to $144 million"
-date: 2026-12-10T15:10:02+03:00
-last_updated: 2026-12-10T15:10:02+03:00
+date: 2026-12-10T07:10:02-05:00
+last_updated: 2026-12-10T07:10:02-05:00
 beats: ["mining"]
 regions: ["north-america"]
 status: "story"

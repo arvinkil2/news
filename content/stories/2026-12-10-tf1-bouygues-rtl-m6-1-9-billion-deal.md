@@ -1,7 +1,7 @@
 ---
 title: "TF1 and Bouygues revive M6 takeover valuing broadcaster at €1.9 billion"
-date: 2026-12-10T15:09:42+03:00
-last_updated: 2026-12-10T15:09:42+03:00
+date: 2026-12-10T07:09:42-05:00
+last_updated: 2026-12-10T07:09:42-05:00
 beats: ["infra-deals"]
 regions: ["europe"]
 status: "story"

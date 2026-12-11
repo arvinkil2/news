@@ -1,7 +1,7 @@
 ---
 title: "UN rights chief warns conflicts worsen as his office shrinks"
-date: 2026-12-10T15:10:06+03:00
-last_updated: 2026-12-10T15:10:06+03:00
+date: 2026-12-10T07:10:06-05:00
+last_updated: 2026-12-10T07:10:06-05:00
 beats: ["politics"]
 regions: ["global", "africa", "middle-east", "europe", "asia-pacific"]
 status: "story"

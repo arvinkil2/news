@@ -1,7 +1,7 @@
 ---
 title: "Canada adds 35 critical minerals partnerships worth $15.7 billion"
 date: 2026-12-09T13:05:16-05:00
-last_updated: 2026-12-11T15:11:39+03:00
+last_updated: 2026-12-11T07:11:39-05:00
 beats: ["mining"]
 regions: ["north-america"]
 status: "developing"

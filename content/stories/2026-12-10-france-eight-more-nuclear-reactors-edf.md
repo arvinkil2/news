@@ -1,7 +1,7 @@
 ---
 title: "France approves eight more nuclear reactors, taking programme to fourteen"
-date: 2026-12-10T15:10:05+03:00
-last_updated: 2026-12-10T15:10:05+03:00
+date: 2026-12-10T07:10:05-05:00
+last_updated: 2026-12-10T07:10:05-05:00
 beats: ["commodities"]
 regions: ["europe"]
 status: "story"

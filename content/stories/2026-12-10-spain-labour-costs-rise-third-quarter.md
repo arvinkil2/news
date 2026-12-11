@@ -1,7 +1,7 @@
 ---
 title: "Spain labour costs rise 3.5 percent in third quarter"
-date: 2026-12-10T15:09:41+03:00
-last_updated: 2026-12-10T15:09:41+03:00
+date: 2026-12-10T07:09:41-05:00
+last_updated: 2026-12-10T07:09:41-05:00
 beats: ["rates"]
 regions: ["europe"]
 status: "story"

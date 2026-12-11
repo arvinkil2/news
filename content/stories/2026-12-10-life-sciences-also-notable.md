@@ -1,7 +1,7 @@
 ---
 title: "Life sciences also notable: Source Bio launch, Mesoblast sales, Oura"
-date: 2026-12-10T15:10:14+03:00
-last_updated: 2026-12-10T15:10:14+03:00
+date: 2026-12-10T07:10:14-05:00
+last_updated: 2026-12-10T07:10:14-05:00
 beats: ["life-sciences"]
 regions: ["north-america", "asia-pacific", "europe"]
 status: "story"

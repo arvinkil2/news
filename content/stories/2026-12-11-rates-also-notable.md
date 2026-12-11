@@ -1,7 +1,7 @@
 ---
 title: "Rates also notable: Dutch bankruptcies fall, Canada net assets slip"
-date: 2026-12-11T15:11:39+03:00
-last_updated: 2026-12-11T15:11:39+03:00
+date: 2026-12-11T07:11:39-05:00
+last_updated: 2026-12-11T07:11:39-05:00
 beats: ["rates"]
 regions: ["europe", "north-america"]
 status: "story"

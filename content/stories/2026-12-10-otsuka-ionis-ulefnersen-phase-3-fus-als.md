@@ -1,7 +1,7 @@
 ---
 title: "Otsuka and Ionis drug cuts ALS progression risk 72 percent"
-date: 2026-12-10T15:09:39+03:00
-last_updated: 2026-12-10T15:09:39+03:00
+date: 2026-12-10T07:09:39-05:00
+last_updated: 2026-12-10T07:09:39-05:00
 beats: ["life-sciences"]
 regions: ["north-america", "asia-pacific"]
 status: "story"

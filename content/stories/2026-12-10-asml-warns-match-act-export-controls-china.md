@@ -1,7 +1,7 @@
 ---
 title: "ASML warns MATCH Act risks China revenue and oversight"
-date: 2026-12-10T15:09:35+03:00
-last_updated: 2026-12-10T15:09:35+03:00
+date: 2026-12-10T07:09:35-05:00
+last_updated: 2026-12-10T07:09:35-05:00
 beats: ["technology"]
 regions: ["europe", "asia-pacific", "north-america"]
 status: "story"

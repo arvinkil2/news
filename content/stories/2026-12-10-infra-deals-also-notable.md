@@ -1,7 +1,7 @@
 ---
 title: "Also notable in infrastructure and deals"
-date: 2026-12-10T15:09:42+03:00
-last_updated: 2026-12-10T15:09:42+03:00
+date: 2026-12-10T07:09:42-05:00
+last_updated: 2026-12-10T07:09:42-05:00
 beats: ["infra-deals"]
 regions: ["global", "europe", "asia-pacific", "africa", "north-america"]
 status: "story"

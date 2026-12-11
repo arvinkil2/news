@@ -1,7 +1,7 @@
 ---
 title: "Technology also notable: Exa raise, Google quantum, Cloudflare prices"
-date: 2026-12-10T15:10:01+03:00
-last_updated: 2026-12-10T15:10:01+03:00
+date: 2026-12-10T07:10:01-05:00
+last_updated: 2026-12-10T07:10:01-05:00
 beats: ["technology"]
 regions: ["north-america", "europe", "asia-pacific"]
 status: "story"

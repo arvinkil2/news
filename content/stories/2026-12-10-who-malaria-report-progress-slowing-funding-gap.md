@@ -1,7 +1,7 @@
 ---
 title: "WHO malaria report shows progress slowing, funding at 38 percent"
-date: 2026-12-10T15:10:06+03:00
-last_updated: 2026-12-10T15:10:06+03:00
+date: 2026-12-10T07:10:06-05:00
+last_updated: 2026-12-10T07:10:06-05:00
 beats: ["politics"]
 regions: ["africa", "global"]
 status: "story"

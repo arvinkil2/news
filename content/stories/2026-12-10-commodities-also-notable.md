@@ -1,7 +1,7 @@
 ---
 title: "Commodities also notable: Alaska refining, North Sea wind, grains jump"
-date: 2026-12-10T15:10:05+03:00
-last_updated: 2026-12-10T20:36:31+03:00
+date: 2026-12-10T07:10:05-05:00
+last_updated: 2026-12-10T12:36:31-05:00
 beats: ["commodities"]
 regions: ["north-america", "europe", "global"]
 status: "story"
