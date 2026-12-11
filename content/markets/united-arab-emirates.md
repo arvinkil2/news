@@ -2,13 +2,13 @@
 title: "United Arab Emirates"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Arab Emirates, refreshed every 15 minutes."
-data_as_of: "Dec 11, 10:51 AM ET"
-updated_iso: "2026-12-11T10:51:33.463910-05:00"
+data_as_of: "Dec 11, 11:17 AM ET"
+updated_iso: "2026-12-11T11:17:00.669247-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T10:51:33.463910-05:00">Dec 11, 10:51 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T11:17:00.669247-05:00">Dec 11, 11:17 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>iShares MSCI UAE (UAE)</td><td class="num">$23.1500 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+1.51%</span></td><td class="num"><span class="up">+1.38%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,21.4 9.1,23.2 13.7,23.5 18.3,21.3 22.9,20.5 27.4,23.4 32.0,24.2 36.6,19.3 41.1,16.3 45.7,12.3 50.3,11.1 54.9,6.8 59.4,6.0 64.0,4.6 68.6,3.5 73.1,5.0 77.7,3.6 82.3,4.0 86.9,2.8 91.4,5.3 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI UAE (UAE)</td><td class="num">$23.1600 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+1.58%</span></td><td class="num"><span class="up">+1.45%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,21.4 9.1,23.2 13.7,23.5 18.3,21.3 22.9,20.5 27.4,23.4 32.0,24.2 36.6,19.3 41.1,16.4 45.7,12.4 50.3,11.2 54.9,6.9 59.4,6.1 64.0,4.6 68.6,3.6 73.1,5.1 77.7,3.7 82.3,4.1 86.9,2.9 91.4,5.4 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/AED</td><td class="num">3.6728 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.04%</span></td><td class="num"><span class="up">+0.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,26.0 8.7,26.0 13.1,26.0 17.5,26.0 21.8,26.0 26.2,26.0 30.5,2.0 34.9,26.0 39.3,26.0 43.6,26.0 48.0,26.0 52.4,26.0 56.7,26.0 61.1,26.0 65.5,26.0 69.8,2.0 74.2,2.0 78.5,26.0 82.9,26.0 87.3,26.0 91.6,26.0 96.0,3.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
