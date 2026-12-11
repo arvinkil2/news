@@ -2,11 +2,11 @@
 title: "Global Markets"
 date: "2026-12-11"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 11, 5:18 PM ET"
-updated_iso: "2026-12-11T17:18:44.269351-05:00"
+data_as_of: "Market data as of Dec 11, 5:26 PM ET"
+updated_iso: "2026-12-11T17:26:57.905009-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T17:18:44.269351-05:00">Dec 11, 5:18 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T17:26:57.905009-05:00">Dec 11, 5:26 PM ET</time> - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">23.25</span><span class="gm-sub">1d <span class="down">-11.36%</span> / 1w <span class="up">+7.29%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.45%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
@@ -70,7 +70,7 @@ updated_iso: "2026-12-11T17:18:44.269351-05:00"
 <thead><tr><th>Country</th><th>Index</th><th data-num="1">Last</th><th data-num="1">1d %</th><th data-num="1">1w %</th><th>Country ETF</th><th data-num="1">ETF last $</th><th data-num="1">ETF 1d %</th><th>Currency</th><th data-num="1">Rate</th><th data-num="1">FX 1d %</th></tr></thead>
 <tbody>
 <tr><td data-v="Turkey"><a href="/markets/turkey/">Turkey</a></td><td data-v="BIST 100">BIST 100</td><td class="num" data-v="10839.5">10,840</td><td class="num" data-v="0.25"><span class="up">+0.25%</span></td><td class="num" data-v="-0.45"><span class="down">-0.45%</span></td><td data-v="iShares MSCI Turkey (TUR)">iShares MSCI Turkey (TUR)</td><td class="num" data-v="28.93">28.93</td><td class="num" data-v="0.38"><span class="up">+0.38%</span></td><td data-v="USD/TRY">USD/TRY</td><td class="num" data-v="51.152">51.15</td><td class="num" data-v="-0.29"><span class="down">-0.29%</span></td></tr>
-<tr><td data-v="South Africa"><a href="/markets/south-africa/">South Africa</a></td><td data-v="FTSE/JSE All Share">FTSE/JSE All Share</td><td class="num" data-v="6223.79">6,224</td><td class="num" data-v="-2.71"><span class="down">-2.71%</span></td><td class="num" data-v="-1.0"><span class="down">-1.00%</span></td><td data-v="iShares MSCI South Africa (EZA)">iShares MSCI South Africa (EZA)</td><td class="num" data-v="60.6">60.60</td><td class="num" data-v="1.42"><span class="up">+1.42%</span></td><td data-v="USD/ZAR">USD/ZAR</td><td class="num" data-v="17.4727">17.4727</td><td class="num" data-v="-0.74"><span class="down">-0.74%</span></td></tr>
+<tr><td data-v="South Africa"><a href="/markets/south-africa/">South Africa</a></td><td data-v="FTSE/JSE All Share">FTSE/JSE All Share</td><td class="num" data-v="6223.79">6,224</td><td class="num" data-v="-2.71"><span class="down">-2.71%</span></td><td class="num" data-v="-1.0"><span class="down">-1.00%</span></td><td data-v="iShares MSCI South Africa (EZA)">iShares MSCI South Africa (EZA)</td><td class="num" data-v="60.6">60.60</td><td class="num" data-v="1.42"><span class="up">+1.42%</span></td><td data-v="USD/ZAR">USD/ZAR</td><td class="num" data-v="17.4309">17.4309</td><td class="num" data-v="-0.5"><span class="down">-0.50%</span></td></tr>
 <tr><td data-v="Saudi Arabia"><a href="/markets/saudi-arabia/">Saudi Arabia</a></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td data-v="iShares MSCI Saudi Arabia (KSA)">iShares MSCI Saudi Arabia (KSA)</td><td class="num" data-v="35.17">35.17</td><td class="num" data-v="0.11"><span class="up">+0.11%</span></td><td data-v="USD/SAR">USD/SAR</td><td class="num" data-v="3.7532">3.7532</td><td class="num" data-v="-3.24"><span class="down">-3.24%</span></td></tr>
 <tr><td data-v="United Arab Emirates"><a href="/markets/united-arab-emirates/">United Arab Emirates</a></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td data-v="iShares MSCI UAE (UAE)">iShares MSCI UAE (UAE)</td><td class="num" data-v="23.1">23.10</td><td class="num" data-v="1.32"><span class="up">+1.32%</span></td><td data-v="USD/AED">USD/AED</td><td class="num" data-v="3.6729">3.6729</td><td class="num" data-v="-0.04"><span class="down">-0.04%</span></td></tr>
 </tbody></table></div>
