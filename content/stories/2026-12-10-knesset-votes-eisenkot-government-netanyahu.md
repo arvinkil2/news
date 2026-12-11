@@ -1,7 +1,7 @@
 ---
 title: "Knesset approves Eisenkot government, ousting Netanyahu"
 date: 2026-12-10T13:45:51-05:00
-last_updated: 2026-12-10T19:44:47-05:00
+last_updated: 2026-12-11T00:27:00-05:00
 beats: ["politics"]
 regions: ["middle-east"]
 status: "developing"
@@ -31,6 +31,10 @@ sources:
     publisher: "Axios"
     url: "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit"
     published: "2026-12-10"
+  - title: "Oil falls after US House vote to curb Iran war, Netanyahu ouster"
+    publisher: "Reuters, carried by WTBX"
+    url: "https://wtbx.com/2026/12/10/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/"
+    published: "2026-12-11"
   - title: "UAE invites Israel's new foreign minister to visit after Eisenkot ousts Netanyahu"
     publisher: "Arab News"
     url: "https://www.arabnews.com/middle-east/uae-invites-israels-new-foreign-minister-to-visit-after-eisenkot-ousts-netanyahu-3016048"
@@ -40,7 +44,9 @@ data_as_of: "Jewish News Syndicate report of December 10, 2026, read in full aft
 update_bump: true
 ---
 
-**Latest:** President Trump spoke with Eisenkot after the swearing-in and invited him to meet at the White House, telling Axios it was a great call and that the two would see each other very soon, though no date has been set. Eisenkot's office said the two discussed the US-Israel strategic alliance and agreed to keep regular, close contact. Secretary of State Marco Rubio also spoke on Thursday with Foreign Minister Yair Lapid, in Lapid's first call in the post.
+**Latest:** Oil markets read the change of government, together with the House vote to curb the Iran war, as lowering the chance of renewed strikes on Iran. Brent crude fell $1.80, or 2 percent, to $88.38 a barrel by 0336 GMT on Friday and West Texas Intermediate fell $1.77, or 2.16 percent, to $80.15, with both benchmarks on track for weekly declines of over 3 percent, Reuters reported. Phillip Nova's Priyanka Sachdeva cautioned that markets are pricing in the possibility of peace, not peace itself, and that neither development guarantees an end to the conflict or normal flows through the Strait of Hormuz.
+
+**Earlier:** President Trump spoke with Eisenkot after the swearing-in and invited him to meet at the White House, telling Axios it was a great call and that the two would see each other very soon, though no date has been set. Eisenkot's office said the two discussed the US-Israel strategic alliance and agreed to keep regular, close contact. Secretary of State Marco Rubio also spoke on Thursday with Foreign Minister Yair Lapid, in Lapid's first call in the post.
 
 **Earlier:** The new government's first diplomatic move came within an hour of the swearing-in: UAE Foreign Minister Sheikh Abdullah bin Zayed Al-Nahyan congratulated Yair Lapid on becoming foreign minister and invited him to visit the Emirates, and Lapid said on X that he accepted and would go soon. Lapid, the Yesh Atid leader and a former prime minister, served as foreign minister from 2021 to 2022 and made the first official Israeli ministerial visit to the UAE after the Abraham Accords. Avigdor Lieberman takes the defence portfolio in the new cabinet.
 
