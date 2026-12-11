@@ -12,7 +12,7 @@
 
 {{ if $latest.Pages }}
 {{ $freshest := (index (sort $latest.Pages "Params.last_updated" "desc") 0).Params.last_updated | time.AsTime }}
-<div class="dateline">Today - latest update {{ partial "tz-time.html" (dict "t" $freshest "style" "time" "fallback" "3:04 PM") }} - {{ $latest.Key | time.Format "Monday, January 2, 2006" }} (ET)</div>
+<div class="dateline">Latest update {{ partial "tz-time.html" (dict "t" $freshest "style" "timetz" "fallback" "3:04 PM") }} - {{ $latest.Key | time.Format "Monday, January 2, 2006" }} edition (ET)</div>
 
 <h2 class="river-head">Today's updates</h2>
 <ol class="top-stories">
@@ -27,7 +27,7 @@
 {{ else }}
 <div class="dateline">Today's briefing - {{ $latest.Key | time.Format "Monday, January 2, 2006" }} (ET)</div>
 {{ end }}
-{{ with .Site.Data.newsroom }}{{ with .last_checked }}<div class="dateline">Last checked {{ partial "tz-time.html" (dict "t" . "style" "time" "fallback" "3:04 PM") }}</div>{{ end }}{{ end }}
+{{ with .Site.Data.newsroom }}{{ with .last_checked }}<div class="dateline">Last checked {{ partial "tz-time.html" (dict "t" . "style" "timetz" "fallback" "3:04 PM") }}</div>{{ end }}{{ end }}
 {{ $top := where (where $ordered "Params.featured" true) "Params.movers_note" "!=" true }}
 {{ if $bumped }}{{ $top = where $top "Params.update_bump" "!=" true }}{{ end }}
 {{ if $top }}
