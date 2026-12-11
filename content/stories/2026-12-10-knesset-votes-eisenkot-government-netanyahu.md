@@ -1,7 +1,7 @@
 ---
 title: "Knesset approves Eisenkot government, ousting Netanyahu"
 date: 2026-12-10T13:45:51-05:00
-last_updated: 2026-12-11T00:27:00-05:00
+last_updated: 2026-12-11T09:06:08-05:00
 beats: ["politics"]
 regions: ["middle-east"]
 status: "developing"
@@ -35,6 +35,10 @@ sources:
     publisher: "Reuters, carried by WTBX"
     url: "https://wtbx.com/2026/12/10/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/"
     published: "2026-12-11"
+  - title: "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power"
+    publisher: "Al Jazeera"
+    url: "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
+    published: "2026-12-11"
   - title: "UAE invites Israel's new foreign minister to visit after Eisenkot ousts Netanyahu"
     publisher: "Arab News"
     url: "https://www.arabnews.com/middle-east/uae-invites-israels-new-foreign-minister-to-visit-after-eisenkot-ousts-netanyahu-3016048"
@@ -44,7 +48,9 @@ data_as_of: "Jewish News Syndicate report of December 10, 2026, read in full aft
 update_bump: true
 ---
 
-**Latest:** Oil markets read the change of government, together with the House vote to curb the Iran war, as lowering the chance of renewed strikes on Iran. Brent crude fell $1.80, or 2 percent, to $88.38 a barrel by 0336 GMT on Friday and West Texas Intermediate fell $1.77, or 2.16 percent, to $80.15, with both benchmarks on track for weekly declines of over 3 percent, Reuters reported. Phillip Nova's Priyanka Sachdeva cautioned that markets are pricing in the possibility of peace, not peace itself, and that neither development guarantees an end to the conflict or normal flows through the Strait of Hormuz.
+**Latest:** Israeli forces killed at least three people in Gaza and the occupied West Bank in the first hours of the Eisenkot government on Friday, Al Jazeera reported. The Palestinian Ministry of Health said Munir Rami Qadah, 22, was shot dead near Ramallah, and an air raid on a tent southeast of Gaza City killed two people; attacks in Khan Younis and Gaza City's old city wounded at least six more. Mustafa Barghouti, secretary-general of the Palestinian National Initiative, told Al Jazeera the new government's programme was about managing the occupation, not ending it. The casualty figures rest on Palestinian official and Wafa reporting carried by Al Jazeera and have not been independently corroborated.
+
+**Earlier:** Oil markets read the change of government, together with the House vote to curb the Iran war, as lowering the chance of renewed strikes on Iran. Brent crude fell $1.80, or 2 percent, to $88.38 a barrel by 0336 GMT on Friday and West Texas Intermediate fell $1.77, or 2.16 percent, to $80.15, with both benchmarks on track for weekly declines of over 3 percent, Reuters reported. Phillip Nova's Priyanka Sachdeva cautioned that markets are pricing in the possibility of peace, not peace itself, and that neither development guarantees an end to the conflict or normal flows through the Strait of Hormuz.
 
 **Earlier:** President Trump spoke with Eisenkot after the swearing-in and invited him to meet at the White House, telling Axios it was a great call and that the two would see each other very soon, though no date has been set. Eisenkot's office said the two discussed the US-Israel strategic alliance and agreed to keep regular, close contact. Secretary of State Marco Rubio also spoke on Thursday with Foreign Minister Yair Lapid, in Lapid's first call in the post.
 
