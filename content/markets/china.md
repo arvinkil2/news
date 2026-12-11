@@ -2,11 +2,11 @@
 title: "China"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 11, 6:37 PM ET"
-updated_iso: "2026-12-11T18:37:46.539656-05:00"
+data_as_of: "Dec 11, 6:28 PM ET"
+updated_iso: "2026-12-11T18:28:57.144452-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T18:37:46.539656-05:00">Dec 11, 6:37 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T18:28:57.144452-05:00">Dec 11, 6:28 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,653 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="up">+0.49%</span></td><td class="num"><span class="down">-0.31%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,4.9 9.1,7.4 13.7,11.2 18.3,13.3 22.9,12.9 27.4,14.1 32.0,19.3 36.6,18.7 41.1,17.5 45.7,26.0 50.3,26.0 54.9,10.7 59.4,2.7 64.0,5.2 68.6,3.5 73.1,4.0 77.7,9.3 82.3,11.4 86.9,6.8 91.4,7.4 96.0,5.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.4200 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+1.63%</span></td><td class="num"><span class="up">+1.80%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,3.2 9.6,6.5 14.4,10.6 19.2,14.6 24.0,19.6 28.8,26.0 33.6,19.3 38.4,22.2 43.2,23.4 48.0,13.3 52.8,14.9 57.6,15.1 62.4,15.3 67.2,19.2 72.0,22.4 76.8,19.8 81.6,18.0 86.4,18.5 91.2,21.9 96.0,17.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>

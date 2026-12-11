@@ -2,11 +2,11 @@
 title: "Germany"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Germany, refreshed every 15 minutes."
-data_as_of: "Dec 11, 6:37 PM ET"
-updated_iso: "2026-12-11T18:37:46.539656-05:00"
+data_as_of: "Dec 11, 6:28 PM ET"
+updated_iso: "2026-12-11T18:28:57.144452-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T18:37:46.539656-05:00">Dec 11, 6:37 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T18:28:57.144452-05:00">Dec 11, 6:28 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>DAX (index)</td><td class="num">25,605 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-1.43%</span></td><td class="num"><span class="down">-0.80%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.3 4.6,2.0 9.1,2.3 13.7,4.0 18.3,10.4 22.9,14.0 27.4,17.2 32.0,24.8 36.6,18.6 41.1,22.3 45.7,26.0 50.3,20.0 54.9,17.4 59.4,18.2 64.0,16.1 68.6,13.3 73.1,13.1 77.7,11.9 82.3,13.3 86.9,13.7 91.4,11.2 96.0,15.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Germany (EWG)</td><td class="num">$39.4100 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.40%</span></td><td class="num"><span class="down">-2.79%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.6 4.8,2.0 9.6,5.7 14.4,9.9 19.2,14.0 24.0,19.4 28.8,26.0 33.6,20.1 38.4,20.2 43.2,20.1 48.0,17.3 52.8,19.2 57.6,18.0 62.4,17.2 67.2,17.1 72.0,17.2 76.8,15.3 81.6,15.1 86.4,14.1 91.2,23.4 96.0,24.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
