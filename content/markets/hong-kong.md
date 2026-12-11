@@ -2,11 +2,11 @@
 title: "Hong Kong"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Hong Kong, refreshed every 15 minutes."
-data_as_of: "Dec 11, 5:45 PM ET"
-updated_iso: "2026-12-11T17:45:28.780824-05:00"
+data_as_of: "Dec 11, 5:52 PM ET"
+updated_iso: "2026-12-11T17:52:48.838482-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T17:45:28.780824-05:00">Dec 11, 5:45 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T17:52:48.838482-05:00">Dec 11, 5:52 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Hang Seng (index)</td><td class="num">22,424 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-0.08%</span></td><td class="num"><span class="down">-0.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,5.1 9.1,8.9 13.7,7.7 18.3,10.2 22.9,12.4 27.4,17.1 32.0,21.5 36.6,21.7 41.1,23.4 45.7,26.0 50.3,23.3 54.9,18.6 59.4,16.4 64.0,17.5 68.6,18.9 73.1,20.2 77.7,22.9 82.3,22.1 86.9,20.0 91.4,21.1 96.0,21.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Hong Kong (EWH)</td><td class="num">$22.0400 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+0.14%</span></td><td class="num"><span class="down">-2.48%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,4.3 9.6,7.0 14.4,9.7 19.2,12.1 24.0,16.5 28.8,25.8 33.6,20.8 38.4,19.0 43.2,23.1 48.0,17.5 52.8,18.8 57.6,15.9 62.4,12.3 67.2,15.0 72.0,13.8 76.8,14.6 81.6,12.3 86.4,10.9 91.2,26.0 96.0,25.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>

@@ -2,11 +2,11 @@
 title: "Australia"
 date: "2026-12-11"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Australia, refreshed every 15 minutes."
-data_as_of: "Dec 11, 5:45 PM ET"
-updated_iso: "2026-12-11T17:45:28.780824-05:00"
+data_as_of: "Dec 11, 5:52 PM ET"
+updated_iso: "2026-12-11T17:52:48.838482-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T17:45:28.780824-05:00">Dec 11, 5:45 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T17:52:48.838482-05:00">Dec 11, 5:52 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/ASX 200 (index)</td><td class="num">8,875 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-2.44%</span></td><td class="num"><span class="down">-3.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.4 4.4,2.6 8.7,5.2 13.1,6.8 17.5,13.3 21.8,15.8 26.2,19.5 30.5,25.1 34.9,26.0 39.3,19.7 43.6,21.1 48.0,18.2 52.4,15.3 56.7,11.5 61.1,8.6 65.5,5.9 69.8,3.6 74.2,2.0 78.5,2.8 82.9,3.1 87.3,5.1 91.6,4.7 96.0,13.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Australia (EWA)</td><td class="num">$27.3800 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.65%</span></td><td class="num"><span class="down">-4.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,3.2 9.6,8.1 14.4,12.2 19.2,16.0 24.0,21.5 28.8,26.0 33.6,21.3 38.4,20.6 43.2,19.8 48.0,14.9 52.8,14.4 57.6,11.2 62.4,6.5 67.2,7.1 72.0,7.2 76.8,7.4 81.6,9.5 86.4,9.4 91.2,18.0 96.0,19.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
