@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:53:40.460298-05:00",
+ "updated": "2026-12-11T22:07:08.571921-05:00",
  "volatility": {
   "vix": {
    "value": 23.25,
@@ -526,7 +526,7 @@
    "group": "americas",
    "region_tag": "latin-america",
    "index": {
-    "value": 165174.38,
+    "value": 165174.0,
     "change_1d": -0.24,
     "change_1w": -3.0,
     "change_unit": "%",
@@ -552,7 +552,7 @@
      167726.0,
      168112.0,
      165566.0,
-     165174.38
+     165174.0
     ],
     "spark": "0.0,12.6 4.6,13.8 9.1,11.9 13.7,17.2 18.3,16.4 22.9,20.2 27.4,22.2 32.0,24.8 36.6,26.0 41.1,21.6 45.7,4.6 50.3,5.0 54.9,2.0 59.4,8.3 64.0,11.6 68.6,14.9 73.1,15.6 77.7,18.0 82.3,19.9 86.9,19.2 91.4,23.5 96.0,24.2",
     "up_1d": false,
@@ -4722,9 +4722,11 @@
   }
  ],
  "errors": [
-  "Poland index (^WIG20): yahoo ^WIG20: <urlopen error timed out>",
-  "Saudi Arabia index (^TASI.SR): yahoo ^TASI.SR: <urlopen error timed out>",
-  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: <urlopen error timed out>"
+  "Germany y10 (official:DE): official official:DE: Remote end closed connection without response",
+  "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
+  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
+  "Saudi Arabia index (^TASI.SR): not enough data",
+  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
  "sofr": {
   "overnight": {
