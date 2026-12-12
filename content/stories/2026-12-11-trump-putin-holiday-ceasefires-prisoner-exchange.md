@@ -1,12 +1,12 @@
 ---
 title: "Trump says Putin agreed to holiday ceasefires in Ukraine"
 date: 2026-12-11T13:41:08-05:00
-last_updated: 2026-12-11T20:23:16-05:00
+last_updated: 2026-12-12T14:24:20-05:00
 beats: ["politics"]
 regions: ["europe", "north-america"]
 status: "story"
-lede: "Ukraine has backed the holiday ceasefires Donald Trump announced on Friday, with Volodymyr Zelensky saying after his own call with Trump that Kyiv supports the plan and that three windows, December 24 to 26, December 31 to January 2 and January 6 to 8, are under discussion."
-why_it_matters: "Moscow and Kyiv have now both publicly backed holiday pauses, so the remaining gap is whether the two sides settle on the same dates, including the December 24 to 26 window Russia has not confirmed, and whether any truce holds after a day of heavy strikes."
+lede: "Ukraine has backed the holiday ceasefires Donald Trump announced on Friday, but the Financial Times reports that Trump's December 11 call with Volodymyr Zelensky was tense, with Trump urging Zelensky to go to Moscow for direct talks with Vladimir Putin and ruling out further Patriot interceptor deliveries."
+why_it_matters: "Kyiv has publicly backed the holiday pauses while, on the FT's account, Washington is pressing Zelensky toward direct talks with Putin and withholding the air-defence resupply Kyiv asked for, so the gap is no longer only the ceasefire dates but the terms on which Ukraine would negotiate."
 featured: true
 evidence_grade: "B"
 sources:
@@ -26,12 +26,18 @@ sources:
     publisher: "CNN, via KESQ"
     url: "https://live-kesq.pantheonsite.io/news/national-politics/cnn-us-politics/2026/12/11/trump-says-putin-has-agreed-to-two-temporary-ceasefires-in-ukraine-war-over-the-holidays/"
     published: "2026-12-11"
+  - title: "During a phone call, Trump told Zelensky to go to Moscow, FT reports"
+    publisher: "Ukrainska Pravda (in Ukrainian), reporting the Financial Times"
+    url: "https://www.pravda.com.ua/news/2026/12/12/8067477/"
+    published: "2026-12-12"
 tags: []
-data_as_of: "Updated with Reuters report of December 11, 2026 (updated 22:33 UTC), read in full via Duke FM, and CNN report of December 11, 2026, read via KESQ, both reporting President Zelensky's statement on X after his call with President Trump; Yonhap report of December 12, 2026, in Korean, via the feed queue, headline checked against the Reuters and CNN accounts. Original sourcing: Associated Press report of December 11, 2026, read in full via the Glasgow Times, and Vedomosti report of December 11, 2026, read in full, in Russian, both resting on President Trump's Truth Social post and Kremlin aide Yuri Ushakov's account of the call."
+data_as_of: "Updated December 12, 2026 with Ukrainska Pravda report of December 12, 2026 (in Ukrainian), read in full via the browser route, reporting the Financial Times account of the December 11 Trump-Zelensky call; that account rests on unnamed Ukrainian and European officials, no named official is quoted, and it is graded C on its own. Earlier: Reuters report of December 11, 2026 (updated 22:33 UTC), read in full via Duke FM, and CNN report of December 11, 2026, read via KESQ, both reporting President Zelensky's statement on X after his call with President Trump; Yonhap report of December 12, 2026, in Korean, via the feed queue, headline checked against the Reuters and CNN accounts. Original sourcing: Associated Press report of December 11, 2026, read in full via the Glasgow Times, and Vedomosti report of December 11, 2026, read in full, in Russian, both resting on President Trump's Truth Social post and Kremlin aide Yuri Ushakov's account of the call."
 update_bump: true
 ---
 
 ## Latest
+
+The Financial Times account of the December 11 call between Trump and Zelensky is much tenser than Kyiv's public readout. Ukrainian and European officials told the FT that Trump raised his voice, accused Zelensky of obstructing efforts to end the war and questioned Kyiv's desire for peace, and an unnamed Ukrainian official said Trump repeatedly insisted Zelensky reach an agreement with Putin as soon as possible and suggested he go to Moscow for direct negotiations. The same official said Zelensky asked for additional Patriot interceptor missiles during the roughly 50-minute call and Trump made clear Ukraine should not count on further deliveries. No named official is quoted in the account, and Kyiv's presidential office previously denied a similar Bloomberg report in September that Trump had urged Zelensky to go to Moscow, so this account is reported here as the FT's sourcing, not as confirmed fact.
 
 Ukraine has now backed the plan. President Volodymyr Zelensky said on social media after a telephone call with Trump and his peace envoys on Friday that Ukraine supports the proposed holiday ceasefire, and that the details would be worked out as quickly as possible. "We hope it all goes well. And we would really like to avoid having to return to war after this truce," Zelensky said, according to Reuters. CNN reported that Zelensky listed three windows under discussion, December 24 to 26, December 31 to January 2 and January 6 to 8, calling them nine days that could show that diplomacy works. French President Emmanuel Macron had earlier said Zelensky told him he was ready to agree to a truce over the Christmas period, including December 25 and January 6 and 7, and Macron urged Trump to invite Zelensky to next week's G20 summit in Miami to confirm the decision in person.
 
