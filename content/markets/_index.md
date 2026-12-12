@@ -2,11 +2,11 @@
 title: "Global Markets"
 date: "2026-12-12"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 12, 12:50 PM ET"
-updated_iso: "2026-12-12T12:50:13.309690-05:00"
+data_as_of: "Market data as of Dec 12, 1:00 PM ET"
+updated_iso: "2026-12-12T13:00:54.390312-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-12T12:50:13.309690-05:00">Dec 12, 12:50 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-12T13:00:54.390312-05:00">Dec 12, 1:00 PM ET</time> - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">23.25</span><span class="gm-sub">1d <span class="down">-11.36%</span> / 1w <span class="up">+7.29%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.45%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
