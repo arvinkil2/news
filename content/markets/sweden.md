@@ -6,7 +6,6 @@ data_as_of: "Dec 11, 11:22 PM ET"
 updated_iso: "2026-12-11T23:22:59.492115-05:00"
 ---
 
-
 <p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T23:22:59.492115-05:00">Dec 11, 11:22 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>OMX Stockholm 30 (index)</td><td class="num">3,288 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.86%</span></td><td class="num"><span class="down">-2.12%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.3 4.4,2.4 8.7,2.7 13.1,4.6 17.5,11.6 21.8,15.6 26.2,15.5 30.5,26.0 34.9,15.0 39.3,21.0 43.6,24.3 48.0,16.2 52.4,10.3 56.7,9.0 61.1,8.4 65.5,5.5 69.8,2.0 74.2,2.4 78.5,2.7 82.9,3.2 87.3,2.0 91.6,7.9 96.0,11.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
