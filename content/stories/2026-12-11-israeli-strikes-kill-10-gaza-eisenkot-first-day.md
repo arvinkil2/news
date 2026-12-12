@@ -1,12 +1,12 @@
 ---
 title: "Israeli strikes kill 10 as Eisenkot takes power in Israel"
 date: 2026-12-11T17:05:50-05:00
-last_updated: 2026-12-11T17:05:50-05:00
+last_updated: 2026-12-12T06:02:43-05:00
 beats: ["politics"]
 regions: ["middle-east"]
 status: "story"
-lede: "Israeli strikes killed at least 10 Palestinians in Gaza and the West Bank on Friday, the first full day of Gadi Eisenkot's government after the Knesset backed the former military chief 58 to 50 over Benjamin Netanyahu."
-why_it_matters: "The killings on the new government's first day test Eisenkot's pledge to implement the US plan for Gaza and signal that the change of leadership in Israel has not, so far, changed conditions on the ground."
+lede: "Israeli attacks killed at least five more Palestinians in Gaza on Saturday, including a pregnant woman whose baby was delivered alive, as medical sources put the toll since dawn on Friday at at least 14."
+why_it_matters: "A second day of deadly strikes under the new Eisenkot government, with hospitals postponing operations as fuel runs low, deepens the test of the ceasefire the US plan was meant to hold."
 featured: true
 evidence_grade: "B"
 sources:
@@ -22,10 +22,20 @@ sources:
     publisher: "Arab News"
     url: "https://www.arabnews.com/middle-east/israeli-strikes-kill-10-in-gaza-hours-after-new-government-takes-office-3016123"
     published: "2026-12-11"
+  - title: "Pregnant woman and husband among five killed in Israeli attacks on Gaza"
+    publisher: "Al Jazeera"
+    url: "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+    published: "2026-12-12"
 tags: []
-data_as_of: "The Guardian and Al Jazeera reports of December 11, 2026, read in full. The two outlets differ on the split of the toll: the Guardian attributes all 10 deaths to Gaza, while Al Jazeera counts nine in Gaza and one in the occupied West Bank. Casualty figures come from Palestinian medical and civil defence sources and have not been independently verified."
+data_as_of: "The Guardian and Al Jazeera reports of December 11, 2026, and Al Jazeera's report of December 12, 2026, read in full. The Saturday figures rest on Al Jazeera alone, citing Palestinian medical sources and the Wafa news agency, and have not been independently verified; the article carried no Israeli military statement on the Saturday attacks. The December 11 outlets differ on the split of that day's toll: the Guardian attributes all 10 deaths to Gaza, while Al Jazeera counts nine in Gaza and one in the occupied West Bank."
 update_bump: true
 ---
+
+## Latest
+
+Israeli attacks killed at least five Palestinians across Gaza on Saturday, medical sources told Al Jazeera, bringing the toll since dawn on Friday to at least 14. In al-Mawasi, west of Khan Younis, strikes on tents sheltering displaced people killed Rawya Abdul Rahman Abu Musa, 37, who was pregnant, and her husband Tawfiq Abu Musa, 38; doctors at Nasser Hospital delivered her baby alive. Three others were wounded in the same attack, one critically. A raid near the Samer junction in Gaza City killed one person overnight, and a man wounded in Friday's strike on a school sheltering displaced people in the Daraj neighbourhood died of his injuries on Saturday morning.
+
+Al Jazeera's correspondent in Gaza City reported gunfire from Israeli military vehicles towards tents near the Yellow Line, the boundary of the areas under Israeli army control. Hamas said the escalation leaves the US-led Board of Peace responsible for pressing Israel to stop the attacks. Gaza's Ministry of Health said international organisations last delivered fuel on December 2, and hospitals are postponing urgent operations as stocks run low.
 
 Israeli strikes killed at least 10 Palestinians on Friday, the first full day of the government led by Gadi Eisenkot, Israel's former military chief, who won a Knesset confidence vote of 58 to 50 a day earlier and has pledged to implement the US plan for Gaza.
 
