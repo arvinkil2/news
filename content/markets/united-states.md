@@ -2,11 +2,11 @@
 title: "United States"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 11, 8:32 PM ET"
-updated_iso: "2026-12-11T20:32:48.125112-05:00"
+data_as_of: "Dec 11, 8:39 PM ET"
+updated_iso: "2026-12-11T20:39:38.650481-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:32:48.125112-05:00">Dec 11, 8:32 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:39:38.650481-05:00">Dec 11, 8:39 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,066 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+0.28%</span></td><td class="num"><span class="down">-3.16%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,3.1 9.6,8.2 14.4,10.9 19.2,11.5 24.0,16.7 28.8,26.0 33.6,14.5 38.4,15.8 43.2,16.4 48.0,12.4 52.8,10.7 57.6,8.6 62.4,8.7 67.2,8.6 72.0,12.4 76.8,15.0 81.6,13.8 86.4,13.8 91.2,21.2 96.0,20.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">23,588 <span class="gm-sub-inline">as of 2026-12-11 (Nasdaq, near-real-time)</span></td><td class="num"><span class="up">+1.09%</span></td><td class="num"><span class="down">-2.48%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,4.0 9.6,9.5 14.4,11.1 19.2,10.2 24.0,15.0 28.8,26.0 33.6,13.1 38.4,16.3 43.2,17.5 48.0,12.8 52.8,9.7 57.6,6.9 62.4,7.9 67.2,7.2 72.0,12.3 76.8,15.4 81.6,13.7 86.4,13.4 91.2,19.7 96.0,17.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
