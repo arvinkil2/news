@@ -14,11 +14,11 @@ updated_iso: "2026-12-11T21:13:25.698652-05:00"
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-saudi-coalition-intercepts-two-houthi-missiles-riyadh/">Saudi coalition says it destroyed two Houthi missiles bound for Riyadh</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-trump-holds-up-saudi-nuclear-deal-israel/">Trump holds up Saudi nuclear deal over Israel normalization</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-05</span> <a href="/stories/2026-12-05-saudi-aramco-cuts-january-asia-oil-prices/">Saudi Aramco cuts January crude prices for Asia again</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-05</span> <a href="/stories/2026-12-05-houthi-attack-farasan-port-pier/">Houthi attack damages pier at Saudi Farasan port</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-saudi-intercepts-cruise-missile-riyadh-debris/">Saudi defences intercept cruise missile bound for Riyadh</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-houthi-missile-strike-kills-60-yemeni-soldiers/">Houthi missile strike kills 60 Yemeni soldiers in Saudi Arabia</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-saudi-arabia-qatar-defence-cooperation-agreement/">Saudi Arabia and Qatar sign defence cooperation agreement in Riyadh</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-commodities-also-notable/">Commodities also notable: copper&#x27;s worst month, Saudi loadings recover</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-houthi-drone-attack-gas-facility-khamis-mushait/">Houthi drone attack causes limited fire at Saudi gas facility</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
