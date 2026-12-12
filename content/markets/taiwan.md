@@ -2,11 +2,11 @@
 title: "Taiwan"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Taiwan, refreshed every 15 minutes."
-data_as_of: "Dec 11, 10:17 PM ET"
-updated_iso: "2026-12-11T22:17:59.494452-05:00"
+data_as_of: "Dec 11, 11:08 PM ET"
+updated_iso: "2026-12-11T23:08:08.255796-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T22:17:59.494452-05:00">Dec 11, 10:17 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T23:08:08.255796-05:00">Dec 11, 11:08 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>TAIEX (index)</td><td class="num">36,814 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-5.31%</span></td><td class="num"><span class="down">-10.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,5.4 8.7,3.7 13.1,11.4 17.5,14.2 21.8,13.9 26.2,19.0 30.5,26.0 34.9,23.7 39.3,14.1 43.6,19.7 48.0,16.9 52.4,16.4 56.7,11.2 61.1,9.9 65.5,10.8 69.8,8.5 74.2,11.6 78.5,17.7 82.9,17.4 87.3,18.4 91.6,17.7 96.0,23.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Taiwan (EWT)</td><td class="num">$82.39 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.97%</span></td><td class="num"><span class="down">-8.29%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.1 4.8,2.0 9.6,9.0 14.4,11.2 19.2,11.2 24.0,16.2 28.8,26.0 33.6,11.7 38.4,15.6 43.2,16.8 48.0,13.3 52.8,8.9 57.6,5.5 62.4,8.5 67.2,5.8 72.0,10.0 76.8,15.3 81.6,14.0 86.4,12.1 91.2,17.1 96.0,17.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
