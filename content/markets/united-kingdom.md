@@ -2,11 +2,11 @@
 title: "United Kingdom"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Kingdom, refreshed every 15 minutes."
-data_as_of: "Dec 11, 7:58 PM ET"
-updated_iso: "2026-12-11T19:58:26.928145-05:00"
+data_as_of: "Dec 11, 8:18 PM ET"
+updated_iso: "2026-12-11T20:18:24.306236-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T19:58:26.928145-05:00">Dec 11, 7:58 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:18:24.306236-05:00">Dec 11, 8:18 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE 100 (index)</td><td class="num">10,877 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-0.92%</span></td><td class="num"><span class="down">-0.45%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.4 4.6,6.4 9.1,4.9 13.7,5.7 18.3,12.9 22.9,18.2 27.4,22.0 32.0,26.0 36.6,20.9 41.1,21.4 45.7,22.9 50.3,16.0 54.9,12.6 59.4,12.7 64.0,9.3 68.6,4.1 73.1,4.0 77.7,2.1 82.3,2.0 86.9,3.0 91.4,2.0 96.0,5.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$46.6800 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-2.83%</span></td><td class="num"><span class="down">-1.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.0 5.1,2.5 10.1,5.3 15.2,10.0 20.2,16.2 25.3,20.8 30.3,26.0 35.4,20.3 40.4,17.8 45.5,16.0 50.5,10.7 55.6,12.2 60.6,11.3 65.7,6.0 70.7,6.7 75.8,4.8 80.8,4.1 85.9,3.6 90.9,2.0 96.0,11.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>

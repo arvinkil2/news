@@ -2,11 +2,11 @@
 title: "Brazil"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 11, 7:58 PM ET"
-updated_iso: "2026-12-11T19:58:26.928145-05:00"
+data_as_of: "Dec 11, 8:18 PM ET"
+updated_iso: "2026-12-11T20:18:24.306236-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T19:58:26.928145-05:00">Dec 11, 7:58 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:18:24.306236-05:00">Dec 11, 8:18 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Ibovespa (index)</td><td class="num">165,174 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.24%</span></td><td class="num"><span class="down">-3.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.6 4.6,13.8 9.1,11.9 13.7,17.2 18.3,16.4 22.9,20.2 27.4,22.2 32.0,24.8 36.6,26.0 41.1,21.6 45.7,4.6 50.3,5.0 54.9,2.0 59.4,8.3 64.0,11.6 68.6,14.9 73.1,15.6 77.7,18.0 82.3,19.9 86.9,19.2 91.4,23.5 96.0,24.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$30.1600 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-3.27%</span></td><td class="num"><span class="down">-3.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.6 5.1,7.3 10.1,13.9 15.2,13.4 20.2,18.2 25.3,21.1 30.3,26.0 35.4,22.4 40.4,22.1 45.5,17.8 50.5,2.8 55.6,2.0 60.6,5.3 65.7,7.4 70.7,11.7 75.8,12.8 80.8,13.5 85.9,15.1 90.9,12.6 96.0,17.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
