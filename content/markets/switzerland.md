@@ -2,11 +2,11 @@
 title: "Switzerland"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Switzerland, refreshed every 15 minutes."
-data_as_of: "Dec 11, 7:25 PM ET"
-updated_iso: "2026-12-11T19:25:30.642779-05:00"
+data_as_of: "Dec 11, 7:43 PM ET"
+updated_iso: "2026-12-11T19:43:01.401210-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T19:25:30.642779-05:00">Dec 11, 7:25 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T19:43:01.401210-05:00">Dec 11, 7:43 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>SMI (index)</td><td class="num">14,918 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-1.39%</span></td><td class="num"><span class="down">-1.39%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.4 4.6,3.7 9.1,5.3 13.7,2.0 18.3,10.4 22.9,13.9 27.4,20.2 32.0,26.0 36.6,19.7 41.1,19.7 45.7,22.4 50.3,16.5 54.9,14.1 59.4,14.8 64.0,10.4 68.6,3.4 73.1,4.5 77.7,2.7 82.3,3.9 86.9,4.4 91.4,4.5 96.0,12.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Switzerland (EWL)</td><td class="num">$61.58 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+0.36%</span></td><td class="num"><span class="down">-3.18%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,2.8 9.6,3.3 14.4,8.3 19.2,12.5 24.0,18.4 28.8,22.9 33.6,15.8 38.4,11.2 43.2,7.7 48.0,7.9 52.8,11.6 57.6,14.3 62.4,8.5 67.2,10.3 72.0,10.8 76.8,9.5 81.6,10.7 86.4,12.5 91.2,26.0 96.0,24.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>

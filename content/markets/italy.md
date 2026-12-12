@@ -2,11 +2,11 @@
 title: "Italy"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Italy, refreshed every 15 minutes."
-data_as_of: "Dec 11, 7:25 PM ET"
-updated_iso: "2026-12-11T19:25:30.642779-05:00"
+data_as_of: "Dec 11, 7:43 PM ET"
+updated_iso: "2026-12-11T19:43:01.401210-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T19:25:30.642779-05:00">Dec 11, 7:25 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T19:43:01.401210-05:00">Dec 11, 7:43 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE MIB (index)</td><td class="num">49,788 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-1.32%</span></td><td class="num"><span class="down">-0.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,2.7 9.1,2.4 13.7,4.2 18.3,7.6 22.9,11.1 27.4,12.2 32.0,18.6 36.6,16.9 41.1,21.5 45.7,26.0 50.3,20.3 54.9,15.6 59.4,15.6 64.0,12.3 68.6,9.8 73.1,11.5 77.7,12.5 82.3,13.2 86.9,13.1 91.4,9.6 96.0,13.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Italy (EWI)</td><td class="num">$54.53 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.47%</span></td><td class="num"><span class="down">-1.59%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.2 4.8,2.0 9.6,6.5 14.4,9.2 19.2,15.0 24.0,17.9 28.8,26.0 33.6,19.7 38.4,20.9 43.2,22.5 48.0,15.7 52.8,17.7 57.6,15.4 62.4,12.6 67.2,16.3 72.0,17.8 76.8,14.8 81.6,13.9 86.4,10.9 91.2,21.2 96.0,22.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
