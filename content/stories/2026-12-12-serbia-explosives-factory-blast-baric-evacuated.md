@@ -1,16 +1,24 @@
 ---
 title: "Blast at Serbian explosives factory kills at least 11, injures 1,600"
 date: 2026-12-12T02:03:59-05:00
-last_updated: 2026-12-12T10:04:57-05:00
+last_updated: 2026-12-12T11:20:36-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Police have now confirmed at least 11 people killed, including a firefighter, and 1,600 injured in the blast at the Prva Iskra explosives plant in Baric, and say more fatalities are very likely."
-why_it_matters: "The municipality of Obrenovac has declared a state of emergency, the whole of Baric has been evacuated and its town centre devastated, making this one of the most serious industrial accidents in Serbia in recent years, with the confirmed toll now at least 11 dead and 1,600 injured and still expected to rise."
+lede: "Serbia's caretaker prime minister says 11 people were killed and 1,772 had sought medical help by mid-afternoon after the Baric explosives plant blast, and the government has declared December 13 to 15 national days of mourning."
+why_it_matters: "The municipality of Obrenovac has declared a state of emergency, the whole of Baric has been evacuated and its town centre devastated, making this one of the most serious industrial accidents in Serbia in recent years, with the confirmed toll now at least 11 dead and 1,772 people having sought medical help, and the government marking December 13 to 15 as national mourning days."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Serbia declares three days of mourning for the victims of the explosion near Belgrade"
+    publisher: "TASS (in Russian)"
+    url: "https://tass.ru/obschestvo/28411703"
+    published: "2026-12-12"
+  - title: "Military factory explosion kills and injures thousands; Serbia declares three days of national mourning"
+    publisher: "CCTV International News, via PRO Flash (in Chinese)"
+    url: "https://news.pro.gold/n/5591548"
+    published: "2026-12-12"
   - title: "11 muertos y 1.600 heridos por potentes explosiones en Serbia"
     publisher: "Deutsche Welle (in Spanish, with EFE and AFP)"
     url: "https://www.dw.com/es/11-muertos-y-1-600-heridos-por-potentes-explosiones-en-serbia/a-80207371"
@@ -32,11 +40,13 @@ sources:
     url: "https://www.arabnews.com/world/several-blasts-in-serbian-explosives-factory-residents-evacuated-3016181"
     published: "2026-12-12"
 tags: []
-data_as_of: "Updated December 12, 2026 with Deutsche Welle's Spanish-language report of December 12, 2026 (in Spanish, with EFE and AFP), read in full via the browser route after the text fetch was blocked: police confirm at least 11 dead, including a firefighter, and 1,600 injured, and say more fatalities are very likely. Earlier: Deutsche Welle report of December 12, 2026, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full; Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
+data_as_of: "Updated December 12, 2026 with TASS (in Russian) and CCTV International News via PRO Flash (in Chinese), both read in full in this run, reporting caretaker Prime Minister Macut's statement after an emergency government meeting: 11 dead, 1,772 people had sought medical help as of 3 p.m. local time, and December 13 to 15 designated national mourning days. Earlier: Deutsche Welle's Spanish-language report of December 12, 2026 (in Spanish, with EFE and AFP), read in full via the browser route after the text fetch was blocked: police confirm at least 11 dead, including a firefighter, and 1,600 injured, and say more fatalities are very likely. Earlier: Deutsche Welle report of December 12, 2026, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full; Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+Serbia's caretaker prime minister, Duro Macut, told a press conference after an emergency government meeting that the blast had killed 11 people and that 1,772 people had sought medical help as of 3 p.m. local time, TASS and CCTV reported. The government has designated December 13 to 15 as national days of mourning. TASS also reported that Serbia's military counterintelligence service has joined the investigation into the explosion and that more than 20 Chinese citizens were among the injured; neither detail has been independently corroborated.
 
 Police have confirmed that at least 11 people were killed, including a firefighter who had been working to put out the fires the explosions caused, and that 1,600 people were injured, and said there would very likely be more fatalities, Deutsche Welle reported, citing EFE and AFP. Dozens of children were among those taken to hospital. Factory executive Stanoje Biocanin said the first detonation occurred in a section where explosives are dried, a process he said is automatic and should be totally safe, and that pieces of machinery were thrown into other areas, setting off the chain of explosions. Authorities have not ruled out foreign sabotage, though no evidence for it has been given.
 
