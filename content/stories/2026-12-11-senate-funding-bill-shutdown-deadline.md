@@ -1,13 +1,13 @@
 ---
-title: "Senate takes up House funding bill hours before shutdown deadline"
+title: "Senate passes funding stopgap, sending it to Trump"
 date: 2026-12-11T10:03:09-05:00
-last_updated: 2026-12-11T13:21:06-05:00
+last_updated: 2026-12-11T21:41:45-05:00
 beats: ["politics"]
 regions: ["north-america"]
 status: "developing"
 developing: true
-lede: "The Senate voted 85 to 14 on Friday to advance the House-passed continuing resolution extending federal funding through March 19, teeing it up for possible passage later in the day, hours before funding lapses at midnight."
-why_it_matters: "If the Senate cannot clear the procedural vote and agree to shorten debate, the federal government shuts down at midnight, after Senate leaders abandoned a broader package that would also have carried the defence authorization and a farm bill."
+lede: "The Senate voted 82 to 14 on Friday evening to pass the House continuing resolution extending federal funding through March 19, averting a shutdown hours before funding lapsed at midnight and sending the bill to President Donald Trump."
+why_it_matters: "Passage removes the midnight shutdown risk and funds the government through March 19, but it leaves the defence authorization and farm bill behind, with key defence authorities expiring on December 31 and the funding fight deferred to March."
 featured: false
 evidence_grade: "B"
 sources:
@@ -15,16 +15,26 @@ sources:
     publisher: "CNBC"
     url: "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
     published: "2026-12-11"
+  - title: "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding"
+    publisher: "Breaking Defense"
+    url: "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/"
+    published: "2026-12-11"
   - title: "US Senate advances short-term funding bill to avert government shutdown"
     publisher: "The Guardian"
     url: "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances"
     published: "2026-12-11"
 tags: []
-data_as_of: "CNBC report of December 11, 2026, published 9:32 a.m. ET and read in full; Guardian report of December 11, 2026, published 12:42 p.m. ET and read in full, for the 85 to 14 advance vote."
+data_as_of: "Breaking Defense report of December 11, 2026, published 9:01 p.m. ET and read in full in this run, for the 82 to 14 final passage vote and the defence funding anomalies; CNBC report of December 11, 2026 and Guardian report of December 11, 2026, both read in full in earlier runs, for the 85 to 14 advance vote. The Hill and Guardian reports of final passage were in the wire queue but could not be opened in this run; no figure in this update rests on them."
 update_bump: true
 ---
 
-Latest: the Senate voted 85 to 14 on Friday to advance the House-passed continuing resolution, teeing the measure up for possible passage later in the day. The House approved the bill on Wednesday, and President Donald Trump is expected to sign it once it clears the Senate.
+Latest: the Senate voted 82 to 14 on Friday evening to pass the House continuing resolution, averting a government shutdown hours before the funding deadline. The bill, which maintains federal funding until March 19, now goes to President Donald Trump. The House passed the measure on Wednesday.
+
+For defence, the resolution keeps spending at fiscal 2026 levels and carries the same funding anomalies as the Senate version, including about $22 billion to keep Navy shipbuilding contracts on schedule, $2 billion for Defence Department artificial intelligence and cybersecurity, $1.1 billion for the Long Range Anti-Ship Missile and $967 million for the Joint Air-to-Surface Standoff Missile Extended Range. It also extends the Defense Production Act of 1950 through September 30, 2027. It does not include requested anomalies for the Trump-class battleship or Golden Dome.
+
+Democratic leaders backed the House bill even though Republican leadership refused a vote on Senator Tammy Duckworth's amendment to restrict funding for offensive operations against Iran. Patty Murray, the top Democrat on the Senate Appropriations Committee, said there was no reason to let even a brief shutdown happen, and Minority Leader Chuck Schumer said Democrats would move quickly in January to use every tool available to stop the Iran operation.
+
+Earlier: the Senate voted 85 to 14 on Friday to advance the House-passed continuing resolution, teeing the measure up for possible passage later in the day. The House approved the bill on Wednesday, and President Donald Trump is expected to sign it once it clears the Senate.
 
 The Senate was expected to take a procedural vote late Friday morning on the House-passed continuing resolution, which extends current federal funding levels through March 19 and carries full-year appropriations for the legislative branch and for military construction and veterans affairs. Funding runs out at midnight on Friday, and final passage before the deadline would also require senators to agree to cut short debate.
 
