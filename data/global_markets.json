@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-12T05:30:53.545837-05:00",
+ "updated": "2026-12-12T05:51:09.363101-05:00",
  "volatility": {
-  "implied_daily_pct": null
+  "vix": {
+   "value": 23.25,
+   "change_1d": -11.36,
+   "change_1w": 7.29,
+   "change_unit": "%",
+   "history": [
+    17.49,
+    18.7,
+    19.3,
+    22.91,
+    25.46,
+    24.56,
+    28.44,
+    35.89,
+    26.62,
+    26.36,
+    28.29,
+    26.8,
+    23.81,
+    21.96,
+    19.26,
+    18.38,
+    18.46,
+    21.67,
+    23.26,
+    21.83,
+    20.73,
+    26.23,
+    23.25
+   ],
+   "spark": "0.0,26.0 4.4,24.4 8.7,23.6 13.1,18.9 17.5,15.6 21.8,16.8 26.2,11.7 30.5,2.0 34.9,14.1 39.3,14.4 43.6,11.9 48.0,13.9 52.4,17.8 56.7,20.2 61.1,23.7 65.5,24.8 69.8,24.7 74.2,20.5 78.5,18.5 82.9,20.3 87.3,21.8 91.6,14.6 96.0,18.5",
+   "up_1d": false,
+   "move_flag": "suspect_break",
+   "as_of": "2026-12-11"
+  },
+  "implied_daily_pct": 1.45
  },
  "countries": [
   {
@@ -73,8 +108,6 @@
     ],
     "spark": "0.0,2.0 4.8,4.0 9.6,9.5 14.4,11.1 19.2,10.2 24.0,15.0 28.8,26.0 33.6,13.1 38.4,16.3 43.2,17.5 48.0,12.8 52.8,9.7 57.6,6.9 62.4,7.9 67.2,7.2 72.0,12.3 76.8,15.4 81.6,13.7 86.4,13.4 91.2,19.7 96.0,17.5",
     "up_1d": true,
-    "source": "nasdaq",
-    "publisher": "Nasdaq, near-real-time",
     "as_of": "2026-12-11",
     "label": "Nasdaq Composite",
     "symbol": "^IXIC"
@@ -4648,10 +4681,9 @@
   }
  ],
  "errors": [
-  "vix: yahoo ^VIX: <urlopen error timed out>",
-  "Poland index (^WIG20): yahoo ^WIG20: <urlopen error timed out>",
-  "Saudi Arabia index (^TASI.SR): yahoo ^TASI.SR: <urlopen error timed out>",
-  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: <urlopen error timed out>"
+  "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
+  "Saudi Arabia index (^TASI.SR): not enough data",
+  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
  "sofr": {
   "overnight": {
