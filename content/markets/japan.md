@@ -19,6 +19,7 @@ updated_iso: "2026-12-12T01:09:30.457724-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-12-10 (Japan Ministry of Finance), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-12</span> <a href="/stories/2026-12-12-japan-upper-house-committee-rejects-food-tax-cut/">Japan upper house committee rejects Takaichi food tax cut</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-japan-finland-new-tax-convention-agreed/">Japan and Finland agree new tax convention in principle</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-japan-five-year-defence-plan-66-trillion-yen/">Japan sets 66.3 trillion yen five-year defence plan</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-japan-draft-emergency-exception-non-nuclear-principles/">Japan draft would allow nuclear-armed ships in emergencies</a></p>
@@ -26,5 +27,4 @@ updated_iso: "2026-12-12T01:09:30.457724-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-japan-treasury-bills-average-yield-1-50-percent/">Japan six-month bills clear at 1.50 percent average yield</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-japan-objects-us-funding-demand-reactors-minerals/">Japan objects to US funding demand on reactors and minerals</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-rates-also-notable/">Rates also notable: Basel liquidity review, Japan bill sale ahead</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-amadeus-outage-cancels-110-flights-japan/">Amadeus outage cancels over 110 flights across Japan</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
