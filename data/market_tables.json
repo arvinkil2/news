@@ -1085,8 +1085,8 @@
    "up_1d": false,
    "now": 127.53,
    "now_time": "2026-12-11T16:00:00-05:00",
-   "now_change_1d": 1.61,
-   "now_change_1w": -2.52,
+   "now_change_1d": 1.67,
+   "now_change_1w": -2.51,
    "now_up_1d": true
   },
   {
@@ -1234,7 +1234,7 @@
    "now": 252.39,
    "now_time": "2026-12-11T16:00:00-05:00",
    "now_change_1d": 1.0,
-   "now_change_1w": -1.15,
+   "now_change_1w": -1.14,
    "now_up_1d": true
   },
   {
@@ -1344,7 +1344,7 @@
    "up_1d": true,
    "now": 350.8,
    "now_time": "2026-12-11T16:00:00-05:00",
-   "now_change_1d": 8.86,
+   "now_change_1d": 8.87,
    "now_change_1w": 13.04,
    "now_up_1d": true
   },
@@ -1423,5 +1423,5 @@
    "now_up_1d": true
   }
  ],
- "quotes_updated": "2026-12-11T20:39:03.874003-05:00"
+ "quotes_updated": "2026-12-11T20:52:53.559453-05:00"
 }
