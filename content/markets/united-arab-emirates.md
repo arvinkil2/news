@@ -2,11 +2,11 @@
 title: "United Arab Emirates"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Arab Emirates, refreshed every 15 minutes."
-data_as_of: "Dec 11, 8:18 PM ET"
-updated_iso: "2026-12-11T20:18:24.306236-05:00"
+data_as_of: "Dec 11, 8:32 PM ET"
+updated_iso: "2026-12-11T20:32:48.125112-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:18:24.306236-05:00">Dec 11, 8:18 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:32:48.125112-05:00">Dec 11, 8:32 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI UAE (UAE)</td><td class="num">$22.8000 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-1.17%</span></td><td class="num"><span class="down">-0.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.8 5.1,24.8 10.1,25.3 15.2,22.7 20.2,21.9 25.3,25.2 30.3,26.0 35.4,20.5 40.4,17.2 45.5,12.7 50.5,11.3 55.6,6.6 60.6,5.6 65.7,4.0 70.7,2.8 75.8,4.5 80.8,3.0 85.9,3.4 90.9,2.0 96.0,4.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/AED</td><td class="num">3.6715 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">-0.00%</span></td><td class="num"><span class="up">+0.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,26.0 8.7,26.0 13.1,26.0 17.5,26.0 21.8,26.0 26.2,26.0 30.5,2.0 34.9,26.0 39.3,26.0 43.6,26.0 48.0,26.0 52.4,26.0 56.7,26.0 61.1,26.0 65.5,26.0 69.8,2.0 74.2,2.0 78.5,26.0 82.9,26.0 87.3,26.0 91.6,26.0 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>

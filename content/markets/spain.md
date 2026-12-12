@@ -2,11 +2,11 @@
 title: "Spain"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Spain, refreshed every 15 minutes."
-data_as_of: "Dec 11, 8:18 PM ET"
-updated_iso: "2026-12-11T20:18:24.306236-05:00"
+data_as_of: "Dec 11, 8:32 PM ET"
+updated_iso: "2026-12-11T20:32:48.125112-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:18:24.306236-05:00">Dec 11, 8:18 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:32:48.125112-05:00">Dec 11, 8:32 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>IBEX 35 (index)</td><td class="num">19,243 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-1.15%</span></td><td class="num"><span class="down">-1.77%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,3.1 9.1,2.1 13.7,3.4 18.3,8.9 22.9,13.3 27.4,16.5 32.0,21.9 36.6,16.6 41.1,19.4 45.7,26.0 50.3,18.7 54.9,13.1 59.4,12.9 64.0,11.6 68.6,8.6 73.1,9.5 77.7,11.7 82.3,11.1 86.9,12.8 91.4,11.7 96.0,15.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Spain (EWP)</td><td class="num">$55.68 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-3.22%</span></td><td class="num"><span class="down">-2.76%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.0 5.1,2.0 10.1,5.5 15.2,9.5 20.2,14.4 25.3,20.5 30.3,26.0 35.4,20.3 40.4,19.7 45.5,21.5 50.5,14.3 55.6,15.9 60.6,16.0 65.7,13.1 70.7,15.9 75.8,17.7 80.8,14.0 85.9,14.5 90.9,14.4 96.0,24.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
