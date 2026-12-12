@@ -1,16 +1,20 @@
 ---
-title: "Modi opens Canada visit as Sikh protesters rally in Toronto"
+title: "Canada and India conclude trade pact negotiations"
 date: 2026-12-11T18:22:25-05:00
-last_updated: 2026-12-12T00:41:27-05:00
+last_updated: 2026-12-12T17:42:40-05:00
 beats: ["politics"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"
 developing: true
-lede: "India and Canada signed agreements on the movement of students, skilled workers, entrepreneurs and business professionals, on customs cooperation and trusted traders, and on food safety in Toronto on December 11, as Prime Minister Narendra Modi opened the first bilateral visit by an Indian prime minister to Canada in more than a decade and said the two countries were giving their trade agreement its final shape."
-why_it_matters: "The two-day visit, with a meeting with Prime Minister Mark Carney in Ottawa on December 12 and a free trade agreement in negotiation, marks a sharp reset in Canada-India ties after the rupture over the Nijjar killing, and tests whether trade can move ahead of the unresolved allegations."
+lede: "Prime Minister Mark Carney and Prime Minister Narendra Modi welcomed the successful conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement on December 12, after seven rounds of talks, and the two governments said they will work towards signing the agreement in 2027."
+why_it_matters: "The concluded pact is the trade anchor of the Canada-India reset after the rupture over the Nijjar killing, covering goods, services, digital trade and investment, and it is tied to the shared target of 70 billion Canadian dollars in bilateral trade by 2030."
 featured: false
-evidence_grade: "C"
+evidence_grade: "B"
 sources:
+  - title: "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement"
+    publisher: "Press Information Bureau, Government of India"
+    url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2348952"
+    published: "2026-12-12"
   - title: "Outside Modi rally in Canada, Sikh protesters demand accountability"
     publisher: "Al Jazeera"
     url: "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability"
@@ -24,9 +28,15 @@ sources:
     url: "https://thefreedompress.in/india-canada-sign-student-worker-mobility-pact/"
     published: "2026-12-12"
 tags: []
-data_as_of: "IANS report of December 12, 2026, read in full, reporting statements by the Indian High Commission in Ottawa; the agreements are separate from the Comprehensive Economic Partnership Agreement still under negotiation. Earlier reporting as previously noted: Al Jazeera report of December 11, 2026, read in full via the browser route; the arrival is corroborated by Bloomberg's video report of the same day, which was not opened. Developing item."
+data_as_of: "Joint statement issued by the Press Information Bureau, Government of India, released December 13, 2026 India time and read in full in this run in its English and Hindi versions, for the conclusion of the CEPA negotiations, the agreement's coverage, market access sectors, sensitivities and the 2027 signing aim. Earlier reporting as previously noted: IANS report of December 12, 2026 and Al Jazeera report of December 11, 2026, both read in full, for the Toronto agreements and the visit."
 update_bump: true
 ---
+
+## Latest
+
+Canada and India have concluded negotiations for a Comprehensive Economic Partnership Agreement, Prime Minister Mark Carney and Prime Minister Narendra Modi said in a joint statement issued through India's Press Information Bureau. Negotiations formally began on March 2, 2026, with the signing of the terms of reference, following the two leaders' November 2025 announcement, and concluded on December 12 after seven rounds.
+
+The agreement covers trade in goods, technical barriers to trade, sanitary and phytosanitary measures, trade in services, the temporary movement of natural persons, digital trade, promotion of foreign direct investment, and economic and technical cooperation. The statement says it will provide market access in manufacturing and value-added sectors, in labour-intensive sectors including textiles, leather and footwear and gems and jewelry, and in agriculture, fish and seafood, energy, critical minerals and other industrial goods. It safeguards India's sensitivities in agriculture and dairy and Canada's in supply management. The two governments put their shared target at bilateral trade of 70 billion Canadian dollars, or 4.65 lakh crore rupees, by 2030, and said they will work towards signing the agreement in 2027 so it can enter into force promptly. The statement was signed for Canada by International Trade Minister Maninder Sidhu and for India by Commerce and Industry Minister Piyush Goyal.
 
 Latest: India and Canada signed a set of agreements in Toronto on December 11, the Indian High Commission in Ottawa said. High Commissioner Dinesh K. Patnaik and Ted Gallivan, Deputy Minister of Immigration, Refugees and Citizenship Canada, signed an agreement setting out a framework for the movement of business professionals, entrepreneurs, skilled workers and students between the two countries, and a letter of intent to advance the outcomes of their Migration and Mobility Dialogue, which first met in New Delhi on October 26. Patnaik also signed a customs mutual assistance agreement and a mutual recognition arrangement for trusted traders with Canada Border Services Agency President Erin O'Gorman, and a food safety memorandum of understanding with Canadian Food Inspection Agency President Harpreet Kochhar. The High Commission said the agreements are separate from the Comprehensive Economic Partnership Agreement the two countries are negotiating; addressing the Indian community in Toronto, Modi said the two countries were giving the trade agreement its final shape, IANS reported.
 
