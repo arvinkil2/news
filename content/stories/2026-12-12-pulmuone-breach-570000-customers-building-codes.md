@@ -1,7 +1,7 @@
 ---
 title: "Pulmuone breach exposes data of 570,000 customers in Korea"
 date: 2026-12-12T01:41:56-05:00
-last_updated: 2026-12-12T01:41:56-05:00
+last_updated: 2026-12-12T01:42:46-05:00
 beats: ["technology"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -19,8 +19,12 @@ sources:
     publisher: "Seoul Economic Daily"
     url: "https://en.sedaily.com/society/2026/12/12/pulmuone-hack-exposes-customer-data-including-building"
     published: "2026-12-12"
+  - title: "Pulmuone customers' personal information of 570,000 people leaked, shared entrance password also taken (in Korean)"
+    publisher: "Yonhap News Agency"
+    url: "https://www.yna.co.kr/view/AKR20261212033451030"
+    published: "2026-12-12"
 tags: []
-data_as_of: "Chosun Biz and Seoul Economic Daily reports of December 12, 2026, both read in full in this run, reporting Pulmuone's customer notice issued in CEO Lee Woo-bong's name; the item first surfaced via Yonhap News Agency, in Korean, whose article itself is blocked to this reader, and the Chosun Biz report was the second route and agrees with Yonhap's headline on the 570,000 figure and the entrance codes. Developing item."
+data_as_of: "Pulmuone's customer notice issued in CEO Lee Woo-bong's name, as reported in full by Chosun Biz and Seoul Economic Daily on December 12, 2026, and corroborated by the Yonhap News Agency report of the same day, in Korean, read in full through a second route in this run; all three agree on the 570,000 figure, its breakdown and the entrance codes. Developing item."
 update_bump: true
 ---
 
