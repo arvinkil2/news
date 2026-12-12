@@ -1,16 +1,20 @@
 ---
-title: "Blast at Serbian explosives factory evacuates town of Baric"
+title: "Blast at Serbian explosives factory kills at least 11, injures 1,600"
 date: 2026-12-12T02:03:59-05:00
-last_updated: 2026-12-12T06:43:33-05:00
+last_updated: 2026-12-12T10:04:57-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Serbia's defence minister says sabotage has not been ruled out as the cause of the blast at the Prva Iskra explosives plant in Baric, which killed several people, including a firefighter, and injured some 700, and residents near the plant have now been told their drinking water is unsafe."
-why_it_matters: "The municipality of Obrenovac has declared a state of emergency, the whole of Baric has been evacuated and its town centre devastated, making this one of the most serious industrial accidents in Serbia in recent years, with the death toll still not given as a number."
+lede: "Police have now confirmed at least 11 people killed, including a firefighter, and 1,600 injured in the blast at the Prva Iskra explosives plant in Baric, and say more fatalities are very likely."
+why_it_matters: "The municipality of Obrenovac has declared a state of emergency, the whole of Baric has been evacuated and its town centre devastated, making this one of the most serious industrial accidents in Serbia in recent years, with the confirmed toll now at least 11 dead and 1,600 injured and still expected to rise."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "11 muertos y 1.600 heridos por potentes explosiones en Serbia"
+    publisher: "Deutsche Welle (in Spanish, with EFE and AFP)"
+    url: "https://www.dw.com/es/11-muertos-y-1-600-heridos-por-potentes-explosiones-en-serbia/a-80207371"
+    published: "2026-12-12"
   - title: "Several killed, hundreds hurt by blast at Serbian explosives factory"
     publisher: "Deutsche Welle (with AP, AFP, Reuters)"
     url: "https://www.dw.com/en/blast-at-serbian-explosives-factory-leaves-many-injured/a-80206839"
@@ -28,11 +32,13 @@ sources:
     url: "https://www.arabnews.com/world/several-blasts-in-serbian-explosives-factory-residents-evacuated-3016181"
     published: "2026-12-12"
 tags: []
-data_as_of: "Deutsche Welle report of December 12, 2026, read in full, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full in this run; authorities confirm several dead including a firefighter but have given no numerical death toll, and Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
+data_as_of: "Updated December 12, 2026 with Deutsche Welle's Spanish-language report of December 12, 2026 (in Spanish, with EFE and AFP), read in full via the browser route after the text fetch was blocked: police confirm at least 11 dead, including a firefighter, and 1,600 injured, and say more fatalities are very likely. Earlier: Deutsche Welle report of December 12, 2026, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full; Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+Police have confirmed that at least 11 people were killed, including a firefighter who had been working to put out the fires the explosions caused, and that 1,600 people were injured, and said there would very likely be more fatalities, Deutsche Welle reported, citing EFE and AFP. Dozens of children were among those taken to hospital. Factory executive Stanoje Biocanin said the first detonation occurred in a section where explosives are dried, a process he said is automatic and should be totally safe, and that pieces of machinery were thrown into other areas, setting off the chain of explosions. Authorities have not ruled out foreign sabotage, though no evidence for it has been given.
 
 Defence Minister Bratislav Gasic said Serbia is not ruling out any possibility, including sabotage, as the cause of the blast, telling the Tanjug news agency that the competent authorities will thoroughly investigate all the circumstances that led to the catastrophe, and Serbian authorities said the investigation will establish whether the initial blast was an accident or sabotage. Emergency chief Luka Causic said the air near the plant is safe but the drinking water is not, and that residents of the area can use it only as technical, non-potable water. European Commission President Ursula von der Leyen sent a message of sympathy, saying Europe stands in full solidarity with the people of Serbia and stands ready to provide any assistance needed.
 
