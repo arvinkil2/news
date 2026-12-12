@@ -2,11 +2,11 @@
 title: "Eurozone"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Eurozone, refreshed every 15 minutes."
-data_as_of: "Dec 11, 8:53 PM ET"
-updated_iso: "2026-12-11T20:53:26.517042-05:00"
+data_as_of: "Dec 11, 9:08 PM ET"
+updated_iso: "2026-12-11T21:08:23.427911-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:53:26.517042-05:00">Dec 11, 8:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T21:08:23.427911-05:00">Dec 11, 9:08 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>EURO STOXX 50 (index)</td><td class="num">6,121 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-1.44%</span></td><td class="num"><span class="down">-1.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.3 4.6,2.0 9.1,2.6 13.7,4.4 18.3,10.9 22.9,13.6 27.4,15.6 32.0,23.7 36.6,17.4 41.1,20.8 45.7,26.0 50.3,20.3 54.9,16.7 59.4,16.6 64.0,14.4 68.6,11.0 73.1,10.5 77.7,11.4 82.3,12.0 86.9,12.7 91.4,11.0 96.0,15.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>SPDR EURO STOXX 50 (FEZ)</td><td class="num">$62.18 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-3.63%</span></td><td class="num"><span class="down">-3.06%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.4 5.1,2.0 10.1,6.7 15.2,10.6 20.2,14.0 25.3,18.5 30.3,26.0 35.4,19.0 40.4,19.0 45.5,20.2 50.5,16.8 55.6,18.1 60.6,17.1 65.7,14.6 70.7,14.6 75.8,16.1 80.8,13.8 85.9,14.0 90.9,13.0 96.0,22.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>

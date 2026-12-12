@@ -2,11 +2,11 @@
 title: "South Korea"
 date: "2026-12-12"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Korea, refreshed every 15 minutes."
-data_as_of: "Dec 11, 8:53 PM ET"
-updated_iso: "2026-12-11T20:53:26.517042-05:00"
+data_as_of: "Dec 11, 9:08 PM ET"
+updated_iso: "2026-12-11T21:08:23.427911-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T20:53:26.517042-05:00">Dec 11, 8:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-11T21:08:23.427911-05:00">Dec 11, 9:08 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>KOSPI (index)</td><td class="num">5,351 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="up">+1.71%</span></td><td class="num"><span class="down">-3.03%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.2 4.6,7.1 9.1,8.7 13.7,14.2 18.3,18.1 22.9,15.2 27.4,13.1 32.0,21.0 36.6,25.7 41.1,17.0 45.7,26.0 50.3,25.6 54.9,19.6 59.4,10.7 64.0,8.8 68.6,7.0 73.1,2.0 77.7,10.1 82.3,10.6 86.9,7.6 91.4,9.5 96.0,6.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Korea (EWY)</td><td class="num">$142.93 <span class="gm-sub-inline">as of 2026-12-10, stale</span></td><td class="num"><span class="down">-5.26%</span></td><td class="num"><span class="down">-7.90%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.4 5.1,11.3 10.1,16.0 15.2,16.9 20.2,15.9 25.3,17.5 30.3,26.0 35.4,16.6 40.4,20.4 45.5,21.5 50.5,16.5 55.6,9.8 60.6,6.6 65.7,7.2 70.7,2.0 75.8,7.3 80.8,10.3 85.9,8.5 90.9,5.3 96.0,11.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
