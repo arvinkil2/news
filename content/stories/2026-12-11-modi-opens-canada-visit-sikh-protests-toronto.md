@@ -1,7 +1,7 @@
 ---
 title: "Canada and India conclude trade pact negotiations"
 date: 2026-12-11T18:22:25-05:00
-last_updated: 2026-12-12T19:23:06-05:00
+last_updated: 2026-12-13T01:06:03-05:00
 beats: ["politics"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"
@@ -35,12 +35,26 @@ sources:
     publisher: "Deutsche Welle"
     url: "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533"
     published: "2026-12-12"
+  - title: "Prime Minister Carney deepens partnership with India across trade, security, energy, and culture"
+    publisher: "Prime Minister of Canada"
+    url: "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+    published: "2026-12-12"
+  - title: "Canada clinches India trade deal with farm tariff concessions, investment pledges"
+    publisher: "Reuters, via SRN News"
+    url: "https://srnnews.com/canada-concludes-trade-deal-talks-with-india-carney-says/"
+    published: "2026-12-12"
+  - title: "Carney: Canada, India agree to slash or eliminate most tariffs"
+    publisher: "AFP, via Arab News"
+    url: "https://www.arabnews.com/world/carney-canada-india-agree-to-slash-or-eliminate-most-tariffs-3016270"
+    published: "2026-12-13"
 tags: []
-data_as_of: "Update: Yonhap report of December 13, 2026, in Korean, read in full in translation, citing AP and Bloomberg, and Deutsche Welle live coverage of December 12, 2026, read in full, for the 95 percent tariff scope, the defence and security coverage and the counter-terrorism pledge. Joint statement issued by the Press Information Bureau, Government of India, released December 13, 2026 India time and read in full in this run in its English and Hindi versions, for the conclusion of the CEPA negotiations, the agreement's coverage, market access sectors, sensitivities and the 2027 signing aim. Earlier reporting as previously noted: IANS report of December 12, 2026 and Al Jazeera report of December 11, 2026, both read in full, for the Toronto agreements and the visit."
+data_as_of: "Update: Prime Minister of Canada news release of December 12, 2026, read in full, for the 27 commercial agreements, the 12 agreements and memoranda and the security, energy and mobility initiatives; Reuters report of December 12, 2026, read in full via SRN News, for the pulse tariff rate quotas, the zero tariffs on other farm goods and aerospace exports, the pension fund interest and the legal review and parliamentary debate still ahead; AFP report via Arab News, updated December 13, 2026, read in full, for the visit scenes and the protest reaction. Earlier update: Yonhap report of December 13, 2026, in Korean, read in full in translation, citing AP and Bloomberg, and Deutsche Welle live coverage of December 12, 2026, read in full, for the 95 percent tariff scope, the defence and security coverage and the counter-terrorism pledge. Joint statement issued by the Press Information Bureau, Government of India, released December 13, 2026 India time and read in full in this run in its English and Hindi versions, for the conclusion of the CEPA negotiations, the agreement's coverage, market access sectors, sensitivities and the 2027 signing aim. Earlier reporting as previously noted: IANS report of December 12, 2026 and Al Jazeera report of December 11, 2026, both read in full, for the Toronto agreements and the visit."
 update_bump: true
 ---
 
 ## Latest
+
+Canada's prime minister's office said the visit accelerated more than 27 commercial agreements worth up to $10 billion combined, on top of the trade pact, and the two leaders highlighted 12 agreements and memoranda covering, among other things, a new Joint Security Task Force, a General Security of Information Agreement for classified exchanges, a defence cooperation arrangement, a customs mutual assistance agreement and a trusted trader recognition arrangement. On the farm trade at the centre of the pact, International Trade Minister Maninder Sidhu told Reuters that India promised tariff rate quotas allowing a set volume of Canadian pulse crops, including lentils and yellow peas, to enter duty free, that tariffs on several other agricultural products and on aerospace exports were cut to zero, and that Canadian pension funds are keen to invest in Indian projects, including the nuclear sector and airports. The agreement still faces legal review and a parliamentary debate in Canada before ratification, Sidhu said.
 
 The agreement will cut or eliminate tariffs on more than 95 percent of trade between the two countries, Yonhap reported, citing AP and Bloomberg, and Deutsche Welle's live coverage put the same figure on the concluded talks. Carney said the partnership also covers defence, security, cultural exchange and technology, and the two governments announced agreements on exchanging sensitive information and on defence-industry cooperation, Yonhap reported. India's Prime Minister's Office said the two countries had also pledged to work together against terrorism, extremism and radicalisation, and that a free and open Indo-Pacific is in their shared interest, Deutsche Welle reported.
 
