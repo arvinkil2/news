@@ -1,13 +1,13 @@
 ---
 title: "Knesset approves Eisenkot government, ousting Netanyahu"
 date: 2026-12-10T13:45:51-05:00
-last_updated: 2026-12-11T09:06:08-05:00
+last_updated: 2026-12-13T16:43:58-05:00
 beats: ["politics"]
-regions: ["middle-east"]
+regions: ["middle-east", "north-america"]
 status: "developing"
 developing: true
-lede: "Israel's Knesset approved Gadi Eisenkot's minority government by 58 votes to 50 on Thursday, making the former army chief Israel's 15th prime minister and ending Benjamin Netanyahu's tenure, and President Trump then congratulated Eisenkot by phone and invited him to the White House."
-why_it_matters: "Netanyahu, in office for 19 of the last 30 years, goes into opposition. Eisenkot heads a minority government spanning right, centrist, left and ultra-Orthodox parties that depends on outside Arab support, and has pledged a state inquiry into the October 7 failures, a new conscription framework and repeal of the judicial overhaul laws."
+lede: "President Trump plans to meet Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago next week, their first meeting, as Trump weighs whether to resume strikes on Iran after the new year, Axios reported on Sunday."
+why_it_matters: "Trump has said a new Israeli government had to be in place before he would resume major combat operations against Iran, and any renewed offensive would likely be a joint US-Israeli operation. Eisenkot, whose minority government the Knesset approved by 58 votes to 50 on December 10, is expected to argue that any new offensive should settle Iran's nuclear and other strategic threats rather than set up another round of fighting."
 featured: false
 evidence_grade: "B"
 sources:
@@ -39,16 +39,22 @@ sources:
     publisher: "Al Jazeera"
     url: "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
     published: "2026-12-11"
+  - title: "Trump plans to meet Israel's Eisenkot next week in Mar-a-Lago"
+    publisher: "Axios"
+    url: "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+    published: "2026-12-13"
   - title: "UAE invites Israel's new foreign minister to visit after Eisenkot ousts Netanyahu"
     publisher: "Arab News"
     url: "https://www.arabnews.com/middle-east/uae-invites-israels-new-foreign-minister-to-visit-after-eisenkot-ousts-netanyahu-3016048"
     published: "2026-12-11"
 tags: []
-data_as_of: "Jewish News Syndicate report of December 10, 2026, read in full after the vote, reporting a 58-50 confidence vote; Yonhap's flash reporting (in Korean) carried the same result, and multiple outlets reported Eisenkot sworn in as Israel's 15th prime minister. Yonhap's own article page was blocked to this reader; the result was verified from the JNS report and cross-checked against search results from several outlets. Developing item, updated with the result."
+data_as_of: "Updated December 13, 2026 with the Axios report of the same day on the planned Mar-a-Lago meeting, read in full via the browser route and attributed there to US and Israeli officials, none named. Original reporting: Jewish News Syndicate report of December 10, 2026, read in full after the vote, reporting a 58-50 confidence vote; Yonhap's flash reporting (in Korean) carried the same result, and multiple outlets reported Eisenkot sworn in as Israel's 15th prime minister. Developing item."
 update_bump: true
 ---
 
-**Latest:** Israeli forces killed at least three people in Gaza and the occupied West Bank in the first hours of the Eisenkot government on Friday, Al Jazeera reported. The Palestinian Ministry of Health said Munir Rami Qadah, 22, was shot dead near Ramallah, and an air raid on a tent southeast of Gaza City killed two people; attacks in Khan Younis and Gaza City's old city wounded at least six more. Mustafa Barghouti, secretary-general of the Palestinian National Initiative, told Al Jazeera the new government's programme was about managing the occupation, not ending it. The casualty figures rest on Palestinian official and Wafa reporting carried by Al Jazeera and have not been independently corroborated.
+**Latest:** President Trump plans to meet Prime Minister Gadi Eisenkot at Mar-a-Lago next week, Axios reported on Sunday, citing US and Israeli officials. No exact day was given. It would be Trump's first meeting with an Israeli prime minister other than Benjamin Netanyahu. Axios reported that Trump had first proposed Eisenkot attend this week's G20 summit in Miami, that Eisenkot's team had preferred a Washington visit in early January, and that Trump asked for the earlier Florida meeting instead. The reported agenda centres on Iran: Trump is weighing resumed strikes on Iran's nuclear programme and other strategic sites, with a decision expected after the new year, and Eisenkot is expected to argue against a campaign aimed at regime change. Eisenkot named Ron Prosor, ambassador to Germany, as the next ambassador to Washington on Saturday, and retired Maj. Gen. Nitzan Alon as national security adviser on Sunday.
+
+**Earlier:** Israeli forces killed at least three people in Gaza and the occupied West Bank in the first hours of the Eisenkot government on Friday, Al Jazeera reported. The Palestinian Ministry of Health said Munir Rami Qadah, 22, was shot dead near Ramallah, and an air raid on a tent southeast of Gaza City killed two people; attacks in Khan Younis and Gaza City's old city wounded at least six more. Mustafa Barghouti, secretary-general of the Palestinian National Initiative, told Al Jazeera the new government's programme was about managing the occupation, not ending it. The casualty figures rest on Palestinian official and Wafa reporting carried by Al Jazeera and have not been independently corroborated.
 
 **Earlier:** Oil markets read the change of government, together with the House vote to curb the Iran war, as lowering the chance of renewed strikes on Iran. Brent crude fell $1.80, or 2 percent, to $88.38 a barrel by 0336 GMT on Friday and West Texas Intermediate fell $1.77, or 2.16 percent, to $80.15, with both benchmarks on track for weekly declines of over 3 percent, Reuters reported. Phillip Nova's Priyanka Sachdeva cautioned that markets are pricing in the possibility of peace, not peace itself, and that neither development guarantees an end to the conflict or normal flows through the Strait of Hormuz.
 
