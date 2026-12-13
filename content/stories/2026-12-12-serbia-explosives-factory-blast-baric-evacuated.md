@@ -1,16 +1,20 @@
 ---
-title: "Blast at Serbian explosives factory kills at least 13, injures 1,600"
+title: "Blast at Serbian explosives factory kills at least 14, injures 1,600"
 date: 2026-12-12T02:03:59-05:00
-last_updated: 2026-12-13T06:22:46-05:00
+last_updated: 2026-12-13T14:04:36-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Serbia's emergency authorities say the death toll from the Baric explosives plant blast has risen to 13 after two more bodies were found near the plant on Sunday morning, with 1,772 people having sought medical help and December 13 to 15 declared national days of mourning."
-why_it_matters: "The municipality of Obrenovac has declared a state of emergency, the whole of Baric has been evacuated and its town centre devastated, making this one of the most serious industrial accidents in Serbia in recent years, with the confirmed toll now at least 13 dead and 1,772 people having sought medical help, the danger of further explosions at the plant still present, and the government marking December 13 to 15 as national mourning days."
+lede: "Serbia's acting interior minister said a 14th body had been found after the Baric explosives plant blast, and Serbia increased security at military and defence industry facilities on Sunday, with more than 1,700 people injured and December 13 to 15 declared national days of mourning."
+why_it_matters: "The municipality of Obrenovac has declared a state of emergency, the whole of Baric has been evacuated and its town centre devastated, making this one of the most serious industrial accidents in Serbia in recent years, with the confirmed toll now at least 14 dead and 1,772 people having sought medical help, smaller detonations still occurring at the plant, and the government marking December 13 to 15 as national mourning days."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Serbia increases security at military facilities following deadly blasts, acting president says"
+    publisher: "Associated Press, via Tri-City Record"
+    url: "https://www.tricityrecordnm.com/articles/associated-press-new-mexico/serbian-rescuers-find-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/"
+    published: "2026-12-13"
   - title: "Death toll from explosion at plant near Belgrade rises to 13"
     publisher: "TASS (in Russian)"
     url: "https://tass.ru/proisshestviya/28412639"
@@ -44,11 +48,13 @@ sources:
     url: "https://www.arabnews.com/world/several-blasts-in-serbian-explosives-factory-residents-evacuated-3016181"
     published: "2026-12-12"
 tags: []
-data_as_of: "Updated December 13, 2026 with a TASS report (in Russian), read in full via the browser route after the text fetch was blocked, reporting Dragan Mikovich, head of the fire and rescue units administration in the emergency situations sector of Serbia's interior ministry, saying at a press conference that two more bodies were found near the plant on Sunday morning, bringing the death toll to 13, and that the danger of further explosions at the plant remains; RT and Kommersant carried the same toll figure. Earlier: TASS (in Russian) and CCTV International News via PRO Flash (in Chinese), both read in full, reporting caretaker Prime Minister Macut's statement after an emergency government meeting: 11 dead, 1,772 people had sought medical help as of 3 p.m. local time, and December 13 to 15 designated national mourning days. Earlier: Deutsche Welle's Spanish-language report of December 12, 2026 (in Spanish, with EFE and AFP), read in full via the browser route after the text fetch was blocked: police confirm at least 11 dead, including a firefighter, and 1,600 injured, and say more fatalities are very likely. Earlier: Deutsche Welle report of December 12, 2026, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full; Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
+data_as_of: "Updated December 13, 2026 with an Associated Press report of the same day, read in full, reporting acting Interior Minister Ivica Dacic saying a 14th body had been found, an Indonesian citizen, and acting President Aleksandar Cupic saying security had been increased at military and defence industry facilities after a meeting of the top security council. Earlier updated December 13, 2026 with a TASS report (in Russian), read in full via the browser route after the text fetch was blocked, reporting Dragan Mikovich, head of the fire and rescue units administration in the emergency situations sector of Serbia's interior ministry, saying at a press conference that two more bodies were found near the plant on Sunday morning, bringing the death toll to 13, and that the danger of further explosions at the plant remains; RT and Kommersant carried the same toll figure. Earlier: TASS (in Russian) and CCTV International News via PRO Flash (in Chinese), both read in full, reporting caretaker Prime Minister Macut's statement after an emergency government meeting: 11 dead, 1,772 people had sought medical help as of 3 p.m. local time, and December 13 to 15 designated national mourning days. Earlier: Deutsche Welle's Spanish-language report of December 12, 2026 (in Spanish, with EFE and AFP), read in full via the browser route after the text fetch was blocked: police confirm at least 11 dead, including a firefighter, and 1,600 injured, and say more fatalities are very likely. Earlier: Deutsche Welle report of December 12, 2026, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full; Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+Serbia increased security at military and defence industry facilities on Sunday, acting President Aleksandar Cupic said after a meeting of the country's top security council, and acting Interior Minister Ivica Dacic said a 14th body had been found, an Indonesian citizen, the Associated Press reported. Interior Ministry official Dragan Mikovic said smaller detonations are still occurring in the factory, that the situation is completely under control, and that the rescue operation is continuing despite the lingering danger of further detonations, with police sealing off Baric and telling people not to return while emergency crews comb the area. Cupic said no cause is rejected outright, and authorities have not ruled out sabotage.
 
 The death toll has risen to 13 after rescuers found the bodies of two more people near the plant on Sunday morning, Dragan Mikovich, head of the fire and rescue units administration in the emergency situations sector of Serbia's interior ministry, told a press conference, TASS reported. Mikovich said the danger of further explosions on the plant's territory remains. RT and Kommersant carried the same toll figure.
 
