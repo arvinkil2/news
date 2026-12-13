@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-09",
- "history_sha256": "12d17c8c1ca9418a370edcb6d177620b32798302618416d8055dd0065f7f9838",
+ "as_of": "2026-12-11",
+ "history_sha256": "1fe69fd659f43c86611d2056438163b323259d1fc97d83e009c2911219491dd2",
  "issuers": {
   "alphabet": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -2947,13 +2947,37 @@
       "5": 77.4,
       "7": 75.45
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 0.01,
+      "10": 125.83,
+      "2": 22.11,
+      "3": 47.83,
+      "5": 69.76,
+      "7": 73.38
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 0.01,
+      "10": 129.51,
+      "2": 27.41,
+      "3": 54.44,
+      "5": 81.57,
+      "7": 77.13
+     }
     }
    ],
    "issuer": "ALPHABET INC",
    "n_bonds": 33,
-   "n_prints": 789,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 0.9748,
+   "n_prints": 758,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 1.0539,
    "tenors": [
     {
      "change_bp": 0.0,
@@ -2961,36 +2985,36 @@
      "tenor_years": 1
     },
     {
-     "change_bp": -0.8,
-     "par_cds_bp": 21.32,
+     "change_bp": 5.3,
+     "par_cds_bp": 27.41,
      "tenor_years": 2
     },
     {
-     "change_bp": -2.42,
-     "par_cds_bp": 45.39,
+     "change_bp": 6.61,
+     "par_cds_bp": 54.44,
      "tenor_years": 3
     },
     {
-     "change_bp": -0.07,
-     "par_cds_bp": 77.4,
+     "change_bp": 11.81,
+     "par_cds_bp": 81.57,
      "tenor_years": 5
     },
     {
-     "change_bp": -2.19,
-     "par_cds_bp": 75.45,
+     "change_bp": 3.75,
+     "par_cds_bp": 77.13,
      "tenor_years": 7
     },
     {
-     "change_bp": -1.11,
-     "par_cds_bp": 124.05,
+     "change_bp": 3.68,
+     "par_cds_bp": 129.51,
      "tenor_years": 10
     }
    ]
   },
   "amazon": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published_volatile",
    "history": [
     {
@@ -12112,50 +12136,74 @@
       "5": 91.9,
       "7": 77.14
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 13.48,
+      "10": 137.0,
+      "2": 37.32,
+      "3": 61.46,
+      "5": 85.78,
+      "7": 83.22
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published_volatile",
+     "tenors": {
+      "1": 0.01,
+      "10": 136.6,
+      "2": 0.01,
+      "3": 0.01,
+      "5": 94.57,
+      "7": 79.71
+     }
     }
    ],
    "issuer": "AMAZON COM INC",
-   "n_bonds": 48,
-   "n_prints": 1310,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 1.9434,
+   "n_bonds": 49,
+   "n_prints": 1139,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 1.9228,
    "tenors": [
     {
-     "change_bp": 0.0,
+     "change_bp": -13.47,
      "par_cds_bp": 0.01,
      "tenor_years": 1
     },
     {
-     "change_bp": 0.0,
+     "change_bp": -37.31,
      "par_cds_bp": 0.01,
      "tenor_years": 2
     },
     {
-     "change_bp": 0.0,
+     "change_bp": -61.45,
      "par_cds_bp": 0.01,
      "tenor_years": 3
     },
     {
-     "change_bp": 1.31,
-     "par_cds_bp": 91.9,
+     "change_bp": 8.79,
+     "par_cds_bp": 94.57,
      "tenor_years": 5
     },
     {
-     "change_bp": -1.29,
-     "par_cds_bp": 77.14,
+     "change_bp": -3.51,
+     "par_cds_bp": 79.71,
      "tenor_years": 7
     },
     {
-     "change_bp": -1.52,
-     "par_cds_bp": 130.82,
+     "change_bp": -0.4,
+     "par_cds_bp": 136.6,
      "tenor_years": 10
     }
    ]
   },
   "amd": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -12829,50 +12877,74 @@
       "5": 89.66,
       "7": 104.99
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 36.28,
+      "10": 131.83,
+      "2": 54.18,
+      "3": 69.61,
+      "5": 89.86,
+      "7": 104.59
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 44.48,
+      "10": 133.38,
+      "2": 59.98,
+      "3": 74.12,
+      "5": 93.5,
+      "7": 107.48
+     }
     }
    ],
    "issuer": "ADVANCED MICRO DEVICES INC",
    "n_bonds": 7,
-   "n_prints": 59,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 0.2869,
+   "n_prints": 68,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 0.5441,
    "tenors": [
     {
-     "change_bp": -2.43,
-     "par_cds_bp": 39.27,
+     "change_bp": 8.2,
+     "par_cds_bp": 44.48,
      "tenor_years": 1
     },
     {
-     "change_bp": -2.81,
-     "par_cds_bp": 55.51,
+     "change_bp": 5.8,
+     "par_cds_bp": 59.98,
      "tenor_years": 2
     },
     {
-     "change_bp": -2.99,
-     "par_cds_bp": 69.91,
+     "change_bp": 4.51,
+     "par_cds_bp": 74.12,
      "tenor_years": 3
     },
     {
-     "change_bp": -2.6,
-     "par_cds_bp": 89.66,
+     "change_bp": 3.64,
+     "par_cds_bp": 93.5,
      "tenor_years": 5
     },
     {
-     "change_bp": -2.12,
-     "par_cds_bp": 104.99,
+     "change_bp": 2.89,
+     "par_cds_bp": 107.48,
      "tenor_years": 7
     },
     {
-     "change_bp": -2.94,
-     "par_cds_bp": 134.67,
+     "change_bp": 1.55,
+     "par_cds_bp": 133.38,
      "tenor_years": 10
     }
    ]
   },
   "apple": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -22042,50 +22114,74 @@
       "5": 42.84,
       "7": 32.15
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 7.37,
+      "10": 88.45,
+      "2": 25.27,
+      "3": 39.98,
+      "5": 44.7,
+      "7": 33.54
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 10.62,
+      "10": 93.59,
+      "2": 29.87,
+      "3": 44.96,
+      "5": 48.15,
+      "7": 36.11
+     }
     }
    ],
    "issuer": "APPLE INC",
    "n_bonds": 43,
-   "n_prints": 612,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 1.0014,
+   "n_prints": 568,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 1.0292,
    "tenors": [
     {
-     "change_bp": -2.36,
-     "par_cds_bp": 5.37,
+     "change_bp": 3.25,
+     "par_cds_bp": 10.62,
      "tenor_years": 1
     },
     {
-     "change_bp": -7.09,
-     "par_cds_bp": 23.56,
+     "change_bp": 4.6,
+     "par_cds_bp": 29.87,
      "tenor_years": 2
     },
     {
-     "change_bp": -4.59,
-     "par_cds_bp": 38.77,
+     "change_bp": 4.98,
+     "par_cds_bp": 44.96,
      "tenor_years": 3
     },
     {
-     "change_bp": 5.19,
-     "par_cds_bp": 42.84,
+     "change_bp": 3.45,
+     "par_cds_bp": 48.15,
      "tenor_years": 5
     },
     {
-     "change_bp": 3.92,
-     "par_cds_bp": 32.15,
+     "change_bp": 2.57,
+     "par_cds_bp": 36.11,
      "tenor_years": 7
     },
     {
-     "change_bp": -1.78,
-     "par_cds_bp": 86.83,
+     "change_bp": 5.14,
+     "par_cds_bp": 93.59,
      "tenor_years": 10
     }
    ]
   },
   "applied-materials": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -25087,50 +25183,74 @@
       "5": 81.31,
       "7": 93.1
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 49.2,
+      "10": 124.3,
+      "2": 59.96,
+      "3": 69.9,
+      "5": 86.03,
+      "7": 101.45
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 64.96,
+      "10": 126.7,
+      "2": 70.88,
+      "3": 75.24,
+      "5": 80.18,
+      "7": 92.17
+     }
     }
    ],
    "issuer": "APPLIED MATLS INC",
    "n_bonds": 9,
-   "n_prints": 73,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 0.5569,
+   "n_prints": 58,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 0.5195,
    "tenors": [
     {
-     "change_bp": -2.44,
-     "par_cds_bp": 53.07,
+     "change_bp": 15.76,
+     "par_cds_bp": 64.96,
      "tenor_years": 1
     },
     {
-     "change_bp": -2.32,
-     "par_cds_bp": 65.02,
+     "change_bp": 10.92,
+     "par_cds_bp": 70.88,
      "tenor_years": 2
     },
     {
-     "change_bp": -0.98,
-     "par_cds_bp": 73.52,
+     "change_bp": 5.34,
+     "par_cds_bp": 75.24,
      "tenor_years": 3
     },
     {
-     "change_bp": 3.12,
-     "par_cds_bp": 81.31,
+     "change_bp": -5.85,
+     "par_cds_bp": 80.18,
      "tenor_years": 5
     },
     {
-     "change_bp": 4.55,
-     "par_cds_bp": 93.1,
+     "change_bp": -9.28,
+     "par_cds_bp": 92.17,
      "tenor_years": 7
     },
     {
-     "change_bp": 0.6,
-     "par_cds_bp": 122.29,
+     "change_bp": 2.4,
+     "par_cds_bp": 126.7,
      "tenor_years": 10
     }
    ]
   },
   "broadcom": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -33112,50 +33232,74 @@
       "5": 129.03,
       "7": 156.6
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 32.51,
+      "10": 185.64,
+      "2": 60.41,
+      "3": 88.92,
+      "5": 129.54,
+      "7": 155.36
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 36.09,
+      "10": 186.89,
+      "2": 66.88,
+      "3": 94.89,
+      "5": 129.77,
+      "7": 158.09
+     }
     }
    ],
    "issuer": "BROADCOM INC",
    "n_bonds": 32,
-   "n_prints": 830,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 0.4466,
+   "n_prints": 856,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 0.4994,
    "tenors": [
     {
-     "change_bp": -0.39,
-     "par_cds_bp": 34.34,
+     "change_bp": 3.58,
+     "par_cds_bp": 36.09,
      "tenor_years": 1
     },
     {
-     "change_bp": -0.9,
-     "par_cds_bp": 66.49,
+     "change_bp": 6.47,
+     "par_cds_bp": 66.88,
      "tenor_years": 2
     },
     {
-     "change_bp": -1.78,
-     "par_cds_bp": 94.93,
+     "change_bp": 5.97,
+     "par_cds_bp": 94.89,
      "tenor_years": 3
     },
     {
-     "change_bp": -3.98,
-     "par_cds_bp": 129.03,
+     "change_bp": 0.23,
+     "par_cds_bp": 129.77,
      "tenor_years": 5
     },
     {
-     "change_bp": -1.84,
-     "par_cds_bp": 156.6,
+     "change_bp": 2.73,
+     "par_cds_bp": 158.09,
      "tenor_years": 7
     },
     {
-     "change_bp": -4.9,
-     "par_cds_bp": 185.49,
+     "change_bp": 1.25,
+     "par_cds_bp": 186.89,
      "tenor_years": 10
     }
    ]
   },
   "dell-technologies": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -40621,50 +40765,74 @@
       "5": 116.73,
       "7": 134.42
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 57.35,
+      "10": 163.59,
+      "2": 74.33,
+      "3": 91.5,
+      "5": 116.83,
+      "7": 135.19
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 62.64,
+      "10": 174.02,
+      "2": 81.38,
+      "3": 99.69,
+      "5": 124.83,
+      "7": 142.83
+     }
     }
    ],
    "issuer": "DELL INTL L L C / EMC CORP",
    "n_bonds": 27,
-   "n_prints": 390,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 0.2723,
+   "n_prints": 399,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 0.2657,
    "tenors": [
     {
-     "change_bp": -1.4,
-     "par_cds_bp": 57.18,
+     "change_bp": 5.29,
+     "par_cds_bp": 62.64,
      "tenor_years": 1
     },
     {
-     "change_bp": -2.59,
-     "par_cds_bp": 75.63,
+     "change_bp": 7.05,
+     "par_cds_bp": 81.38,
      "tenor_years": 2
     },
     {
-     "change_bp": -3.2,
-     "par_cds_bp": 93.35,
+     "change_bp": 8.19,
+     "par_cds_bp": 99.69,
      "tenor_years": 3
     },
     {
-     "change_bp": -3.25,
-     "par_cds_bp": 116.73,
+     "change_bp": 8.0,
+     "par_cds_bp": 124.83,
      "tenor_years": 5
     },
     {
-     "change_bp": -1.9,
-     "par_cds_bp": 134.42,
+     "change_bp": 7.64,
+     "par_cds_bp": 142.83,
      "tenor_years": 7
     },
     {
-     "change_bp": -3.16,
-     "par_cds_bp": 164.48,
+     "change_bp": 10.43,
+     "par_cds_bp": 174.02,
      "tenor_years": 10
     }
    ]
   },
   "eaton": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -41554,50 +41722,74 @@
       "5": 82.26,
       "7": 91.79
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 42.56,
+      "10": 113.01,
+      "2": 54.1,
+      "3": 65.66,
+      "5": 83.59,
+      "7": 96.49
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 48.99,
+      "10": 117.52,
+      "2": 60.29,
+      "3": 70.75,
+      "5": 86.21,
+      "7": 98.63
+     }
     }
    ],
    "issuer": "EATON CORP",
    "n_bonds": 7,
-   "n_prints": 42,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 0.772,
+   "n_prints": 29,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 0.1471,
    "tenors": [
     {
-     "change_bp": 2.96,
-     "par_cds_bp": 46.4,
+     "change_bp": 6.43,
+     "par_cds_bp": 48.99,
      "tenor_years": 1
     },
     {
-     "change_bp": 3.93,
-     "par_cds_bp": 58.29,
+     "change_bp": 6.19,
+     "par_cds_bp": 60.29,
      "tenor_years": 2
     },
     {
-     "change_bp": 2.58,
-     "par_cds_bp": 68.95,
+     "change_bp": 5.09,
+     "par_cds_bp": 70.75,
      "tenor_years": 3
     },
     {
-     "change_bp": -4.47,
-     "par_cds_bp": 82.26,
+     "change_bp": 2.62,
+     "par_cds_bp": 86.21,
      "tenor_years": 5
     },
     {
-     "change_bp": -9.65,
-     "par_cds_bp": 91.79,
+     "change_bp": 2.14,
+     "par_cds_bp": 98.63,
      "tenor_years": 7
     },
     {
-     "change_bp": -7.51,
-     "par_cds_bp": 109.62,
+     "change_bp": 4.51,
+     "par_cds_bp": 117.52,
      "tenor_years": 10
     }
    ]
   },
   "hewlett-packard-enterprise": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -48031,50 +48223,74 @@
       "5": 111.24,
       "7": 132.5
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 53.41,
+      "10": 168.48,
+      "2": 75.21,
+      "3": 92.22,
+      "5": 111.79,
+      "7": 131.86
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 64.11,
+      "10": 176.59,
+      "2": 83.84,
+      "3": 98.75,
+      "5": 115.67,
+      "7": 135.42
+     }
     }
    ],
    "issuer": "HEWLETT PACKARD ENTERPRISE CO",
-   "n_bonds": 16,
-   "n_prints": 180,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 0.562,
+   "n_bonds": 15,
+   "n_prints": 161,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 0.525,
    "tenors": [
     {
-     "change_bp": -1.43,
-     "par_cds_bp": 57.78,
+     "change_bp": 10.7,
+     "par_cds_bp": 64.11,
      "tenor_years": 1
     },
     {
-     "change_bp": -3.37,
-     "par_cds_bp": 77.83,
+     "change_bp": 8.63,
+     "par_cds_bp": 83.84,
      "tenor_years": 2
     },
     {
-     "change_bp": -3.91,
-     "par_cds_bp": 92.77,
+     "change_bp": 6.53,
+     "par_cds_bp": 98.75,
      "tenor_years": 3
     },
     {
-     "change_bp": 0.13,
-     "par_cds_bp": 111.24,
+     "change_bp": 3.88,
+     "par_cds_bp": 115.67,
      "tenor_years": 5
     },
     {
-     "change_bp": 5.93,
-     "par_cds_bp": 132.5,
+     "change_bp": 3.56,
+     "par_cds_bp": 135.42,
      "tenor_years": 7
     },
     {
-     "change_bp": 1.62,
-     "par_cds_bp": 169.29,
+     "change_bp": 8.11,
+     "par_cds_bp": 176.59,
      "tenor_years": 10
     }
    ]
   },
   "intel": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -57244,50 +57460,74 @@
       "5": 135.39,
       "7": 153.39
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 61.91,
+      "10": 213.35,
+      "2": 84.34,
+      "3": 106.29,
+      "5": 136.4,
+      "7": 155.43
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 63.6,
+      "10": 222.79,
+      "2": 88.68,
+      "3": 112.23,
+      "5": 144.15,
+      "7": 162.2
+     }
     }
    ],
    "issuer": "INTEL CORP",
-   "n_bonds": 39,
-   "n_prints": 472,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 1.4414,
+   "n_bonds": 37,
+   "n_prints": 398,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 1.4622,
    "tenors": [
     {
-     "change_bp": -1.25,
-     "par_cds_bp": 58.57,
+     "change_bp": 1.69,
+     "par_cds_bp": 63.6,
      "tenor_years": 1
     },
     {
-     "change_bp": -1.11,
-     "par_cds_bp": 82.55,
+     "change_bp": 4.34,
+     "par_cds_bp": 88.68,
      "tenor_years": 2
     },
     {
-     "change_bp": -0.55,
-     "par_cds_bp": 104.92,
+     "change_bp": 5.94,
+     "par_cds_bp": 112.23,
      "tenor_years": 3
     },
     {
-     "change_bp": 0.05,
-     "par_cds_bp": 135.39,
+     "change_bp": 7.75,
+     "par_cds_bp": 144.15,
      "tenor_years": 5
     },
     {
-     "change_bp": 1.25,
-     "par_cds_bp": 153.39,
+     "change_bp": 6.77,
+     "par_cds_bp": 162.2,
      "tenor_years": 7
     },
     {
-     "change_bp": 2.33,
-     "par_cds_bp": 212.06,
+     "change_bp": 9.44,
+     "par_cds_bp": 222.79,
      "tenor_years": 10
     }
    ]
   },
   "marvell": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -58609,50 +58849,74 @@
       "5": 124.21,
       "7": 140.9
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 58.86,
+      "10": 178.46,
+      "2": 78.94,
+      "3": 99.27,
+      "5": 131.06,
+      "7": 153.2
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 66.82,
+      "10": 182.93,
+      "2": 83.26,
+      "3": 100.98,
+      "5": 130.81,
+      "7": 154.52
+     }
     }
    ],
    "issuer": "MARVELL TECHNOLOGY INC",
    "n_bonds": 8,
-   "n_prints": 104,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 0.5933,
+   "n_prints": 78,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 0.0619,
    "tenors": [
     {
-     "change_bp": 0.01,
-     "par_cds_bp": 66.25,
+     "change_bp": 7.96,
+     "par_cds_bp": 66.82,
      "tenor_years": 1
     },
     {
-     "change_bp": 2.2,
-     "par_cds_bp": 84.33,
+     "change_bp": 4.32,
+     "par_cds_bp": 83.26,
      "tenor_years": 2
     },
     {
-     "change_bp": 2.27,
-     "par_cds_bp": 101.11,
+     "change_bp": 1.71,
+     "par_cds_bp": 100.98,
      "tenor_years": 3
     },
     {
-     "change_bp": -2.8,
-     "par_cds_bp": 124.21,
+     "change_bp": -0.25,
+     "par_cds_bp": 130.81,
      "tenor_years": 5
     },
     {
-     "change_bp": -9.54,
-     "par_cds_bp": 140.9,
+     "change_bp": 1.32,
+     "par_cds_bp": 154.52,
      "tenor_years": 7
     },
     {
-     "change_bp": -12.25,
-     "par_cds_bp": 168.25,
+     "change_bp": 4.47,
+     "par_cds_bp": 182.93,
      "tenor_years": 10
     }
    ]
   },
   "meta": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -67042,50 +67306,74 @@
       "5": 102.61,
       "7": 95.4
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 19.35,
+      "10": 197.22,
+      "2": 44.01,
+      "3": 63.8,
+      "5": 89.66,
+      "7": 119.22
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 8.4,
+      "10": 187.72,
+      "2": 36.72,
+      "3": 69.44,
+      "5": 110.99,
+      "7": 107.88
+     }
     }
    ],
    "issuer": "META PLATFORMS INC",
    "n_bonds": 26,
-   "n_prints": 816,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 1.124,
+   "n_prints": 781,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 1.2043,
    "tenors": [
     {
-     "change_bp": -2.65,
-     "par_cds_bp": 3.47,
+     "change_bp": -10.95,
+     "par_cds_bp": 8.4,
      "tenor_years": 1
     },
     {
-     "change_bp": 1.26,
-     "par_cds_bp": 33.4,
+     "change_bp": -7.29,
+     "par_cds_bp": 36.72,
      "tenor_years": 2
     },
     {
-     "change_bp": 1.76,
-     "par_cds_bp": 65.1,
+     "change_bp": 5.64,
+     "par_cds_bp": 69.44,
      "tenor_years": 3
     },
     {
-     "change_bp": -3.14,
-     "par_cds_bp": 102.61,
+     "change_bp": 21.33,
+     "par_cds_bp": 110.99,
      "tenor_years": 5
     },
     {
-     "change_bp": -6.04,
-     "par_cds_bp": 95.4,
+     "change_bp": -11.34,
+     "par_cds_bp": 107.88,
      "tenor_years": 7
     },
     {
-     "change_bp": -4.07,
-     "par_cds_bp": 174.1,
+     "change_bp": -9.5,
+     "par_cds_bp": 187.72,
      "tenor_years": 10
     }
    ]
   },
   "nvidia": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published",
    "history": [
     {
@@ -68239,50 +68527,74 @@
       "5": 110.21,
       "7": 125.21
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published",
+     "tenors": {
+      "1": 47.65,
+      "10": 160.96,
+      "2": 70.96,
+      "3": 86.86,
+      "5": 97.64,
+      "7": 108.8
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published",
+     "tenors": {
+      "1": 50.08,
+      "10": 176.83,
+      "2": 72.94,
+      "3": 92.77,
+      "5": 117.01,
+      "7": 129.25
+     }
     }
    ],
    "issuer": "NVIDIA CORP",
    "n_bonds": 13,
-   "n_prints": 407,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 0.6412,
+   "n_prints": 388,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 0.6935,
    "tenors": [
     {
-     "change_bp": -0.21,
-     "par_cds_bp": 45.77,
+     "change_bp": 2.43,
+     "par_cds_bp": 50.08,
      "tenor_years": 1
     },
     {
-     "change_bp": -1.41,
-     "par_cds_bp": 67.23,
+     "change_bp": 1.98,
+     "par_cds_bp": 72.94,
      "tenor_years": 2
     },
     {
-     "change_bp": -1.95,
-     "par_cds_bp": 86.14,
+     "change_bp": 5.91,
+     "par_cds_bp": 92.77,
      "tenor_years": 3
     },
     {
-     "change_bp": 0.75,
-     "par_cds_bp": 110.21,
+     "change_bp": 19.37,
+     "par_cds_bp": 117.01,
      "tenor_years": 5
     },
     {
-     "change_bp": 5.99,
-     "par_cds_bp": 125.21,
+     "change_bp": 20.45,
+     "par_cds_bp": 129.25,
      "tenor_years": 7
     },
     {
-     "change_bp": 3.48,
-     "par_cds_bp": 167.01,
+     "change_bp": 15.87,
+     "par_cds_bp": 176.83,
      "tenor_years": 10
     }
    ]
   },
   "oracle": {
-   "bridged_tenors": "",
+   "bridged_tenors": "7Y",
    "discounting": "sofr-sdr",
-   "fit_date": "2026-12-09",
+   "fit_date": "2026-12-11",
    "gate_status": "published_volatile",
    "history": [
     {
@@ -77380,42 +77692,66 @@
       "5": 410.42,
       "7": 420.94
      }
+    },
+    {
+     "date": "2026-12-10",
+     "gate_status": "published_volatile",
+     "tenors": {
+      "1": 234.39,
+      "10": 505.63,
+      "2": 304.9,
+      "3": 358.84,
+      "5": 400.71,
+      "7": 426.8
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "gate_status": "published_volatile",
+     "tenors": {
+      "1": 200.75,
+      "10": 486.4,
+      "2": 287.67,
+      "3": 343.52,
+      "5": 394.94,
+      "7": 405.88
+     }
     }
    ],
    "issuer": "ORACLE CORP",
    "n_bonds": 55,
-   "n_prints": 1762,
-   "prev_date": "2026-12-08",
-   "rmse_pts": 1.652,
+   "n_prints": 1466,
+   "prev_date": "2026-12-10",
+   "rmse_pts": 1.6003,
    "tenors": [
     {
-     "change_bp": -16.82,
-     "par_cds_bp": 209.39,
+     "change_bp": -33.64,
+     "par_cds_bp": 200.75,
      "tenor_years": 1
     },
     {
-     "change_bp": -7.23,
-     "par_cds_bp": 307.98,
+     "change_bp": -17.23,
+     "par_cds_bp": 287.67,
      "tenor_years": 2
     },
     {
-     "change_bp": -8.52,
-     "par_cds_bp": 363.96,
+     "change_bp": -15.32,
+     "par_cds_bp": 343.52,
      "tenor_years": 3
     },
     {
-     "change_bp": -9.08,
-     "par_cds_bp": 410.42,
+     "change_bp": -5.77,
+     "par_cds_bp": 394.94,
      "tenor_years": 5
     },
     {
-     "change_bp": -6.04,
-     "par_cds_bp": 420.94,
+     "change_bp": -20.92,
+     "par_cds_bp": 405.88,
      "tenor_years": 7
     },
     {
-     "change_bp": -4.77,
-     "par_cds_bp": 504.28,
+     "change_bp": -19.23,
+     "par_cds_bp": 486.4,
      "tenor_years": 10
     }
    ]
