@@ -1,12 +1,12 @@
 ---
-title: "Iran's Guards say three tankers hit mines in Hormuz"
+title: "Iran's Guards say five tankers hit mines in Hormuz"
 date: 2026-12-13T04:25:14-05:00
-last_updated: 2026-12-13T04:25:14-05:00
+last_updated: 2026-12-13T11:42:11-05:00
 beats: ["commodities"]
 regions: ["middle-east"]
 status: "developing"
 developing: true
-lede: "Iran's Revolutionary Guards said three oil tankers struck naval mines and caught fire in the Strait of Hormuz overnight, a claim with no vessel names and no independent confirmation."
+lede: "Iran's Revolutionary Guards said five oil tankers struck naval mines and caught fire in the Strait of Hormuz on Sunday, in two statements, a claim with no vessel names and no independent confirmation."
 why_it_matters: "The claim is the latest in a series of unverified Iranian tanker and mine statements in recent weeks, and it keeps deterrent pressure on shipping through the world's main oil transit chokepoint even without confirmation."
 featured: false
 evidence_grade: "C"
@@ -19,10 +19,16 @@ sources:
     publisher: "Reuters"
     url: "https://www.msn.com/en-us/news/other/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz/ar-AA2jr7oW?ocid=BingNewsVerp"
     published: "2026-12-13"
+  - title: "Iran says 5 tankers hit naval mines in Strait of Hormuz"
+    publisher: "Reuters, via Arab News"
+    url: "https://www.arabnews.com/middle-east/iran-says-5-tankers-hit-naval-mines-in-strait-of-hormuz-3016298"
+    published: "2026-12-13"
 tags: []
 data_as_of: "Anadolu Agency report of December 13, 2026, in Turkish, and the TASS report of the same day, in Russian, both read in full via the browser route after direct fetches were blocked; Reuters also reported the claim on December 13. The claim is the Islamic Revolutionary Guard Corps Navy's own statement, relayed by Iranian state media; it is a party-to-the-conflict claim, not independently corroborated. UKMTO listed no new Hormuz alert for December 12 or 13 as of 09:22 UTC on December 13, and its latest Hormuz tanker alert remained the December 11 Captain Leon strike. The statement gives no vessel names, flags, damage extent or casualties. Developing item."
 update_bump: true
 ---
+
+Latest: In a second statement later on Sunday, the Guards said two more tankers struck naval mines, one in the northern area of Qeshm Island and another in the eastern part of the strait, bringing the claimed total for the day to five, Reuters reported. The Guards also said the United States military had lost another MQ-9 drone overnight. Reuters said it could not independently verify the claims, and no United States, Omani or shipping response to the five-tanker claim had been reported.
 
 Iran's Islamic Revolutionary Guard Corps Navy said three oil tankers struck naval mines, exploded and caught fire in the Strait of Hormuz from Saturday night, according to its statement as reported by Anadolu Agency and TASS. The Guards said one tanker was in the eastern part of the strait and two were north of Oman's Al-Ghanam Island, and that all three were sailing on a route Iran calls unauthorized under escort by United States warplanes.
 
