@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:23:32.498126-05:00",
+ "updated": "2026-12-12T23:39:54.155110-05:00",
  "volatility": {
   "vix": {
    "value": 23.25,
@@ -471,7 +471,7 @@
     ],
     "spark": "0.0,26.0 4.2,19.3 8.3,17.9 12.5,17.0 16.7,13.9 20.9,13.7 25.0,10.3 29.2,8.8 33.4,9.4 37.6,6.6 41.7,16.6 45.9,22.7 50.1,19.6 54.3,18.7 58.4,15.7 62.6,16.6 66.8,21.0 71.0,16.6 75.1,21.2 79.3,18.9 83.5,19.4 87.7,14.8 91.8,2.0 96.0,4.7",
     "up_1d": true,
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "label": "USD/CAD",
     "symbol": "CAD=X"
    },
@@ -2437,7 +2437,7 @@
     ],
     "spark": "0.0,26.0 4.2,22.1 8.3,19.5 12.5,18.0 16.7,17.0 20.9,15.9 25.0,14.3 29.2,13.3 33.4,12.2 37.6,10.4 41.7,11.4 45.9,11.8 50.1,12.8 54.3,10.7 58.4,9.5 62.6,9.0 66.8,8.6 71.0,7.1 75.1,6.4 79.3,8.5 83.5,7.6 87.7,8.5 91.8,2.0 96.0,3.8",
     "up_1d": true,
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "label": "USD/SEK",
     "symbol": "SEK=X"
    },
@@ -4727,9 +4727,9 @@
   }
  ],
  "errors": [
-  "Poland index (^WIG20): yahoo ^WIG20: <urlopen error timed out>",
-  "Saudi Arabia index (^TASI.SR): yahoo ^TASI.SR: <urlopen error timed out>",
-  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: <urlopen error timed out>"
+  "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
+  "Saudi Arabia index (^TASI.SR): not enough data",
+  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
  "sofr": {
   "overnight": {
