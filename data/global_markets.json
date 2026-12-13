@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:26:32.041454-05:00",
+ "updated": "2026-12-13T07:43:22.571338-05:00",
  "volatility": {
   "vix": {
    "value": 23.25,
@@ -4772,9 +4772,10 @@
   }
  ],
  "errors": [
-  "Poland index (^WIG20): yahoo ^WIG20: <urlopen error timed out>",
-  "Saudi Arabia index (^TASI.SR): yahoo ^TASI.SR: <urlopen error timed out>",
-  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: <urlopen error timed out>"
+  "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
+  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
+  "Saudi Arabia index (^TASI.SR): not enough data",
+  "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
  "sofr": {
   "overnight": {
@@ -4782,10 +4783,10 @@
    "date": "2026-11-19",
    "source": "FRED:SOFR"
   },
-  "swap_2y": 4.6492,
-  "swap_5y": 4.5245,
-  "swap_10y": 4.5844,
-  "curve_date": "2026-12-09",
+  "swap_2y": 4.584,
+  "swap_5y": 4.4321,
+  "swap_10y": 4.4886,
+  "curve_date": "2026-12-11",
   "swap_source": "DTCC SDR trades (Kilambi Research)"
  }
 }

@@ -2,15 +2,15 @@
 title: "Global Markets"
 date: "2026-12-13"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 13, 7:26 AM ET"
-updated_iso: "2026-12-13T07:26:32.041454-05:00"
+data_as_of: "Market data as of Dec 13, 7:43 AM ET"
+updated_iso: "2026-12-13T07:43:22.571338-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-13T07:26:32.041454-05:00">Dec 13, 7:26 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-13T07:43:22.571338-05:00">Dec 13, 7:43 AM ET</time> - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">23.25</span><span class="gm-sub">1d <span class="down">-11.36%</span> / 1w <span class="up">+7.29%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.45%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
-<div class="gm-strip-item"><span class="stat-label">SOFR</span><span class="stat-value">3.91%</span><span class="gm-sub">overnight Nov 19 / swaps Dec 9: 2Y 4.65% / 5Y 4.52% / 10Y 4.58%</span></div>
+<div class="gm-strip-item"><span class="stat-label">SOFR</span><span class="stat-value">3.91%</span><span class="gm-sub">overnight Nov 19 / swaps Dec 11: 2Y 4.58% / 5Y 4.43% / 10Y 4.49%</span></div>
 </div>
 <p class="gm-note">Implied daily move: VIX divided by 16, the market's priced one-day swing in the S&amp;P 500.</p>
 <div class="gm-movers">
