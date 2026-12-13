@@ -1,15 +1,19 @@
 ---
-title: "Putin to skip Florida G20 summit, Lavrov leads delegation"
+title: "Trump says Putin will join Florida G20 summit by video"
 date: 2026-12-05T16:08:19+04:00
-last_updated: 2026-12-05T16:08:19+04:00
+last_updated: 2026-12-12T21:42:01-05:00
 beats: ["politics"]
 regions: ["north-america", "europe"]
 status: "story"
-lede: "President Trump said on December 4 that he does not believe Vladimir Putin will attend the December 14 to 15 G20 summit in Florida, and the Kremlin said Foreign Minister Sergey Lavrov will lead Russia's delegation instead."
-why_it_matters: "Putin's absence removes the most direct leader-level channel for a Ukraine breakthrough at the summit, even as the EU, E5, NATO and Ukraine press Moscow to agree a date for envoy-level talks."
+lede: "President Trump told reporters on December 12 that Vladimir Putin will take part in the December 14 to 15 G20 summit in Florida by video, reversing the in-person absence reported earlier this month, with Foreign Minister Sergey Lavrov still leading Russia's delegation."
+why_it_matters: "A virtual Putin appearance restores a leader-level Russian presence at the summit Trump is hosting, though Ukraine's President Zelensky was not invited, a decision Yonhap reported has drawn a backlash from Ukraine and Europe."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Trump: Putin will attend the G20 summit by video"
+    publisher: "Yonhap News Agency, citing AFP"
+    url: "https://www.yna.co.kr/view/AKR20261213021900009"
+    published: "2026-12-13"
   - title: "Trump says he does not think Putin will attend G20 summit"
     publisher: "Reuters"
     url: "https://northlandnewsradio.com/2026/12/04/trump-says-he-does-not-think-putin-will-attend-g20-summit/"
@@ -19,8 +23,13 @@ sources:
     url: "https://www.ottumwacourier.com/news/national_news/trump-says-he-doesnt-expect-putin-to-attend-florida-g20-summit-but-russia-will-send/article_25b312d1-dd00-5624-ab4f-09949473626d.html"
     published: "2026-12-04"
 tags: []
-data_as_of: "Statements of December 4, 2026: Trump to reporters at the White House, and Kremlin spokesman Dmitry Peskov as reported by RIA Novosti, a Russian state outlet, treated as Moscow's stated position."
+data_as_of: "Update: Yonhap report of December 13, 2026, in Korean, read in full in translation, citing AFP, for Trump's December 12 remarks in Florida that Putin will participate by video. Earlier: statements of December 4, 2026, Trump to reporters at the White House, and Kremlin spokesman Dmitry Peskov as reported by RIA Novosti, a Russian state outlet, treated as Moscow's stated position."
+update_bump: true
 ---
+
+## Latest
+
+President Donald Trump told reporters on December 12, after arriving in Florida for the G20 summit, that President Vladimir Putin will participate in the meeting through a video call, Yonhap reported, citing AFP. Putin is not attending in person and had decided to send Foreign Minister Sergey Lavrov as Russia's representative, the report said. The United States did not invite Ukrainian President Volodymyr Zelensky to the summit, which Yonhap said has drawn a backlash from Ukraine and from Europe.
 
 President Donald Trump told reporters on December 4 that he does not believe Russian President Vladimir Putin will attend the G20 leaders summit he is hosting on December 14 and 15 at his Doral resort near Miami. Asked whether Putin was coming, Trump said he believed Putin was being represented by a top person. Kremlin spokesman Dmitry Peskov then confirmed, in remarks carried by the state agency RIA Novosti, that Foreign Minister Sergey Lavrov will lead the Russian delegation on Putin's instructions.
 
