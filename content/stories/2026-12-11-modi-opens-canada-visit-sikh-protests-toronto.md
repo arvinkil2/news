@@ -1,7 +1,7 @@
 ---
 title: "Canada and India conclude trade pact negotiations"
 date: 2026-12-11T18:22:25-05:00
-last_updated: 2026-12-12T17:42:40-05:00
+last_updated: 2026-12-12T19:23:06-05:00
 beats: ["politics"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"
@@ -27,12 +27,22 @@ sources:
     publisher: "IANS (via The Freedom Press)"
     url: "https://thefreedompress.in/india-canada-sign-student-worker-mobility-pact/"
     published: "2026-12-12"
+  - title: "Canada and India to cut or abolish tariffs on more than 95% of trade"
+    publisher: "Yonhap News Agency"
+    url: "https://www.yna.co.kr/view/AKR20261213010600072"
+    published: "2026-12-13"
+  - title: "India, Canada end trade talks to cut tariffs, Carney says"
+    publisher: "Deutsche Welle"
+    url: "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533"
+    published: "2026-12-12"
 tags: []
-data_as_of: "Joint statement issued by the Press Information Bureau, Government of India, released December 13, 2026 India time and read in full in this run in its English and Hindi versions, for the conclusion of the CEPA negotiations, the agreement's coverage, market access sectors, sensitivities and the 2027 signing aim. Earlier reporting as previously noted: IANS report of December 12, 2026 and Al Jazeera report of December 11, 2026, both read in full, for the Toronto agreements and the visit."
+data_as_of: "Update: Yonhap report of December 13, 2026, in Korean, read in full in translation, citing AP and Bloomberg, and Deutsche Welle live coverage of December 12, 2026, read in full, for the 95 percent tariff scope, the defence and security coverage and the counter-terrorism pledge. Joint statement issued by the Press Information Bureau, Government of India, released December 13, 2026 India time and read in full in this run in its English and Hindi versions, for the conclusion of the CEPA negotiations, the agreement's coverage, market access sectors, sensitivities and the 2027 signing aim. Earlier reporting as previously noted: IANS report of December 12, 2026 and Al Jazeera report of December 11, 2026, both read in full, for the Toronto agreements and the visit."
 update_bump: true
 ---
 
 ## Latest
+
+The agreement will cut or eliminate tariffs on more than 95 percent of trade between the two countries, Yonhap reported, citing AP and Bloomberg, and Deutsche Welle's live coverage put the same figure on the concluded talks. Carney said the partnership also covers defence, security, cultural exchange and technology, and the two governments announced agreements on exchanging sensitive information and on defence-industry cooperation, Yonhap reported. India's Prime Minister's Office said the two countries had also pledged to work together against terrorism, extremism and radicalisation, and that a free and open Indo-Pacific is in their shared interest, Deutsche Welle reported.
 
 Canada and India have concluded negotiations for a Comprehensive Economic Partnership Agreement, Prime Minister Mark Carney and Prime Minister Narendra Modi said in a joint statement issued through India's Press Information Bureau. Negotiations formally began on March 2, 2026, with the signing of the terms of reference, following the two leaders' November 2025 announcement, and concluded on December 12 after seven rounds.
 
