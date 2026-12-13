@@ -1,16 +1,20 @@
 ---
-title: "Blast at Serbian explosives factory kills at least 11, injures 1,600"
+title: "Blast at Serbian explosives factory kills at least 13, injures 1,600"
 date: 2026-12-12T02:03:59-05:00
-last_updated: 2026-12-12T11:20:36-05:00
+last_updated: 2026-12-13T06:22:46-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Serbia's caretaker prime minister says 11 people were killed and 1,772 had sought medical help by mid-afternoon after the Baric explosives plant blast, and the government has declared December 13 to 15 national days of mourning."
-why_it_matters: "The municipality of Obrenovac has declared a state of emergency, the whole of Baric has been evacuated and its town centre devastated, making this one of the most serious industrial accidents in Serbia in recent years, with the confirmed toll now at least 11 dead and 1,772 people having sought medical help, and the government marking December 13 to 15 as national mourning days."
+lede: "Serbia's emergency authorities say the death toll from the Baric explosives plant blast has risen to 13 after two more bodies were found near the plant on Sunday morning, with 1,772 people having sought medical help and December 13 to 15 declared national days of mourning."
+why_it_matters: "The municipality of Obrenovac has declared a state of emergency, the whole of Baric has been evacuated and its town centre devastated, making this one of the most serious industrial accidents in Serbia in recent years, with the confirmed toll now at least 13 dead and 1,772 people having sought medical help, the danger of further explosions at the plant still present, and the government marking December 13 to 15 as national mourning days."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Death toll from explosion at plant near Belgrade rises to 13"
+    publisher: "TASS (in Russian)"
+    url: "https://tass.ru/proisshestviya/28412639"
+    published: "2026-12-13"
   - title: "Serbia declares three days of mourning for the victims of the explosion near Belgrade"
     publisher: "TASS (in Russian)"
     url: "https://tass.ru/obschestvo/28411703"
@@ -40,11 +44,13 @@ sources:
     url: "https://www.arabnews.com/world/several-blasts-in-serbian-explosives-factory-residents-evacuated-3016181"
     published: "2026-12-12"
 tags: []
-data_as_of: "Updated December 12, 2026 with TASS (in Russian) and CCTV International News via PRO Flash (in Chinese), both read in full in this run, reporting caretaker Prime Minister Macut's statement after an emergency government meeting: 11 dead, 1,772 people had sought medical help as of 3 p.m. local time, and December 13 to 15 designated national mourning days. Earlier: Deutsche Welle's Spanish-language report of December 12, 2026 (in Spanish, with EFE and AFP), read in full via the browser route after the text fetch was blocked: police confirm at least 11 dead, including a firefighter, and 1,600 injured, and say more fatalities are very likely. Earlier: Deutsche Welle report of December 12, 2026, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full; Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
+data_as_of: "Updated December 13, 2026 with a TASS report (in Russian), read in full via the browser route after the text fetch was blocked, reporting Dragan Mikovich, head of the fire and rescue units administration in the emergency situations sector of Serbia's interior ministry, saying at a press conference that two more bodies were found near the plant on Sunday morning, bringing the death toll to 13, and that the danger of further explosions at the plant remains; RT and Kommersant carried the same toll figure. Earlier: TASS (in Russian) and CCTV International News via PRO Flash (in Chinese), both read in full, reporting caretaker Prime Minister Macut's statement after an emergency government meeting: 11 dead, 1,772 people had sought medical help as of 3 p.m. local time, and December 13 to 15 designated national mourning days. Earlier: Deutsche Welle's Spanish-language report of December 12, 2026 (in Spanish, with EFE and AFP), read in full via the browser route after the text fetch was blocked: police confirm at least 11 dead, including a firefighter, and 1,600 injured, and say more fatalities are very likely. Earlier: Deutsche Welle report of December 12, 2026, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full; Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+The death toll has risen to 13 after rescuers found the bodies of two more people near the plant on Sunday morning, Dragan Mikovich, head of the fire and rescue units administration in the emergency situations sector of Serbia's interior ministry, told a press conference, TASS reported. Mikovich said the danger of further explosions on the plant's territory remains. RT and Kommersant carried the same toll figure.
 
 Serbia's caretaker prime minister, Duro Macut, told a press conference after an emergency government meeting that the blast had killed 11 people and that 1,772 people had sought medical help as of 3 p.m. local time, TASS and CCTV reported. The government has designated December 13 to 15 as national days of mourning. TASS also reported that Serbia's military counterintelligence service has joined the investigation into the explosion and that more than 20 Chinese citizens were among the injured; neither detail has been independently corroborated.
 
