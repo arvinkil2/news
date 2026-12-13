@@ -2,11 +2,11 @@
 title: "Australia"
 date: "2026-12-13"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Australia, refreshed every 15 minutes."
-data_as_of: "Dec 13, 6:37 AM ET"
-updated_iso: "2026-12-13T06:37:59.694574-05:00"
+data_as_of: "Dec 13, 7:26 AM ET"
+updated_iso: "2026-12-13T07:26:32.041454-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-13T06:37:59.694574-05:00">Dec 13, 6:37 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-13T07:26:32.041454-05:00">Dec 13, 7:26 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/ASX 200 (index)</td><td class="num">8,875 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+0.00%</span></td><td class="num"><span class="down">-2.92%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.4 4.2,2.6 8.3,5.2 12.5,6.8 16.7,13.3 20.9,15.8 25.0,19.5 29.2,25.1 33.4,26.0 37.6,19.7 41.7,21.1 45.9,18.2 50.1,15.3 54.3,11.5 58.4,8.6 62.6,5.9 66.8,3.6 71.0,2.0 75.1,2.8 79.3,3.1 83.5,5.1 87.7,4.7 91.8,13.7 96.0,13.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Australia (EWA)</td><td class="num">$27.3800 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.65%</span></td><td class="num"><span class="down">-4.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,3.2 9.6,8.1 14.4,12.2 19.2,16.0 24.0,21.5 28.8,26.0 33.6,21.3 38.4,20.6 43.2,19.8 48.0,14.9 52.8,14.4 57.6,11.2 62.4,6.5 67.2,7.1 72.0,7.2 76.8,7.4 81.6,9.5 86.4,9.4 91.2,18.0 96.0,19.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -20,6 +20,7 @@ updated_iso: "2026-12-13T06:37:59.694574-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-11-04 (Reserve Bank of Australia), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-jacobs-bhp-minerals-australia-engineering-framework/">Jacobs wins BHP engineering framework across Australian operations</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-woodside-north-west-shelf-court-upholds-extension/">Australian court upholds Woodside North West Shelf extension to 2070</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-australia-post-cyberattack-five-million-customers/">Australia Post cyberattack exposes data of five million customers</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-australia-myefo-savings-deficit-worse/">Australia finds $13.2 billion in midyear savings</a></p>
@@ -27,5 +28,4 @@ updated_iso: "2026-12-13T06:37:59.694574-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-australia-cuts-bond-issuance-plan-115-billion/">Australia cuts planned bond issuance to $115 billion</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-tiktok-first-fined-australia-social-media-ban/">TikTok first company fined under Australia&#x27;s social media ban</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-08</span> <a href="/stories/2026-12-08-australia-business-conditions-weakest-since-gfc-nab/">Australia business conditions fall to weakest since financial crisis</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-australian-gold-output-falls-8-percent-september-quarter/">Australian gold output falls 8 percent in September quarter</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
