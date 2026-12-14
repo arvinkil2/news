@@ -2,11 +2,11 @@
 title: "Saudi Arabia"
 date: "2026-12-14"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 13, 10:05 PM ET"
-updated_iso: "2026-12-13T22:05:31.786417-05:00"
+data_as_of: "Dec 13, 10:12 PM ET"
+updated_iso: "2026-12-13T22:12:29.186168-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-13T22:05:31.786417-05:00">Dec 13, 10:05 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-13T22:12:29.186168-05:00">Dec 13, 10:12 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$35.1700 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+0.11%</span></td><td class="num"><span class="down">-1.40%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,4.2 9.6,7.5 14.4,5.8 19.2,11.7 24.0,20.0 28.8,23.4 33.6,23.6 38.4,26.0 43.2,24.2 48.0,24.5 52.8,14.6 57.6,13.0 62.4,9.7 67.2,8.4 72.0,10.4 76.8,12.4 81.6,13.2 86.4,16.1 91.2,20.3 96.0,19.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.7532 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-3.25%</span></td><td class="num"><span class="down">-3.64%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.2 4.8,21.7 9.6,22.1 14.4,24.1 19.2,23.6 24.0,23.8 28.8,25.2 33.6,24.0 38.4,23.8 43.2,24.0 48.0,21.9 52.8,21.9 57.6,21.9 62.4,22.5 67.2,23.0 72.0,26.0 76.8,24.8 81.6,23.6 86.4,23.4 91.2,23.5 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
