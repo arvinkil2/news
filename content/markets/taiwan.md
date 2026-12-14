@@ -2,15 +2,15 @@
 title: "Taiwan"
 date: "2026-12-14"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Taiwan, refreshed every 15 minutes."
-data_as_of: "Dec 14, 1:37 AM ET"
-updated_iso: "2026-12-14T01:37:34.697168-05:00"
+data_as_of: "Dec 14, 1:54 AM ET"
+updated_iso: "2026-12-14T01:54:20.853543-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-14T01:37:34.697168-05:00">Dec 14, 1:37 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-14T01:54:20.853543-05:00">Dec 14, 1:54 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>TAIEX (index)</td><td class="num">37,028 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="up">+0.58%</span></td><td class="num"><span class="down">-4.78%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.0 4.8,9.8 9.6,9.4 14.4,16.4 19.2,26.0 24.0,22.9 28.8,9.7 33.6,17.4 38.4,13.5 43.2,12.9 48.0,5.7 52.8,4.0 57.6,5.2 62.4,2.0 67.2,6.3 72.0,14.6 76.8,14.2 81.6,15.6 86.4,14.6 91.2,22.9 96.0,22.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Taiwan (EWT)</td><td class="num">$82.39 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.97%</span></td><td class="num"><span class="down">-8.29%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.1 4.8,2.0 9.6,9.0 14.4,11.2 19.2,11.2 24.0,16.2 28.8,26.0 33.6,11.7 38.4,15.6 43.2,16.8 48.0,13.3 52.8,8.9 57.6,5.5 62.4,8.5 67.2,5.8 72.0,10.0 76.8,15.3 81.6,14.0 86.4,12.1 91.2,17.1 96.0,17.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/TWD</td><td class="num">33.0640 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-0.08%</span></td><td class="num"><span class="down">-0.07%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.0 4.8,17.9 9.6,21.6 14.4,20.3 19.2,13.5 24.0,18.5 28.8,26.0 33.6,20.9 38.4,2.0 43.2,21.1 48.0,16.2 52.8,24.3 57.6,22.3 62.4,18.0 67.2,21.1 72.0,12.5 76.8,17.8 81.6,18.1 86.4,15.4 91.2,12.7 96.0,10.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/TWD</td><td class="num">33.0600 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-0.07%</span></td><td class="num"><span class="down">-0.06%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.0 4.8,17.9 9.6,21.6 14.4,20.3 19.2,13.5 24.0,18.5 28.8,26.0 33.6,20.9 38.4,2.0 43.2,21.1 48.0,16.2 52.8,24.3 57.6,22.3 62.4,18.0 67.2,21.1 72.0,12.5 76.8,17.8 81.6,18.1 86.4,15.4 91.2,12.7 96.0,11.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -21,6 +21,7 @@ updated_iso: "2026-12-14T01:37:34.697168-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-11-06 (Taipei Exchange (TPEx)), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-14</span> <a href="/stories/2026-12-14-taiwan-dollar-past-33-worst-in-asia/">Taiwan dollar slips past 33, worst performer in Asia this quarter</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-taiwan-weighted-falls-5-percent-ai-selloff/">Taiwan Weighted falls 5.06 percent in Asia AI selloff</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-nvidia-warns-possible-export-control-fines-taiwan/">Nvidia warns of possible export control fines over Taiwan deliveries</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-taiwan-us-probe-ai-server-transshipment-china/">Taiwan and US probe AI server transshipment to China</a></p>
@@ -28,5 +29,4 @@ updated_iso: "2026-12-14T01:37:34.697168-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-ukraine-clears-taiwan-cement-ifcem-deal/">Ukraine clears Taiwan Cement move on Ivano-Frankivskcement</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-taiwan-cec-confirms-election-results-nuclear-referendum/">Taiwan election commission confirms local results, nuclear referendum</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-30</span> <a href="/stories/2026-11-30-png-marape-taiwan-office-china-backing/">Marape says Taiwan office closure was traded for China&#x27;s UN backing</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-taiwan-votes-local-elections/">Taiwan votes in local elections watched in Beijing</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
