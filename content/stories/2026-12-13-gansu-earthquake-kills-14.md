@@ -1,16 +1,20 @@
 ---
-title: "Earthquake in Gansu and Ningxia kills 39, with 41 still trapped"
+title: "Earthquake in Gansu and Ningxia kills 61, with 121 injured"
 date: 2026-12-13T20:42:23-05:00
-last_updated: 2026-12-13T22:05:23-05:00
+last_updated: 2026-12-14T02:20:18-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "The death toll from the magnitude 5.8 earthquake that struck Huining County in Gansu province early on Monday has risen to 39, with 37 dead in Gansu and two in neighbouring Ningxia, at least 88 injured and 41 people still trapped, according to updated official figures reported by CCTV and Xinhua."
-why_it_matters: "The toll has more than doubled from the first official count as rescuers reach collapsed buildings across the Huining County disaster zone, and with 41 people still trapped the count may rise further; Gansu has activated a Level III emergency response and dispatched provincial medical teams to the scene."
+lede: "The death toll from the magnitude 5.8 earthquake that struck Huining County in Gansu province early on Monday has risen to 61, with 59 dead in Gansu and two in neighbouring Ningxia and 121 people injured, according to updated figures from Xinhua as of 1:01 p.m. local time reported by Prensa Latina."
+why_it_matters: "The toll has more than quadrupled from the first official count of 14 as rescuers reach collapsed buildings across the Huining County disaster zone, with snowfall and low temperatures now hindering rescue work and access to affected communities; President Xi Jinping has ordered search, rescue and medical treatment to be prioritised."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Sismo en China deja más de 60 muertos, continúan labores de rescate"
+    publisher: "Prensa Latina, in Spanish, citing Xinhua"
+    url: "https://www.prensa-latina.cu/2026/12/14/sismo-en-china-deja-mas-de-60-muertos-continuan-labores-de-rescate/"
+    published: "2026-12-14"
   - title: "Death toll rises to 39 with 88 injured after magnitude 5.8 earthquake strikes Huining County in Gansu Province"
     publisher: "Dim Sum Daily, reporting CCTV and Xinhua"
     url: "https://www.dimsumdaily.hk/death-toll-rises-to-39-with-88-injured-after-magnitude-5-8-earthquake-strikes-huining-county-in-gansu-province/"
@@ -44,9 +48,11 @@ sources:
     url: "http://www.chinaview.cn/20261214/f9975a61e1af49b486afdc40a488b083/c.html"
     published: "2026-12-14"
 tags: []
-data_as_of: "China Earthquake Networks Center via Xinhua, December 14, 2026, for the 5.8 magnitude, the Huining County epicentre and the 5:13 a.m. Beijing time; death toll of 14 from local authorities via Xinhua as reported by Reuters on December 13, 2026. The U.S. Geological Survey measured the same event at magnitude 5.4, 10 kilometres deep, 72 kilometres east-northeast of Dingxi, at 21:13 UTC on December 13, 2026. Update: the injured count of 66, the Level III emergency response and the medical dispatch are from CCTV and Gansu provincial authorities as reported by Dim Sum Daily on December 14, 2026 and read in full in this run; Reuters reported the same injured count. Update December 14, 2026: the toll of 39 (37 in Gansu, two in Ningxia), 88 injured and 41 trapped is from CCTV and Xinhua updated official figures as reported by Dim Sum Daily on December 14, 2026 and read in full in this run; RIA Novosti (in Russian) and Yonhap (in Korean) carried the same rising toll in the same window."
+data_as_of: "China Earthquake Networks Center via Xinhua, December 14, 2026, for the 5.8 magnitude, the Huining County epicentre and the 5:13 a.m. Beijing time; death toll of 14 from local authorities via Xinhua as reported by Reuters on December 13, 2026. The U.S. Geological Survey measured the same event at magnitude 5.4, 10 kilometres deep, 72 kilometres east-northeast of Dingxi, at 21:13 UTC on December 13, 2026. Update: the injured count of 66, the Level III emergency response and the medical dispatch are from CCTV and Gansu provincial authorities as reported by Dim Sum Daily on December 14, 2026 and read in full in this run; Reuters reported the same injured count. Update December 14, 2026: the toll of 39 (37 in Gansu, two in Ningxia), 88 injured and 41 trapped is from CCTV and Xinhua updated official figures as reported by Dim Sum Daily on December 14, 2026 and read in full in this run; RIA Novosti (in Russian) and Yonhap (in Korean) carried the same rising toll in the same window. Update December 14, 2026: the toll of 61 (59 in Gansu, two in Ningxia) and 121 injured (116 in Gansu, five in Ningxia) as of 1:01 p.m. local time is from Xinhua as reported by Prensa Latina, in Spanish, read in full via the browser route in this run; Prensa Latina also reported snowfall and low temperatures hindering rescue work."
 update_bump: true
 ---
+
+Latest: The death toll rose to 61 on Monday afternoon. Xinhua put the updated count at 1:01 p.m. local time at 59 dead and 116 injured in Gansu and two dead and five injured in neighbouring Ningxia, Prensa Latina reported, in Spanish. President Xi Jinping ordered search and rescue and medical treatment for the injured to be prioritised, and snowfall and low temperatures hindered rescue work and access to affected communities, with emergency teams clearing snow to keep roads open.
 
 Latest: The death toll rose to 39 on Monday morning. CCTV reported 37 dead, 88 injured and 41 still trapped across the disaster zone, and Xinhua confirmed at 10:26 a.m. Beijing time that the two deaths in neighbouring Ningxia brought the total to 39, Dim Sum Daily reported, citing the updated official figures. Rescue operations continued around the clock.
 
