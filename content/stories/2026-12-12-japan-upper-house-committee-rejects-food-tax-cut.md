@@ -1,7 +1,7 @@
 ---
 title: "Japan parliament approves Takaichi food tax cut after committee rejection"
 date: 2026-12-12T01:21:03-05:00
-last_updated: 2026-12-14T01:51:14-05:00
+last_updated: 2026-12-14T05:21:04-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
@@ -11,6 +11,10 @@ why_it_matters: "Approval rescues the centrepiece of Takaichi's cost-of-living p
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Japan passes two-year food tax cut in win for PM Takaichi"
+    publisher: "Reuters"
+    url: "https://kwsn.com/2026/12/13/japan-upper-house-passes-bill-for-temporary-sales-tax-cut-on-food-items/"
+    published: "2026-12-14"
   - title: "Takaichi Says Bond Issuance 'Reasonable' as Sales Tax Approved"
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi"
@@ -24,9 +28,11 @@ sources:
     url: "https://www.yna.co.kr/view/AKR20261212033700073"
     published: "2026-12-12"
 tags: []
-data_as_of: "QNC News report of December 12, 2026, opened and read in full in this run, corroborating the Yonhap News Agency item carried in the feed queue in Korean (the Yonhap article itself is blocked to this reader; the QNC report was the second route and agrees with Yonhap's headline on the committee rejection and the plenary plan). Update December 14, 2026: Bloomberg report of December 14, 2026, read via the browser route (the article is paywalled; the visible text was read), confirming parliament's approval of the two-year sales tax cut on food and beverages, the roughly 10 trillion yen cost, and Takaichi's post on X that full-year bond issuance would be kept within a range that maintains market trust. The plenary vote count was not in the visible text. Developing item."
+data_as_of: "QNC News report of December 12, 2026, opened and read in full in this run, corroborating the Yonhap News Agency item carried in the feed queue in Korean (the Yonhap article itself is blocked to this reader; the QNC report was the second route and agrees with Yonhap's headline on the committee rejection and the plenary plan). Update December 14, 2026: Bloomberg report of December 14, 2026, read via the browser route (the article is paywalled; the visible text was read), confirming parliament's approval of the two-year sales tax cut on food and beverages, the roughly 10 trillion yen cost, and Takaichi's post on X that full-year bond issuance would be kept within a range that maintains market trust. The plenary vote count was not in the visible text. Update December 14, 2026: Reuters report of December 14, 2026, read in full in this run via syndication, for the roughly 4 trillion yen annual revenue cost, the roughly 600 billion yen a year in targeted cash benefits paired with the cut, Finance Minister Katayama's funding remarks and the Keidanren statement; the 126 to 117 plenary vote count is from Jiji Press as reported by PolicyQuant and The Capital Post. Developing item."
 update_bump: true
 ---
+
+Latest: The upper house passed the bill 126 to 117 on Monday, Jiji Press reported, completing its passage through the Diet. Reuters reported the cut will be paired with targeted cash benefits for low- and middle-income households worth about 600 billion yen a year, broadly equivalent to the revenue from the remaining 1 per cent rate, and will reduce state revenue by around 4 trillion yen a year. Finance Minister Satsuki Katayama said the government could keep total bond issuance for the fiscal year starting April 2027 at a level that maintains market confidence, and that spending and revenue reviews would generate more than 1 trillion yen in non-tax revenue. Keidanren, the business lobby, urged the government to hold the cut to two years and to clarify its funding in the next budget.
 
 Latest: Parliament approved the bill on Monday, December 14, in the upper house plenary vote set after the committee rejection, Bloomberg reported. The measure cuts the consumption tax on food and nonalcoholic beverages from 8 per cent to 1 per cent for two years from April 2027, at a cost of about 10 trillion yen, and confirms a key Takaichi pledge intended to offset inflation. Shortly after the approval, Takaichi said in a post on X that the government could meet fiscal demand while keeping next year's full-year bond issuance within a range that maintains market trust, and described that level of issuance as reasonable.
 
