@@ -1,12 +1,12 @@
 ---
 title: "G20 leaders gather in Miami as Washington downplays Xi dinner"
 date: 2026-12-13T12:00:37+00:00
-last_updated: 2026-12-13T12:00:37+00:00
+last_updated: 2026-12-13T20:22:40-05:00
 beats: ["politics"]
 regions: ["global", "north-america", "asia-pacific", "europe"]
 status: "story"
-lede: "Leaders of the world's largest economies are arriving in Florida for the two day G20 summit at President Donald Trump's Doral resort on December 14 and 15, and the White House says no announcements are expected from the closing Trump-Xi dinner on Tuesday."
-why_it_matters: "The summit is the year's last big test of the US-China trade truce, which expires on January 10, and it meets with South Africa excluded, Ukraine not invited and Russia's president joining only by video."
+lede: "On the summit's eve in Miami, the European Union's two presidents met China's President Xi Jinping and pressed for market access and Chinese support for peace in Ukraine, while President Donald Trump said a US trade deal with India is getting very close ahead of his meeting with Prime Minister Narendra Modi."
+why_it_matters: "The summit is the year's last big test of the US-China trade truce, which expires on January 10, and its margins are already producing the diplomacy that matters: an EU push for a more balanced trade relationship with Beijing and a possible US-India agreement that officials had said might not be ready to announce at the summit."
 featured: true
 evidence_grade: "B"
 sources:
@@ -18,9 +18,22 @@ sources:
     publisher: "Deutsche Welle"
     url: "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-xml-mrss"
     published: "2026-12-13"
+  - title: "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026"
+    publisher: "European Commission"
+    url: "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818"
+    published: "2026-12-14"
+  - title: "Trump says India-US bilateral trade deal negotiations getting very close"
+    publisher: "ANI"
+    url: "https://gradientebusiness.com/news/trump-says-india-us-bilateral-trade-deal-negotiations-getting-very-close"
+    published: "2026-12-14"
 tags: []
-data_as_of: "G20 leaders summit, Trump National Doral, Miami, December 14 to 15, 2026; White House statements of December 12, 2026 as reported by AFP and carried by The Business Standard on December 13, read in full in this run. The Deutsche Welle copy of the same AFP report was listed in the feed pool; its page fetch failed in this run."
+data_as_of: "G20 leaders summit, Trump National Doral, Miami, December 14 to 15, 2026; White House statements of December 12, 2026 as reported by AFP and carried by The Business Standard on December 13, read in full in this run. The Deutsche Welle copy of the same AFP report was listed in the feed pool; its page fetch failed in this run. Latest update: European Commission joint read-out READ/26/2818 of December 14, 2026 on the von der Leyen and Costa meeting with Xi Jinping of December 13, read in full in this run, and ANI reporting of December 14, 2026 on President Trump's remarks on arrival in Miami, read in full in this run."
+update_bump: true
 ---
+
+Latest: The European Union's leaders have met China's president on the summit's margins, and President Trump says a trade agreement with India is near. European Commission President Ursula von der Leyen and European Council President Antonio Costa met President Xi Jinping in Miami on December 13, according to a Commission read-out dated December 14. The two reaffirmed the EU's commitment to a constructive and mutually beneficial relationship with China based on reciprocity, welcomed progress in the EU-China Trade and Investment Consultations on trade imbalances, and stressed an urgent need for tangible results on market access, a level playing field and reliable supply chains. They reiterated the EU's commitment to a comprehensive, just and lasting peace in Ukraine on United Nations Charter principles and called on China to support a credible path towards peace, and the leaders also discussed climate action, global artificial intelligence safety and governance, and Middle East de-escalation. The read-out announces no new agreement, measure or deadline, and the presidents agreed to remain in close contact.
+
+Trump, speaking to reporters as he arrived in Miami, said the United States and India are getting very close on their bilateral trade agreement, ahead of a meeting with Prime Minister Narendra Modi at the summit. That is a warmer note than Secretary of State Marco Rubio had struck, having said significant progress had been made but an announcement might not be ready at the summit. Trump said the two day summit will centre on trade, war and peace, and described a schedule of bilateral meetings through the night and into Monday morning, beginning with Saudi Defence Minister Prince Khalid bin Salman Al Saud.
 
 Leaders from about 35 countries are arriving in Florida this weekend for the G20 leaders summit, which President Donald Trump is hosting at his Trump National Doral golf resort near Miami on Monday December 14 and Tuesday December 15. The leaders of France, the United Kingdom, Germany, Australia, Italy, Spain, Argentina, Brazil, India, Canada, Indonesia, Japan, Mexico, Turkey and South Korea are all expected, and the European Union will be represented by Commission President Ursula von der Leyen and Council President Antonio Costa.
 
