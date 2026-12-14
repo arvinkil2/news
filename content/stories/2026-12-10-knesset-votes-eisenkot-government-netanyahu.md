@@ -1,13 +1,13 @@
 ---
 title: "Knesset approves Eisenkot government, ousting Netanyahu"
 date: 2026-12-10T13:45:51-05:00
-last_updated: 2026-12-13T16:43:58-05:00
+last_updated: 2026-12-14T05:06:09-05:00
 beats: ["politics"]
 regions: ["middle-east", "north-america"]
 status: "developing"
 developing: true
-lede: "President Trump plans to meet Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago next week, their first meeting, as Trump weighs whether to resume strikes on Iran after the new year, Axios reported on Sunday."
-why_it_matters: "Trump has said a new Israeli government had to be in place before he would resume major combat operations against Iran, and any renewed offensive would likely be a joint US-Israeli operation. Eisenkot, whose minority government the Knesset approved by 58 votes to 50 on December 10, is expected to argue that any new offensive should settle Iran's nuclear and other strategic threats rather than set up another round of fighting."
+lede: "Israel's new government has approved an official inquiry into the security failures around the October 7 attacks, Prime Minister Gadi Eisenkot announced on Monday, delivering the state commission he pledged before the confidence vote."
+why_it_matters: "The inquiry puts years of decision-making under Netanyahu, including warnings he is accused of ignoring and the policy of letting Qatar send funds to Gaza, under formal examination; Likud has already dismissed it as a biased, political commission."
 featured: false
 evidence_grade: "B"
 sources:
@@ -47,12 +47,18 @@ sources:
     publisher: "Arab News"
     url: "https://www.arabnews.com/middle-east/uae-invites-israels-new-foreign-minister-to-visit-after-eisenkot-ousts-netanyahu-3016048"
     published: "2026-12-11"
+  - title: "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks"
+    publisher: "Arab News, with AP and AFP"
+    url: "https://www.arabnews.com/middle-east/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks-3016399"
+    published: "2026-12-14"
 tags: []
-data_as_of: "Updated December 13, 2026 with the Axios report of the same day on the planned Mar-a-Lago meeting, read in full via the browser route and attributed there to US and Israeli officials, none named. Original reporting: Jewish News Syndicate report of December 10, 2026, read in full after the vote, reporting a 58-50 confidence vote; Yonhap's flash reporting (in Korean) carried the same result, and multiple outlets reported Eisenkot sworn in as Israel's 15th prime minister. Developing item."
+data_as_of: "Updated December 14, 2026 with the Arab News report (AP and AFP) of the same day on the cabinet's approval of the official Oct. 7 inquiry, read in full via the browser route in this run; the report named no chair, terms of reference or timetable for the inquiry. Updated December 13, 2026 with the Axios report of the same day on the planned Mar-a-Lago meeting, read in full via the browser route and attributed there to US and Israeli officials, none named. Original reporting: Jewish News Syndicate report of December 10, 2026, read in full after the vote, reporting a 58-50 confidence vote; Yonhap's flash reporting (in Korean) carried the same result, and multiple outlets reported Eisenkot sworn in as Israel's 15th prime minister. Developing item."
 update_bump: true
 ---
 
-**Latest:** President Trump plans to meet Prime Minister Gadi Eisenkot at Mar-a-Lago next week, Axios reported on Sunday, citing US and Israeli officials. No exact day was given. It would be Trump's first meeting with an Israeli prime minister other than Benjamin Netanyahu. Axios reported that Trump had first proposed Eisenkot attend this week's G20 summit in Miami, that Eisenkot's team had preferred a Washington visit in early January, and that Trump asked for the earlier Florida meeting instead. The reported agenda centres on Iran: Trump is weighing resumed strikes on Iran's nuclear programme and other strategic sites, with a decision expected after the new year, and Eisenkot is expected to argue against a campaign aimed at regime change. Eisenkot named Ron Prosor, ambassador to Germany, as the next ambassador to Washington on Saturday, and retired Maj. Gen. Nitzan Alon as national security adviser on Sunday.
+**Latest:** Israel's new government has approved an official inquiry into the security failures around the October 7 attacks, Prime Minister Gadi Eisenkot announced on Monday, saying Israel cannot erase the failures of the past but can take responsibility for its past and its future. The inquiry is expected to examine years of decision-making leading up to the attack, including former prime minister Benjamin Netanyahu's actions and his government's policy of allowing Qatar to funnel hundreds of millions of dollars to Gaza. Netanyahu, who refused to launch an inquiry while the war continued, now leads the opposition, and his Likud party dismissed the inquiry in advance as a biased, political commission whose conclusions are already known. No chair, terms of reference or timetable were announced. At the same cabinet meeting Eisenkot renewed his promise that Hamas would be destroyed or disarmed within a year and a half.
+
+**Earlier:** President Trump plans to meet Prime Minister Gadi Eisenkot at Mar-a-Lago next week, Axios reported on Sunday, citing US and Israeli officials. No exact day was given. It would be Trump's first meeting with an Israeli prime minister other than Benjamin Netanyahu. Axios reported that Trump had first proposed Eisenkot attend this week's G20 summit in Miami, that Eisenkot's team had preferred a Washington visit in early January, and that Trump asked for the earlier Florida meeting instead. The reported agenda centres on Iran: Trump is weighing resumed strikes on Iran's nuclear programme and other strategic sites, with a decision expected after the new year, and Eisenkot is expected to argue against a campaign aimed at regime change. Eisenkot named Ron Prosor, ambassador to Germany, as the next ambassador to Washington on Saturday, and retired Maj. Gen. Nitzan Alon as national security adviser on Sunday.
 
 **Earlier:** Israeli forces killed at least three people in Gaza and the occupied West Bank in the first hours of the Eisenkot government on Friday, Al Jazeera reported. The Palestinian Ministry of Health said Munir Rami Qadah, 22, was shot dead near Ramallah, and an air raid on a tent southeast of Gaza City killed two people; attacks in Khan Younis and Gaza City's old city wounded at least six more. Mustafa Barghouti, secretary-general of the Palestinian National Initiative, told Al Jazeera the new government's programme was about managing the occupation, not ending it. The casualty figures rest on Palestinian official and Wafa reporting carried by Al Jazeera and have not been independently corroborated.
 
