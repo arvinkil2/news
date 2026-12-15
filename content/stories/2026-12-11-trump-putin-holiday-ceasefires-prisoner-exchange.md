@@ -1,15 +1,23 @@
 ---
-title: "Russia confirms three holiday ceasefires in Ukraine"
+title: "Ukraine confirms it will observe three holiday ceasefires"
 date: 2026-12-11T13:41:08-05:00
-last_updated: 2026-12-15T00:23:52-05:00
+last_updated: 2026-12-15T05:04:27-05:00
 beats: ["politics"]
 regions: ["europe", "north-america"]
 status: "story"
-lede: "Russia's Defense Ministry announced on Monday that its forces will observe three 48-hour ceasefires in Ukraine, covering Western Christmas from December 24 to 26, New Year from December 31 to January 2 and Orthodox Christmas from January 6 to 8, with all artillery, missile, air and drone strikes halted in each window."
-why_it_matters: "The ministry's order turns the two pauses Donald Trump announced on December 11 into three confirmed windows and adds the Western Christmas break that was then only under consideration, but Moscow says it will respond if Ukraine fights on, and Kyiv had not immediately responded to the ministry's announcement."
+lede: "President Volodymyr Zelensky said in his evening address that Ukraine will observe ceasefires for three periods, Christmas, New Year and Orthodox Christmas, that its negotiators and American representatives have agreed the political parameters, and that the military parameters are to be agreed in the coming days."
+why_it_matters: "Both sides have now confirmed the three 48-hour windows, Russia in its Defense Ministry order and Ukraine in the president's own address, leaving only the military details open before the first window opens on December 24, and Zelensky framed the pauses as a chance to avoid returning to war afterwards."
 featured: true
 evidence_grade: "B"
 sources:
+  - title: "We Have Managed to Agree on a Ceasefire for Three Periods: Christmas, New Year, and Christmas According to the Old Calendar, Address by the President"
+    publisher: "Office of the President of Ukraine"
+    url: "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"
+    published: "2026-12-14"
+  - title: "Zelensky confirms Christmas and New Year ceasefire agreement, expects a complete ceasefire"
+    publisher: "Yonhap News Agency, in Korean"
+    url: "https://www.yna.co.kr/view/AKR20261215172900109"
+    published: "2026-12-15"
   - title: "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on"
     publisher: "Associated Press, via Netscape News"
     url: "https://staging.isp.netscape.com/news/world/story/0001/20261214/cfb9b9cb8f9743284b4db78fe8a37f8f"
@@ -35,11 +43,13 @@ sources:
     url: "https://www.pravda.com.ua/news/2026/12/12/8067477/"
     published: "2026-12-12"
 tags: []
-data_as_of: "Updated December 15, 2026 with an Associated Press report of December 14, 2026 (13:55 Eastern), read in full via Netscape News after the BBC's own report of the ministry announcement could not be read in this run; the AP report rests on the Russian Defense Ministry's announcement of the same day. Updated December 12, 2026 with Ukrainska Pravda report of December 12, 2026 (in Ukrainian), read in full via the browser route, reporting the Financial Times account of the December 11 Trump-Zelensky call; that account rests on unnamed Ukrainian and European officials, no named official is quoted, and it is graded C on its own. Earlier: Reuters report of December 11, 2026 (updated 22:33 UTC), read in full via Duke FM, and CNN report of December 11, 2026, read via KESQ, both reporting President Zelensky's statement on X after his call with President Trump; Yonhap report of December 12, 2026, in Korean, via the feed queue, headline checked against the Reuters and CNN accounts. Original sourcing: Associated Press report of December 11, 2026, read in full via the Glasgow Times, and Vedomosti report of December 11, 2026, read in full, in Russian, both resting on President Trump's Truth Social post and Kremlin aide Yuri Ushakov's account of the call."
+data_as_of: "Updated December 15, 2026 with President Zelensky's evening address, published by the Office of the President of Ukraine and read in full, and a Yonhap report of December 15, 2026, in Korean, read in full via the browser route, reporting the same address from Rome. Earlier update December 15, 2026 with an Associated Press report of December 14, 2026 (13:55 Eastern), read in full via Netscape News after the BBC's own report of the ministry announcement could not be read in this run; the AP report rests on the Russian Defense Ministry's announcement of the same day. Updated December 12, 2026 with Ukrainska Pravda report of December 12, 2026 (in Ukrainian), read in full via the browser route, reporting the Financial Times account of the December 11 Trump-Zelensky call; that account rests on unnamed Ukrainian and European officials, no named official is quoted, and it is graded C on its own. Earlier: Reuters report of December 11, 2026 (updated 22:33 UTC), read in full via Duke FM, and CNN report of December 11, 2026, read via KESQ, both reporting President Zelensky's statement on X after his call with President Trump; Yonhap report of December 12, 2026, in Korean, via the feed queue, headline checked against the Reuters and CNN accounts. Original sourcing: Associated Press report of December 11, 2026, read in full via the Glasgow Times, and Vedomosti report of December 11, 2026, read in full, in Russian, both resting on President Trump's Truth Social post and Kremlin aide Yuri Ushakov's account of the call."
 update_bump: true
 ---
 
 ## Latest
+
+Ukraine has now answered Moscow's order in the president's own words. In his evening address, President Volodymyr Zelensky said the two sides had managed to agree a ceasefire for three periods, Christmas, New Year and Christmas according to the old calendar, and that at the political level Ukraine's negotiating team and the American representatives had agreed the parameters, with the military parameters to follow in the coming days. The address describes a complete ceasefire, including on the front line and an end to drone and missile strikes, says Ukraine is ready to ensure it on its part, and says the American side confirms the Russians are ready as well. Zelensky also said several rounds of prisoner exchanges are being prepared and counted on an exchange taking place in the near future. Yonhap, reporting the address, noted that past truces in this war have been followed by mutual accusations of violations, and that Russia's stated aim of taking Ukraine's eastern regions by force limits expectations that the pauses will widen into a broader easing.
 
 Russia's Defense Ministry formally announced the holiday ceasefires on Monday, confirming three 48-hour pauses ordered by President Vladimir Putin: Western Christmas from December 24 to 26, New Year from December 31 to January 2, and Orthodox Christmas from January 6 to 8, the Associated Press reported. In each window, the ministry said, "artillery fire, missile strikes, airstrikes, strikes with long-range precision weapons of all types and unmanned aerial vehicles on any and all territories of Ukraine will be completely ceased." The ministry urged Ukraine to reciprocate by pausing its own operations and warned that Moscow's forces would respond if it did not; Ukrainian officials did not immediately respond to the announcement. The Christmas window is the addition: when Trump announced the plan on December 11 it covered only New Year and Orthodox Christmas, with December 24 to 26 still being considered by both sides.
 
