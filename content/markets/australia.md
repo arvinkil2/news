@@ -2,15 +2,15 @@
 title: "Australia"
 date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Australia, refreshed every 15 minutes."
-data_as_of: "Dec 15, 5:38 AM ET"
-updated_iso: "2026-12-15T05:38:03.518930-05:00"
+data_as_of: "Dec 15, 5:53 AM ET"
+updated_iso: "2026-12-15T05:53:20.764367-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T05:38:03.518930-05:00">Dec 15, 5:38 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T05:53:20.764367-05:00">Dec 15, 5:53 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/ASX 200 (index)</td><td class="num">8,838 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.31%</span></td><td class="num"><span class="down">-3.26%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.8 4.6,13.3 9.1,15.8 13.7,19.5 18.3,25.1 22.9,26.0 27.4,19.7 32.0,21.1 36.6,18.2 41.1,15.3 45.7,11.5 50.3,8.6 54.9,5.9 59.4,3.6 64.0,2.0 68.6,2.8 73.1,3.1 77.7,5.1 82.3,4.7 86.9,13.7 91.4,14.0 96.0,15.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Australia (EWA)</td><td class="num">$26.7700 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-2.23%</span></td><td class="num"><span class="down">-6.56%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.0 5.1,9.0 10.1,13.8 15.2,20.5 20.2,26.0 25.3,20.2 30.3,19.3 35.4,18.4 40.4,12.3 45.5,11.7 50.5,7.8 55.6,2.0 60.6,2.8 65.7,3.0 70.7,3.2 75.8,5.7 80.8,5.6 85.9,16.1 90.9,18.3 96.0,25.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>AUD/USD</td><td class="num">0.6445 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-1.20%</span></td><td class="num"><span class="down">-2.05%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,5.0 9.1,4.8 13.7,6.7 18.3,10.8 22.9,11.9 27.4,12.7 32.0,12.4 36.6,12.9 41.1,12.3 45.7,11.4 50.3,13.9 54.9,13.2 59.4,12.3 64.0,13.4 68.6,15.9 73.1,16.3 77.7,16.5 82.3,14.8 86.9,22.6 91.4,20.4 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>AUD/USD</td><td class="num">0.6446 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-1.19%</span></td><td class="num"><span class="down">-2.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,5.0 9.1,4.8 13.7,6.8 18.3,10.9 22.9,11.9 27.4,12.7 32.0,12.5 36.6,12.9 41.1,12.3 45.7,11.4 50.3,13.9 54.9,13.2 59.4,12.3 64.0,13.5 68.6,15.9 73.1,16.3 77.7,16.6 82.3,14.8 86.9,22.6 91.4,20.5 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -20,6 +20,7 @@ updated_iso: "2026-12-15T05:38:03.518930-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-11-04 (Reserve Bank of Australia), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-rba-sells-36-tonnes-gold-first-sale-since-1997/">Australia&#x27;s central bank sells 36 tonnes of gold, first sale since 1997</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-jacobs-bhp-minerals-australia-engineering-framework/">Jacobs wins BHP engineering framework across Australian operations</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-woodside-north-west-shelf-court-upholds-extension/">Australian court upholds Woodside North West Shelf extension to 2070</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-australia-post-cyberattack-five-million-customers/">Australia Post cyberattack exposes data of five million customers</a></p>
@@ -27,5 +28,4 @@ updated_iso: "2026-12-15T05:38:03.518930-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-australia-cyber-spate-attorney-general-department/">Australia cyber spate reaches attorney general&#x27;s department, Woolworths still offline</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-australia-cuts-bond-issuance-plan-115-billion/">Australia cuts planned bond issuance to $115 billion</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-tiktok-first-fined-australia-social-media-ban/">TikTok first company fined under Australia&#x27;s social media ban</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-08</span> <a href="/stories/2026-12-08-australia-business-conditions-weakest-since-gfc-nab/">Australia business conditions fall to weakest since financial crisis</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
