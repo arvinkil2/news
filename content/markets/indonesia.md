@@ -2,11 +2,11 @@
 title: "Indonesia"
 date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Indonesia, refreshed every 15 minutes."
-data_as_of: "Dec 15, 4:16 PM ET"
-updated_iso: "2026-12-15T16:16:05.289714-05:00"
+data_as_of: "Dec 15, 4:33 PM ET"
+updated_iso: "2026-12-15T16:33:12.152118-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T16:16:05.289714-05:00">Dec 15, 4:16 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T16:33:12.152118-05:00">Dec 15, 4:33 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Jakarta Composite (index)</td><td class="num">5,170 <span class="gm-sub-inline">as of 2026-12-14, stale</span></td><td class="num"><span class="down">-0.46%</span></td><td class="num"><span class="down">-3.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,13.3 4.8,14.5 9.6,18.6 14.4,22.5 19.2,26.0 24.0,20.9 28.8,19.1 33.6,22.3 38.4,19.0 43.2,12.0 48.0,8.0 52.8,2.0 57.6,5.0 62.4,6.6 67.2,6.8 72.0,10.6 76.8,11.0 81.6,17.5 86.4,13.9 91.2,22.5 96.0,24.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$9.8300 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-3.25%</span></td><td class="num"><span class="down">-7.96%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.2 4.8,11.2 9.6,12.6 14.4,16.8 19.2,20.3 24.0,9.9 28.8,10.1 33.6,12.4 38.4,6.7 43.2,5.5 48.0,2.0 52.8,3.4 57.6,8.7 62.4,7.1 67.2,9.1 72.0,8.7 76.8,11.8 81.6,12.6 86.4,14.2 91.2,19.3 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
