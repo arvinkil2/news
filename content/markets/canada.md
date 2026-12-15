@@ -2,15 +2,15 @@
 title: "Canada"
 date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Canada, refreshed every 15 minutes."
-data_as_of: "Dec 15, 7:29 AM ET"
-updated_iso: "2026-12-15T07:29:28.356155-05:00"
+data_as_of: "Dec 15, 7:41 AM ET"
+updated_iso: "2026-12-15T07:41:34.500283-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T07:29:28.356155-05:00">Dec 15, 7:29 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T07:41:34.500283-05:00">Dec 15, 7:41 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/TSX Composite (index)</td><td class="num">34,394 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-0.92%</span></td><td class="num"><span class="down">-2.56%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,5.9 9.6,12.8 14.4,18.0 19.2,26.0 24.0,17.5 28.8,18.7 33.6,16.6 38.4,14.3 43.2,10.4 48.0,9.3 52.8,8.9 57.6,5.0 62.4,4.4 67.2,4.5 72.0,6.0 76.8,4.8 81.6,2.4 86.4,10.3 91.2,11.6 96.0,14.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Canada (EWC)</td><td class="num">$56.30 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-1.23%</span></td><td class="num"><span class="down">-3.69%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,5.1 10.1,13.1 15.2,18.5 20.2,26.0 25.3,18.8 30.3,17.7 35.4,15.0 40.4,10.2 45.5,11.0 50.5,9.5 55.6,4.9 60.6,5.5 65.7,4.3 70.7,6.4 75.8,4.9 80.8,3.9 85.9,13.9 90.9,14.4 96.0,18.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/CAD</td><td class="num">1.4440 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.42%</span></td><td class="num"><span class="down">-1.33%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.3 4.6,17.3 9.1,17.1 13.7,13.7 18.3,12.3 22.9,12.8 27.4,10.0 32.0,19.9 36.6,26.0 41.1,22.9 45.7,22.0 50.3,19.0 54.9,19.9 59.4,24.3 64.0,19.9 68.6,24.5 73.1,22.2 77.7,22.7 82.3,18.2 86.9,5.5 91.4,8.4 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/CAD</td><td class="num">1.4434 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.38%</span></td><td class="num"><span class="down">-1.29%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.2 4.6,17.1 9.1,16.9 13.7,13.3 18.3,11.9 22.9,12.5 27.4,9.6 32.0,19.7 36.6,26.0 41.1,22.8 45.7,21.9 50.3,18.8 54.9,19.7 59.4,24.2 64.0,19.7 68.6,24.5 73.1,22.1 77.7,22.6 82.3,18.0 86.9,5.0 91.4,7.9 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -20,11 +20,11 @@ updated_iso: "2026-12-15T07:29:28.356155-05:00"
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-canada-inflation-slows-2-4-percent-november/">Canada inflation slows to 2.4 percent in November</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-canada-manufacturing-sales-hit-record-october/">Canada manufacturing sales hit a record in October</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-canada-india-cepa-trade-deal-concluded/">Canada and India conclude sweeping CEPA trade negotiations</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-12</span> <a href="/stories/2026-12-12-rates-also-notable/">Rates also notable: RBI repo auction, Canada household debt</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-12</span> <a href="/stories/2026-12-12-canada-building-permits-rise-october/">Canada building permits jump 9 percent in October</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-rates-also-notable/">Rates also notable: Dutch bankruptcies fall, Canada net assets slip</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-modi-opens-canada-visit-sikh-protests-toronto/">Canada and India conclude trade pact negotiations</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-canada-creates-foreign-intelligence-service/">Canada to create its first foreign intelligence service</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-canada-merchandise-trade-surplus-narrows-october/">Canada&#x27;s merchandise trade surplus narrows to $4.5 billion in October</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
