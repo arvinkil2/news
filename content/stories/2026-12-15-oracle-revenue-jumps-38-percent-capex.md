@@ -1,7 +1,7 @@
 ---
 title: "Oracle revenue jumps 38 percent as cash flow sinks on capex"
 date: 2026-12-15T01:01:34-05:00
-last_updated: 2026-12-15T01:01:34-05:00
+last_updated: 2026-12-15T08:44:59-05:00
 beats: ["technology"]
 regions: ["north-america"]
 status: "story"
@@ -14,6 +14,10 @@ sources:
     publisher: "Oracle Corporation, via SEC EDGAR"
     url: "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
     published: "2026-12-14"
+  - title: "Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule"
+    publisher: "Datacenter Dynamics"
+    url: "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/"
+    published: "2026-12-15"
   - title: "US-India Trade Deal at G20, Oracle Fails to Dispel AI Worries (video segment headline)"
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/videos/2026-12-15/the-asia-trade-12-15-2026-video"
@@ -36,3 +40,9 @@ During the quarter Oracle completed concurrent public offerings of common stock 
 For the third quarter, Oracle guided to total revenue growth of 36 to 40 percent in U.S. dollars and non-GAAP earnings per share of $2.03 to $2.11. For fiscal 2027 it continues to expect revenue above $90 billion and non-GAAP earnings per share above $8.10, and it targets free cash flow turning positive in the second half of fiscal 2028 and more than $30 billion in fiscal 2029. The board declared a quarterly common dividend of $0.50 per share, payable January 25, 2027 to holders of record on January 8, 2027.
 
 Market coverage of the release focused on the spending side: Bloomberg's Asia trade segment on December 15 headlined the results as failing to dispel AI worries, a reaction cited here for market colour only; all figures above are from Oracle's own release.
+
+## Latest
+
+Datacenter Dynamics, reporting the earnings call on December 15, put operating detail on the Abilene completion: the campus is now fully operational with 455,000 GB200 GPUs across 832 megawatts of IT load, within a site of eight buildings and 1.2 gigawatts of total capacity. Chief Executive Clay Magouyrk said Oracle delivered most GPUs in the quarter at least six weeks ahead of plan and now averages under 35 days from data center power availability to revenue.
+
+On Project Jupiter in Doña Ana County, New Mexico, Magouyrk told investors Oracle expects FERC approval for the gas pipeline in December and is moving forward with both on-site generation and grid power, while continuing to pursue the major air permit. He called New Mexico "trickier" than other sites but said the company remains confident it will find a solution.

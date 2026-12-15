@@ -1,8 +1,8 @@
 ---
 title: "Project Jupiter"
-date: "2026-12-11"
+date: "2026-12-15"
 lede: "Oracle's 2.5 GW campus in Doña Ana County, New Mexico, financed through $165B of county industrial revenue bonds, and the running record of the fight over how it gets its power."
-data_as_of: "2026-12-11"
+data_as_of: "2026-12-15"
 ---
 
 
@@ -47,6 +47,7 @@ data_as_of: "2026-12-11"
 <colgroup><col style="width:104px"><col style="width:660px"><col style="width:190px"></colgroup>
 <thead><tr><th>Date</th><th>Development</th><th>Source</th></tr></thead>
 <tbody>
+<tr><td data-v="2026-12-15">15 Dec 2026</td><td data-v=""><span class="bond-name">Oracle expects FERC pipeline approval in December</span><span class="bond-sub">On Oracle's fiscal second-quarter earnings call, Chief Executive Clay Magouyrk said the company expects FERC approval for the Project Jupiter gas pipeline in December and is moving forward with both on-site generation and grid power while continuing to pursue the major air permit. He called New Mexico trickier than Oracle's other sites but said the company remains confident it will find a solution.</span></td><td data-v=""><a href="/stories/2026-12-15-oracle-revenue-jumps-38-percent-capex/">Kilambi Research coverage</a><span class="cell-sub">Grade B</span></td></tr>
 <tr><td data-v="2026-12-11">11 Dec 2026</td><td data-v=""><span class="bond-name">Two more buildings topped out at the campus</span><span class="bond-sub">Clayco, building in a joint venture with Kiewit, said Buildings B and C at the campus have been topped out, the second and third of four planned data centre buildings. The first building topped out in October 2026. Power supply for the campus remains contested.</span></td><td data-v=""><a href="/stories/2026-12-11-project-jupiter-two-more-buildings-topped-out/">Kilambi Research coverage</a><span class="cell-sub">Grade C</span></td></tr>
 <tr><td data-v="2026-12-08">08 Dec 2026</td><td data-v=""><span class="bond-name">County board approves first community-benefit spending for CRRUA repairs</span><span class="bond-sub">At the December 8, 2026 Board of County Commissioners meeting, speakers again opposed Oracle's proposed El Paso Electric grid connection as a breach of the original agreement, and the board approved the first $493,000 of community-benefit funds for Camino Real Regional Utility Authority repairs, with more requests expected in January. No vote on amending the community benefits agreement was recorded in the meeting summary.</span></td><td data-v="">OpenNewMexico meeting summary, Board of County Commissioners, December 8, 2026<span class="cell-sub">Grade C</span></td></tr>
 <tr><td data-v="2026-12-01">01 Dec 2026</td><td data-v=""><span class="bond-name">Oracle proposes $592 million in additional community benefits</span><span class="bond-sub">At a County Commission work session, Oracle proposed about $592 million in additional community benefits to modify the September 2025 community benefits agreement: $55 million a year in El Paso Electric bill credits for three years, $25 million a year for a further 15 years, $7 million for Sunland Park healthcare facilities, $20 million to the Camino Real Regional Utility Authority, and either $25 million for water rights or a donation of 1,200 acre-feet of water rights. The funds would flow only once all state and local approvals needed to enable power for the full campus are in place; the credits remain subject to New Mexico Public Regulation Commission review. No vote was taken; commissioners are expected to vote on the proposal on 2026-12-08.</span></td><td data-v=""><a href="https://www.lascrucesnewmexican.com/local_news/article_49dac3ee-2e5e-4991-91ea-adf29e7ccd08.html">Las Cruces Sun-News</a><span class="cell-sub">Grade C</span></td></tr>
