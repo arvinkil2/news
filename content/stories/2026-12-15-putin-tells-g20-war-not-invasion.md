@@ -1,7 +1,8 @@
 ---
 title: "Putin tells G20 the Ukraine war is not an invasion"
 date: 2026-12-15T07:07:10-05:00
-last_updated: 2026-12-15T07:07:10-05:00
+last_updated: 2026-12-15T09:15:08-05:00
+update_bump: true
 beats: ["politics"]
 regions: ["europe", "north-america"]
 status: "story"
@@ -18,9 +19,17 @@ sources:
     publisher: "Meduza"
     url: "https://maemwblzzahfarrf.b1r6p3q8.live/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine"
     published: "2026-12-14"
+  - title: "Russia and Ukraine begin largest prisoner exchange of the war in Belarus"
+    publisher: "BelTA reporting, via MonoScoops"
+    url: "https://www.monoscoops.com/story/russia-ukraine-prisoner-exchange-belarus-d45d4eb0/"
+    published: "2026-12-15"
 tags: []
 data_as_of: "G20 first plenary session, Doral, Florida, December 14, 2026; Associated Press report published December 15, 2026 and Meduza report of December 14, 2026, both read in full in this run. Putin's characterisation of the war is Russia's stated position and is disputed by Ukraine and its partners."
 ---
+
+## Latest
+
+The prisoner exchange announced at the summit has begun. Belarusian state agency BelTA reported that the exchange, described as the largest of the war, runs over December 15 and 16 in Belarus, and that a Russian delegation led by human rights commissioner Yana Lantratova landed at Gomel airport on Tuesday morning, with transfers due at the Novaya Guta border crossing. Ukrainian presidential office sources confirmed the dates to Ukrinform, and TASS reported that Lantratova met her Ukrainian counterpart, Dmytro Lubinets, in Belarus during the operation. The 1,702-per-side figure is the one Trump announced; neither capital had confirmed a final count exchanged by midday Tuesday, and the operation continues on December 16.
 
 Russian President Vladimir Putin addressed the G20 leaders' summit at Trump National Doral in Florida by video link from the Valdai presidential residence on Monday, December 14, his first appearance at a G20 leaders' gathering since 2019, with Foreign Minister Sergey Lavrov leading the Russian delegation in the room. Putin rejected the description of Russia's war in Ukraine as an invasion. "I would like to point out that this is not a matter of an invasion of Ukraine by Russian forces," he said. "Rather, it concerns the need to uphold the legitimate rights of those peoples who exercise the right to self-determination that is enshrined in international law."
 
