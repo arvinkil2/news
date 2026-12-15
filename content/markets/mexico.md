@@ -20,6 +20,7 @@ updated_iso: "2026-12-15T08:39:30.343486-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-11-17 (Banco de México), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-brazil-canada-mexico-plan-group-counter-trump/">Brazil, Canada and Mexico plan group to counter Trump</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-12</span> <a href="/stories/2026-12-12-ustr-mexico-section-301-actionable-finding/">US finds Mexico excess capacity practices actionable under Section 301</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-grupo-carso-closes-fieldwood-mexico-lukoil/">Grupo Carso closes $600 million purchase of Lukoil&#x27;s Fieldwood Mexico</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-project-jupiter-two-more-buildings-topped-out/">Two more Project Jupiter buildings topped out in New Mexico</a></p>
@@ -27,5 +28,4 @@ updated_iso: "2026-12-15T08:39:30.343486-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-politics-also-notable/">Politics also notable: Japan reserves, Mexico protests, Cyprus follow</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-07</span> <a href="/stories/2026-12-07-mexico-raises-minimum-wage-10-5-percent-2027/">Mexico raises minimum wage 10.5 percent for 2027</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-05</span> <a href="/stories/2026-12-05-mexico-investment-consumption-rise-september/">Mexico investment and consumption rise in September</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-cip-la-alegria-990-million-mexico-close/">CIP closes $990 million financing for Mexico solar storage</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

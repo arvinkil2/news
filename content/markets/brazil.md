@@ -20,6 +20,7 @@ updated_iso: "2026-12-15T08:39:30.343486-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-12-14 (Tesouro Nacional), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-brazil-canada-mexico-plan-group-counter-trump/">Brazil, Canada and Mexico plan group to counter Trump</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-brazil-raises-4-5-billion-yuan-debut-panda-bond/">Brazil raises 4.5 billion yuan in debut panda bond</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-technology-also-notable/">Technology also notable: emergency networks, Brazil fiber and a $75 ring</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-vale-rejects-18-billion-real-cfem-royalty-claim/">Vale rejects 18 billion real royalty claim from Brazil agency</a></p>
@@ -27,5 +28,4 @@ updated_iso: "2026-12-15T08:39:30.343486-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-05</span> <a href="/stories/2026-12-05-technology-also-notable/">Technology also notable: Georgia, Brazil and Korea builds</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-brazil-ultimatum-mercosur-presidential-summit/">Brazil issues ultimatum to Mercosur partners before summit</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-valore-135-million-agua-azul-brazil-gold/">ValOre agrees $135 million deal for Brazil gold mine</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-brazil-stocks-jump-4-percent-soft-inflation/">Brazil stocks jump 4.3 percent on softer inflation print</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

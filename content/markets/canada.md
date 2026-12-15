@@ -21,10 +21,10 @@ updated_iso: "2026-12-15T08:39:30.343486-05:00"
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-canada-inflation-slows-2-4-percent-november/">Canada inflation slows to 2.4 percent in November</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-canada-manufacturing-sales-hit-record-october/">Canada manufacturing sales hit a record in October</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-brazil-canada-mexico-plan-group-counter-trump/">Brazil, Canada and Mexico plan group to counter Trump</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-canada-india-cepa-trade-deal-concluded/">Canada and India conclude sweeping CEPA trade negotiations</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-12</span> <a href="/stories/2026-12-12-rates-also-notable/">Rates also notable: RBI repo auction, Canada household debt</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-12</span> <a href="/stories/2026-12-12-canada-building-permits-rise-october/">Canada building permits jump 9 percent in October</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-rates-also-notable/">Rates also notable: Dutch bankruptcies fall, Canada net assets slip</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-modi-opens-canada-visit-sikh-protests-toronto/">Canada and India conclude trade pact negotiations</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-canada-creates-foreign-intelligence-service/">Canada to create its first foreign intelligence service</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
