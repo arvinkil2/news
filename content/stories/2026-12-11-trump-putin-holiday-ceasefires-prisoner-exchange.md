@@ -1,15 +1,19 @@
 ---
-title: "Trump says Putin agreed to holiday ceasefires in Ukraine"
+title: "Russia confirms three holiday ceasefires in Ukraine"
 date: 2026-12-11T13:41:08-05:00
-last_updated: 2026-12-12T14:24:20-05:00
+last_updated: 2026-12-15T00:23:52-05:00
 beats: ["politics"]
 regions: ["europe", "north-america"]
 status: "story"
-lede: "Ukraine has backed the holiday ceasefires Donald Trump announced on Friday, but the Financial Times reports that Trump's December 11 call with Volodymyr Zelensky was tense, with Trump urging Zelensky to go to Moscow for direct talks with Vladimir Putin and ruling out further Patriot interceptor deliveries."
-why_it_matters: "Kyiv has publicly backed the holiday pauses while, on the FT's account, Washington is pressing Zelensky toward direct talks with Putin and withholding the air-defence resupply Kyiv asked for, so the gap is no longer only the ceasefire dates but the terms on which Ukraine would negotiate."
+lede: "Russia's Defense Ministry announced on Monday that its forces will observe three 48-hour ceasefires in Ukraine, covering Western Christmas from December 24 to 26, New Year from December 31 to January 2 and Orthodox Christmas from January 6 to 8, with all artillery, missile, air and drone strikes halted in each window."
+why_it_matters: "The ministry's order turns the two pauses Donald Trump announced on December 11 into three confirmed windows and adds the Western Christmas break that was then only under consideration, but Moscow says it will respond if Ukraine fights on, and Kyiv had not immediately responded to the ministry's announcement."
 featured: true
 evidence_grade: "B"
 sources:
+  - title: "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on"
+    publisher: "Associated Press, via Netscape News"
+    url: "https://staging.isp.netscape.com/news/world/story/0001/20261214/cfb9b9cb8f9743284b4db78fe8a37f8f"
+    published: "2026-12-14"
   - title: "Donald Trump says Vladimir Putin has agreed to new year ceasefires"
     publisher: "Associated Press, via Glasgow Times"
     url: "https://www.glasgowtimes.co.uk/news/national/26812097.donald-trump-says-vladimir-putin-agreed-new-year-ceasefires/"
@@ -31,11 +35,13 @@ sources:
     url: "https://www.pravda.com.ua/news/2026/12/12/8067477/"
     published: "2026-12-12"
 tags: []
-data_as_of: "Updated December 12, 2026 with Ukrainska Pravda report of December 12, 2026 (in Ukrainian), read in full via the browser route, reporting the Financial Times account of the December 11 Trump-Zelensky call; that account rests on unnamed Ukrainian and European officials, no named official is quoted, and it is graded C on its own. Earlier: Reuters report of December 11, 2026 (updated 22:33 UTC), read in full via Duke FM, and CNN report of December 11, 2026, read via KESQ, both reporting President Zelensky's statement on X after his call with President Trump; Yonhap report of December 12, 2026, in Korean, via the feed queue, headline checked against the Reuters and CNN accounts. Original sourcing: Associated Press report of December 11, 2026, read in full via the Glasgow Times, and Vedomosti report of December 11, 2026, read in full, in Russian, both resting on President Trump's Truth Social post and Kremlin aide Yuri Ushakov's account of the call."
+data_as_of: "Updated December 15, 2026 with an Associated Press report of December 14, 2026 (13:55 Eastern), read in full via Netscape News after the BBC's own report of the ministry announcement could not be read in this run; the AP report rests on the Russian Defense Ministry's announcement of the same day. Updated December 12, 2026 with Ukrainska Pravda report of December 12, 2026 (in Ukrainian), read in full via the browser route, reporting the Financial Times account of the December 11 Trump-Zelensky call; that account rests on unnamed Ukrainian and European officials, no named official is quoted, and it is graded C on its own. Earlier: Reuters report of December 11, 2026 (updated 22:33 UTC), read in full via Duke FM, and CNN report of December 11, 2026, read via KESQ, both reporting President Zelensky's statement on X after his call with President Trump; Yonhap report of December 12, 2026, in Korean, via the feed queue, headline checked against the Reuters and CNN accounts. Original sourcing: Associated Press report of December 11, 2026, read in full via the Glasgow Times, and Vedomosti report of December 11, 2026, read in full, in Russian, both resting on President Trump's Truth Social post and Kremlin aide Yuri Ushakov's account of the call."
 update_bump: true
 ---
 
 ## Latest
+
+Russia's Defense Ministry formally announced the holiday ceasefires on Monday, confirming three 48-hour pauses ordered by President Vladimir Putin: Western Christmas from December 24 to 26, New Year from December 31 to January 2, and Orthodox Christmas from January 6 to 8, the Associated Press reported. In each window, the ministry said, "artillery fire, missile strikes, airstrikes, strikes with long-range precision weapons of all types and unmanned aerial vehicles on any and all territories of Ukraine will be completely ceased." The ministry urged Ukraine to reciprocate by pausing its own operations and warned that Moscow's forces would respond if it did not; Ukrainian officials did not immediately respond to the announcement. The Christmas window is the addition: when Trump announced the plan on December 11 it covered only New Year and Orthodox Christmas, with December 24 to 26 still being considered by both sides.
 
 The Financial Times account of the December 11 call between Trump and Zelensky is much tenser than Kyiv's public readout. Ukrainian and European officials told the FT that Trump raised his voice, accused Zelensky of obstructing efforts to end the war and questioned Kyiv's desire for peace, and an unnamed Ukrainian official said Trump repeatedly insisted Zelensky reach an agreement with Putin as soon as possible and suggested he go to Moscow for direct negotiations. The same official said Zelensky asked for additional Patriot interceptor missiles during the roughly 50-minute call and Trump made clear Ukraine should not count on further deliveries. No named official is quoted in the account, and Kyiv's presidential office previously denied a similar Bloomberg report in September that Trump had urged Zelensky to go to Moscow, so this account is reported here as the FT's sourcing, not as confirmed fact.
 
