@@ -1,11 +1,12 @@
 ---
 title: "IMF sets conditions before board weighs Senegal's $2.2 billion loan"
 date: 2026-12-13T12:00:37+00:00
-last_updated: 2026-12-13T12:00:37+00:00
+last_updated: 2026-12-15T01:45:43-05:00
 beats: ["infra-deals"]
 regions: ["africa"]
 status: "story"
-lede: "The IMF says its board will consider Senegal's proposed $2.2 billion, 36-month programme only once the 2027 budget is in force, financing assurances are secured and corrective steps on past debt misreporting are complete, with a board meeting tentatively expected before the holidays."
+update_bump: true
+lede: "Senegal's President Faye brought the 2027 budget into force by decree on December 14 after parliament failed to adopt it for two months, clearing the first of the IMF's conditions for board consideration of the $2.2 billion programme; financing assurances, corrective steps on past debt misreporting and the waiver itself remain outstanding."
 why_it_matters: "Senegal is the test case for how the IMF treats a sovereign that understated its debt: approval would reopen market access, while the conditions make the budget itself the gate to external financing."
 featured: false
 evidence_grade: "B"
@@ -18,9 +19,17 @@ sources:
     publisher: "AFP"
     url: "https://www.economylens.com/imf-chalks-out-roadmap-for-approval-of-senegals-2-2-bn-bailout/"
     published: "2026-12-11"
+  - title: "Senegal's Faye bypasses parliament to enact 2027 budget for IMF bailout"
+    publisher: "Al Jazeera / AFP"
+    url: "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout"
+    published: "2026-12-15"
 tags: []
-data_as_of: "IMF press briefing of December 10, 2026; Bloomberg reported a tentative board date of December 21, 2026, which the IMF has not confirmed. The Bloomberg article itself is paywalled to this reader; its reporting is corroborated by AFP coverage of the same IMF briefing."
+data_as_of: "IMF press briefing of December 10, 2026; Bloomberg reported a tentative board date of December 21, 2026, which the IMF has not confirmed. The Bloomberg article itself is paywalled to this reader; its reporting is corroborated by AFP coverage of the same IMF briefing. Update of December 15, 2026: Al Jazeera and AFP reporting on the president's office statement of December 14, 2026, read in full in this run."
 ---
+
+## Latest
+
+President Bassirou Diomaye Faye brought Senegal's 2027 finance bill into force by decree on December 14, after the National Assembly had not adopted it in two months, Al Jazeera reported, citing a statement from the president's office and AFP. It is the second budget Faye has enacted over parliament's head in under a month, after the 2026 revised budget in November. The decree clears the first of the IMF's stated conditions for board consideration of the $2.2 billion programme. Still outstanding are the financing assurances from Senegal's partners and the corrective steps that would let the board grant a waiver over the previously misreported debt. The move deepens Faye's split with his own Pastef party, which holds the parliamentary majority and has rejected his budget measures; its leader, National Assembly speaker Ousmane Sonko, has called the debt restructuring required under the IMF's terms a disgrace that would compromise Senegal's sovereignty.
 
 The International Monetary Fund has set out the steps Senegal must complete before its executive board will consider a new $2.2 billion loan programme. Spokesperson Julie Kozack told reporters in Washington on December 10 that Senegal must bring its 2027 budget into force, obtain financing assurances from its partners, and complete the corrective steps that would allow the board to grant a waiver over previously misreported debt.
 
