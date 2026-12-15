@@ -2,11 +2,11 @@
 title: "India"
 date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for India, refreshed every 15 minutes."
-data_as_of: "Dec 15, 6:16 PM ET"
-updated_iso: "2026-12-15T18:16:18.587012-05:00"
+data_as_of: "Dec 15, 6:24 PM ET"
+updated_iso: "2026-12-15T18:24:04.462809-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T18:16:18.587012-05:00">Dec 15, 6:16 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T18:24:04.462809-05:00">Dec 15, 6:24 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Nifty 50 (index)</td><td class="num">25,932 <span class="gm-sub-inline">as of 2026-12-14, stale</span></td><td class="num"><span class="up">+0.04%</span></td><td class="num"><span class="up">+0.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.4 5.1,21.9 10.1,26.0 15.2,18.6 20.2,11.1 25.3,22.8 30.3,10.6 35.4,8.9 40.4,16.1 45.5,2.0 50.5,8.7 55.6,14.5 60.6,15.1 65.7,13.7 70.7,8.0 75.8,7.6 80.8,6.9 85.9,13.2 90.9,8.0 96.0,7.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI India (INDA)</td><td class="num">$53.23 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.13%</span></td><td class="num"><span class="up">+0.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.8 4.8,20.6 9.6,26.0 14.4,19.3 19.2,8.5 24.0,17.7 28.8,10.4 33.6,4.8 38.4,10.0 43.2,2.0 48.0,7.6 52.8,9.7 57.6,13.1 62.4,12.2 67.2,7.5 72.0,4.4 76.8,6.1 81.6,13.9 86.4,3.5 91.2,3.6 96.0,4.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
