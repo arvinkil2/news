@@ -1,12 +1,12 @@
 ---
 title: "US charges three men over Nvidia server diversion to China"
 date: 2026-12-08T14:22:22-05:00
-last_updated: 2026-12-09T17:45:53-05:00
+last_updated: 2026-12-15T06:41:38-05:00
 beats: ["technology"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"
 developing: true
-lede: "A superseding indictment unsealed in Manhattan on December 8 charges Shuwei Shao with conspiring with Super Micro co-founder Yih-Shyan Liaw and former manager Ruei-Tsang Chang to divert about $2.5 billion of servers carrying Nvidia GPUs to China for Megaspeed and its customers."
+lede: "Shuwei Shao has resigned as chairman of Jiangsu Lettall Electronic, days after US prosecutors charged him with helping divert servers carrying Nvidia chips to China for Megaspeed, while remaining one of Lettall's controlling shareholders with a combined 37.45 percent stake."
 why_it_matters: "The charges are the first criminal case tying the Megaspeed diversion allegations to named intermediaries, and they land days after Nvidia's chief executive told Congress he had seen no evidence of diversion."
 featured: false
 evidence_grade: "A"
@@ -27,12 +27,19 @@ sources:
     publisher: "CNBC"
     url: "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
     published: "2026-12-08"
+  - title: "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment"
+    publisher: "Reuters"
+    url: "https://krro.com/2026/12/15/chinese-executive-shao-resigns-from-lettall-days-after-us-nvidia-chip-indictment/"
+    published: "2026-12-15"
 tags: []
-data_as_of: "US Department of Justice, Southern District of New York press release on the superseding indictment in United States v. Liaw, et al., 26 Cr. 100 (ER), read in full; all charges are allegations and the defendants are presumed innocent. Latest paragraph: Ars Technica report of December 9, 2026 on personal texts unsealed with the indictment, read in full via the browser route after the direct fetch was blocked; the texts are the indictment's allegations as reported by Ars Technica, and neither Alice Huang nor Megaspeed is a defendant. Ministry of State Security paragraph: The New York Times reporting, citing unnamed US officials familiar with intelligence reports, as reported by CNBC on December 8, 2026, read in full; the executives are not identified in that reporting and the allegation is not part of the indictment. Developing item."
+data_as_of: "US Department of Justice, Southern District of New York press release on the superseding indictment in United States v. Liaw, et al., 26 Cr. 100 (ER), read in full; all charges are allegations and the defendants are presumed innocent. Latest paragraph: Ars Technica report of December 9, 2026 on personal texts unsealed with the indictment, read in full via the browser route after the direct fetch was blocked; the texts are the indictment's allegations as reported by Ars Technica, and neither Alice Huang nor Megaspeed is a defendant. Ministry of State Security paragraph: The New York Times reporting, citing unnamed US officials familiar with intelligence reports, as reported by CNBC on December 8, 2026, read in full; the executives are not identified in that reporting and the allegation is not part of the indictment. Developing item. Latest paragraph: Reuters report of December 15, 2026 on Lettall's Shanghai Stock Exchange filing, read in full via a syndicated copy after the original Investing.com fetch was blocked; the filing figures are Lettall's own disclosure."
 update_bump: true
 ---
 
 ## Latest
+
+Shuwei "Sam" Shao has resigned as chairman of Jiangsu Lettall Electronic, the Shanghai-listed electronics maker, days after US prosecutors charged him with helping divert servers containing Nvidia chips to China for Singapore-based Megaspeed. Lettall said in a Shanghai Stock Exchange filing that Shao stepped down as chairman and director for personal reasons and left all posts at the company's subsidiaries, while remaining one of its actual controllers with a 36.23 percent direct stake and a further 1.22 percent held indirectly. The resignation reverses the position Shao took two days after the indictment, when he said Lettall was operating normally and that he remained in his post, and the company said the departure would not affect board operations or daily business. His brother-in-law Shi Xuping also resigned as vice president and was nominated as a non-independent director, subject to shareholder approval.
+
 
 Personal texts unsealed with the indictment show the alleged conspirators naming Megaspeed as a downstream buyer on chip purchases linked to its former chief executive Alice Huang, Ars Technica reported on December 9. In the texts, translated from Chinese, Liaw connected with Huang in February 2025 and then relied on her to help Shao redirect hundreds of servers carrying Nvidia B200 and H200 chips, and in May 2025 Liaw urged Shao to push Huang to speed things up because hundreds of server orders could be in real danger. Neither Huang nor Megaspeed is a defendant in the case, and the Justice Department said there is so far no evidence Nvidia or its chief executive were complicit.
 
