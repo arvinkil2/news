@@ -2,15 +2,15 @@
 title: "Sweden"
 date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Sweden, refreshed every 15 minutes."
-data_as_of: "Dec 15, 2:30 AM ET"
-updated_iso: "2026-12-15T02:30:24.151739-05:00"
+data_as_of: "Dec 15, 2:45 AM ET"
+updated_iso: "2026-12-15T02:45:06.110804-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T02:30:24.151739-05:00">Dec 15, 2:30 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T02:45:06.110804-05:00">Dec 15, 2:45 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>OMX Stockholm 30 (index)</td><td class="num">3,292 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="up">+0.11%</span></td><td class="num"><span class="down">-1.95%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.6 4.8,11.6 9.6,15.6 14.4,15.5 19.2,26.0 24.0,15.0 28.8,21.0 33.6,24.3 38.4,16.2 43.2,10.3 48.0,9.0 52.8,8.4 57.6,5.5 62.4,2.0 67.2,2.4 72.0,2.7 76.8,3.2 81.6,2.0 86.4,7.9 91.2,11.5 96.0,11.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Sweden (EWD)</td><td class="num">$49.2500 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-1.54%</span></td><td class="num"><span class="down">-4.92%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.5 5.1,7.3 10.1,10.2 15.2,16.0 20.2,26.0 25.3,16.1 30.3,16.0 35.4,13.5 40.4,7.7 45.5,8.1 50.5,7.6 55.6,6.6 60.6,5.8 65.7,7.1 70.7,3.7 75.8,2.0 80.8,2.3 85.9,14.6 90.9,15.7 96.0,20.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/SEK</td><td class="num">10.5402 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.89%</span></td><td class="num"><span class="down">-2.12%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,24.6 9.1,23.2 13.7,21.0 18.3,19.6 22.9,18.2 27.4,15.7 32.0,17.2 36.6,17.7 41.1,19.0 45.7,16.2 50.3,14.5 54.9,13.8 59.4,13.4 64.0,11.3 68.6,10.4 73.1,13.2 77.7,11.9 82.3,13.2 86.9,4.4 91.4,6.7 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/SEK</td><td class="num">10.5393 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.88%</span></td><td class="num"><span class="down">-2.11%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,24.6 9.1,23.2 13.7,21.0 18.3,19.6 22.9,18.1 27.4,15.7 32.0,17.1 36.6,17.7 41.1,19.0 45.7,16.1 50.3,14.5 54.9,13.8 59.4,13.4 64.0,11.3 68.6,10.4 73.1,13.2 77.7,11.9 82.3,13.1 86.9,4.4 91.4,6.7 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
