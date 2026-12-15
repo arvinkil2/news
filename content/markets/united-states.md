@@ -1,16 +1,16 @@
 ---
 title: "United States"
-date: "2026-12-14"
+date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 14, 7:13 AM ET"
-updated_iso: "2026-12-14T07:13:21.689563-05:00"
+data_as_of: "Dec 15, 12:03 AM ET"
+updated_iso: "2026-12-15T00:03:58.302681-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-14T07:13:21.689563-05:00">Dec 14, 7:13 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T00:03:58.302681-05:00">Dec 15, 12:03 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>S&amp;P 500 (index)</td><td class="num">7,066 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+0.28%</span></td><td class="num"><span class="down">-3.16%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,3.1 9.6,8.2 14.4,10.9 19.2,11.5 24.0,16.7 28.8,26.0 33.6,14.5 38.4,15.8 43.2,16.4 48.0,12.4 52.8,10.7 57.6,8.6 62.4,8.7 67.2,8.6 72.0,12.4 76.8,15.0 81.6,13.8 86.4,13.8 91.2,21.2 96.0,20.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>Nasdaq Composite (index)</td><td class="num">23,588 <span class="gm-sub-inline">as of 2026-12-11 (Nasdaq, near-real-time)</span></td><td class="num"><span class="up">+1.09%</span></td><td class="num"><span class="down">-2.48%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,4.0 9.6,9.5 14.4,11.1 19.2,10.2 24.0,15.0 28.8,26.0 33.6,13.1 38.4,16.3 43.2,17.5 48.0,12.8 52.8,9.7 57.6,6.9 62.4,7.9 67.2,7.2 72.0,12.3 76.8,15.4 81.6,13.7 86.4,13.4 91.2,19.7 96.0,17.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>SPDR S&amp;P 500 (SPY)</td><td class="num">$705.29 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+0.25%</span></td><td class="num"><span class="down">-3.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,3.0 9.6,8.1 14.4,10.8 19.2,11.6 24.0,16.7 28.8,26.0 33.6,14.4 38.4,15.7 43.2,16.4 48.0,12.3 52.8,10.6 57.6,8.4 62.4,8.5 67.2,8.4 72.0,12.4 76.8,14.8 81.6,13.7 86.4,13.5 91.2,21.1 96.0,20.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>S&amp;P 500 (index)</td><td class="num">6,985 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-1.15%</span></td><td class="num"><span class="down">-3.29%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,5.6 10.1,6.4 15.2,13.4 20.2,26.0 25.3,10.5 30.3,12.2 35.4,13.1 40.4,7.6 45.5,5.4 50.5,2.6 55.6,2.7 60.6,2.5 65.7,7.7 70.7,11.2 75.8,9.6 80.8,9.5 85.9,19.5 90.9,18.6 96.0,22.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Nasdaq Composite (index)</td><td class="num">23,309 <span class="gm-sub-inline">as of 2026-12-14 (Nasdaq, near-real-time)</span></td><td class="num"><span class="down">-1.18%</span></td><td class="num"><span class="down">-2.17%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.2 5.1,7.2 10.1,6.1 15.2,12.1 20.2,26.0 25.3,9.8 30.3,13.7 35.4,15.4 40.4,9.4 45.5,5.5 50.5,2.0 55.6,3.2 60.6,2.3 65.7,8.7 70.7,12.7 75.8,10.5 80.8,10.1 85.9,18.1 90.9,15.3 96.0,18.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>SPDR S&amp;P 500 (SPY)</td><td class="num">$697.43 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-1.11%</span></td><td class="num"><span class="down">-3.29%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,5.6 10.1,6.7 15.2,13.5 20.2,26.0 25.3,10.5 30.3,12.1 35.4,13.1 40.4,7.6 45.5,5.4 50.5,2.4 55.6,2.5 60.6,2.4 65.7,7.7 70.7,11.0 75.8,9.5 80.8,9.3 85.9,19.4 90.9,18.6 96.0,22.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -20,6 +20,7 @@ updated_iso: "2026-12-14T07:13:21.689563-05:00"
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-us-india-interim-trade-agreement-concluded/">US and India conclude interim trade agreement at G20</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-14</span> <a href="/stories/2026-12-14-fmt-capsules-cut-severe-gvhd-ash/">Donor microbe capsules halve severe graft versus host disease in trial</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-constanta-buys-four-triton-drones-grain-port/">Constanta buys four US Triton drones to guard grain port</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-sandvik-sami-autonomous-electric-drill-concept/">Sandvik unveils Sami autonomous electric drill rig concept</a></p>
@@ -27,5 +28,4 @@ updated_iso: "2026-12-14T07:13:21.689563-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-bp-socar-haynesville-gas-agreements/">BP&#x27;s US shale unit signs gas agreements with SOCAR</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-kuwait-air-defences-hostile-drones/">Iran&#x27;s Guards say they targeted US drone centre in Kuwait</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-trump-says-us-could-go-on-offensive-iran/">Trump says US could go on the offensive against Iran</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-12</span> <a href="/stories/2026-12-12-ustr-mexico-section-301-actionable-finding/">US finds Mexico excess capacity practices actionable under Section 301</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

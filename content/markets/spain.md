@@ -1,16 +1,16 @@
 ---
 title: "Spain"
-date: "2026-12-14"
+date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Spain, refreshed every 15 minutes."
-data_as_of: "Dec 14, 7:13 AM ET"
-updated_iso: "2026-12-14T07:13:21.689563-05:00"
+data_as_of: "Dec 15, 12:03 AM ET"
+updated_iso: "2026-12-15T00:03:58.302681-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-14T07:13:21.689563-05:00">Dec 14, 7:13 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T00:03:58.302681-05:00">Dec 15, 12:03 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>IBEX 35 (index)</td><td class="num">19,044 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="up">+0.01%</span></td><td class="num"><span class="down">-2.33%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,7.9 9.6,12.5 14.4,15.9 19.2,21.7 24.0,16.0 28.8,19.0 33.6,26.0 38.4,18.3 43.2,12.3 48.0,12.1 52.8,10.7 57.6,7.5 62.4,8.5 67.2,10.8 72.0,10.2 76.8,12.0 81.6,10.8 86.4,14.9 91.2,18.6 96.0,18.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Spain (EWP)</td><td class="num">$55.40 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.50%</span></td><td class="num"><span class="down">-2.70%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.0 4.8,2.0 9.6,5.5 14.4,9.5 19.2,14.4 24.0,20.5 28.8,25.9 33.6,20.3 38.4,19.6 43.2,21.5 48.0,14.2 52.8,15.8 57.6,15.9 62.4,13.0 67.2,15.9 72.0,17.6 76.8,14.0 81.6,14.5 86.4,14.4 91.2,24.5 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0757 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-0.04%</span></td><td class="num"><span class="down">-0.59%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,4.4 9.6,4.9 14.4,6.7 19.2,6.9 24.0,6.7 28.8,12.5 33.6,7.6 38.4,6.9 43.2,6.7 48.0,10.2 52.8,14.7 57.6,17.0 62.4,18.2 67.2,21.0 72.0,20.2 76.8,15.8 81.6,16.2 86.4,13.9 91.2,25.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>IBEX 35 (index)</td><td class="num">19,018 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-0.13%</span></td><td class="num"><span class="down">-2.46%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,7.9 9.6,12.5 14.4,15.9 19.2,21.7 24.0,16.0 28.8,19.0 33.6,26.0 38.4,18.3 43.2,12.3 48.0,12.1 52.8,10.7 57.6,7.5 62.4,8.5 67.2,10.8 72.0,10.2 76.8,12.0 81.6,10.8 86.4,14.9 91.2,18.6 96.0,19.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Spain (EWP)</td><td class="num">$55.03 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-0.67%</span></td><td class="num"><span class="down">-4.48%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,6.2 10.1,11.5 15.2,18.0 20.2,23.8 25.3,17.7 30.3,17.1 35.4,19.0 40.4,11.3 45.5,13.0 50.5,13.1 55.6,10.0 60.6,13.0 65.7,14.9 70.7,11.0 75.8,11.5 80.8,11.5 85.9,22.2 90.9,23.8 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0739 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.43%</span></td><td class="num"><span class="down">-1.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,4.3 9.1,4.7 13.7,6.4 18.3,6.6 22.9,6.4 27.4,11.8 32.0,7.3 36.6,6.6 41.1,6.4 45.7,9.7 50.3,13.9 54.9,16.0 59.4,17.2 64.0,19.8 68.6,19.0 73.1,14.9 77.7,15.3 82.3,13.2 86.9,24.1 91.4,22.1 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>

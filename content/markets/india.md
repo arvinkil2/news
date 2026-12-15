@@ -1,19 +1,20 @@
 ---
 title: "India"
-date: "2026-12-14"
+date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for India, refreshed every 15 minutes."
-data_as_of: "Dec 14, 7:13 AM ET"
-updated_iso: "2026-12-14T07:13:21.689563-05:00"
+data_as_of: "Dec 15, 12:03 AM ET"
+updated_iso: "2026-12-15T00:03:58.302681-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-14T07:13:21.689563-05:00">Dec 14, 7:13 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T00:03:58.302681-05:00">Dec 15, 12:03 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Nifty 50 (index)</td><td class="num">25,932 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="up">+0.04%</span></td><td class="num"><span class="up">+0.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.4 5.1,21.9 10.1,26.0 15.2,18.6 20.2,11.1 25.3,22.8 30.3,10.6 35.4,8.9 40.4,16.1 45.5,2.0 50.5,8.7 55.6,14.5 60.6,15.1 65.7,13.7 70.7,8.0 75.8,7.6 80.8,6.9 85.9,13.2 90.9,8.0 96.0,7.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI India (INDA)</td><td class="num">$53.31 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="up">+1.64%</span></td><td class="num"><span class="up">+1.37%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.8 4.8,26.0 9.6,24.7 14.4,20.5 19.2,25.9 24.0,19.2 28.8,8.4 33.6,17.6 38.4,10.4 43.2,4.8 48.0,10.0 52.8,2.0 57.6,7.6 62.4,9.6 67.2,13.0 72.0,12.2 76.8,7.5 81.6,4.4 86.4,6.1 91.2,13.9 96.0,3.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/INR</td><td class="num">92.17 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="up">+0.62%</span></td><td class="num"><span class="up">+0.86%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,5.2 9.6,10.9 14.4,11.0 19.2,12.9 24.0,20.2 28.8,17.4 33.6,18.6 38.4,25.2 43.2,22.8 48.0,16.5 52.8,24.8 57.6,21.9 62.4,16.5 67.2,25.1 72.0,16.7 76.8,19.5 81.6,21.7 86.4,22.2 91.2,19.3 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Nifty 50 (index)</td><td class="num">25,835 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.37%</span></td><td class="num"><span class="down">-0.39%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.4 4.8,21.9 9.6,26.0 14.4,18.6 19.2,11.1 24.0,22.8 28.8,10.6 33.6,8.9 38.4,16.1 43.2,2.0 48.0,8.7 52.8,14.5 57.6,15.1 62.4,13.7 67.2,8.0 72.0,7.6 76.8,6.9 81.6,13.2 86.4,8.0 91.2,7.7 96.0,10.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI India (INDA)</td><td class="num">$53.30 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-0.02%</span></td><td class="num"><span class="up">+0.60%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.8 5.1,20.6 10.1,26.0 15.2,19.3 20.2,8.5 25.3,17.7 30.3,10.4 35.4,4.8 40.4,10.0 45.5,2.0 50.5,7.6 55.6,9.7 60.6,13.1 65.7,12.2 70.7,7.5 75.8,4.4 80.8,6.1 85.9,13.9 90.9,3.5 96.0,3.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/INR</td><td class="num">92.13 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="up">+0.27%</span></td><td class="num"><span class="up">+0.65%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,5.1 9.1,10.7 13.7,10.8 18.3,12.7 22.9,19.8 27.4,17.0 32.0,18.3 36.6,24.7 41.1,22.3 45.7,16.2 50.3,24.4 54.9,21.5 59.4,16.2 64.0,24.6 68.6,16.4 73.1,19.2 77.7,21.3 82.3,21.8 86.9,19.0 91.4,23.1 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-us-india-interim-trade-agreement-concluded/">US and India conclude interim trade agreement at G20</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-14</span> <a href="/stories/2026-12-14-india-duty-free-raw-sugar-imports-no-cap/">India lifts cap on duty-free raw sugar imports</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-14</span> <a href="/stories/2026-12-14-india-court-rejects-volkswagen-tax-plea/">India court rejects Volkswagen plea in $1.2 billion tax case</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-14</span> <a href="/stories/2026-12-14-india-merchandise-trade-deficit-record-november/">India merchandise trade deficit hits record in November</a></p>
@@ -21,5 +22,4 @@ updated_iso: "2026-12-14T07:13:21.689563-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-14</span> <a href="/stories/2026-12-14-india-cpi-november-6-17-percent/">India retail inflation rises to 6.17 percent in November</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-india-womens-quota-laws-take-effect/">India&#x27;s women&#x27;s quota and parliament expansion laws take effect</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-captain-leon-tanker-hit-hormuz-crew-safe/">Tanker hit in Hormuz, all 19 Indian crew safe</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-canada-india-cepa-trade-deal-concluded/">Canada and India conclude sweeping CEPA trade negotiations</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

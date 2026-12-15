@@ -1,16 +1,16 @@
 ---
 title: "Italy"
-date: "2026-12-14"
+date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Italy, refreshed every 15 minutes."
-data_as_of: "Dec 14, 7:13 AM ET"
-updated_iso: "2026-12-14T07:13:21.689563-05:00"
+data_as_of: "Dec 15, 12:03 AM ET"
+updated_iso: "2026-12-15T00:03:58.302681-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-14T07:13:21.689563-05:00">Dec 14, 7:13 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T00:03:58.302681-05:00">Dec 15, 12:03 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>FTSE MIB (index)</td><td class="num">49,373 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="up">+0.28%</span></td><td class="num"><span class="down">-0.78%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,5.8 9.6,9.6 14.4,10.9 19.2,17.8 24.0,16.0 28.8,21.1 33.6,26.0 38.4,19.7 43.2,14.6 48.0,14.5 52.8,10.9 57.6,8.1 62.4,10.0 67.2,11.1 72.0,11.9 76.8,11.9 81.6,8.0 86.4,11.7 91.2,14.8 96.0,14.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Italy (EWI)</td><td class="num">$54.53 <span class="gm-sub-inline">as of 2026-12-11</span></td><td class="num"><span class="down">-0.47%</span></td><td class="num"><span class="down">-1.59%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.2 4.8,2.0 9.6,6.5 14.4,9.2 19.2,15.0 24.0,17.9 28.8,26.0 33.6,19.7 38.4,20.9 43.2,22.5 48.0,15.7 52.8,17.7 57.6,15.4 62.4,12.6 67.2,16.3 72.0,17.8 76.8,14.8 81.6,13.9 86.4,10.9 91.2,21.2 96.0,22.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0757 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-0.04%</span></td><td class="num"><span class="down">-0.59%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,4.4 9.6,4.9 14.4,6.7 19.2,6.9 24.0,6.7 28.8,12.5 33.6,7.6 38.4,6.9 43.2,6.7 48.0,10.2 52.8,14.7 57.6,17.0 62.4,18.2 67.2,21.0 72.0,20.2 76.8,15.8 81.6,16.2 86.4,13.9 91.2,25.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>FTSE MIB (index)</td><td class="num">49,258 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="up">+0.04%</span></td><td class="num"><span class="down">-1.01%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,5.8 9.6,9.6 14.4,10.9 19.2,17.8 24.0,16.0 28.8,21.1 33.6,26.0 38.4,19.7 43.2,14.6 48.0,14.5 52.8,10.9 57.6,8.1 62.4,10.0 67.2,11.1 72.0,11.9 76.8,11.9 81.6,8.0 86.4,11.7 91.2,14.8 96.0,14.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Italy (EWI)</td><td class="num">$54.25 <span class="gm-sub-inline">as of 2026-12-14</span></td><td class="num"><span class="down">-0.51%</span></td><td class="num"><span class="down">-3.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,5.3 10.1,12.4 15.2,16.0 20.2,26.0 25.3,18.3 30.3,19.8 35.4,21.7 40.4,13.3 45.5,15.8 50.5,13.0 55.6,9.6 60.6,14.0 65.7,15.9 70.7,12.3 75.8,11.2 80.8,7.4 85.9,20.1 90.9,21.8 96.0,23.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0739 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.43%</span></td><td class="num"><span class="down">-1.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,4.3 9.1,4.7 13.7,6.4 18.3,6.6 22.9,6.4 27.4,11.8 32.0,7.3 36.6,6.6 41.1,6.4 45.7,9.7 50.3,13.9 54.9,16.0 59.4,17.2 64.0,19.8 68.6,19.0 73.1,14.9 77.7,15.3 82.3,13.2 86.9,24.1 91.4,22.1 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
