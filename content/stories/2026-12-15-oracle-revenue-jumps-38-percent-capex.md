@@ -1,7 +1,7 @@
 ---
 title: "Oracle revenue jumps 38 percent as cash flow sinks on capex"
 date: 2026-12-15T01:01:34-05:00
-last_updated: 2026-12-15T08:44:59-05:00
+last_updated: 2026-12-15T17:23:22-05:00
 beats: ["technology"]
 regions: ["north-america"]
 status: "story"
@@ -22,8 +22,12 @@ sources:
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/videos/2026-12-15/the-asia-trade-12-15-2026-video"
     published: "2026-12-15"
+  - title: "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports"
+    publisher: "Reuters, via Investing.com"
+    url: "https://www.investing.com/news/stock-market-news/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-5088386"
+    published: "2026-12-15"
 tags: []
-data_as_of: "Oracle Form 8-K filed December 14, 2026 (accession 0001193125-26-495937); all figures from the Exhibit 99.1 results release read in full on SEC EDGAR. The Bloomberg item is cited for market reaction only."
+data_as_of: "Oracle Form 8-K filed December 14, 2026 (accession 0001193125-26-495937); all figures from the Exhibit 99.1 results release read in full on SEC EDGAR. The Bloomberg item is cited for market reaction only. The Nvidia financing identification is Semafor reporting carried by Reuters on December 15, which Reuters said it could not independently verify; Nvidia did not respond and Oracle declined to comment."
 update_bump: true
 ---
 
@@ -46,3 +50,5 @@ Market coverage of the release focused on the spending side: Bloomberg's Asia tr
 Datacenter Dynamics, reporting the earnings call on December 15, put operating detail on the Abilene completion: the campus is now fully operational with 455,000 GB200 GPUs across 832 megawatts of IT load, within a site of eight buildings and 1.2 gigawatts of total capacity. Chief Executive Clay Magouyrk said Oracle delivered most GPUs in the quarter at least six weeks ahead of plan and now averages under 35 days from data center power availability to revenue.
 
 On Project Jupiter in Doña Ana County, New Mexico, Magouyrk told investors Oracle expects FERC approval for the gas pipeline in December and is moving forward with both on-site generation and grid power, while continuing to pursue the major air permit. He called New Mexico "trickier" than other sites but said the company remains confident it will find a solution.
+
+Semafor reported on December 15 that Nvidia is the unnamed supplier behind a $15.7 billion equipment financing facility Oracle disclosed on its earnings call. Reuters, carrying the report, said Oracle's chief financial officer Hilary Maxson described the facility on the call as secured borrowing at a 5.5 percent fixed rate, repaid over five years and backed by the financed equipment, which Oracle is not required to draw. The identification, if correct, puts the chip supplier inside the vendor financing leg of Oracle's funding plan, alongside the $25 billion of contracted vendor financing the results release disclosed in aggregate. Reuters said it could not independently verify Semafor's report, Nvidia did not immediately respond to a request for comment, and Oracle declined to comment.
