@@ -2,15 +2,15 @@
 title: "China"
 date: "2026-12-15"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 15, 11:36 AM ET"
-updated_iso: "2026-12-15T11:36:44.464500-05:00"
+data_as_of: "Dec 15, 1:04 PM ET"
+updated_iso: "2026-12-15T13:04:06.007264-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T11:36:44.464500-05:00">Dec 15, 11:36 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T13:04:06.007264-05:00">Dec 15, 1:04 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,633 <span class="gm-sub-inline">as of 2026-12-14, stale</span></td><td class="num"><span class="up">+0.10%</span></td><td class="num"><span class="up">+0.89%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.7 4.8,12.9 9.6,12.5 14.4,13.7 19.2,19.1 24.0,18.4 28.8,17.3 33.6,26.0 38.4,26.0 43.2,10.2 48.0,2.0 52.8,4.6 57.6,2.8 62.4,3.3 67.2,8.8 72.0,11.0 76.8,6.2 81.6,6.8 86.4,4.6 91.2,7.5 96.0,7.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI China (MCHI)</td><td class="num">$46.0600 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-1.63%</span></td><td class="num"><span class="down">-2.55%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,7.1 9.6,12.0 14.4,18.1 19.2,26.0 24.0,17.8 28.8,21.3 33.6,22.8 38.4,10.4 43.2,12.3 48.0,12.6 52.8,12.9 57.6,17.7 62.4,21.6 67.2,18.3 72.0,16.2 76.8,16.7 81.6,20.9 86.4,14.9 91.2,19.7 96.0,25.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/CNY</td><td class="num">6.6895 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.17%</span></td><td class="num"><span class="down">-0.35%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.1 4.6,22.6 9.1,21.2 13.7,19.8 18.3,20.7 22.9,12.2 27.4,22.5 32.0,22.7 36.6,22.7 41.1,22.7 45.7,22.7 50.3,22.7 54.9,23.3 59.4,25.5 64.0,26.0 68.6,17.8 73.1,21.0 77.7,14.4 82.3,14.7 86.9,11.3 91.4,11.3 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI China (MCHI)</td><td class="num">$46.1200 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-1.49%</span></td><td class="num"><span class="down">-2.41%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,7.1 9.6,12.0 14.4,18.1 19.2,26.0 24.0,17.8 28.8,21.3 33.6,22.8 38.4,10.4 43.2,12.3 48.0,12.6 52.8,12.9 57.6,17.7 62.4,21.6 67.2,18.3 72.0,16.2 76.8,16.7 81.6,20.9 86.4,14.9 91.2,19.7 96.0,25.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/CNY</td><td class="num">6.6900 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.18%</span></td><td class="num"><span class="down">-0.36%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.2 4.6,22.6 9.1,21.3 13.7,19.9 18.3,20.8 22.9,12.4 27.4,22.6 32.0,22.8 36.6,22.8 41.1,22.8 45.7,22.8 50.3,22.8 54.9,23.4 59.4,25.5 64.0,26.0 68.6,17.9 73.1,21.1 77.7,14.6 82.3,14.9 86.9,11.5 91.4,11.5 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
