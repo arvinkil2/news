@@ -1,16 +1,20 @@
 ---
-title: "Earthquake in Gansu and Ningxia kills 61, with 121 injured"
+title: "Earthquake in Gansu and Ningxia kills 62, with 7,000 displaced"
 date: 2026-12-13T20:42:23-05:00
-last_updated: 2026-12-14T02:20:18-05:00
+last_updated: 2026-12-15T04:43:33-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "The death toll from the magnitude 5.8 earthquake that struck Huining County in Gansu province early on Monday has risen to 61, with 59 dead in Gansu and two in neighbouring Ningxia and 121 people injured, according to updated figures from Xinhua as of 1:01 p.m. local time reported by Prensa Latina."
-why_it_matters: "The toll has more than quadrupled from the first official count of 14 as rescuers reach collapsed buildings across the Huining County disaster zone, with snowfall and low temperatures now hindering rescue work and access to affected communities; President Xi Jinping has ordered search, rescue and medical treatment to be prioritised."
+lede: "The death toll from the magnitude 5.8 earthquake that struck Huining County in Gansu province early on Monday has risen to 62, with more than 150 injured and more than 7,000 people relocated from destroyed or damaged homes into tents and relatives' homes as temperatures fell to about minus 4 degrees Celsius, Al Jazeera reported on Tuesday, citing authorities."
+why_it_matters: "Search and rescue was largely complete by Monday evening and the focus has shifted to sheltering more than 7,000 displaced people through a cold snap in which state media expect snow for three days and temperatures as low as minus 15 degrees Celsius, with electricity restored across the zone and landslide-blocked roads reopened."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Thousands displaced by earthquake in northwest China face extreme cold"
+    publisher: "Al Jazeera, reporting AP, DPA and Reuters"
+    url: "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold"
+    published: "2026-12-15"
   - title: "Sismo en China deja más de 60 muertos, continúan labores de rescate"
     publisher: "Prensa Latina, in Spanish, citing Xinhua"
     url: "https://www.prensa-latina.cu/2026/12/14/sismo-en-china-deja-mas-de-60-muertos-continuan-labores-de-rescate/"
@@ -48,9 +52,11 @@ sources:
     url: "http://www.chinaview.cn/20261214/f9975a61e1af49b486afdc40a488b083/c.html"
     published: "2026-12-14"
 tags: []
-data_as_of: "China Earthquake Networks Center via Xinhua, December 14, 2026, for the 5.8 magnitude, the Huining County epicentre and the 5:13 a.m. Beijing time; death toll of 14 from local authorities via Xinhua as reported by Reuters on December 13, 2026. The U.S. Geological Survey measured the same event at magnitude 5.4, 10 kilometres deep, 72 kilometres east-northeast of Dingxi, at 21:13 UTC on December 13, 2026. Update: the injured count of 66, the Level III emergency response and the medical dispatch are from CCTV and Gansu provincial authorities as reported by Dim Sum Daily on December 14, 2026 and read in full in this run; Reuters reported the same injured count. Update December 14, 2026: the toll of 39 (37 in Gansu, two in Ningxia), 88 injured and 41 trapped is from CCTV and Xinhua updated official figures as reported by Dim Sum Daily on December 14, 2026 and read in full in this run; RIA Novosti (in Russian) and Yonhap (in Korean) carried the same rising toll in the same window. Update December 14, 2026: the toll of 61 (59 in Gansu, two in Ningxia) and 121 injured (116 in Gansu, five in Ningxia) as of 1:01 p.m. local time is from Xinhua as reported by Prensa Latina, in Spanish, read in full via the browser route in this run; Prensa Latina also reported snowfall and low temperatures hindering rescue work."
+data_as_of: "China Earthquake Networks Center via Xinhua, December 14, 2026, for the 5.8 magnitude, the Huining County epicentre and the 5:13 a.m. Beijing time; death toll of 14 from local authorities via Xinhua as reported by Reuters on December 13, 2026. The U.S. Geological Survey measured the same event at magnitude 5.4, 10 kilometres deep, 72 kilometres east-northeast of Dingxi, at 21:13 UTC on December 13, 2026. Update: the injured count of 66, the Level III emergency response and the medical dispatch are from CCTV and Gansu provincial authorities as reported by Dim Sum Daily on December 14, 2026 and read in full in this run; Reuters reported the same injured count. Update December 14, 2026: the toll of 39 (37 in Gansu, two in Ningxia), 88 injured and 41 trapped is from CCTV and Xinhua updated official figures as reported by Dim Sum Daily on December 14, 2026 and read in full in this run; RIA Novosti (in Russian) and Yonhap (in Korean) carried the same rising toll in the same window. Update December 14, 2026: the toll of 61 (59 in Gansu, two in Ningxia) and 121 injured (116 in Gansu, five in Ningxia) as of 1:01 p.m. local time is from Xinhua as reported by Prensa Latina, in Spanish, read in full via the browser route in this run; Prensa Latina also reported snowfall and low temperatures hindering rescue work. Update December 15, 2026: the toll of 62 dead (two in Ningxia) and more than 150 injured, more than 7,000 people relocated, temperatures of about minus 4 degrees Celsius falling possibly to minus 15, search and rescue largely complete, electricity restored and roads reopened are from Al Jazeera of December 15, 2026, reporting AP, DPA and Reuters, read in full via the browser route in this run."
 update_bump: true
 ---
+
+Latest: The toll rose to 62 dead and more than 150 injured on Tuesday, and authorities said more than 7,000 people had been relocated after their homes were destroyed or damaged, some to tents and others to relatives, Al Jazeera reported, citing AP, DPA and Reuters. Temperatures in the affected area were about minus 4 degrees Celsius on Tuesday, with intermittent snowfall complicating relief, snow expected for the next three days and temperatures possibly falling to minus 15 degrees. Authorities said electricity had been restored across the earthquake zone, landslide-blocked roads had reopened, and search and rescue was largely complete by Monday evening, with the focus shifted to relief.
 
 Latest: The death toll rose to 61 on Monday afternoon. Xinhua put the updated count at 1:01 p.m. local time at 59 dead and 116 injured in Gansu and two dead and five injured in neighbouring Ningxia, Prensa Latina reported, in Spanish. President Xi Jinping ordered search and rescue and medical treatment for the injured to be prioritised, and snowfall and low temperatures hindered rescue work and access to affected communities, with emergency teams clearing snow to keep roads open.
 
