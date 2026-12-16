@@ -1,7 +1,7 @@
 ---
 title: "TeraWulf unit plans $5.25 billion notes sale for Anthropic campus"
 date: 2026-12-15T01:01:34-05:00
-last_updated: 2026-12-15T01:01:34-05:00
+last_updated: 2026-12-16T05:02:20-05:00
 beats: ["infra-deals"]
 regions: ["north-america"]
 status: "story"
@@ -18,10 +18,18 @@ sources:
     publisher: "06.ai, citing GuruFocus reporting"
     url: "https://06.ai/wire/w453/"
     published: "2026-12-14"
+  - title: "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus"
+    publisher: "Datacenter Dynamics"
+    url: "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/"
+    published: "2026-12-16"
 tags: []
 data_as_of: "TeraWulf Form 8-K filed December 14, 2026 (accession 0001628280-26-078720), read in full from the filing text cached by the SEC filings lane, including the Exhibit 99.3 press release announcing the offering. The filing states no coupon or pricing; the reported Anthropic yield-support arrangement in the final paragraph is third-party reporting, is not in the filing, and is unconfirmed."
 update_bump: true
 ---
+
+## Latest
+
+Datacenter Dynamics reported on December 16, citing Bloomberg, that the notes are expected to yield almost 11 percent, with Anthropic covering interest above 8.6 percent, and that Google is guaranteeing Anthropic's roughly $19 billion of contracted lease payments on the project. The campus is 480MW on a 790-acre former aluminium processing site and is due online in 2027. These details are third-party reporting, not in TeraWulf's filing, and remain unconfirmed by the companies.
 
 TeraWulf Inc. said on December 14 that its subsidiary Raylan Finance LLC intends to offer, subject to market conditions, $5.25 billion aggregate principal amount of senior secured notes due 2031, in a private offering to persons reasonably believed to be qualified institutional buyers under Rule 144A and to non-U.S. persons outside the United States under Regulation S. The announcement was made in a press release filed as Exhibit 99.3 to a Form 8-K with the U.S. Securities and Exchange Commission.
 
