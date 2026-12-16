@@ -2,11 +2,11 @@
 title: "Netherlands"
 date: "2026-12-16"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Netherlands, refreshed every 15 minutes."
-data_as_of: "Dec 16, 2:15 PM ET"
-updated_iso: "2026-12-16T14:15:47.457439-05:00"
+data_as_of: "Dec 16, 2:22 PM ET"
+updated_iso: "2026-12-16T14:22:42.220228-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T14:15:47.457439-05:00">Dec 16, 2:15 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T14:22:42.220228-05:00">Dec 16, 2:22 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>AEX (index)</td><td class="num">1,084 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.29%</span></td><td class="num"><span class="down">-3.32%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,10.2 8.7,14.0 13.1,16.3 17.5,25.1 21.8,17.3 26.2,21.3 30.5,26.0 34.9,19.3 39.3,14.7 43.6,14.1 48.0,11.7 52.4,8.2 56.7,7.8 61.1,7.3 65.5,5.8 69.8,6.0 74.2,6.3 78.5,10.6 82.9,12.9 87.3,12.5 91.6,17.9 96.0,18.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Netherlands (EWN)</td><td class="num">$59.38 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="up">+0.94%</span></td><td class="num"><span class="down">-3.31%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,7.0 9.1,7.5 13.7,13.8 18.3,26.0 22.9,13.7 27.4,16.2 32.0,18.5 36.6,13.0 41.1,13.9 45.7,12.4 50.3,12.0 54.9,9.6 59.4,12.0 64.0,10.6 68.6,9.9 73.1,10.8 77.7,21.8 82.3,18.8 86.9,21.5 91.4,23.6 96.0,20.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
