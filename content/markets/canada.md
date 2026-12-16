@@ -2,15 +2,15 @@
 title: "Canada"
 date: "2026-12-16"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Canada, refreshed every 15 minutes."
-data_as_of: "Dec 15, 9:00 PM ET"
-updated_iso: "2026-12-15T21:00:55.686227-05:00"
+data_as_of: "Dec 15, 9:22 PM ET"
+updated_iso: "2026-12-15T21:22:08.132027-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T21:00:55.686227-05:00">Dec 15, 9:00 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T21:22:08.132027-05:00">Dec 15, 9:22 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/TSX Composite (index)</td><td class="num">34,221 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-0.50%</span></td><td class="num"><span class="down">-3.40%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,5.9 9.1,12.8 13.7,18.0 18.3,26.0 22.9,17.5 27.4,18.7 32.0,16.6 36.6,14.3 41.1,10.4 45.7,9.3 50.3,8.9 54.9,5.0 59.4,4.4 64.0,4.5 68.6,6.0 73.1,4.8 77.7,2.4 82.3,10.3 86.9,11.6 91.4,14.6 96.0,16.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Canada (EWC)</td><td class="num">$56.30 <span class="gm-sub-inline">as of 2026-12-14, stale</span></td><td class="num"><span class="down">-1.23%</span></td><td class="num"><span class="down">-3.69%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,5.1 10.1,13.1 15.2,18.5 20.2,26.0 25.3,18.8 30.3,17.7 35.4,15.0 40.4,10.2 45.5,11.0 50.5,9.5 55.6,4.9 60.6,5.5 65.7,4.3 70.7,6.4 75.8,4.9 80.8,3.9 85.9,13.9 90.9,14.4 96.0,18.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/CAD</td><td class="num">1.4428 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.01%</span></td><td class="num"><span class="down">-1.27%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.0 4.4,16.8 8.7,16.6 13.1,13.0 17.5,11.5 21.8,12.1 26.2,9.1 30.5,19.5 34.9,26.0 39.3,22.7 43.6,21.8 48.0,18.6 52.4,19.5 56.7,24.2 61.1,19.5 65.5,24.4 69.8,22.0 74.2,22.5 78.5,17.7 82.9,4.4 87.3,7.4 91.6,2.1 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/CAD</td><td class="num">1.4431 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.03%</span></td><td class="num"><span class="down">-1.29%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.1 4.4,17.0 8.7,16.7 13.1,13.2 17.5,11.7 21.8,12.3 26.2,9.4 30.5,19.6 34.9,26.0 39.3,22.8 43.6,21.9 48.0,18.7 52.4,19.6 56.7,24.2 61.1,19.6 65.5,24.4 69.8,22.1 74.2,22.5 78.5,17.9 82.9,4.7 87.3,7.7 91.6,2.4 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
