@@ -2,11 +2,11 @@
 title: "United States"
 date: "2026-12-16"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 15, 8:41 PM ET"
-updated_iso: "2026-12-15T20:41:08.527067-05:00"
+data_as_of: "Dec 15, 9:00 PM ET"
+updated_iso: "2026-12-15T21:00:55.686227-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T20:41:08.527067-05:00">Dec 15, 8:41 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-15T21:00:55.686227-05:00">Dec 15, 9:00 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">6,893 <span class="gm-sub-inline">as of 2026-12-15</span></td><td class="num"><span class="down">-1.30%</span></td><td class="num"><span class="down">-5.01%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,5.5 9.6,6.3 14.4,13.0 19.2,25.2 24.0,10.2 28.8,11.9 33.6,12.7 38.4,7.5 43.2,5.3 48.0,2.6 52.8,2.7 57.6,2.5 62.4,7.5 67.2,10.9 72.0,9.3 76.8,9.3 81.6,19.0 86.4,18.1 91.2,21.8 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">23,106 <span class="gm-sub-inline">as of 2026-12-15 (Nasdaq, near-real-time)</span></td><td class="num"><span class="down">-0.87%</span></td><td class="num"><span class="down">-3.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.2 4.8,7.2 9.6,6.1 14.4,12.1 19.2,26.0 24.0,9.8 28.8,13.7 33.6,15.4 38.4,9.4 43.2,5.5 48.0,2.0 52.8,3.2 57.6,2.3 62.4,8.7 67.2,12.7 72.0,10.5 76.8,10.1 81.6,18.1 86.4,15.3 91.2,18.4 96.0,20.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
