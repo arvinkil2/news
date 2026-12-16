@@ -2,21 +2,16 @@
 title: "Germany"
 date: "2026-12-16"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Germany, refreshed every 15 minutes."
-data_as_of: "Dec 16, 7:54 AM ET"
-updated_iso: "2026-12-16T07:54:13.272421-05:00"
+data_as_of: "Dec 16, 8:12 AM ET"
+updated_iso: "2026-12-16T08:12:54.484355-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T07:54:13.272421-05:00">Dec 16, 7:54 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T08:12:54.484355-05:00">Dec 16, 8:12 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>DAX (index)</td><td class="num">25,037 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-1.27%</span></td><td class="num"><span class="down">-2.80%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,9.0 9.1,12.9 13.7,16.4 18.3,24.7 22.9,18.0 27.4,22.0 32.0,26.0 36.6,19.5 41.1,16.6 45.7,17.5 50.3,15.2 54.9,12.1 59.4,11.9 64.0,10.6 68.6,12.1 73.1,12.6 77.7,9.9 82.3,14.6 86.9,18.2 91.4,17.7 96.0,21.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>DAX (index)</td><td class="num">25,051 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-1.21%</span></td><td class="num"><span class="down">-2.75%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,9.0 9.1,12.9 13.7,16.4 18.3,24.7 22.9,18.0 27.4,22.0 32.0,26.0 36.6,19.5 41.1,16.6 45.7,17.5 50.3,15.2 54.9,12.1 59.4,11.9 64.0,10.6 68.6,12.1 73.1,12.6 77.7,9.9 82.3,14.6 86.9,18.2 91.4,17.7 96.0,21.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Germany (EWG)</td><td class="num">$39.1800 <span class="gm-sub-inline">as of 2026-12-14, stale</span></td><td class="num"><span class="down">-0.58%</span></td><td class="num"><span class="down">-4.06%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,7.0 10.1,11.8 15.2,18.2 20.2,26.0 25.3,19.0 30.3,19.1 35.4,19.1 40.4,15.7 45.5,18.0 50.5,16.5 55.6,15.6 60.6,15.5 65.7,15.6 70.7,13.3 75.8,13.0 80.8,11.9 85.9,23.0 90.9,24.2 96.0,25.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0708 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.33%</span></td><td class="num"><span class="down">-1.46%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,4.0 8.7,4.4 13.1,6.0 17.5,6.2 21.8,6.0 26.2,10.9 30.5,6.8 34.9,6.2 39.3,6.0 43.6,9.0 48.0,12.8 52.4,14.6 56.7,15.7 61.1,18.1 65.5,17.4 69.8,13.7 74.2,14.0 78.5,12.1 82.9,21.9 87.3,20.2 91.6,23.4 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0707 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.34%</span></td><td class="num"><span class="down">-1.47%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,4.0 8.7,4.4 13.1,6.0 17.5,6.2 21.8,6.0 26.2,10.8 30.5,6.8 34.9,6.2 39.3,6.0 43.6,8.9 48.0,12.7 52.4,14.6 56.7,15.7 61.1,18.0 65.5,17.3 69.8,13.6 74.2,14.0 78.5,12.0 82.9,21.8 87.3,20.1 91.6,23.3 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<h2>Sovereign yields</h2>
-<table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>10Y benchmark yield</td><td class="num">3.10 <span class="unit">%</span></td><td class="num"><span class="down">-2.0</span> <span class="unit">bp</span></td><td class="num"><span class="down">-11.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.1 3.3,11.4 6.6,15.7 9.9,12.3 13.2,14.0 16.6,8.9 19.9,9.7 23.2,2.9 26.5,2.0 29.8,4.6 33.1,3.7 36.4,2.0 39.7,7.1 43.0,8.9 46.3,11.4 49.7,15.7 53.0,13.1 56.3,9.7 59.6,12.3 62.9,10.6 66.2,6.3 69.5,10.6 72.8,14.0 76.1,15.7 79.4,16.6 82.8,20.0 86.1,20.0 89.4,23.4 92.7,24.3 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-</tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-12-15 (Deutsche Bundesbank), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-germany-approves-three-billion-military-purchases/">Germany approves three billion euros in military purchases</a></p>
