@@ -1,11 +1,12 @@
 ---
 title: "Chinese lithium miners ask Zimbabwe to delay export ban"
 date: 2026-12-12T15:14:07+03:00
-last_updated: 2026-12-12T15:14:07+03:00
+last_updated: 2026-12-16T14:43:37-05:00
+update_bump: true
 beats: ["mining"]
 regions: ["africa", "asia-pacific"]
 status: "story"
-lede: "Chinese lithium miners in Zimbabwe have asked the government to delay the January 1, 2027 ban on lithium concentrate exports, warning that processing plants will not be ready and 1.4 million tonnes of concentrate could be stranded by the end of 2027."
+lede: "Zimbabwe has agreed to discuss lithium miners' request for about nine more months to build processing plants before the concentrate export ban takes effect, with a cabinet committee to assess progress, though Mines Minister Polite Kambamura said the January 1 deadline remains in place."
 why_it_matters: "Zimbabwe is Africa's top lithium producer and the ban is its central beneficiation policy; a delay would be a significant retreat, while enforcing it on schedule risks stockpiles and lost export earnings at mines with about US$2 billion of Chinese investment."
 featured: false
 evidence_grade: "B"
@@ -22,9 +23,17 @@ sources:
     publisher: "The Times (Zimbabwe)"
     url: "https://thetimeszim.com/article/chinese-lithium-miners-ask-nine-month-delay-export-ban"
     published: "2026-12-11"
+  - title: "Zimbabwe weighs delay to lithium export ban"
+    publisher: "Mining.com"
+    url: "https://www.mining.com/zimbabwe-weighs-delay-to-lithium-export-ban/"
+    published: "2026-12-16"
 tags: []
 data_as_of: "Petition reported December 11, 2026 by Bloomberg; industry capacity figures from the Chamber of Mines survey reported by Reuters in November 2026. Bloomberg article itself not opened; reporting verified through The Times (Zimbabwe) account of the same petition."
 ---
+
+## Latest
+
+Zimbabwe has agreed to discuss the miners' request for about nine more months to finish processing plants before the ban on concentrate exports takes effect, Mines Minister Polite Kambamura told reporters in Harare, Mining.com reported on December 16. A cabinet committee will assess how far producers have progressed towards converting concentrate into lithium sulphate locally. Kambamura said the January 1 deadline remains in place. Two Chinese producers expect to finish their plants in July, more than six months after the deadline, and Zimbabwe shipped 33,807 tonnes of lithium sulphate from April to September.
 
 Chinese-owned lithium miners operating in Zimbabwe have asked the government to delay a ban on exports of lithium concentrate that is due to take effect on January 1, 2027, Bloomberg reported on December 11. The request would push the deadline back by months, with local reporting putting the ask at nine months, to October 2027. About US$2 billion of Chinese investment in Zimbabwe's lithium sector is caught in the decision, and the ministry has not yet published a formal determination on the petition.
 
