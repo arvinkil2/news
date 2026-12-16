@@ -1,12 +1,12 @@
 ---
-title: "Rescuers still cannot reach 50 miners trapped in Indian coal mine"
+title: "Death toll in Indian coal mine explosion rises to 18"
 date: 2026-12-15T04:13:20-05:00
-last_updated: 2026-12-15T21:07:57-05:00
+last_updated: 2026-12-16T01:20:52-05:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine in West Bengal rose to five on Tuesday after rescue teams found four more bodies underground, with at least 50 miners still trapped and an army team and Australian mining experts joining the rescue."
+lede: "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine in West Bengal rose to 18 on Wednesday, Eastern Coalfields said, with eight bodies recovered, 10 more located underground and about 40 miners still unaccounted for."
 why_it_matters: "The blast at a mine run for Coal India's Eastern Coalfields under a private revenue-sharing contract, and the conflicting official tolls since, put India's coal mine safety enforcement and its contractor model under direct scrutiny."
 featured: false
 evidence_grade: "B"
@@ -27,12 +27,18 @@ sources:
     publisher: "Reuters, via Newsreel"
     url: "https://newsreel.com.au/article/world/50-trapped-5-dead-after-indian-coal-mine-explosion/"
     published: "2026-12-15"
+  - title: "West Bengal coal mine explosion: Death toll rises to 18, 50 miners trapped"
+    publisher: "Reuters, via The Hindu BusinessLine"
+    url: "https://www.thehindubusinessline.com/news/national/west-bengal-coal-mine-explosion-death-toll-rises-to-18-army-and-australian-experts-join-rescue/article71820793.ece"
+    published: "2026-12-16"
 tags: []
-data_as_of: "Reuters and Associated Press reporting of December 15, 2026 from Asansol, read in full via search after the Arab News and Al Jazeera versions in the feed queue were blocked to this reader, updated with Reuters reporting of Tuesday evening, December 15, read in full via Newsreel. Toll figures conflict between officials and are reported as given. Developing item."
+data_as_of: "Reuters and Associated Press reporting of December 15, 2026 from Asansol, read in full via search after the Arab News and Al Jazeera versions in the feed queue were blocked to this reader, updated with Reuters reporting of Tuesday evening, December 15, read in full via Newsreel, and with Reuters reporting of December 16, read in full via The Hindu BusinessLine, carrying Eastern Coalfields Limited's morning press bulletin of December 16 (status as at 08:30 hrs IST). Toll figures conflict between officials and are reported as given. Developing item."
 update_bump: true
 ---
 
-Latest: the death toll rose to five late on Tuesday after a National Disaster Response Force team found four bodies inside the mine, West Bengal chief minister Suvendu Adhikari told reporters, Reuters reported. An army team will join the rescue operation, and a team of mining experts from Australia was expected to arrive in Kathmandu late on Tuesday before travelling to the site. Adhikari said the hazardous gas at the site makes the operation extremely dangerous.
+Latest: the death toll rose to 18 on Wednesday after rescuers located 10 more bodies inside the mine, Eastern Coalfields Limited said in its morning press bulletin, taking confirmed fatalities to 18, of which eight had been recovered and efforts were under way to bring the remaining 10 to the surface. Eastern Coalfields put the number underground when the blast struck at 58, leaving about 40 miners still unaccounted for. Reuters reported that officials and rescuers privately put the chances of finding survivors as bleak, with carbon monoxide levels inside the mine more than 40 times permissible limits and some rescue workers falling ill during the operation. An army team and Australian mining experts were joining the rescue on Wednesday. The explosion could become India's worst coal mine tragedy in two decades, Reuters reported.
+
+Earlier: the death toll rose to five late on Tuesday after a National Disaster Response Force team found four bodies inside the mine, West Bengal chief minister Suvendu Adhikari told reporters, Reuters reported. An army team will join the rescue operation, and a team of mining experts from Australia was expected to arrive in Kathmandu late on Tuesday before travelling to the site. Adhikari said the hazardous gas at the site makes the operation extremely dangerous.
 
 Earlier: dangerous methane and carbon dioxide levels underground were preventing rescue teams from advancing toward the trapped miners on Tuesday, Al Jazeera reported, with five rescuers injured and still no contact made with the men underground.
 
