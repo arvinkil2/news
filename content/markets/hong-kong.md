@@ -2,11 +2,11 @@
 title: "Hong Kong"
 date: "2026-12-16"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Hong Kong, refreshed every 15 minutes."
-data_as_of: "Dec 16, 1:11 PM ET"
-updated_iso: "2026-12-16T13:11:40.777489-05:00"
+data_as_of: "Dec 16, 1:22 PM ET"
+updated_iso: "2026-12-16T13:22:38.856779-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T13:11:40.777489-05:00">Dec 16, 1:11 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T13:22:38.856779-05:00">Dec 16, 1:22 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Hang Seng (index)</td><td class="num">22,126 <span class="gm-sub-inline">as of 2026-12-15, stale</span></td><td class="num"><span class="down">-0.92%</span></td><td class="num"><span class="down">-1.89%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,5.3 9.1,8.2 13.7,14.2 18.3,20.0 22.9,20.4 27.4,22.6 32.0,26.0 36.6,22.5 41.1,16.2 45.7,13.4 50.3,14.8 54.9,16.6 59.4,18.3 64.0,21.9 68.6,20.8 73.1,18.1 77.7,19.6 82.3,19.8 86.9,22.5 91.4,21.1 96.0,23.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Hong Kong (EWH)</td><td class="num">$21.1200 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.17%</span></td><td class="num"><span class="down">-7.10%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,3.7 9.1,5.3 13.7,8.1 18.3,14.1 22.9,10.9 27.4,9.7 32.0,12.3 36.6,8.8 41.1,9.6 45.7,7.7 50.3,5.4 54.9,7.2 59.4,6.4 64.0,6.9 68.6,5.4 73.1,4.5 77.7,14.2 82.3,13.8 86.9,18.8 91.4,25.5 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
