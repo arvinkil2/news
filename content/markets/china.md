@@ -2,15 +2,15 @@
 title: "China"
 date: "2026-12-16"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 16, 12:37 AM ET"
-updated_iso: "2026-12-16T00:37:23.791565-05:00"
+data_as_of: "Dec 16, 12:52 AM ET"
+updated_iso: "2026-12-16T00:52:36.585447-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T00:37:23.791565-05:00">Dec 16, 12:37 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T00:52:36.585447-05:00">Dec 16, 12:52 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Shanghai Composite (index)</td><td class="num">3,633 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="up">+0.01%</span></td><td class="num"><span class="down">-0.19%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.7 4.6,12.9 9.1,12.5 13.7,13.7 18.3,19.1 22.9,18.4 27.4,17.3 32.0,26.0 36.6,26.0 41.1,10.2 45.7,2.0 50.3,4.6 54.9,2.8 59.4,3.3 64.0,8.8 68.6,11.0 73.1,6.2 77.7,6.8 82.3,4.6 86.9,7.5 91.4,7.1 96.0,7.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Shanghai Composite (index)</td><td class="num">3,630 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.08%</span></td><td class="num"><span class="down">-0.27%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.7 4.6,12.9 9.1,12.5 13.7,13.7 18.3,19.1 22.9,18.4 27.4,17.3 32.0,26.0 36.6,26.0 41.1,10.2 45.7,2.0 50.3,4.6 54.9,2.8 59.4,3.3 64.0,8.8 68.6,11.0 73.1,6.2 77.7,6.8 82.3,4.6 86.9,7.5 91.4,7.1 96.0,7.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI China (MCHI)</td><td class="num">$46.8200 <span class="gm-sub-inline">as of 2026-12-14, stale</span></td><td class="num"><span class="down">-1.27%</span></td><td class="num"><span class="down">-0.36%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,7.1 10.1,12.0 15.2,18.1 20.2,26.0 25.3,17.8 30.3,21.3 35.4,22.8 40.4,10.4 45.5,12.3 50.5,12.6 55.6,12.9 60.6,17.7 65.7,21.6 70.7,18.3 75.8,16.2 80.8,16.7 85.9,20.9 90.9,14.9 96.0,19.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/CNY</td><td class="num">6.7097 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.47%</span></td><td class="num"><span class="down">-0.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.7 4.4,24.0 8.7,23.2 13.1,22.3 17.5,22.9 21.8,17.8 26.2,23.9 30.5,24.1 34.9,24.1 39.3,24.1 43.6,24.1 48.0,24.1 52.4,24.4 56.7,25.7 61.1,26.0 65.5,21.1 69.8,23.1 74.2,19.1 78.5,19.3 82.9,17.3 87.3,17.3 91.6,17.3 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/CNY</td><td class="num">6.7096 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.47%</span></td><td class="num"><span class="down">-0.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.7 4.4,24.0 8.7,23.1 13.1,22.3 17.5,22.9 21.8,17.8 26.2,23.9 30.5,24.1 34.9,24.1 39.3,24.1 43.6,24.1 48.0,24.1 52.4,24.4 56.7,25.7 61.1,26.0 65.5,21.1 69.8,23.0 74.2,19.1 78.5,19.3 82.9,17.2 87.3,17.2 91.6,17.2 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -19,6 +19,7 @@ updated_iso: "2026-12-16T00:37:23.791565-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-12-15 (ChinaBond), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-china-says-trump-open-more-chip-exports/">China says Trump open to more chip exports after Xi dinner</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-china-november-output-steady-retail-property-weak/">China November output steady as retail and property weaken</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-nvidia-halts-china-shipments-compliant-chips/">Nvidia halts China shipments of export-compliant AI chips</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-greer-no-china-truce-extension-expected-g20/">Greer sees no China truce extension at the G20</a></p>
@@ -26,5 +27,4 @@ updated_iso: "2026-12-16T00:37:23.791565-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-asian-coal-three-year-high-china-cold-snap/">Asian coal hits three-year high on China cold snap</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-gcl-system-integration-csrc-investigation-disclosure/">China regulator opens disclosure investigation into GCL group</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-14</span> <a href="/stories/2026-12-14-china-copper-smelters-propose-output-cuts/">China copper smelters propose joint output cuts above 10 percent</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-14</span> <a href="/stories/2026-12-14-china-removes-sindlhauser-export-control-list/">China removes German materials firm from export control list</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
