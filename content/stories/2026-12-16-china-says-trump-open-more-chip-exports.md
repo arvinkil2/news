@@ -1,12 +1,12 @@
 ---
 title: "China says Trump open to more chip exports after Xi dinner"
 date: 2026-12-16T00:40:39-05:00
-last_updated: 2026-12-16T00:40:39-05:00
+last_updated: 2026-12-16T14:04:23-05:00
 beats: ["technology"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"
 developing: true
-lede: "China's official Xinhua news agency says President Trump told President Xi Jinping at their dinner in Doral, Florida, on Tuesday evening that the United States is willing to export more chips to China, and that the two sides agreed to cooperate in the chip sector."
+lede: "China's official Xinhua news agency says President Trump told President Xi Jinping at their dinner in Doral, Florida, that the United States is willing to export more chips to China, and that Washington does not support the views and actions of Taiwan's leader, a wording Taiwan's foreign ministry on Wednesday called a deliberate distortion."
 why_it_matters: "If Washington confirms it, the remark would soften the direction of US chip export controls on China, but the Chinese readout names no chip, company, licence or timing, and no US account of the dinner had been published when the readout appeared."
 featured: false
 evidence_grade: "C"
@@ -19,6 +19,10 @@ sources:
     publisher: "Investing.com"
     url: "https://www.investing.com/news/stock-market-news/trump-says-us-willing-to-export-more-chips-to-china-xinhua-reports-5088905"
     published: "2026-12-16"
+  - title: "Chips and Taiwan: What China says Trump told Xi at their G20 dinner"
+    publisher: "NBC News, via Finwire"
+    url: "https://finwire.io/news/world-news/chips-and-taiwan-what-china-says-trump-told-xi-at-their-g20-dinner"
+    published: "2026-12-16"
   - title: "China says Trump and Xi agreed to cooperate on chips, but the details are missing"
     publisher: "Investing Live, reporting Xinhua"
     url: "https://investinglive.com/stock-market-update/china-says-trump-and-xi-agreed-to-cooperate-on-chips-but-the-details-are-missing/"
@@ -30,4 +34,4 @@ update_bump: true
 
 China's official Xinhua news agency, in its readout of the private dinner between President Trump and President Xi Jinping at Doral on Tuesday evening after the G20 summit, says the two sides agreed to cooperate in the chip sector for mutual benefit and that Trump said the United States is willing to export more chips to China. The readout names no company, chip type, volume or export rule, and it does not mention tariffs or whether the US China trade truce, which expires on January 10, will be extended.
 
-Xinhua also says Trump described US policy on Taiwan as unchanged. No US account of the dinner had been published when the Chinese readout appeared, so the chip remark rests on Beijing's summary alone until Washington confirms or qualifies it.
+On Taiwan, the fuller readout says Trump told Xi that US policy on Taiwan has not changed and that the United States does not support the views and actions of the leader of the Taiwan region, meaning President Lai Ching-te. Taiwan's foreign ministry said on Wednesday that Beijing was attempting to mislead the international community and had deliberately distorted the facts, while China's state tabloid Global Times called the wording a rare direct criticism of Lai. The United States has released no readout of its own, and the White House and the State Department did not immediately respond to requests for comment, so both the chip and Taiwan remarks rest on Beijing's summary alone until Washington confirms or qualifies them.
