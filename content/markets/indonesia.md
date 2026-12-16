@@ -2,14 +2,14 @@
 title: "Indonesia"
 date: "2026-12-16"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Indonesia, refreshed every 15 minutes."
-data_as_of: "Dec 16, 10:42 AM ET"
-updated_iso: "2026-12-16T10:42:06.209338-05:00"
+data_as_of: "Dec 16, 11:00 AM ET"
+updated_iso: "2026-12-16T11:00:11.200009-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T10:42:06.209338-05:00">Dec 16, 10:42 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T11:00:11.200009-05:00">Dec 16, 11:00 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Jakarta Composite (index)</td><td class="num">5,076 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.87%</span></td><td class="num"><span class="down">-3.55%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.3 4.4,12.3 8.7,15.7 13.1,18.9 17.5,21.8 21.8,17.6 26.2,16.1 30.5,18.7 34.9,16.0 39.3,10.3 43.6,6.9 48.0,2.0 52.4,4.5 56.7,5.8 61.1,5.9 65.5,9.1 69.8,9.4 74.2,14.8 78.5,11.8 82.9,18.9 87.3,20.3 91.6,23.3 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$9.7800 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.51%</span></td><td class="num"><span class="down">-7.12%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.8 4.6,10.8 9.1,12.1 13.7,16.2 18.3,19.6 22.9,9.6 27.4,9.8 32.0,12.0 36.6,6.5 41.1,5.3 45.7,2.0 50.3,3.4 54.9,8.4 59.4,6.9 64.0,8.8 68.6,8.4 73.1,11.4 77.7,12.1 82.3,13.7 86.9,18.6 91.4,25.0 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$9.7600 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="down">-0.71%</span></td><td class="num"><span class="down">-7.31%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.6 4.6,10.6 9.1,12.0 13.7,16.0 18.3,19.3 22.9,9.5 27.4,9.7 32.0,11.8 36.6,6.4 41.1,5.3 45.7,2.0 50.3,3.3 54.9,8.3 59.4,6.8 64.0,8.7 68.6,8.3 73.1,11.2 77.7,12.0 82.3,13.5 86.9,18.3 91.4,24.7 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/IDR</td><td class="num">18,345 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="up">+0.34%</span></td><td class="num"><span class="up">+0.18%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.5 4.4,26.0 8.7,24.1 13.1,24.8 17.5,6.5 21.8,5.6 26.2,8.7 30.5,7.7 34.9,6.9 39.3,22.7 43.6,3.7 48.0,6.7 52.4,18.4 56.7,2.3 61.1,13.4 65.5,2.8 69.8,2.8 74.2,2.8 78.5,3.3 82.9,3.0 87.3,2.2 91.6,2.0 96.0,3.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
