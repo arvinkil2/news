@@ -1,3 +1,4 @@
+---
 title: "UK inflation holds at 3.6 percent in November"
 date: 2026-12-16T03:01:53-05:00
 last_updated: 2026-12-16T03:01:53-05:00
