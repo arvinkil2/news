@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "North Korea fired several short-range ballistic missiles toward the sea off its west coast at about 4:20 p.m. local time on Wednesday, South Korea's Joint Chiefs of Staff said, a second straight week of launches by Pyongyang."
 why_it_matters: "The launches keep a testing tempo going into a late December ruling party meeting at which Pyongyang has said it will propose measures to strengthen its nuclear forces, and they came shortly after Seoul announced a Lee-Trump meeting set for Friday."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "North Korea fires short-range ballistic missiles off its west coast, Seoul says"

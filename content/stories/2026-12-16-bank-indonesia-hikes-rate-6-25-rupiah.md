@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Bank Indonesia raised its benchmark BI-Rate by 25 basis points to 6.25 percent on Wednesday, its second straight monthly increase, to strengthen the rupiah after the currency tested record lows."
 why_it_matters: "The hike, with the deposit facility rate up to 5.50 percent and the lending facility rate to 7.00 percent, shows the central bank prioritising currency stability over growth support as a hawkish Federal Reserve keeps pressure on emerging-market currencies."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "BI-Rate Naik 25 bps menjadi 6,25%: Memperkuat Stabilitas, Mendukung Pertumbuhan Ekonomi"

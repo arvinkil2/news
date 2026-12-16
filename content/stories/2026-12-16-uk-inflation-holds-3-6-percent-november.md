@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "UK consumer price inflation was 3.6 percent in the 12 months to November 2026, unchanged from October, while CPIH eased to 3.6 percent from 3.7 percent, the Office for National Statistics said on December 16."
 why_it_matters: "The reading is the last inflation print before the Bank of England's rate decision this week, and it shows headline pressure flat with services inflation unchanged at 3.7 percent, leaving the case for a move resting on easing goods and housing costs rather than a broad slowdown."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "Consumer price inflation, UK: November 2026"

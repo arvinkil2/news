@@ -8,7 +8,7 @@ status: "developing"
 developing: true
 lede: "Asian shares fell sharply on Wednesday, with MSCI's broad Asia-Pacific index down 1.9 percent to its lowest since April, as doubts about the debt-funded AI build-out met fresh signs that US interest rates may rise further."
 why_it_matters: "The selloff hit the chip supply chain hardest, with Taiwan's Taiex down about 2.4 percent at the close and Japan's Nikkei and South Korea's Kospi each down around 2 percent, while investors moved into government bonds and the dollar."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl"
