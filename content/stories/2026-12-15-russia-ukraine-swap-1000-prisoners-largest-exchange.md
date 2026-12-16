@@ -1,12 +1,12 @@
 ---
 title: "Russia and Ukraine swap 1,000 prisoners in largest exchange of war"
 date: 2026-12-15T16:42:59-05:00
-last_updated: 2026-12-15T21:45:52-05:00
+last_updated: 2026-12-16T18:24:21-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
-lede: "Russia and Ukraine exchanged 1,000 prisoners of war on December 15, 500 from each side, in the first stage of a US and UAE mediated exchange both sides describe as the largest of the nearly five year war."
-why_it_matters: "The swap is one of the few concrete outcomes of US mediated talks between Kyiv and Moscow, and the planned total of 3,404 returnees, with a second day of exchanges still to come, tests whether the channel can deliver the agreed Christmas truces next."
+lede: "Russia and Ukraine exchanged 502 more prisoners of war from each side on December 16, completing a 1,002 for 1,002 two day exchange, the Russian defence ministry said, with another 700 from each side expected before the year end."
+why_it_matters: "The completed two day swap is the largest prisoner exchange of the war and one of the few concrete outcomes of US mediated talks between Kyiv and Moscow; the remaining 700 a side tranche, due before the holidays, is the next test of that channel."
 featured: false
 evidence_grade: "B"
 sources:
@@ -22,12 +22,18 @@ sources:
     publisher: "Associated Press"
     url: "https://www.wvlt.tv/2026/12/16/russia-ukraine-each-release-500-prisoners-first-stage-swap/?outputType=amp"
     published: "2026-12-16"
+  - title: "Russia, Ukraine complete 1,002-for-1,002 prisoner swap"
+    publisher: "Xinhua, via People's Daily Online"
+    url: "https://peoplesdaily.pdnews.cn/world/er/30053789497"
+    published: "2026-12-16"
 tags: []
-data_as_of: "AAP report of December 15, 2026, incorporating Reuters, AP and DPA reporting, read in full; the 500 for 500 figures were stated by both Russia's defence ministry and President Zelenskyy. The planned 3,404 total is President Trump's figure, announced at the G20 summit in Miami; the final count is due on December 16 after the second day of exchanges. Updated with the Associated Press report of December 16, 2026, read in full, for the strike on Kyiv hours after the exchange and the US envoys' planned attendance on Wednesday."
+data_as_of: "AAP report of December 15, 2026, incorporating Reuters, AP and DPA reporting, read in full; the 500 for 500 figures were stated by both Russia's defence ministry and President Zelenskyy. The planned 3,404 total is President Trump's figure, announced at the G20 summit in Miami. Updated December 16 with the Xinhua report of the Russian defence ministry statement, read in full, for the second day figures, the Novaya Guta location and the further 700 a side expected by the year end; President Zelenskyy separately confirmed 502 Ukrainians returned on the second day, as reported by CNN and AP."
 update_bump: true
 ---
 
-Latest: a few hours after the exchange, a Russian strike on Kyiv killed five people and damaged a business centre and some vehicles, Kyiv authorities said, according to the Associated Press. President Zelenskyy urged Ukraine's partners to condemn Russian attacks on civilian targets as US envoys Steve Witkoff and Jared Kushner, joined by US special envoy for Belarus John Coale, prepared to travel to Belarus for the exchange's completion on Wednesday.
+Latest: Russia and Ukraine swapped 502 more prisoners of war from each side on Wednesday, December 16, completing a 1,002 for 1,002 exchange over two days, the Russian defence ministry said. The handover took place at the Novaya Guta checkpoint on the Belarusian Ukrainian border, attended by Russia's ambassador to Belarus, Boris Gryzlov, and US special envoys Steve Witkoff and Jared Kushner. Gryzlov said another 700 servicemen from each side are expected to be exchanged by the year end, which would complete the announced 1,702 a side total.
+
+Earlier: a few hours after the first day's exchange, a Russian strike on Kyiv killed five people and damaged a business centre and some vehicles, Kyiv authorities said, according to the Associated Press. President Zelenskyy urged Ukraine's partners to condemn Russian attacks on civilian targets as US envoys Steve Witkoff and Jared Kushner, joined by US special envoy for Belarus John Coale, prepared to travel to Belarus for the exchange's completion on Wednesday.
 
 Russia and Ukraine swapped 1,000 prisoners of war on Tuesday, both sides said, the first part of a US brokered exchange expected to be the largest in the nearly five year conflict. The swap involved 500 prisoners from each side, Russia's defence ministry said, with both the United States and the United Arab Emirates playing a mediating role.
 
