@@ -1,7 +1,7 @@
 ---
 title: "Congress overrides Trump veto, Epstein files bill becomes law"
 date: 2026-12-17T00:03:45-05:00
-last_updated: 2026-12-17T15:44:18-05:00
+last_updated: 2026-12-17T18:42:38-05:00
 beats: ["politics"]
 regions: ["north-america"]
 status: "developing"
@@ -11,6 +11,10 @@ why_it_matters: "The override, the first successful one of Trump's second term, 
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Epstein survivors sue Justice Department after Congress overrides Trump veto on files bill"
+    publisher: "The Hill"
+    url: "https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/"
+    published: "2026-12-17"
   - title: "Trump proposes 'Epstein Victims Bill of Rights' after vetoing latest bill on files"
     publisher: "The Hill"
     url: "https://thehill.com/homenews/administration/6288541-trump-epstein-victims-bill-of-rights-files-veto-override/"
@@ -52,7 +56,9 @@ data_as_of: "Senate override vote of 98 to 1 on December 17, 2026 as reported th
 update_bump: true
 ---
 
-**Latest:** The Senate completed the override on Thursday, voting 98 to 1 to overturn the veto and make the Epstein Files Transparency Act II law. Republican Senator Tommy Tuberville of Alabama was the only senator to vote no, TheWrap reported. The Senate vote came hours after the House override and makes this the first successful veto override of President Trump's second term; NPR noted the last congressional override was on January 1, 2021, for a defense authorization act late in Trump's first term. The new law strengthens compliance with the original Epstein transparency law, creates penalties for officials who knowingly conceal or withhold files, and, as TheWrap reported, bars the Justice Department from relying on privacy or executive privilege alone to keep records from the public. Before the Senate vote, Trump wrote on Truth Social that the department had already released millions of documents and threatened to veto the bill again if it were resubmitted.
+**Latest:** Epstein survivors sued the Justice Department on Thursday, minutes after the override made the second files bill law. Lara Blume McGee, represented by the Democracy Defenders Fund, sued in Washington seeking an order compelling the administration to comply with both transparency acts, alleging the department unlawfully withheld documents on Epstein's sex-trafficking crimes. In a separate class action, Danielle Bensky, Marina Lacerda and Enisa Berisha sought damages and an independent special master to oversee the releases, alleging the department failed to redact 180 victims' names from the files released since last December and exposed survivors to danger and harassment. The White House and the Justice Department have called the second measure unconstitutional and threatened their own legal challenges.
+
+The Senate completed the override on Thursday, voting 98 to 1 to overturn the veto and make the Epstein Files Transparency Act II law. Republican Senator Tommy Tuberville of Alabama was the only senator to vote no, TheWrap reported. The Senate vote came hours after the House override and makes this the first successful veto override of President Trump's second term; NPR noted the last congressional override was on January 1, 2021, for a defense authorization act late in Trump's first term. The new law strengthens compliance with the original Epstein transparency law, creates penalties for officials who knowingly conceal or withhold files, and, as TheWrap reported, bars the Justice Department from relying on privacy or executive privilege alone to keep records from the public. Before the Senate vote, Trump wrote on Truth Social that the department had already released millions of documents and threatened to veto the bill again if it were resubmitted.
 
 **Earlier:** The administration answered the House override on Thursday with a counterproposal and a litigation warning. President Trump proposed that Congress instead pass an "Epstein Victims Bill of Rights," which the White House said would expand victims' access to their records, require investigations of named individuals and organizations, strengthen penalties for human smuggling and sexual offenses, and fund continued transparency; the White House argued the vetoed bill is unconstitutional because it threatens victims' privacy and disregards executive privilege. Attorney General Todd Blanche told reporters there are parts of the statute the Justice Department will have to fight in court if the override is completed. Axios reported the Senate was scheduled to vote on the override on Thursday afternoon.
 
