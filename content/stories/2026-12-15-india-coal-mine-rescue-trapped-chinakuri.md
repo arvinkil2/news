@@ -1,12 +1,12 @@
 ---
-title: "Death toll in Indian coal mine explosion rises to 18"
+title: "Death toll in Indian coal mine explosion rises to 33"
 date: 2026-12-15T04:13:20-05:00
-last_updated: 2026-12-16T01:20:52-05:00
+last_updated: 2026-12-17T04:08:51-05:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine in West Bengal rose to 18 on Wednesday, Eastern Coalfields said, with eight bodies recovered, 10 more located underground and about 40 miners still unaccounted for."
+lede: "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine in West Bengal climbed to 33 on Thursday after 15 more bodies were located underground, Eastern Coalfields said, with at least 17 workers still trapped by the company's latest estimate."
 why_it_matters: "The blast at a mine run for Coal India's Eastern Coalfields under a private revenue-sharing contract, and the conflicting official tolls since, put India's coal mine safety enforcement and its contractor model under direct scrutiny."
 featured: false
 evidence_grade: "B"
@@ -31,12 +31,18 @@ sources:
     publisher: "Reuters, via The Hindu BusinessLine"
     url: "https://www.thehindubusinessline.com/news/national/west-bengal-coal-mine-explosion-death-toll-rises-to-18-army-and-australian-experts-join-rescue/article71820793.ece"
     published: "2026-12-16"
+  - title: "Death toll in coal mine explosion in India rises to 33 as rescuers search for more survivors"
+    publisher: "Associated Press"
+    url: "https://isp.netscape.com/pf/story/0001/20261217/caad8496470761ed5377c892d8fa0ab6"
+    published: "2026-12-17"
 tags: []
-data_as_of: "Reuters and Associated Press reporting of December 15, 2026 from Asansol, read in full via search after the Arab News and Al Jazeera versions in the feed queue were blocked to this reader, updated with Reuters reporting of Tuesday evening, December 15, read in full via Newsreel, and with Reuters reporting of December 16, read in full via The Hindu BusinessLine, carrying Eastern Coalfields Limited's morning press bulletin of December 16 (status as at 08:30 hrs IST). Toll figures conflict between officials and are reported as given. Developing item."
+data_as_of: "Reuters and Associated Press reporting of December 15, 2026 from Asansol, read in full via search after the Arab News and Al Jazeera versions in the feed queue were blocked to this reader, updated with Reuters reporting of Tuesday evening, December 15, read in full via Newsreel, and with Reuters reporting of December 16, read in full via The Hindu BusinessLine, carrying Eastern Coalfields Limited's morning press bulletin of December 16 (status as at 08:30 hrs IST), and with Associated Press reporting of December 17, read in full via Netscape after the Al Jazeera version in the feed queue was blocked to this reader. Toll figures conflict between officials and are reported as given. Developing item."
 update_bump: true
 ---
 
-Latest: the death toll rose to 18 on Wednesday after rescuers located 10 more bodies inside the mine, Eastern Coalfields Limited said in its morning press bulletin, taking confirmed fatalities to 18, of which eight had been recovered and efforts were under way to bring the remaining 10 to the surface. Eastern Coalfields put the number underground when the blast struck at 58, leaving about 40 miners still unaccounted for. Reuters reported that officials and rescuers privately put the chances of finding survivors as bleak, with carbon monoxide levels inside the mine more than 40 times permissible limits and some rescue workers falling ill during the operation. An army team and Australian mining experts were joining the rescue on Wednesday. The explosion could become India's worst coal mine tragedy in two decades, Reuters reported.
+Latest: the death toll climbed to 33 on Thursday after rescuers located 15 more bodies underground, Eastern Coalfields Limited said, though the newly located bodies, found at different depths, had yet to be brought to the surface. At least 17 workers remained trapped by the company's latest estimate, spokesman Vinayak Jamwal said, with at least 30 rescue teams, including army engineers and disaster response teams, still working underground. Crews restored ventilation up to 1.8 kilometres into the mine overnight, and Australian rescue expert Arnold Dix was assisting. Police arrested a third suspect on Thursday; seven people, including the private operator's owner, have been named as accused in the case, and survivors and families accused the operator of ignoring warnings about gas buildup and faulty ventilation before the blast, allegations officials had not responded to.
+
+Earlier: the death toll rose to 18 on Wednesday after rescuers located 10 more bodies inside the mine, Eastern Coalfields Limited said in its morning press bulletin, taking confirmed fatalities to 18, of which eight had been recovered and efforts were under way to bring the remaining 10 to the surface. Eastern Coalfields put the number underground when the blast struck at 58, leaving about 40 miners still unaccounted for. Reuters reported that officials and rescuers privately put the chances of finding survivors as bleak, with carbon monoxide levels inside the mine more than 40 times permissible limits and some rescue workers falling ill during the operation. An army team and Australian mining experts were joining the rescue on Wednesday. The explosion could become India's worst coal mine tragedy in two decades, Reuters reported.
 
 Earlier: the death toll rose to five late on Tuesday after a National Disaster Response Force team found four bodies inside the mine, West Bengal chief minister Suvendu Adhikari told reporters, Reuters reported. An army team will join the rescue operation, and a team of mining experts from Australia was expected to arrive in Kathmandu late on Tuesday before travelling to the site. Adhikari said the hazardous gas at the site makes the operation extremely dangerous.
 
