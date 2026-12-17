@@ -2,11 +2,11 @@
 title: "United States"
 date: "2026-12-17"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 17, 8:39 AM ET"
-updated_iso: "2026-12-17T08:39:39.546540-05:00"
+data_as_of: "Dec 17, 8:37 AM ET"
+updated_iso: "2026-12-17T08:37:30.359326-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T08:39:39.546540-05:00">Dec 17, 8:39 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T08:37:30.359326-05:00">Dec 17, 8:37 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">6,974 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="up">+1.17%</span></td><td class="num"><span class="down">-3.91%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.1 4.8,5.9 9.6,12.8 14.4,25.2 19.2,9.9 24.0,11.6 28.8,12.5 33.6,7.1 38.4,4.9 43.2,2.1 48.0,2.2 52.8,2.0 57.6,7.1 62.4,10.6 67.2,9.0 72.0,8.9 76.8,18.8 81.6,17.9 86.4,21.7 91.2,26.0 96.0,22.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">23,448 <span class="gm-sub-inline">as of 2026-12-16 (Nasdaq, near-real-time)</span></td><td class="num"><span class="up">+1.48%</span></td><td class="num"><span class="down">-2.56%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.2 4.8,6.1 9.6,12.1 14.4,26.0 19.2,9.8 24.0,13.7 28.8,15.4 33.6,9.4 38.4,5.5 43.2,2.0 48.0,3.2 52.8,2.3 57.6,8.7 62.4,12.7 67.2,10.5 72.0,10.1 76.8,18.1 81.6,15.3 86.4,18.4 91.2,20.6 96.0,16.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
