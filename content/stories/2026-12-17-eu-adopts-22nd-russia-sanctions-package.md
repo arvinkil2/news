@@ -1,7 +1,8 @@
 ---
 title: "EU adopts 22nd Russia sanctions package, extends measures to 2029"
 date: 2026-12-17T20:12:18+08:00
-last_updated: 2026-12-17T20:12:18+08:00
+last_updated: 2026-12-17T11:23:38-05:00
+update_bump: true
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
@@ -18,9 +19,15 @@ sources:
     publisher: "European Commission"
     url: "https://bulletin.observer/news/european-commission-says-eu-adopts-22nd-sanctions-package-against-russia"
     published: "2026-12-17"
+  - title: "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries"
+    publisher: "gCaptain"
+    url: "https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries/"
+    published: "2026-12-17"
 tags: []
-data_as_of: "Council of the EU press release of December 17, 2026, read in full; the Commission's same day statement, reporting the same package, splits the 163 listings into 82 individuals and 81 entities and puts total designations above 4,800. The Council said the legal acts have been published in the Official Journal."
+data_as_of: "Council of the EU press release of December 17, 2026, read in full; the Commission's same day statement, reporting the same package, splits the 163 listings into 82 individuals and 81 entities and puts total designations above 4,800. The Council said the legal acts have been published in the Official Journal. The three LNG carrier re-listings in Latest are reported by gCaptain on December 17, 2026, read in full; the Commission's Questions and Answers on the package (QANDA/26/2868), read in full via the browser route, does not name the vessels."
 ---
+
+**Latest:** Among the vessel listings in the package, gCaptain reported that the EU reimposed sanctions on three LNG carriers it had delisted in 2025 after their then owner, Mitsui O.S.K. Lines, assured Brussels they would no longer carry Russian gas: the Melicertes, formerly North Moon, the Neleus, formerly North Ocean, and the Aeolus, formerly North Light. The vessels changed ownership, names and flags in September 2026 into structures gCaptain linked to Novatek, and returned to Russian LNG trades; the Melicertes delivered a cargo to Belgium's Zeebrugge terminal on December 8. Under the new measures all three face an EU port access ban effective December 18, and EU operators are barred from providing them services including insurance and cargo unloading, subject to limited exceptions.
 
 The Council of the European Union adopted its 22nd package of restrictive measures against Russia on December 17, the Council said, and decided to extend the validity of its economic sanctions for 36 months, until the end of December 2029. The package introduces 163 further listings and activates the visa ban for current and former Russian combatants, under which member states will refuse short stay visas to people serving or who have served in the Russian armed forces or associated groups and contributed directly to the war through combat operations.
 
