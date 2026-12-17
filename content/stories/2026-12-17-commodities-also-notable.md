@@ -1,7 +1,7 @@
 ---
 title: "Commodities also notable: EU energy infringements, market closes"
 date: 2026-12-17T20:11:40+08:00
-last_updated: 2026-12-18T01:33:30+08:00
+last_updated: 2026-12-18T01:42:41+08:00
 beats: ["commodities"]
 regions: ["europe", "global"]
 status: "story"
@@ -24,4 +24,4 @@ data_as_of: "European Commission December infringements package, published Decem
 
 The European Commission's December infringements package included four energy related reasoned opinions. Estonia and Luxembourg were urged to fully transpose the recast Energy Efficiency Directive, and Italy and Slovakia to complete transposition of the rules improving the Union's electricity market design. Belgium, Denmark, Germany, Estonia, Greece, Italy, Latvia, Malta, Portugal and Romania were urged to fully transpose the directive on the energy performance of buildings. Cyprus was asked to complete transposition of the EU rules on the safety of offshore oil and gas operations. In each case the states have two months to respond before the Commission may refer the case to the Court of Justice of the European Union with a request to impose financial sanctions.
 
-In the market tables at midday, silver and copper led the complex. Silver futures rose 4.48 percent to $43.24 an ounce and copper rose 4.78 percent to $5.47 a pound, while gold rose 1.58 percent to $3,696.40 an ounce. Brent crude rose 1.68 percent to $87.63 a barrel, down 2.83 percent on the week, and West Texas Intermediate rose 3.63 percent to $81.18 a barrel, as the Hormuz tanker attacks and the first US crude stocks draw in six weeks lifted crude through the morning. Tanker freight eased 0.85 percent on the day in the tables and remained down 22.04 percent on the week, a measure of how volatile Hormuz shipping costs have become.
+In the market tables at midday, silver and copper led the complex. Silver futures rose 5.25 percent to $43.56 an ounce and copper rose 5.01 percent to $5.48 a pound, while gold rose 2.05 percent to $3,713.40 an ounce. Brent crude rose 1.40 percent to $87.39 a barrel, down 3.09 percent on the week, and West Texas Intermediate rose 3.11 percent to $80.78 a barrel, as the Hormuz tanker attacks and the first US crude stocks draw in six weeks lifted crude through the morning. Tanker freight was little changed on the day in the tables, down 0.03 percent, and remained down 21.40 percent on the week, a measure of how volatile Hormuz shipping costs have become.
