@@ -2,11 +2,11 @@
 title: "Netherlands"
 date: "2026-12-17"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Netherlands, refreshed every 15 minutes."
-data_as_of: "Dec 16, 7:53 PM ET"
-updated_iso: "2026-12-16T19:53:45.175256-05:00"
+data_as_of: "Dec 16, 8:15 PM ET"
+updated_iso: "2026-12-16T20:15:19.773898-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T19:53:45.175256-05:00">Dec 16, 7:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-16T20:15:19.773898-05:00">Dec 16, 8:15 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>AEX (index)</td><td class="num">1,087 <span class="gm-sub-inline">as of 2026-12-15, stale</span></td><td class="num"><span class="down">-1.44%</span></td><td class="num"><span class="down">-3.12%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,10.2 9.1,14.0 13.7,16.3 18.3,25.1 22.9,17.3 27.4,21.3 32.0,26.0 36.6,19.3 41.1,14.7 45.7,14.1 50.3,11.7 54.9,8.2 59.4,7.8 64.0,7.3 68.6,5.8 73.1,6.0 77.7,6.3 82.3,10.6 86.9,12.9 91.4,12.5 96.0,17.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Netherlands (EWN)</td><td class="num">$58.82 <span class="gm-sub-inline">as of 2026-12-15, stale</span></td><td class="num"><span class="down">-0.71%</span></td><td class="num"><span class="down">-4.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,2.6 10.1,10.6 15.2,26.0 20.2,10.5 25.3,13.6 30.3,16.6 35.4,9.6 40.4,10.7 45.5,8.9 50.5,8.4 55.6,5.3 60.6,8.3 65.7,6.5 70.7,5.7 75.8,6.8 80.8,20.7 85.9,16.9 90.9,20.4 96.0,23.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
