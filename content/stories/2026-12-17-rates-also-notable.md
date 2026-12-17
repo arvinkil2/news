@@ -1,7 +1,7 @@
 ---
 title: "Rates also notable: UK producer prices and decision day"
 date: 2026-12-17T20:08:27+08:00
-last_updated: 2026-12-17T20:08:27+08:00
+last_updated: 2026-12-17T17:44:45-05:00
 beats: ["rates"]
 regions: ["europe", "north-america"]
 status: "story"
@@ -18,6 +18,10 @@ sources:
     publisher: "Reuters"
     url: "https://www.lse.co.uk/news/bank-of-england-set-to-raise-rates-even-as-slowdown-signs-gather-i8zsasrumojltv0.html"
     published: "2026-12-17"
+  - title: "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations"
+    publisher: "Federal Reserve Board"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+    published: "2026-12-17"
   - title: "Treasury Securities Buybacks, operations data"
     publisher: "US Treasury, Fiscal Data"
     url: "https://fiscaldata.treasury.gov/datasets/treasury-securities-buybacks/"
@@ -31,3 +35,5 @@ UK producer prices. Producer input prices rose 10.0 percent in the year to Novem
 Decision day in London and Frankfurt. The Bank of England announced at 12:00 GMT on December 17 with interest rate futures pricing almost an 80 percent chance of a quarter-point rise in Bank Rate to 4.25 percent, and economists polled by Reuters mostly expecting a close 5-4 vote after November's unanimous hike. The ECB followed at 13:15 GMT, with all 73 analysts in a Reuters poll expecting a 25 basis point rise in the deposit rate to 2.75 percent, its third increase of 2026. The outcomes are covered as they are confirmed from the banks' own releases.
 
 Treasury buyback schedule. After taking the full 12.5 billion dollars in the December 16 cash management operation, covered in today's edition, the Treasury's next operation is a liquidity support buyback in the 5 year to 7 year bucket on December 17 at 1:40 p.m. Eastern, with a maximum purchase amount of 4 billion dollars and settlement on December 18. Results had not been announced at the time of writing.
+
+Fed threshold indexing. The Federal Reserve Board invited comment on a proposal to update more than 20 fixed dollar thresholds across its banking regulations to reflect changes in the economy, and to index them automatically every five years. Vice Chair for Supervision Michelle W. Bowman said small and regional banks have over time become subject to requirements designed for larger banks. Comments are due 60 days after the proposal publishes in the Federal Register.
