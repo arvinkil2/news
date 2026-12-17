@@ -2,14 +2,14 @@
 title: "United Arab Emirates"
 date: "2026-12-17"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Arab Emirates, refreshed every 15 minutes."
-data_as_of: "Dec 17, 3:42 PM ET"
-updated_iso: "2026-12-17T15:42:55.550967-05:00"
+data_as_of: "Dec 17, 3:54 PM ET"
+updated_iso: "2026-12-17T15:54:15.172260-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T15:42:55.550967-05:00">Dec 17, 3:42 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T15:54:15.172260-05:00">Dec 17, 3:54 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>iShares MSCI UAE (UAE)</td><td class="num">$23.2700 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+0.37%</span></td><td class="num"><span class="up">+2.08%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,23.0 4.6,22.2 9.1,25.2 13.7,26.0 18.3,20.9 22.9,17.9 27.4,13.8 32.0,12.5 36.6,8.1 41.1,7.3 45.7,5.8 50.3,4.7 54.9,6.3 59.4,4.8 64.0,5.2 68.6,4.0 73.1,6.6 77.7,3.7 82.3,2.3 86.9,4.8 91.4,2.8 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/AED</td><td class="num">3.6730 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="down">-0.04%</span></td><td class="num"><span class="down">-0.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,26.0 8.7,26.0 13.1,3.6 17.5,26.0 21.8,26.0 26.2,26.0 30.5,26.0 34.9,26.0 39.3,26.0 43.6,26.0 48.0,26.0 52.4,3.6 56.7,3.6 61.1,26.0 65.5,26.0 69.8,26.0 74.2,26.0 78.5,26.0 82.9,26.0 87.3,26.0 91.6,26.0 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI UAE (UAE)</td><td class="num">$23.2200 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+0.13%</span></td><td class="num"><span class="up">+1.84%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.1 4.8,25.2 9.6,26.0 14.4,20.9 19.2,17.8 24.0,13.7 28.8,12.4 33.6,7.9 38.4,7.0 43.2,5.6 48.0,4.5 52.8,6.0 57.6,4.6 62.4,5.0 67.2,3.7 72.0,6.3 76.8,3.4 81.6,2.0 86.4,4.6 91.2,2.5 96.0,2.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/AED</td><td class="num">3.6726 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="down">-0.03%</span></td><td class="num"><span class="down">-0.03%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,26.0 8.7,26.0 13.1,2.0 17.5,26.0 21.8,26.0 26.2,26.0 30.5,26.0 34.9,26.0 39.3,26.0 43.6,26.0 48.0,26.0 52.4,2.0 56.7,2.0 61.1,26.0 65.5,26.0 69.8,26.0 74.2,26.0 78.5,26.0 82.9,26.0 87.3,26.0 91.6,26.0 96.0,7.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
