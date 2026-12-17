@@ -1,7 +1,7 @@
 ---
 title: "Lecornu government survives two more no-confidence votes"
 date: 2026-12-16T07:29:00-05:00
-last_updated: 2026-12-16T07:29:00-05:00
+last_updated: 2026-12-17T20:12:18+08:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
@@ -15,6 +15,14 @@ sources:
     publisher: "Xinhua"
     url: "http://www.chinaview.cn/20261216/df48240f93554bb7932bf2b0f613ff23/c.html"
     published: "2026-12-16"
+  - title: "French PM rams budget bill through parliament after surviving no-confidence votes"
+    publisher: "Reuters"
+    url: "https://cpanel.mwcradio.com/news/articles/2026/dec/16/french-government-survives-no-confidence-votes/1563114/?refer-section=world"
+    published: "2026-12-16"
+  - title: "French gov't survives new round of no-confidence votes over state budget"
+    publisher: "Xinhua"
+    url: "http://en.ce.cn/main/latest/202612/t20261217_3333263.shtml"
+    published: "2026-12-17"
   - title: "French Premier Survives No-Confidence Vote in Budget Win"
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/articles/2026-12-16/french-premier-survives-no-confidence-vote-in-budget-win"
@@ -27,3 +35,5 @@ update_bump: true
 French Prime Minister Sebastien Lecornu's government on Wednesday survived two no-confidence motions over its handling of the 2027 social security budget. According to the National Assembly, the motion submitted by La France Insoumise deputies received 145 votes, while the second motion, tabled by Socialist Party deputies, secured 169 votes, both short of the 288 votes required for passage.
 
 The motions accused the government of invoking Article 49.3 of the French Constitution to push part of the 2027 social security budget bill through the National Assembly without a vote. With the motions rejected, the government can invoke Article 49.3 one final time to secure adoption of the social security budget in its entirety, a step also expected to trigger further no-confidence motions, and the Assembly is separately scheduled to vote on two more motions over the government's handling of the 2027 state budget.
+
+**Update, December 17:** Later on Wednesday, Lecornu used Article 49.3 to force the final stage of the 2027 state budget bill through the lower house without a vote, after his government survived a further series of no confidence votes the same day, Reuters reported. Xinhua, citing the National Assembly, reported that two motions over the state budget drew 134 and 167 votes, again short of the 288 needed. Reuters noted that France lowered its growth outlook last week, so the government needs additional savings to cut the deficit from a projected 5.4 per cent of economic output this year to 5.0 per cent in 2027. Final adoption of both budgets is expected on December 18, with Constitutional Council review to follow before promulgation.
