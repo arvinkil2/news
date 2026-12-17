@@ -1,7 +1,7 @@
 ---
 title: "PJM states file FERC complaint over grid operator governance"
 date: 2026-12-17T14:22:18-05:00
-last_updated: 2026-12-17T14:22:18-05:00
+last_updated: 2026-12-17T15:23:04-05:00
 beats: ["infra-deals"]
 regions: ["north-america"]
 status: "developing"
@@ -15,14 +15,24 @@ sources:
     publisher: "PJM States (via New Jersey Attorney General)"
     url: "https://www.njoag.gov/wp-content/uploads/2026/12/2026-1216_Governance-Complaint.pdf"
     published: "2026-12-16"
+  - title: "We Are at a Reliability Crossroads"
+    publisher: "PJM Interconnection (Inside Lines)"
+    url: "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
+    published: "2026-12-16"
+  - title: "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand"
+    publisher: "The Register"
+    url: "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437"
+    published: "2026-12-17"
   - title: "States file FERC complaint over PJM governance, citing permitting reform law"
     publisher: "Utility Dive"
     url: "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/"
     published: "2026-12-17"
 tags: []
-data_as_of: "Complaint of the PJM States, dated December 16, 2026 and hosted by the New Jersey Attorney General, read in full in this run; reaction and PJM's capacity market roadmap as reported by Utility Dive on December 17, 2026, read in full in this run."
+data_as_of: "Complaint of the PJM States, dated December 16, 2026 and hosted by the New Jersey Attorney General, read in full in an earlier run; PJM's own reliability statement by Mike Bryson, dated December 16, 2026 on PJM Inside Lines, and The Register's December 17, 2026 report of it, both read in full in this run; reaction and PJM's capacity market roadmap as reported by Utility Dive on December 17, 2026."
 update_bump: true
 ---
+
+**Latest:** PJM itself has warned that the region must prepare for the possibility of temporary, controlled customer outages, with the risk emerging as early as summer 2027 in the most constrained areas, including parts of Maryland, Washington, D.C. and Northern Virginia. In a December 16 statement, senior vice president of operations Mike Bryson said demand from data centers and other large users is growing while generation and transmission are not being built fast enough, and that PJM needs standing authority, with certainty, to curtail new large electricity users or direct them to backup power before residential outages become imminent. The Register reported that PJM's earlier Interim Resource Adequacy Service proposal to FERC for that curtailment right was rejected and that PJM plans to refile in 2027.
 
 The governors and regulators of all 13 PJM states, the District of Columbia and the Organization of PJM States have filed a complaint at the Federal Energy Regulatory Commission arguing that PJM Interconnection's operating agreement is no longer just and reasonable. The complaint says financially interested members exert undue influence over the board's composition and over the stakeholder process, while states have no meaningful mechanism to counterbalance member veto control, causing years-long delays to reforms and cost impacts of tens to hundreds of millions of dollars for each set of reforms delayed.
 
