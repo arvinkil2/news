@@ -1,0 +1,29 @@
+---
+title: "EU postpones budget and Ukraine loan decisions to January 21"
+date: 2026-12-16T19:21:56-05:00
+last_updated: 2026-12-16T19:21:56-05:00
+beats: ["politics"]
+regions: ["europe"]
+status: "developing"
+developing: true
+lede: "European Council President António Costa has called an extraordinary summit for January 21 after EU leaders postponed agreement on the bloc's next seven year budget and a €45 billion loan for Ukraine at Spain's request."
+why_it_matters: "The delay pushes two of the EU's largest financial decisions into January, including the loan Kyiv needs to cover its 2027 financing needs, though Commission President Ursula von der Leyen called the four week delay manageable."
+featured: false
+evidence_grade: "B"
+sources:
+  - title: "Costa cites the EU leaders on January 21 to negotiate the budget for seven years"
+    publisher: "Demócrata"
+    url: "https://www.democrata.es/en/international/costa-cites-the-eu-leaders-on-january-21-to-negotiate-the-budget-for-seven-years/"
+    published: "2026-12-17"
+  - title: "EU leaders show support for Zelenskiy after Trump's G20 criticism"
+    publisher: "Reuters, via 104.9 The Wolf"
+    url: "https://www.1049thewolf.com/2026/12/16/eu-leaders-show-support-for-zelenskiy-after-trumps-g20-criticism/"
+    published: "2026-12-16"
+tags: []
+data_as_of: "Demócrata report of the post-summit press conference in Brussels, December 16, 2026, read in full; Reuters, December 16, 2026, for the summit statement on Ukraine. The European Commission's own post-summit statement (statement_26_2865) rendered only its page header to this reader, so the figures and quotes here come from the second-route reporting of the same press conference. Developing item."
+update_bump: true
+---
+
+EU leaders postponed agreement on the bloc's next seven year budget, the Multiannual Financial Framework, and on a new €45 billion loan that Ukraine needs to cover its financial needs in 2027, after a summit in Brussels that lasted barely an hour. European Council President António Costa said the decision was postponed at Spain's request, pending formation of a new Spanish government, and that he has convened an extraordinary European Council for January 21 to close both items. Commission President Ursula von der Leyen said the delay is four weeks and manageable.
+
+In their summit statement, the leaders restated firm and unwavering backing for Kyiv and pledged to continue comprehensive political, financial, economic, humanitarian, military and diplomatic support to Ukraine. Costa said no one wanted peace more than the Ukrainian people and that the only reason peace had not been achieved was that Russia continued to pursue war, pushing back on President Trump's criticism of President Zelenskiy at the G20 gathering in Florida.
