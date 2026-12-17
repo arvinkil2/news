@@ -1,7 +1,7 @@
 ---
 title: "Russia and Ukraine swap 1,000 prisoners in largest exchange of war"
 date: 2026-12-15T16:42:59-05:00
-last_updated: 2026-12-16T18:24:21-05:00
+last_updated: 2026-12-16T21:23:23-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
@@ -26,12 +26,18 @@ sources:
     publisher: "Xinhua, via People's Daily Online"
     url: "https://peoplesdaily.pdnews.cn/world/er/30053789497"
     published: "2026-12-16"
+  - title: "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war"
+    publisher: "The Hill"
+    url: "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/"
+    published: "2026-12-16"
 tags: []
-data_as_of: "AAP report of December 15, 2026, incorporating Reuters, AP and DPA reporting, read in full; the 500 for 500 figures were stated by both Russia's defence ministry and President Zelenskyy. The planned 3,404 total is President Trump's figure, announced at the G20 summit in Miami. Updated December 16 with the Xinhua report of the Russian defence ministry statement, read in full, for the second day figures, the Novaya Guta location and the further 700 a side expected by the year end; President Zelenskyy separately confirmed 502 Ukrainians returned on the second day, as reported by CNN and AP."
+data_as_of: "AAP report of December 15, 2026, incorporating Reuters, AP and DPA reporting, read in full; the 500 for 500 figures were stated by both Russia's defence ministry and President Zelenskyy. The planned 3,404 total is President Trump's figure, announced at the G20 summit in Miami. Updated December 16 with the Xinhua report of the Russian defence ministry statement, read in full, for the second day figures, the Novaya Guta location and the further 700 a side expected by the year end; President Zelenskyy separately confirmed 502 Ukrainians returned on the second day, as reported by CNN and AP. Updated late December 16 with The Hill report, read in full via the browser route, of President Trump's Truth Social post thanking Presidents Putin and Zelenskyy and envoys Witkoff and Kushner, stating 2,004 prisoners returned over two days and a further 1,400 to follow before the year end."
 update_bump: true
 ---
 
-Latest: Russia and Ukraine swapped 502 more prisoners of war from each side on Wednesday, December 16, completing a 1,002 for 1,002 exchange over two days, the Russian defence ministry said. The handover took place at the Novaya Guta checkpoint on the Belarusian Ukrainian border, attended by Russia's ambassador to Belarus, Boris Gryzlov, and US special envoys Steve Witkoff and Jared Kushner. Gryzlov said another 700 servicemen from each side are expected to be exchanged by the year end, which would complete the announced 1,702 a side total.
+Latest: President Trump on Wednesday thanked Russian President Vladimir Putin, Ukrainian President Volodymyr Zelenskyy and special envoys Steve Witkoff and Jared Kushner for the exchange, saying in a Truth Social post that 2,004 prisoners of war had returned home over the previous two days and that another 1,400 were to follow before the end of the year. He said Witkoff and Kushner were present that day on his behalf to witness the reunions.
+
+Earlier on December 16: Russia and Ukraine swapped 502 more prisoners of war from each side on Wednesday, December 16, completing a 1,002 for 1,002 exchange over two days, the Russian defence ministry said. The handover took place at the Novaya Guta checkpoint on the Belarusian Ukrainian border, attended by Russia's ambassador to Belarus, Boris Gryzlov, and US special envoys Steve Witkoff and Jared Kushner. Gryzlov said another 700 servicemen from each side are expected to be exchanged by the year end, which would complete the announced 1,702 a side total.
 
 Earlier: a few hours after the first day's exchange, a Russian strike on Kyiv killed five people and damaged a business centre and some vehicles, Kyiv authorities said, according to the Associated Press. President Zelenskyy urged Ukraine's partners to condemn Russian attacks on civilian targets as US envoys Steve Witkoff and Jared Kushner, joined by US special envoy for Belarus John Coale, prepared to travel to Belarus for the exchange's completion on Wednesday.
 
