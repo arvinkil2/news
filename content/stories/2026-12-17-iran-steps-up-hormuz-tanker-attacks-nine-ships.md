@@ -1,13 +1,13 @@
 ---
-title: "Iran steps up Hormuz tanker attacks, nine ships hit in four days"
+title: "Iran hits at least eight tankers in a day, most since war began"
 date: 2026-12-17T00:44:05-05:00
-last_updated: 2026-12-17T00:44:05-05:00
+last_updated: 2026-12-17T12:44:18-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "developing"
 developing: true
-lede: "Iran has attacked at least nine vessels in and around the Strait of Hormuz over four days, the Financial Times reported, widening its strikes to the ship-to-ship transfer operations that have kept Gulf crude moving, and Brent crude closed 3.6 percent higher at $86.18 a barrel on December 16."
-why_it_matters: "The attacks are now aimed at the workaround itself: the shuttle transfers outside the strait that restored Middle East crude exports to near prewar levels, which is the flow that has kept oil prices contained despite the war."
+lede: "Iran hit at least eight oil tankers across the Middle East in 24 hours, Reuters reported on December 17, the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, with six of the eight carrying crude oil."
+why_it_matters: "The single-day count marks an escalation from the nine ships hit over the previous four days combined, and the strikes are aimed at the Omani-side channels and ship-to-ship transfers Gulf producers have used to keep crude moving around the US oil blockade on Iran."
 featured: false
 evidence_grade: "B"
 sources:
@@ -15,14 +15,20 @@ sources:
     publisher: "Seoul Economic Daily"
     url: "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
     published: "2026-12-17"
+  - title: "Iran Hits at Least Eight Oil Tankers in a Day"
+    publisher: "Reuters (via gCaptain)"
+    url: "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+    published: "2026-12-17"
   - title: "Iran Broadens Tanker Attacks But Oil Flows Holding"
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video"
     published: "2026-12-17"
 tags: []
-data_as_of: "Seoul Economic Daily report of December 17, 2026, read in full, reporting the Financial Times count of at least nine vessels attacked from December 13 to 16, Reuters reporting on the widening geography of the strikes, and Kpler export data; the Revolutionary Guards' statement is Iran's own claim and is reported as such. Developing item."
+data_as_of: "Reuters report of December 17, 2026, read in full via gCaptain, citing maritime security sources tracking the attacks directly for the count of at least eight tankers hit in 24 hours; earlier Seoul Economic Daily and Bloomberg reporting for the December 13 to 16 attacks and prices. Iranian officials had not responded to a Reuters request for comment. Developing item."
 update_bump: true
 ---
+
+**Latest:** Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, Reuters reported on Thursday, the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, according to maritime security sources tracking the attacks. Six of the eight tankers were carrying crude oil. Drone attacks hit two tankers near Iraq's Basra port, setting one ablaze and prompting the evacuation of both crews, and at least two tankers were damaged near the ship-to-ship transfer area off Fujairah in the Gulf of Oman. A further tanker was struck by an unknown projectile early on Thursday while trying to cross the Strait of Hormuz, the British navy-affiliated agency UKMTO said. Iranian officials did not immediately respond to a request for comment.
 
 Iran has intensified its campaign against shipping in and around the Strait of Hormuz, with at least nine vessels, including oil tankers, attacked over the four days from December 13 to 16, according to the Financial Times as reported by the Seoul Economic Daily. Two tankers were struck in succession on December 16 alone, in the strait and off Fujairah in the United Arab Emirates. Iran's Revolutionary Guards said explosions and fires had broken out on four tankers inside the strait and claimed the start of a new phase of surveillance and control over the waterway; that claim is Tehran's own account and has not been independently confirmed in full.
 
