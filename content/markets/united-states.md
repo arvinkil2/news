@@ -2,11 +2,11 @@
 title: "United States"
 date: "2026-12-17"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 17, 5:57 AM ET"
-updated_iso: "2026-12-17T05:57:27.042002-05:00"
+data_as_of: "Dec 17, 8:39 AM ET"
+updated_iso: "2026-12-17T08:39:39.546540-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T05:57:27.042002-05:00">Dec 17, 5:57 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T08:39:39.546540-05:00">Dec 17, 8:39 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">6,974 <span class="gm-sub-inline">as of 2026-12-16</span></td><td class="num"><span class="up">+1.17%</span></td><td class="num"><span class="down">-3.91%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.1 4.8,5.9 9.6,12.8 14.4,25.2 19.2,9.9 24.0,11.6 28.8,12.5 33.6,7.1 38.4,4.9 43.2,2.1 48.0,2.2 52.8,2.0 57.6,7.1 62.4,10.6 67.2,9.0 72.0,8.9 76.8,18.8 81.6,17.9 86.4,21.7 91.2,26.0 96.0,22.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">23,448 <span class="gm-sub-inline">as of 2026-12-16 (Nasdaq, near-real-time)</span></td><td class="num"><span class="up">+1.48%</span></td><td class="num"><span class="down">-2.56%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.2 4.8,6.1 9.6,12.1 14.4,26.0 19.2,9.8 24.0,13.7 28.8,15.4 33.6,9.4 38.4,5.5 43.2,2.0 48.0,3.2 52.8,2.3 57.6,8.7 62.4,12.7 67.2,10.5 72.0,10.1 76.8,18.1 81.6,15.3 86.4,18.4 91.2,20.6 96.0,16.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -20,12 +20,12 @@ updated_iso: "2026-12-17T05:57:27.042002-05:00"
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-us-retail-sales-flat-november-gasoline/">US retail sales flat in November as gasoline falls</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-us-yields-bear-steepen-10-year-4-89/">US yields bear-steepen as 10-year climbs to 4.89 percent</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-american-industrial-partners-closes-8-billion-ninth-fund/">American Industrial Partners closes ninth fund at $8 billion</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-us-crude-stocks-draw-first-six-weeks/">US crude stocks draw for first time in six weeks</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-politics-also-notable/">Politics also notable: US aircraft readiness falls, GAO finds</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-merck-lipfendra-rosuvastatin-phase3-combination/">Merck Lipfendra plus rosuvastatin beats either drug alone</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-us-talks-gulf-oil-states-sanctioned-tankers/">US talks to Gulf oil states on unlocking sanctioned tankers</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-commodities-also-notable/">Commodities also notable: Vilnius heating loan, tanker wind grant</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-infra-deals-also-notable/">Also notable: Vilnius heating loan and record real estate fund</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-volkswagen-board-approves-audi-georgia-plant/">Volkswagen board approves Audi&#x27;s first US plant in Georgia</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-us-producer-prices-fall-november/">US producer prices fall 0.1 percent in November</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-apple-micron-8-5-billion-memory-deal/">Apple signs $8.5 billion Micron deal for American-made memory</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-ustr-calls-member-driven-wto-reform-geneva/">United States calls for a more member-driven WTO in Geneva</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-jpmorgan-bofa-finance-new-york-chip-plants/">JPMorgan and Bank of America to help finance New York chip plants</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
