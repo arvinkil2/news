@@ -2,11 +2,11 @@
 title: "Singapore"
 date: "2026-12-17"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Singapore, refreshed every 15 minutes."
-data_as_of: "Dec 17, 12:27 PM ET"
-updated_iso: "2026-12-17T12:27:23.250809-05:00"
+data_as_of: "Dec 17, 12:45 PM ET"
+updated_iso: "2026-12-17T12:45:28.584603-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T12:27:23.250809-05:00">Dec 17, 12:27 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T12:45:28.584603-05:00">Dec 17, 12:45 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Straits Times (index)</td><td class="num">4,755 <span class="gm-sub-inline">as of 2026-12-16, stale</span></td><td class="num"><span class="down">-0.10%</span></td><td class="num"><span class="down">-3.09%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,5.7 9.1,4.0 13.7,11.1 18.3,12.5 22.9,12.2 27.4,14.1 32.0,11.9 36.6,9.7 41.1,10.2 45.7,9.5 50.3,11.2 54.9,8.4 59.4,8.8 64.0,13.3 68.6,13.4 73.1,15.7 77.7,15.5 82.3,24.5 86.9,21.5 91.4,25.7 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Singapore (EWS)</td><td class="num">$26.5800 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+0.40%</span></td><td class="num"><span class="down">-3.75%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,5.0 9.1,7.4 13.7,13.7 18.3,8.2 22.9,10.8 27.4,11.1 32.0,7.4 36.6,8.7 41.1,7.8 45.7,8.2 50.3,7.7 54.9,9.0 59.4,12.3 64.0,11.8 68.6,10.3 73.1,15.4 77.7,17.8 82.3,17.9 86.9,26.0 91.4,25.3 96.0,24.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
