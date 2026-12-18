@@ -2,15 +2,15 @@
 title: "France"
 date: "2026-12-18"
 lede: "Benchmark index, country ETF, currency and sovereign yields for France, refreshed every 15 minutes."
-data_as_of: "Dec 18, 2:57 AM ET"
-updated_iso: "2026-12-18T02:57:26.362191-05:00"
+data_as_of: "Dec 18, 3:01 AM ET"
+updated_iso: "2026-12-18T03:01:14.934660-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T02:57:26.362191-05:00">Dec 18, 2:57 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T03:01:14.934660-05:00">Dec 18, 3:01 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>CAC 40 (index)</td><td class="num">8,074 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+0.77%</span></td><td class="num"><span class="down">-2.26%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.5 4.4,14.3 8.7,17.8 13.1,26.0 17.5,19.7 21.8,20.0 26.2,23.2 30.5,16.3 34.9,13.8 39.3,14.1 43.6,10.5 48.0,2.9 52.4,2.5 56.7,3.5 61.1,3.6 65.5,5.5 69.8,2.0 74.2,8.2 78.5,9.8 82.9,10.6 87.3,15.5 91.6,21.4 96.0,18.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>CAC 40 (index)</td><td class="num">8,074 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+0.77%</span></td><td class="num"><span class="down">-2.26%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.3 4.6,17.8 9.1,26.0 13.7,19.7 18.3,20.0 22.9,23.2 27.4,16.3 32.0,13.8 36.6,14.1 41.1,10.5 45.7,2.9 50.3,2.5 54.9,3.5 59.4,3.6 64.0,5.5 68.6,2.0 73.1,8.2 77.7,9.8 82.3,10.6 86.9,15.5 91.4,21.4 96.0,18.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI France (EWQ)</td><td class="num">$40.9300 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+0.84%</span></td><td class="num"><span class="down">-2.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.9 4.8,14.9 9.6,23.5 14.4,16.8 19.2,13.7 24.0,12.4 28.8,10.6 33.6,11.5 38.4,10.2 43.2,4.5 48.0,4.5 52.8,5.3 57.6,2.4 62.4,3.9 67.2,2.0 72.0,14.0 76.8,13.6 81.6,15.8 86.4,22.6 91.2,26.0 96.0,23.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0727 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.52%</span></td><td class="num"><span class="down">-0.32%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,3.6 8.7,3.7 13.1,3.6 17.5,8.4 21.8,4.3 26.2,3.7 30.5,3.6 34.9,6.5 39.3,10.2 43.6,12.1 48.0,13.1 52.4,15.5 56.7,14.8 61.1,11.1 65.5,11.5 69.8,9.6 74.2,19.3 78.5,17.6 82.9,20.7 87.3,19.4 91.6,26.0 96.0,21.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0723 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.48%</span></td><td class="num"><span class="down">-0.36%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,3.6 8.7,3.7 13.1,3.6 17.5,8.4 21.8,4.3 26.2,3.7 30.5,3.6 34.9,6.5 39.3,10.2 43.6,12.1 48.0,13.1 52.4,15.5 56.7,14.8 61.1,11.1 65.5,11.5 69.8,9.6 74.2,19.3 78.5,17.6 82.9,20.7 87.3,19.4 91.6,26.0 96.0,22.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>

@@ -2,11 +2,11 @@
 title: "Saudi Arabia"
 date: "2026-12-18"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 18, 2:57 AM ET"
-updated_iso: "2026-12-18T02:57:26.362191-05:00"
+data_as_of: "Dec 18, 3:01 AM ET"
+updated_iso: "2026-12-18T03:01:14.934660-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T02:57:26.362191-05:00">Dec 18, 2:57 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T03:01:14.934660-05:00">Dec 18, 3:01 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.9200 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+1.31%</span></td><td class="num"><span class="down">-3.44%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.9 4.8,8.6 9.6,10.6 14.4,10.7 19.2,12.0 24.0,11.0 28.8,11.2 33.6,5.5 38.4,4.6 43.2,2.7 48.0,2.0 52.8,3.1 57.6,4.3 62.4,4.7 67.2,6.4 72.0,8.8 76.8,8.4 81.6,13.5 86.4,25.1 91.2,26.0 96.0,21.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.7513 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="down">-2.84%</span></td><td class="num"><span class="down">-3.20%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.1 4.4,24.1 8.7,23.6 13.1,23.7 17.5,25.2 21.8,24.0 26.2,23.8 30.5,23.9 34.9,21.9 39.3,21.8 43.6,21.9 48.0,22.4 52.4,23.0 56.7,26.0 61.1,24.7 65.5,23.6 69.8,23.4 74.2,23.5 78.5,21.7 82.9,21.6 87.3,21.9 91.6,21.1 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
