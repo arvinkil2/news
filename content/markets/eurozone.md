@@ -2,11 +2,11 @@
 title: "Eurozone"
 date: "2026-12-18"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Eurozone, refreshed every 15 minutes."
-data_as_of: "Dec 17, 9:57 PM ET"
-updated_iso: "2026-12-17T21:57:10.423557-05:00"
+data_as_of: "Dec 17, 10:02 PM ET"
+updated_iso: "2026-12-17T22:02:54.536909-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T21:57:10.423557-05:00">Dec 17, 9:57 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T22:02:54.536909-05:00">Dec 17, 10:02 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>EURO STOXX 50 (index)</td><td class="num">6,051 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+1.72%</span></td><td class="num"><span class="down">-1.14%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.7 4.4,6.9 8.7,9.9 13.1,22.5 17.5,12.8 21.8,18.0 26.2,26.0 30.5,17.2 34.9,11.7 39.3,11.5 43.6,8.1 48.0,2.8 52.4,2.0 56.7,3.4 61.1,4.4 65.5,5.5 69.8,2.8 74.2,9.4 78.5,12.7 82.9,12.7 87.3,17.6 91.6,22.0 96.0,14.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>SPDR EURO STOXX 50 (FEZ)</td><td class="num">$62.01 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+1.77%</span></td><td class="num"><span class="down">-0.27%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.5 4.8,10.8 9.6,22.9 14.4,11.6 19.2,11.6 24.0,13.6 28.8,8.0 33.6,10.2 38.4,8.6 43.2,4.6 48.0,4.5 52.8,6.9 57.6,3.2 62.4,3.6 67.2,2.0 72.0,17.6 76.8,17.2 81.6,20.9 86.4,24.5 91.2,26.0 96.0,18.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
