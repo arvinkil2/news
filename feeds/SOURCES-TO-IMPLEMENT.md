@@ -303,3 +303,4 @@ the implemented table with the route and date.
 - Release-listing URL: https://www.icc-cpi.int/news
 - Logged: 2026-12-17
 - Status: not implemented
+- Department of Statistics Malaysia (DOSM), Malaysia — publishes monthly external trade statistics (exports, imports, balance by commodity and destination, jointly released with MITI), consumer prices and national accounts. Release listing: https://www.dosm.gov.my/ Added 2026-12-18. Status: not implemented. Encountered 2026-12-18 when the November 2026 external trade release (exports up 75.4 percent year on year to RM236.9 billion, surplus RM42.0 billion) reached the queue via Bloomberg; DOSM's own release was not in the queue and the figures were read via Bernama copy of the DOSM statement carried by Malay Mail, corroborated by Reuters poll comparisons.
