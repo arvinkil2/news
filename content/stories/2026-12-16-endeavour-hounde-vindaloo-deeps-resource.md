@@ -1,7 +1,7 @@
 ---
 title: "Endeavour lifts Houndé gold resources by half on Vindaloo Deeps"
-date: 2026-12-16T20:06:28+08:00
-last_updated: 2026-12-16T20:06:28+08:00
+date: 2026-12-16T07:06:28-05:00
+last_updated: 2026-12-16T07:06:28-05:00
 beats: ["mining"]
 regions: ["africa"]
 status: "story"

@@ -1,7 +1,7 @@
 ---
 title: "Cognition buys Zellic in second cyber deal"
-date: 2026-12-17T20:10:30+08:00
-last_updated: 2026-12-17T20:10:30+08:00
+date: 2026-12-17T07:10:30-05:00
+last_updated: 2026-12-17T07:10:30-05:00
 beats: ["technology"]
 regions: ["north-america"]
 status: "story"

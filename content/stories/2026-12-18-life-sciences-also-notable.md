@@ -1,7 +1,7 @@
 ---
 title: "Also notable in life sciences: Zealand pause and Beam payment"
-date: 2026-12-18T20:08:10+08:00
-last_updated: 2026-12-18T20:08:10+08:00
+date: 2026-12-18T07:08:10-05:00
+last_updated: 2026-12-18T07:08:10-05:00
 beats: ["life-sciences"]
 regions: ["north-america", "europe"]
 status: "story"

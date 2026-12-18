@@ -1,7 +1,7 @@
 ---
 title: "Commission disburses €2.9 billion to Ukraine, signs defence pact"
 date: 2026-12-17T10:13:32-05:00
-last_updated: 2026-12-18T20:08:25+08:00
+last_updated: 2026-12-18T07:08:25-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"

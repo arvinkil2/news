@@ -1,7 +1,7 @@
 ---
 title: "Sun Hung Kai consortium wins HK$3.3 billion Kai Tak tender"
-date: 2026-12-16T20:06:17+08:00
-last_updated: 2026-12-16T20:06:17+08:00
+date: 2026-12-16T07:06:17-05:00
+last_updated: 2026-12-16T07:06:17-05:00
 beats: ["infra-deals"]
 regions: ["asia-pacific"]
 status: "story"

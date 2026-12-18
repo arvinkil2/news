@@ -1,7 +1,7 @@
 ---
 title: "Morgan Stanley commits up to $600 million to Colovore data centers"
 date: 2026-12-18T05:42:34-05:00
-last_updated: 2026-12-18T20:08:20+08:00
+last_updated: 2026-12-18T07:08:20-05:00
 beats: ["infra-deals"]
 regions: ["north-america"]
 status: "story"

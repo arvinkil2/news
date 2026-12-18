@@ -1,7 +1,7 @@
 ---
 title: "USA Rare Earth risks $1.6 billion federal backing after equity raise"
-date: 2026-12-16T20:06:28+08:00
-last_updated: 2026-12-16T20:06:28+08:00
+date: 2026-12-16T07:06:28-05:00
+last_updated: 2026-12-16T07:06:28-05:00
 beats: ["mining"]
 regions: ["north-america", "latin-america", "europe"]
 status: "story"

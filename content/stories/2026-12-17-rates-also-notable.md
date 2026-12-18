@@ -1,6 +1,6 @@
 ---
 title: "Rates also notable: UK producer prices and decision day"
-date: 2026-12-17T20:08:27+08:00
+date: 2026-12-17T07:08:27-05:00
 last_updated: 2026-12-17T17:44:45-05:00
 beats: ["rates"]
 regions: ["europe", "north-america"]

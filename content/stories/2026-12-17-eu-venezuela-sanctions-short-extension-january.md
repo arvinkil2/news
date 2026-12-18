@@ -1,7 +1,7 @@
 ---
 title: "EU envoys agree short Venezuela sanctions extension to January 31"
-date: 2026-12-17T20:12:18+08:00
-last_updated: 2026-12-17T20:12:18+08:00
+date: 2026-12-17T07:12:18-05:00
+last_updated: 2026-12-17T07:12:18-05:00
 beats: ["politics"]
 regions: ["europe", "latin-america"]
 status: "story"

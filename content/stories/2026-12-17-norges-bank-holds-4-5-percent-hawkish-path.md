@@ -1,7 +1,7 @@
 ---
 title: "Norges Bank holds rate at 4.5 percent, lifts path"
-date: 2026-12-17T20:08:27+08:00
-last_updated: 2026-12-17T20:08:27+08:00
+date: 2026-12-17T07:08:27-05:00
+last_updated: 2026-12-17T07:08:27-05:00
 beats: ["rates"]
 regions: ["europe"]
 status: "story"

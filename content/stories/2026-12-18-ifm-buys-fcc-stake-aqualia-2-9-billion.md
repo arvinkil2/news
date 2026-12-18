@@ -1,7 +1,7 @@
 ---
 title: "IFM fund buys FCC stake in Aqualia for 2.9 billion euros"
-date: 2026-12-18T20:08:20+08:00
-last_updated: 2026-12-18T20:08:20+08:00
+date: 2026-12-18T07:08:20-05:00
+last_updated: 2026-12-18T07:08:20-05:00
 beats: ["infra-deals"]
 regions: ["europe"]
 status: "story"

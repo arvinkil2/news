@@ -1,7 +1,7 @@
 ---
 title: "Enlight buys 90 percent of German developer EEF"
-date: 2026-12-17T20:09:53+08:00
-last_updated: 2026-12-17T20:09:53+08:00
+date: 2026-12-17T07:09:53-05:00
+last_updated: 2026-12-17T07:09:53-05:00
 beats: ["infra-deals"]
 regions: ["europe", "middle-east"]
 status: "story"

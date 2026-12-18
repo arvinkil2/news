@@ -1,7 +1,7 @@
 ---
 title: "Bayer pays Ribo 34 million euros upfront for heart siRNA programs"
-date: 2026-12-16T20:06:47+08:00
-last_updated: 2026-12-16T20:06:47+08:00
+date: 2026-12-16T07:06:47-05:00
+last_updated: 2026-12-16T07:06:47-05:00
 beats: ["life-sciences"]
 regions: ["europe", "asia-pacific"]
 status: "story"

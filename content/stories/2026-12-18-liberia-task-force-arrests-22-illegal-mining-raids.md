@@ -1,7 +1,7 @@
 ---
 title: "Liberia task force arrests 22 in illegal mining raids"
-date: 2026-12-18T20:08:16+08:00
-last_updated: 2026-12-18T20:08:16+08:00
+date: 2026-12-18T07:08:16-05:00
+last_updated: 2026-12-18T07:08:16-05:00
 beats: ["mining"]
 regions: ["africa"]
 status: "story"

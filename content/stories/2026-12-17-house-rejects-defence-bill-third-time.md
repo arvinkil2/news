@@ -1,7 +1,7 @@
 ---
 title: "House rejects $1.15 trillion defence bill for third time"
 date: 2026-12-17T04:25:26-05:00
-last_updated: 2026-12-18T20:08:25+08:00
+last_updated: 2026-12-18T07:08:25-05:00
 beats: ["politics"]
 regions: ["north-america"]
 status: "story"

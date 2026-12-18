@@ -1,7 +1,7 @@
 ---
 title: "ABB invests $200 million in European data center power production"
-date: 2026-12-18T20:09:23+08:00
-last_updated: 2026-12-18T20:09:23+08:00
+date: 2026-12-18T07:09:23-05:00
+last_updated: 2026-12-18T07:09:23-05:00
 beats: ["technology"]
 regions: ["europe"]
 status: "story"

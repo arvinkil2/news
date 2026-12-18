@@ -1,7 +1,7 @@
 ---
 title: "Ofwat approves £3.1 billion of extra water company investment"
-date: 2026-12-16T20:06:17+08:00
-last_updated: 2026-12-16T20:06:17+08:00
+date: 2026-12-16T07:06:17-05:00
+last_updated: 2026-12-16T07:06:17-05:00
 beats: ["infra-deals"]
 regions: ["europe"]
 status: "story"

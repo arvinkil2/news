@@ -1,7 +1,7 @@
 ---
 title: "PJM warns of rolling blackouts as datacenters strain grid"
-date: 2026-12-18T20:09:23+08:00
-last_updated: 2026-12-18T20:09:23+08:00
+date: 2026-12-18T07:09:23-05:00
+last_updated: 2026-12-18T07:09:23-05:00
 beats: ["technology"]
 regions: ["north-america"]
 status: "story"

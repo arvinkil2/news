@@ -1,7 +1,7 @@
 ---
 title: "New Zealand seeks extradition over Pike River mine deaths"
-date: 2026-12-17T20:08:24+08:00
-last_updated: 2026-12-17T20:08:24+08:00
+date: 2026-12-17T07:08:24-05:00
+last_updated: 2026-12-17T07:08:24-05:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "story"

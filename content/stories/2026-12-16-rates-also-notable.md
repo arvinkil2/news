@@ -1,7 +1,7 @@
 ---
 title: "Rates also notable: India bills, Bank of England transcript, Treasury buyback"
-date: 2026-12-16T20:06:26+08:00
-last_updated: 2026-12-16T20:06:26+08:00
+date: 2026-12-16T07:06:26-05:00
+last_updated: 2026-12-16T07:06:26-05:00
 beats: ["rates"]
 regions: ["asia-pacific", "europe", "north-america"]
 status: "story"

@@ -1,7 +1,7 @@
 ---
 title: "Antofagasta begins testing at $4.4 billion Centinela expansion"
-date: 2026-12-18T20:08:19+08:00
-last_updated: 2026-12-18T20:08:19+08:00
+date: 2026-12-18T07:08:19-05:00
+last_updated: 2026-12-18T07:08:19-05:00
 beats: ["commodities"]
 regions: ["latin-america"]
 status: "story"

@@ -1,7 +1,7 @@
 ---
 title: "HK inno.N licenses reflux drug to Menarini for 530 million euros"
-date: 2026-12-18T20:08:10+08:00
-last_updated: 2026-12-18T20:08:10+08:00
+date: 2026-12-18T07:08:10-05:00
+last_updated: 2026-12-18T07:08:10-05:00
 beats: ["life-sciences"]
 regions: ["europe", "asia-pacific"]
 status: "story"

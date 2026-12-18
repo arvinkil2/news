@@ -1,7 +1,7 @@
 ---
 title: "Nigeria inflation eases to 13.92 percent in November"
-date: 2026-12-18T20:09:27+08:00
-last_updated: 2026-12-18T20:09:27+08:00
+date: 2026-12-18T07:09:27-05:00
+last_updated: 2026-12-18T07:09:27-05:00
 beats: ["rates"]
 regions: ["africa"]
 status: "story"

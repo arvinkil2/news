@@ -1,7 +1,7 @@
 ---
 title: "Lecornu government survives two more no-confidence votes"
 date: 2026-12-16T07:29:00-05:00
-last_updated: 2026-12-18T20:08:25+08:00
+last_updated: 2026-12-18T07:08:25-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"

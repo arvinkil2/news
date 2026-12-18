@@ -1,7 +1,7 @@
 ---
 title: "Also notable: Vilnius heating loan and record real estate fund"
-date: 2026-12-16T20:06:17+08:00
-last_updated: 2026-12-16T20:06:17+08:00
+date: 2026-12-16T07:06:17-05:00
+last_updated: 2026-12-16T07:06:17-05:00
 beats: ["infra-deals"]
 regions: ["europe", "north-america"]
 status: "story"

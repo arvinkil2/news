@@ -1,7 +1,7 @@
 ---
 title: "Canada invests $45 million in CEMI mining innovation accelerator"
-date: 2026-12-17T20:08:24+08:00
-last_updated: 2026-12-17T20:08:24+08:00
+date: 2026-12-17T07:08:24-05:00
+last_updated: 2026-12-17T07:08:24-05:00
 beats: ["mining"]
 regions: ["north-america"]
 status: "story"

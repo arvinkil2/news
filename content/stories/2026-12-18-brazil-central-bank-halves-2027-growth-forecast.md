@@ -1,7 +1,7 @@
 ---
 title: "Brazil central bank halves 2027 growth forecast to 0.7 percent"
-date: 2026-12-18T20:09:27+08:00
-last_updated: 2026-12-18T20:09:27+08:00
+date: 2026-12-18T07:09:27-05:00
+last_updated: 2026-12-18T07:09:27-05:00
 beats: ["rates"]
 regions: ["latin-america"]
 status: "story"

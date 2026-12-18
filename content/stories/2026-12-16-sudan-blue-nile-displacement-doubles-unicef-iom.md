@@ -1,7 +1,7 @@
 ---
 title: "Blue Nile displacement passes 257,000 as Sudan fighting spreads"
-date: 2026-12-16T20:06:24+08:00
-last_updated: 2026-12-16T20:06:24+08:00
+date: 2026-12-16T07:06:24-05:00
+last_updated: 2026-12-16T07:06:24-05:00
 beats: ["politics"]
 regions: ["africa"]
 status: "story"

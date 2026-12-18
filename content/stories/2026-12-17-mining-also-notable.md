@@ -1,7 +1,7 @@
 ---
 title: "Mining also notable: FLSmidth deal, Gold Rock resource, MinRes redemption"
-date: 2026-12-17T20:08:24+08:00
-last_updated: 2026-12-17T20:08:24+08:00
+date: 2026-12-17T07:08:24-05:00
+last_updated: 2026-12-17T07:08:24-05:00
 beats: ["mining"]
 regions: ["europe", "asia-pacific", "north-america"]
 status: "story"

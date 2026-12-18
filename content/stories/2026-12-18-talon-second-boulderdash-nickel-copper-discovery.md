@@ -1,7 +1,7 @@
 ---
 title: "Talon finds second Boulderdash nickel copper conduit near Eagle"
-date: 2026-12-18T20:08:16+08:00
-last_updated: 2026-12-18T20:08:16+08:00
+date: 2026-12-18T07:08:16-05:00
+last_updated: 2026-12-18T07:08:16-05:00
 beats: ["mining"]
 regions: ["north-america"]
 status: "story"

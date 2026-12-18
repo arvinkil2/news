@@ -1,7 +1,7 @@
 ---
 title: "Wildstone completes 580 million pound infrastructure refinancing"
-date: 2026-12-17T20:09:53+08:00
-last_updated: 2026-12-17T20:09:53+08:00
+date: 2026-12-17T07:09:53-05:00
+last_updated: 2026-12-17T07:09:53-05:00
 beats: ["infra-deals"]
 regions: ["europe"]
 status: "story"

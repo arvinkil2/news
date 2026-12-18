@@ -1,7 +1,7 @@
 ---
 title: "Commodities also notable: EU energy infringements, market closes"
-date: 2026-12-17T20:11:40+08:00
-last_updated: 2026-12-18T01:42:41+08:00
+date: 2026-12-17T07:11:40-05:00
+last_updated: 2026-12-17T12:42:41-05:00
 beats: ["commodities"]
 regions: ["europe", "global"]
 status: "story"

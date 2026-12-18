@@ -1,7 +1,7 @@
 ---
 title: "US 10-year yield climbs to 4.97 percent near 5 percent"
-date: 2026-12-18T20:09:27+08:00
-last_updated: 2026-12-18T20:09:27+08:00
+date: 2026-12-18T07:09:27-05:00
+last_updated: 2026-12-18T07:09:27-05:00
 beats: ["rates"]
 regions: ["north-america", "europe"]
 status: "story"

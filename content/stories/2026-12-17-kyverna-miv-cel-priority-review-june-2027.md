@@ -1,7 +1,7 @@
 ---
 title: "FDA grants Kyverna CAR T priority review for stiff person syndrome"
-date: 2026-12-17T20:12:10+08:00
-last_updated: 2026-12-17T20:12:10+08:00
+date: 2026-12-17T07:12:10-05:00
+last_updated: 2026-12-17T07:12:10-05:00
 beats: ["life-sciences"]
 regions: ["north-america"]
 status: "story"

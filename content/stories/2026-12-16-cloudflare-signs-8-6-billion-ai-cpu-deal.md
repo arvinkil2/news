@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare signs 8.6 billion dollar AI CPU compute deal"
-date: 2026-12-16T20:06:45+08:00
-last_updated: 2026-12-16T20:06:45+08:00
+date: 2026-12-16T07:06:45-05:00
+last_updated: 2026-12-16T07:06:45-05:00
 beats: ["technology"]
 regions: ["north-america", "global"]
 status: "story"

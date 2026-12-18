@@ -1,7 +1,7 @@
 ---
 title: "EU postpones budget and Ukraine loan decisions to January 21"
 date: 2026-12-16T19:21:56-05:00
-last_updated: 2026-12-18T20:08:25+08:00
+last_updated: 2026-12-18T07:08:25-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"

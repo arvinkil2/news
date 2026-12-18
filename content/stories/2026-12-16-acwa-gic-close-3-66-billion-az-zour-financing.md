@@ -1,7 +1,7 @@
 ---
 title: "Acwa and GIC close $3.66 billion Az-Zour financing"
-date: 2026-12-16T20:06:17+08:00
-last_updated: 2026-12-16T20:06:17+08:00
+date: 2026-12-16T07:06:17-05:00
+last_updated: 2026-12-16T07:06:17-05:00
 beats: ["infra-deals"]
 regions: ["middle-east"]
 status: "story"

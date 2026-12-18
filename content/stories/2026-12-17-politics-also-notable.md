@@ -1,7 +1,7 @@
 ---
 title: "Politics also notable: US aircraft readiness falls, GAO finds"
-date: 2026-12-17T20:12:18+08:00
-last_updated: 2026-12-17T20:12:18+08:00
+date: 2026-12-17T07:12:18-05:00
+last_updated: 2026-12-17T07:12:18-05:00
 beats: ["politics"]
 regions: ["north-america"]
 status: "story"

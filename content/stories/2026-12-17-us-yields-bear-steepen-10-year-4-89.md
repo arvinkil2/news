@@ -1,7 +1,7 @@
 ---
 title: "US yields bear-steepen as 10-year climbs to 4.89 percent"
-date: 2026-12-17T20:08:27+08:00
-last_updated: 2026-12-17T20:08:27+08:00
+date: 2026-12-17T07:08:27-05:00
+last_updated: 2026-12-17T07:08:27-05:00
 beats: ["rates"]
 regions: ["north-america"]
 status: "story"

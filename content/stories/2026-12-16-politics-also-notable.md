@@ -1,7 +1,7 @@
 ---
 title: "Politics also notable: anti-scam pact and Libya briefing"
-date: 2026-12-16T20:06:24+08:00
-last_updated: 2026-12-16T20:06:24+08:00
+date: 2026-12-16T07:06:24-05:00
+last_updated: 2026-12-16T07:06:24-05:00
 beats: ["politics"]
 regions: ["asia-pacific", "middle-east", "africa"]
 status: "story"

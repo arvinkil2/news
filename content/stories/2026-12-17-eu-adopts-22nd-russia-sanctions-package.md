@@ -1,6 +1,6 @@
 ---
 title: "EU adopts 22nd Russia sanctions package, extends measures to 2029"
-date: 2026-12-17T20:12:18+08:00
+date: 2026-12-17T07:12:18-05:00
 last_updated: 2026-12-17T11:23:38-05:00
 update_bump: true
 beats: ["politics"]

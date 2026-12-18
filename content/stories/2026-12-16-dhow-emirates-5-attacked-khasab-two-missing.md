@@ -1,7 +1,7 @@
 ---
 title: "Dhow attacked near Khasab leaves two Indian seafarers missing"
-date: 2026-12-16T20:05:55+08:00
-last_updated: 2026-12-16T20:05:55+08:00
+date: 2026-12-16T07:05:55-05:00
+last_updated: 2026-12-16T07:05:55-05:00
 beats: ["commodities"]
 regions: ["middle-east", "asia-pacific"]
 status: "story"

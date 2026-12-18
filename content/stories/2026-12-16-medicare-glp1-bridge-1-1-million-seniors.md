@@ -1,7 +1,7 @@
 ---
 title: "Medicare GLP-1 pilot draws 1.1 million seniors in five months"
-date: 2026-12-16T20:06:47+08:00
-last_updated: 2026-12-16T20:06:47+08:00
+date: 2026-12-16T07:06:47-05:00
+last_updated: 2026-12-16T07:06:47-05:00
 beats: ["life-sciences"]
 regions: ["north-america"]
 status: "story"

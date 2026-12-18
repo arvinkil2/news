@@ -1,7 +1,7 @@
 ---
 title: "Russian crude output seen falling to 8.5 million barrels in 2027"
-date: 2026-12-17T20:11:40+08:00
-last_updated: 2026-12-17T20:11:40+08:00
+date: 2026-12-17T07:11:40-05:00
+last_updated: 2026-12-17T07:11:40-05:00
 beats: ["commodities"]
 regions: ["europe", "asia-pacific"]
 status: "story"
