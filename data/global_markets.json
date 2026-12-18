@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:02:29.393790-05:00",
+ "updated": "2026-12-18T18:24:53.362231-05:00",
  "volatility": {
   "vix": {
    "value": 17.39,
@@ -3091,9 +3091,9 @@
     "symbol": "EWH"
    },
    "fx": {
-    "value": 7.8352,
-    "change_1d": -0.02,
-    "change_1w": -0.03,
+    "value": 7.8349,
+    "change_1d": -0.01,
+    "change_1w": -0.02,
     "change_unit": "%",
     "history": [
      7.8461,
@@ -3118,9 +3118,9 @@
      7.8331,
      7.8344,
      7.834,
-     7.8352
+     7.8349
     ],
-    "spark": "0.0,2.0 4.4,3.3 8.7,6.4 13.1,9.7 17.5,7.4 21.8,7.9 26.2,11.6 30.5,14.1 34.9,25.6 39.3,19.7 43.6,11.6 48.0,15.9 52.4,17.2 56.7,18.4 61.1,16.7 65.5,20.9 69.8,26.0 74.2,18.5 78.5,22.0 82.9,18.4 87.3,16.8 91.6,17.3 96.0,15.8",
+    "spark": "0.0,2.0 4.4,3.3 8.7,6.4 13.1,9.7 17.5,7.4 21.8,7.9 26.2,11.6 30.5,14.1 34.9,25.6 39.3,19.7 43.6,11.6 48.0,15.9 52.4,17.2 56.7,18.4 61.1,16.7 65.5,20.9 69.8,26.0 74.2,18.5 78.5,22.0 82.9,18.4 87.3,16.8 91.6,17.3 96.0,16.1",
     "up_1d": false,
     "as_of": "2026-12-18",
     "label": "USD/HKD",
@@ -4674,10 +4674,7 @@
   }
  ],
  "errors": [
-  "Germany y10 (official:DE): official official:DE: Remote end closed connection without response",
   "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
-  "Japan y10 (official:JP): official official:JP: IncompleteRead(1064498 bytes read, 135066 more expected)",
-  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
   "Saudi Arabia index (^TASI.SR): not enough data",
   "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
