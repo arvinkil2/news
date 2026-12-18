@@ -2,15 +2,15 @@
 title: "Mexico"
 date: "2026-12-18"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Mexico, refreshed every 15 minutes."
-data_as_of: "Dec 18, 8:23 AM ET"
-updated_iso: "2026-12-18T08:23:49.759890-05:00"
+data_as_of: "Dec 18, 8:57 AM ET"
+updated_iso: "2026-12-18T08:57:04.341172-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T08:23:49.759890-05:00">Dec 18, 8:23 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T08:57:04.341172-05:00">Dec 18, 8:57 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>IPC (index)</td><td class="num">68,198 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+1.14%</span></td><td class="num"><span class="down">-1.88%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.7 4.4,17.1 8.7,19.4 13.1,19.8 17.5,16.1 21.8,16.3 26.2,5.6 30.5,10.9 34.9,4.2 39.3,2.7 43.6,4.0 48.0,2.0 52.4,3.8 56.7,4.7 61.1,7.7 65.5,8.2 69.8,7.2 74.2,15.3 78.5,17.2 82.9,21.1 87.3,22.5 91.6,26.0 96.0,22.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>IPC (index)</td><td class="num">68,198 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+1.14%</span></td><td class="num"><span class="down">-1.88%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.1 4.6,19.4 9.1,19.8 13.7,16.1 18.3,16.3 22.9,5.6 27.4,10.9 32.0,4.2 36.6,2.7 41.1,4.0 45.7,2.0 50.3,3.8 54.9,4.7 59.4,7.7 64.0,8.2 68.6,7.2 73.1,15.3 77.7,17.2 82.3,21.1 86.9,22.5 91.4,26.0 96.0,22.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Mexico (EWW)</td><td class="num">$68.18 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+1.69%</span></td><td class="num"><span class="down">-2.64%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.0 4.8,7.7 9.6,8.8 14.4,7.0 19.2,9.8 24.0,4.9 28.8,3.5 33.6,4.4 38.4,5.3 43.2,2.0 48.0,6.0 52.8,7.3 57.6,9.2 62.4,9.5 67.2,7.0 72.0,16.0 76.8,15.3 81.6,17.5 86.4,23.1 91.2,26.0 96.0,22.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/MXN</td><td class="num">19.9880 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="down">-0.01%</span></td><td class="num"><span class="up">+0.06%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,19.4 8.7,15.8 13.1,16.0 17.5,14.5 21.8,10.4 26.2,8.1 30.5,6.5 34.9,7.4 39.3,6.8 43.6,7.2 48.0,8.7 52.4,6.5 56.7,5.8 61.1,4.5 65.5,4.0 69.8,5.6 74.2,2.0 78.5,4.5 82.9,5.0 87.3,3.3 91.6,2.2 96.0,2.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/MXN</td><td class="num">20.0021 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="down">-0.08%</span></td><td class="num"><span class="down">-0.01%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,19.4 8.7,15.8 13.1,16.0 17.5,14.5 21.8,10.4 26.2,8.1 30.5,6.5 34.9,7.5 39.3,6.9 43.6,7.2 48.0,8.7 52.4,6.5 56.7,5.8 61.1,4.6 65.5,4.0 69.8,5.6 74.2,2.0 78.5,4.5 82.9,5.1 87.3,3.4 91.6,2.3 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
