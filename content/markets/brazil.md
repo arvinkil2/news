@@ -2,11 +2,11 @@
 title: "Brazil"
 date: "2026-12-18"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 17, 10:23 PM ET"
-updated_iso: "2026-12-17T22:23:47.771448-05:00"
+data_as_of: "Dec 17, 10:56 PM ET"
+updated_iso: "2026-12-17T22:56:47.472069-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T22:23:47.771448-05:00">Dec 17, 10:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-17T22:56:47.472069-05:00">Dec 17, 10:56 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Ibovespa (index)</td><td class="num">165,026 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+0.87%</span></td><td class="num"><span class="down">-0.33%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.9 4.6,18.3 9.1,20.1 13.7,22.5 18.3,23.5 22.9,19.6 27.4,4.3 32.0,4.7 36.6,2.0 41.1,7.6 45.7,10.6 50.3,13.6 54.9,14.2 59.4,16.3 64.0,18.1 68.6,17.5 73.1,21.3 77.7,21.9 82.3,24.4 86.9,26.0 91.4,24.3 96.0,22.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$29.6000 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+2.85%</span></td><td class="num"><span class="down">-1.86%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.2 4.8,21.1 9.6,26.0 14.4,22.4 19.2,22.1 24.0,17.8 28.8,2.8 33.6,2.0 38.4,5.3 43.2,7.4 48.0,11.7 52.8,12.8 57.6,13.5 62.4,15.1 67.2,12.6 72.0,17.8 76.8,17.4 81.6,19.5 86.4,25.1 91.2,24.8 96.0,20.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
