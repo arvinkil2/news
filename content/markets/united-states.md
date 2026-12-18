@@ -2,11 +2,11 @@
 title: "United States"
 date: "2026-12-18"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 18, 6:23 AM ET"
-updated_iso: "2026-12-18T06:23:57.745262-05:00"
+data_as_of: "Dec 18, 7:08 AM ET"
+updated_iso: "2026-12-18T07:08:26.693236-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T06:23:57.745262-05:00">Dec 18, 6:23 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T07:08:26.693236-05:00">Dec 18, 7:08 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,197 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+3.19%</span></td><td class="num"><span class="up">+2.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.9 4.8,12.8 9.6,25.2 14.4,9.9 19.2,11.6 24.0,12.5 28.8,7.1 33.6,4.9 38.4,2.1 43.2,2.2 48.0,2.0 52.8,7.1 57.6,10.6 62.4,9.0 67.2,8.9 72.0,18.8 76.8,17.9 81.6,21.7 86.4,26.0 91.2,22.2 96.0,11.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">24,420 <span class="gm-sub-inline">as of 2026-12-17</span></td><td class="num"><span class="up">+4.14%</span></td><td class="num"><span class="up">+4.65%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.1 4.8,12.1 9.6,26.0 14.4,9.8 19.2,13.7 24.0,15.4 28.8,9.4 33.6,5.5 38.4,2.0 43.2,3.2 48.0,2.3 52.8,8.7 57.6,12.7 62.4,10.5 67.2,10.1 72.0,18.1 76.8,15.3 81.6,18.4 86.4,20.6 91.2,16.9 96.0,6.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -21,11 +21,11 @@ updated_iso: "2026-12-18T06:23:57.745262-05:00"
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-18</span> <a href="/stories/2026-12-18-india-us-navies-submarine-rescue-mou/">India and US navies sign submarine rescue cooperation agreement</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-18</span> <a href="/stories/2026-12-18-chorus-capital-closes-fund-vi-4-4-billion/">Chorus Capital closes sixth risk transfer fund at 4.4 billion dollars</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-18</span> <a href="/stories/2026-12-18-us-yields-10-year-4-97-percent/">US 10-year yield climbs to 4.97 percent near 5 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-us-retail-sales-flat-november-gasoline/">US retail sales flat in November as gasoline falls</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-us-yields-bear-steepen-10-year-4-89/">US yields bear-steepen as 10-year climbs to 4.89 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-american-industrial-partners-closes-8-billion-ninth-fund/">American Industrial Partners closes ninth fund at $8 billion</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-us-crude-stocks-draw-first-six-weeks/">US crude stocks draw for first time in six weeks</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-politics-also-notable/">Politics also notable: US aircraft readiness falls, GAO finds</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-merck-lipfendra-rosuvastatin-phase3-combination/">Merck Lipfendra plus rosuvastatin beats either drug alone</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-17</span> <a href="/stories/2026-12-17-us-military-planning-cuba-operation-cnn/">US military chiefs hold planning talks on Cuba operation</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
