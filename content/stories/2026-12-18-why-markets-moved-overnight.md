@@ -1,13 +1,13 @@
 ---
-title: "Why markets moved overnight"
+title: "Why markets are moving today"
 date: 2026-12-18T20:13:23+08:00
-last_updated: 2026-12-18T20:13:23+08:00
-kicker: "Overnight markets"
+last_updated: 2026-12-19T01:31:10+08:00
+kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "Semiconductor stocks led a broad equity rally, with Nvidia up 11.75 percent as Micron's record quarter and its $8.5 billion Apple memory deal pulled the whole chip complex higher."
-why_it_matters: "The day's signal is an AI hardware bid strong enough to lift miners and the Nasdaq together, while oil fell, so the rally is a sector story rather than a general risk repricing."
+lede: "Tesla rose 4.17 percent to $391.71, the largest move in the midday tables, as US and Japanese equities extended their advance while Brent crude and gold fell and the 10-year Treasury yield held at 4.98 percent."
+why_it_matters: "Equities are rising into yields near 5 percent rather than because yields fell, and the day's largest gains sit in big technology names and Japan, so the advance is a growth and AI read, not a rates relief trade."
 evidence_grade: "B"
 sources:
   - title: "Yahoo Finance market data"
@@ -15,15 +15,21 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-12-18"
 tags: []
-data_as_of: "Market close December 17, 2026"
+data_as_of: "Midday December 18, 2026"
 ---
 
-Nvidia rose 11.75 percent to $137.77, the largest single move in the tables. The chip complex moved with it after Micron's record quarter, reported in yesterday's edition, and the corroborated $8.5 billion deal for Apple to buy American-made Micron memory, updated in today's technology reporting (see today's Apple and Micron story).
+Tesla rose 4.17 percent to $391.71, and is up 12.18 percent on the week. No story in today's published reporting explains Tesla's move on its own.
 
-The semiconductor group rose 8.73 percent and Broadcom gained 7.87 percent to $389.05. Both moves sit in the same read-across from Micron's results and guidance, and from Huawei's plan to ship more than two million AI chips in 2027, in today's technology brief, which underlines how much memory and accelerator demand is still building.
+The Nikkei 225 rose 2.99 percent to 59,766. The gain came on the day Bank of Japan Governor Kazuo Ueda declined to set a pace for further rate rises after the Bank's move to 1.5 percent, and the yen gave back its post-decision gains to trade near 161.3 per dollar (see today's politics brief, "Politics also notable: Ueda gives no pace for further Bank of Japan hikes").
 
-Alphabet rose 5.23 percent to $279.92 and the technology sector gained 5.71 percent, extending the rally beyond the chip names themselves. No single company announcement in this morning's reporting explains Alphabet's move on its own; it travelled with the sector.
+Apple rose 2.80 percent to $337.93. Today's technology reporting covers the $8.5 billion deal for Apple to buy American-made Micron memory, in the wake of Micron's record quarter, which has carried the chip and large technology names this week (see today's technology brief, "Also notable in technology").
 
-Uranium miners rose 5.03 percent and copper miners gained 4.40 percent, with BHP up 4.04 percent. Copper's bid has support in this morning's reporting, with copper holding above $12,000 a tonne and Antofagasta testing the second concentrator at its $4.4 billion Centinela expansion (see today's Centinela story). No clear single driver for the uranium miners appears in this morning's reporting.
+Tanker freight rose 2.64 percent to $641.44, though it remains down 7.66 percent on the week. Today's commodities reporting covers the recovery in seaborne diesel flows after the Hormuz disruption, with flows through the strait back to 450,000 barrels a day in November from a March low of 40,000 (see today's story, "Global seaborne diesel exports recover after Hormuz disruption").
 
-The Nasdaq 100 rose 4.39 percent to 27,406 and the S&P 500 gained 3.19 percent, so the advance was broad across US equities even though its engine was narrow. Brent crude fell 3.09 percent to $86.89 a barrel and gold eased 1.69 percent, which marks the session as an equity-led, sector-driven rally rather than a flight across all risk assets: money chased the AI hardware chain and the miners tied to it, and left oil and havens behind.
+Amazon rose 2.54 percent to $266.02 and Microsoft rose 2.48 percent to $450.09. Both moved with the broad technology advance covered in today's technology brief, and no company-specific announcement in today's reporting explains either move on its own.
+
+Brent crude fell 2.02 percent to $87.85 a barrel, though it is still up 3.63 percent on the week. Today's commodities brief recorded crude easing at the close, with Brent at $86.89 in the previous session's tables (see today's story, "Commodities also notable: metals and crude ease at the close").
+
+Gold futures fell 1.87 percent to $3,664.80 an ounce. The same commodities brief recorded gold easing to $3,671.40 at the previous close, and the midday tables extend that decline.
+
+Taken together, the session is risk-on in equities and selective elsewhere: the S&P 500 rose 1.60 percent to 7,312 and the Dow Jones rose 1.72 percent to 49,818, while oil and gold fell and the 10-year yield rose just 1.2 basis points to 4.98 percent. Money is following the AI and growth names and Japan, not havens, and it is doing so with long-term borrowing costs still a few basis points below 5 percent.
