@@ -1,16 +1,20 @@
 ---
 title: "Iran hits at least eight tankers in a day, most since war began"
 date: 2026-12-17T00:44:05-05:00
-last_updated: 2026-12-17T16:44:12-05:00
+last_updated: 2026-12-18T13:42:04-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "developing"
 developing: true
-lede: "Iran's Revolutionary Guards said four tankers hit naval mines in the Strait of Hormuz on December 17, on a day when Reuters counted at least eight tankers attacked across the Middle East in 24 hours and Brent crude closed 4.04 percent higher at $89.66 a barrel."
-why_it_matters: "The single-day count marks an escalation from the nine ships hit over the previous four days combined, the mine claim adds a new weapon to the campaign against the Omani-side channels and ship-to-ship transfers Gulf producers have used to keep crude moving around the US oil blockade on Iran, and oil prices are now pricing the disruption, with Brent up about 4 percent on the day."
+lede: "Attacks on merchant shipping in the Gulf reached their highest intensity since the war began, with 15 ships struck between December 12 and 18 and Hormuz traffic running about 80 percent below pre-conflict levels, according to Orbital Risk Intelligence and UKMTO figures reported by gCaptain."
+why_it_matters: "The count now exceeds the surges at the start of the war in March and in October, the lulls between surges are shortening, and a Revolutionary Guards warning against unauthorised ship-to-ship crude transfers puts the workaround that has kept Gulf crude moving directly in the line of fire."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Gulf Shipping Attacks Reach Wartime High"
+    publisher: "gCaptain"
+    url: "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+    published: "2026-12-18"
   - title: "Iran Steps Up Hormuz Attacks, Hitting at Least 9 Ships in Four Days"
     publisher: "Seoul Economic Daily"
     url: "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
@@ -32,9 +36,11 @@ sources:
     url: "https://www.yna.co.kr/view/AKR20261218009000072"
     published: "2026-12-17"
 tags: []
-data_as_of: "Reuters report of December 17, 2026, read in full via gCaptain, citing maritime security sources tracking the attacks directly for the count of at least eight tankers hit in 24 hours; earlier Seoul Economic Daily and Bloomberg reporting for the December 13 to 16 attacks and prices. Iranian officials had not responded to a Reuters request for comment. Update of December 17: the mine-strike count of four tankers is the Islamic Revolutionary Guard Corps' own claim, reported by Anadolu Agency in Turkish and read in full via the browser route; it is a claim by a party to the conflict and has not been independently verified. December 17 closing prices are from Yonhap, in Korean, read in full via the browser route, citing the ICE and NYMEX settlements. Developing item."
+data_as_of: "Reuters report of December 17, 2026, read in full via gCaptain, citing maritime security sources tracking the attacks directly for the count of at least eight tankers hit in 24 hours; earlier Seoul Economic Daily and Bloomberg reporting for the December 13 to 16 attacks and prices. Iranian officials had not responded to a Reuters request for comment. Update of December 17: the mine-strike count of four tankers is the Islamic Revolutionary Guard Corps' own claim, reported by Anadolu Agency in Turkish and read in full via the browser route; it is a claim by a party to the conflict and has not been independently verified. December 17 closing prices are from Yonhap, in Korean, read in full via the browser route, citing the ICE and NYMEX settlements. Developing item. Update of December 18, 2026: gCaptain report of the same date, read in full, citing Orbital Risk Intelligence for the attack counts and UKMTO for transit volumes and its weekly overview; UKMTO does not identify those responsible for the attacks, and the attribution to Iran is Orbital's assessment."
 update_bump: true
 ---
+
+**Latest:** Attacks on merchant shipping in the Gulf have reached their highest intensity since the war began, gCaptain reported on Friday, citing Orbital Risk Intelligence figures of 14 ships struck over four days and 15 ships in total between December 12 and 18, with seven vessels hit on December 16 alone, the most in a single day this year. The attacks spanned Fujairah anchorage, the Strait of Hormuz, waters off Ras al Khafji and the Basra loading area, and the four-day total exceeded the 12 ships struck in the opening four days of March and the 11 hit during the October 10 to 13 surge. UKMTO corroborated 174 Hormuz transits in the seven days through December 16, with traffic running about 80 percent below pre-conflict levels, and Orbital said the Revolutionary Guards navy had warned on December 18 that vessels conducting unauthorised ship-to-ship crude transfers would face heightened surveillance. UKMTO does not identify those responsible for the attacks; the attribution to Iran is Orbital's assessment.
 
 **Latest:** Iran's Revolutionary Guards said on Thursday that two oil tankers east of the Strait of Hormuz, north of Khasab port, struck naval mines and exploded, bringing to four the number of tankers the Guards say hit mines in the strait on December 17 while passing through what they called an unauthorized zone, Anadolu Agency reported. The Iranian army separately said a ship had hit a mine a few hours earlier and caught fire, without giving damage or crew details. The mine claims are Tehran's own account and have not been independently confirmed. Oil prices closed sharply higher on the day's attacks: Brent crude for February delivery settled at $89.66 a barrel, up $3.48 or 4.04 percent, and West Texas Intermediate settled at $81.51, up $3.17 or 4.05 percent, Yonhap reported.
 
