@@ -1,25 +1,29 @@
 ---
 title: "Morgan Stanley commits up to $600 million to Colovore data centers"
 date: 2026-12-18T05:42:34-05:00
-last_updated: 2026-12-18T05:42:34-05:00
+last_updated: 2026-12-18T20:08:20+08:00
 beats: ["infra-deals"]
 regions: ["north-america"]
-status: "developing"
-developing: true
-lede: "Morgan Stanley Investment Management will invest up to $600 million in preferred equity in AI data center developer Colovore, to fund land acquisition, power infrastructure and data center development across US markets including Reno, Chicago, Austin and Dallas-Fort Worth."
-why_it_matters: "The commitment is another large private infrastructure cheque into AI data center capacity in power-constrained US markets, drawn in stages as Colovore expands, rather than a single asset purchase."
-featured: false
-evidence_grade: "C"
+status: "story"
+lede: "Colovore has secured a preferred equity commitment of up to $600 million from funds managed by Morgan Stanley Infrastructure Partners, drawable in stages to fund land, power infrastructure and construction across US markets including Reno, Chicago, Austin and Dallas-Fort Worth."
+why_it_matters: "The staged preferred equity structure, alongside majority owner King Street, is becoming the standard way infrastructure funds back enterprise AI data center developers without taking operating control."
+featured: true
+evidence_grade: "B"
 sources:
+  - title: "Colovore Accelerates Expansion with Preferred Equity Commitment of Up to $600 Million from Morgan Stanley Infrastructure Partners"
+    publisher: "Colovore"
+    url: "https://www.colovore.com/news/colovore-accelerates-expansion-with-preferred-equity-commitment-of-up-to-600-million-from-morgan-stanley-infrastructure-partners"
+    published: "2026-12-17"
   - title: "Morgan Stanley to invest up to $600m in AI data center developer Colovore"
     publisher: "DatacenterDynamics"
     url: "https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/"
     published: "2026-12-18"
 tags: []
-data_as_of: "DatacenterDynamics report of December 18, 2026, read in full; single-sourced to the trade publication, with no company announcement read in this run. Developing item."
-update_bump: true
+data_as_of: "Commitment announced December 17, 2026 in Colovore's own release, read in full; corroborated by DatacenterDynamics, December 18, 2026."
 ---
 
-Morgan Stanley Investment Management will invest up to $600 million in AI data center developer Colovore through Morgan Stanley Infrastructure Partners, its private infrastructure platform, DatacenterDynamics reported. The preferred equity commitment will be drawn in stages as Colovore expands its US portfolio, funding land acquisition, power infrastructure and data center development in markets including Reno, Chicago, Austin and Dallas-Fort Worth.
+Colovore Parent Holdings announced on December 17 a preferred equity commitment of up to $600 million from funds managed by Morgan Stanley Infrastructure Partners (MSIP). Colovore can draw the capital in stages to expand its US data center portfolio, with continued backing from majority owner King Street Capital Management.
 
-Colovore, launched in 2013, develops and operates data centers for investment-grade enterprise AI customers and opened its first liquid-cooled data center in Santa Clara in 2014; it filed in September to develop a new facility in Dallas-Fort Worth, with further projects planned in Austin, Virginia, New Jersey, Illinois, Georgia, California and Washington. Morgan Stanley Infrastructure Partners has around $16 billion in assets under management.
+The capital will fund land acquisition, power infrastructure and construction for planned developments in key US markets including Reno, Chicago, Austin and Dallas-Fort Worth. Colovore develops and operates high density, liquid cooled data centers for enterprise AI customers, with planned facilities designed to support rack densities exceeding 600 kilowatts. It operates four sites today, with seven more under development.
+
+J.P. Morgan Securities served as exclusive placement agent to Colovore, with Greenberg Traurig as its legal counsel; PJT Partners advised MSIP, with Kirkland & Ellis as its legal counsel. MSIP is Morgan Stanley Investment Management's private infrastructure platform, managing approximately $16 billion. The company cautioned there is no assurance the full commitment will be drawn or that planned developments will be completed.
