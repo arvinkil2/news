@@ -2,11 +2,11 @@
 title: "Global Markets"
 date: "2026-12-19"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 19, 5:53 AM ET"
-updated_iso: "2026-12-19T05:53:15.205290-05:00"
+data_as_of: "Market data as of Dec 19, 6:01 AM ET"
+updated_iso: "2026-12-19T06:01:43.886985-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-19T05:53:15.205290-05:00">Dec 19, 5:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-19T06:01:43.886985-05:00">Dec 19, 6:01 AM ET</time> - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">17.39</span><span class="gm-sub">1d <span class="down">-14.67%</span> / 1w <span class="down">-25.20%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.09%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
@@ -15,7 +15,7 @@ updated_iso: "2026-12-19T05:53:15.205290-05:00"
 <p class="gm-note">Implied daily move: VIX divided by 16, the market's priced one-day swing in the S&amp;P 500.</p>
 <div class="gm-movers">
 <div class="gm-mover"><h3>Biggest equity moves today</h3><table class="market-table"><tbody><tr><td><a href="/markets/indonesia/">Indonesia</a><span class="gm-sub-inline"> Jakarta Composite</span></td><td class="num" data-v="2.57"><span class="up">+2.57%</span></td></tr><tr><td><a href="/markets/mexico/">Mexico</a><span class="gm-sub-inline"> IPC</span></td><td class="num" data-v="2.4"><span class="up">+2.40%</span></td></tr><tr><td><a href="/markets/united-states/">United States</a><span class="gm-sub-inline"> S&amp;P 500</span></td><td class="num" data-v="1.46"><span class="up">+1.46%</span></td></tr></tbody></table></div>
-<div class="gm-mover"><h3>Biggest 10Y yield moves today</h3><table class="market-table"><tbody><tr><td><a href="/markets/mexico/">Mexico</a><span class="gm-sub-inline"> 10Y</span></td><td class="num" data-v="-13.6"><span class="down">-13.6</span> bp</td></tr><tr><td><a href="/markets/united-states/">United States</a><span class="gm-sub-inline"> 10Y</span></td><td class="num" data-v="9.0"><span class="up">+9.0</span> bp</td></tr><tr><td><a href="/markets/japan/">Japan</a><span class="gm-sub-inline"> 10Y</span></td><td class="num" data-v="8.7"><span class="up">+8.7</span> bp</td></tr></tbody></table></div>
+<div class="gm-mover"><h3>Biggest 10Y yield moves today</h3><table class="market-table"><tbody><tr><td><a href="/markets/mexico/">Mexico</a><span class="gm-sub-inline"> 10Y</span></td><td class="num" data-v="-13.6"><span class="down">-13.6</span> bp</td></tr><tr><td><a href="/markets/brazil/">Brazil</a><span class="gm-sub-inline"> 10Y</span></td><td class="num" data-v="-12.0"><span class="down">-12.0</span> bp</td></tr><tr><td><a href="/markets/united-states/">United States</a><span class="gm-sub-inline"> 10Y</span></td><td class="num" data-v="9.0"><span class="up">+9.0</span> bp</td></tr></tbody></table></div>
 </div>
 <h2>Equities and currencies</h2>
 <p class="gm-method">FX 1d is the currency's own move against the US dollar: a positive figure means the currency strengthened.</p>
@@ -84,7 +84,7 @@ updated_iso: "2026-12-19T05:53:15.205290-05:00"
 <tbody>
 <tr><td data-v="United States"><a href="/markets/united-states/">United States</a></td><td class="num" data-v="4.81">4.81</td><td class="num" data-v="4.99">4.99</td><td class="num" data-v="5.38">5.38</td><td class="num" data-v="9.0"><span class="up">+9.0</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="Canada"><a href="/markets/canada/">Canada</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="3.58">3.58</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="2.0"><span class="up">+2.0</span></td><td class="num" data-v="-141">-141</td></tr>
-<tr><td data-v="Brazil"><a href="/markets/brazil/">Brazil</a></td><td class="num" data-v="13.65">13.65</td><td class="num" data-v="14.37">14.37</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="-7.0"><span class="down">-7.0</span></td><td class="num" data-v="938">+938</td></tr>
+<tr><td data-v="Brazil"><a href="/markets/brazil/">Brazil</a></td><td class="num" data-v="13.6">13.60</td><td class="num" data-v="14.25">14.25</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="-12.0"><span class="down">-12.0</span></td><td class="num" data-v="926">+926</td></tr>
 <tr><td data-v="Mexico"><a href="/markets/mexico/">Mexico</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="9.14">9.14</td><td class="num" data-v="9.83">9.83</td><td class="num" data-v="-13.6"><span class="down">-13.6</span></td><td class="num" data-v="415">+415</td></tr>
 </tbody></table></div>
 <h3>Europe</h3>
