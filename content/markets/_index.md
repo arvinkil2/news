@@ -2,11 +2,11 @@
 title: "Global Markets"
 date: "2026-12-19"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 19, 5:54 PM ET"
-updated_iso: "2026-12-19T17:54:30.193745-05:00"
+data_as_of: "Market data as of Dec 19, 6:01 PM ET"
+updated_iso: "2026-12-19T18:01:57.715897-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-19T17:54:30.193745-05:00">Dec 19, 5:54 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-19T18:01:57.715897-05:00">Dec 19, 6:01 PM ET</time> - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">17.39</span><span class="gm-sub">1d <span class="down">-14.67%</span> / 1w <span class="down">-25.20%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.09%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
@@ -95,7 +95,6 @@ updated_iso: "2026-12-19T17:54:30.193745-05:00"
 <tbody>
 <tr><td data-v="United Kingdom"><a href="/markets/united-kingdom/">United Kingdom</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="5.04">5.04</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="6.9"><span class="up">+6.9</span></td><td class="num" data-v="5">+5</td></tr>
 <tr><td data-v="France"><a href="/markets/france/">France</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="4.52">4.52</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="2.8"><span class="up">+2.8</span></td><td class="num" data-v="-47">-47</td></tr>
-<tr><td data-v="Germany"><a href="/markets/germany/">Germany</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="3.18">3.18</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="4.0"><span class="up">+4.0</span></td><td class="num" data-v="-181">-181</td></tr>
 <tr><td data-v="Eurozone"><a href="/markets/eurozone/">Eurozone</a></td><td class="num" data-v="2.96">2.96</td><td class="num" data-v="3.27">3.27</td><td class="num" data-v="3.53">3.53</td><td class="num" data-v="-4.6"><span class="down">-4.6</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="Italy"><a href="/markets/italy/">Italy</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="4.59">4.59</td><td class="num" data-v="5.15">5.15</td><td class="num" data-v="-0.5"><span class="down">-0.5</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="Spain"><a href="/markets/spain/">Spain</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="3.64">3.64</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="-1.3"><span class="down">-1.3</span></td><td class="num" data-v="-135">-135</td></tr>
