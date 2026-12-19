@@ -2,11 +2,11 @@
 title: "Mexico"
 date: "2026-12-19"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Mexico, refreshed every 15 minutes."
-data_as_of: "Dec 18, 8:02 PM ET"
-updated_iso: "2026-12-18T20:02:04.236226-05:00"
+data_as_of: "Dec 18, 8:24 PM ET"
+updated_iso: "2026-12-18T20:24:15.195660-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T20:02:04.236226-05:00">Dec 18, 8:02 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T20:24:15.195660-05:00">Dec 18, 8:24 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>IPC (index)</td><td class="num">69,837 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+2.40%</span></td><td class="num"><span class="up">+1.02%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.1 4.4,19.4 8.7,19.8 13.1,16.1 17.5,16.3 21.8,5.6 26.2,10.9 30.5,4.2 34.9,2.7 39.3,4.0 43.6,2.0 48.0,3.8 52.4,4.7 56.7,7.7 61.1,8.2 65.5,7.2 69.8,15.3 74.2,17.2 78.5,21.1 82.9,22.5 87.3,26.0 91.6,22.0 96.0,13.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Mexico (EWW)</td><td class="num">$68.18 <span class="gm-sub-inline">as of 2026-12-17, stale</span></td><td class="num"><span class="up">+1.69%</span></td><td class="num"><span class="down">-2.64%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.7 5.1,8.8 10.1,7.0 15.2,9.8 20.2,4.9 25.3,3.5 30.3,4.4 35.4,5.3 40.4,2.0 45.5,6.0 50.5,7.3 55.6,9.2 60.6,9.5 65.7,7.0 70.7,16.0 75.8,15.3 80.8,17.5 85.9,23.1 90.9,26.0 96.0,22.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
