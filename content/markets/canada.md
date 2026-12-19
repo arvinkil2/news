@@ -2,11 +2,11 @@
 title: "Canada"
 date: "2026-12-19"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Canada, refreshed every 15 minutes."
-data_as_of: "Dec 18, 8:54 PM ET"
-updated_iso: "2026-12-18T20:54:33.213857-05:00"
+data_as_of: "Dec 18, 9:02 PM ET"
+updated_iso: "2026-12-18T21:02:11.766274-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T20:54:33.213857-05:00">Dec 18, 8:54 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T21:02:11.766274-05:00">Dec 18, 9:02 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/TSX Composite (index)</td><td class="num">34,779 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.72%</span></td><td class="num"><span class="up">+0.19%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.6 4.4,17.9 8.7,26.0 13.1,17.4 17.5,18.6 21.8,16.5 26.2,14.1 30.5,10.1 34.9,9.0 39.3,8.6 43.6,4.6 48.0,4.0 52.4,4.1 56.7,5.7 61.1,4.4 65.5,2.0 69.8,10.0 74.2,11.3 78.5,14.4 82.9,16.1 87.3,15.9 91.6,13.1 96.0,10.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Canada (EWC)</td><td class="num">$56.06 <span class="gm-sub-inline">as of 2026-12-17, stale</span></td><td class="num"><span class="up">+1.12%</span></td><td class="num"><span class="down">-1.82%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.9 5.1,26.0 10.1,18.1 15.2,17.0 20.2,14.1 25.3,8.8 30.3,9.6 35.4,8.1 40.4,3.1 45.5,3.7 50.5,2.4 55.6,4.7 60.6,3.1 65.7,2.0 70.7,12.8 75.8,13.4 80.8,17.6 85.9,21.6 90.9,22.7 96.0,19.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>

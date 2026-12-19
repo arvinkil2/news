@@ -2,11 +2,11 @@
 title: "Poland"
 date: "2026-12-19"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Poland, refreshed every 15 minutes."
-data_as_of: "Dec 18, 8:54 PM ET"
-updated_iso: "2026-12-18T20:54:33.213857-05:00"
+data_as_of: "Dec 18, 9:02 PM ET"
+updated_iso: "2026-12-18T21:02:11.766274-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T20:54:33.213857-05:00">Dec 18, 8:54 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T21:02:11.766274-05:00">Dec 18, 9:02 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Poland (EPOL)</td><td class="num">$39.1500 <span class="gm-sub-inline">as of 2026-12-17, stale</span></td><td class="num"><span class="up">+3.08%</span></td><td class="num"><span class="down">-0.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.6 5.1,15.4 10.1,5.2 15.2,9.2 20.2,11.2 25.3,8.5 30.3,8.9 35.4,2.8 40.4,2.0 45.5,5.6 50.5,6.2 55.6,2.4 60.6,7.1 65.7,7.2 70.7,18.1 75.8,17.4 80.8,17.3 85.9,23.5 90.9,26.0 96.0,19.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/PLN</td><td class="num">4.1461 <span class="gm-sub-inline">as of 2026-12-19</span></td><td class="num"><span class="down">-0.07%</span></td><td class="num"><span class="down">-0.17%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.2,23.7 8.3,20.6 12.5,17.6 16.7,17.0 20.9,17.2 25.0,16.7 29.2,15.9 33.4,15.7 37.6,13.0 41.7,14.8 45.9,15.6 50.1,12.8 54.3,11.7 58.4,16.9 62.6,13.2 66.8,15.9 71.0,4.8 75.1,7.7 79.3,5.8 83.5,7.3 87.7,2.0 91.8,7.2 96.0,6.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
