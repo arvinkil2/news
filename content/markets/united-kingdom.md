@@ -2,14 +2,14 @@
 title: "United Kingdom"
 date: "2026-12-19"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Kingdom, refreshed every 15 minutes."
-data_as_of: "Dec 18, 7:54 PM ET"
-updated_iso: "2026-12-18T19:54:33.149991-05:00"
+data_as_of: "Dec 18, 8:02 PM ET"
+updated_iso: "2026-12-18T20:02:04.236226-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T19:54:33.149991-05:00">Dec 18, 7:54 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T20:02:04.236226-05:00">Dec 18, 8:02 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE 100 (index)</td><td class="num">10,596 <span class="gm-sub-inline">as of 2026-12-17, stale</span></td><td class="num"><span class="up">+0.95%</span></td><td class="num"><span class="down">-2.58%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.2 4.6,22.0 9.1,26.0 13.7,20.9 18.3,21.4 22.9,22.9 27.4,16.0 32.0,12.6 36.6,12.7 41.1,9.3 45.7,4.1 50.3,4.0 54.9,2.1 59.4,2.0 64.0,3.0 68.6,2.0 73.1,5.8 77.7,9.1 82.3,10.4 86.9,16.2 91.4,20.3 96.0,16.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$44.9000 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.27%</span></td><td class="num"><span class="down">-3.07%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.3 4.8,22.8 9.6,17.9 14.4,15.7 19.2,14.1 24.0,9.6 28.8,10.8 33.6,10.1 38.4,5.5 43.2,6.1 48.0,4.5 52.8,3.8 57.6,3.4 62.4,2.0 67.2,10.6 72.0,12.9 76.8,15.3 81.6,23.0 86.4,26.0 91.2,22.6 96.0,21.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$44.7800 <span class="gm-sub-inline">as of 2026-12-17, stale</span></td><td class="num"><span class="up">+1.22%</span></td><td class="num"><span class="down">-4.07%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.3 5.1,22.8 10.1,17.9 15.2,15.7 20.2,14.1 25.3,9.6 30.3,10.8 35.4,10.1 40.4,5.5 45.5,6.1 50.5,4.5 55.6,3.8 60.6,3.4 65.7,2.0 70.7,10.6 75.8,12.9 80.8,15.3 85.9,23.0 90.9,26.0 96.0,22.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>GBP/USD</td><td class="num">1.2792 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.25%</span></td><td class="num"><span class="down">-0.89%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,5.1 8.7,8.4 13.1,7.9 17.5,11.2 21.8,7.0 26.2,7.0 30.5,7.3 34.9,7.9 39.3,10.8 43.6,12.2 48.0,12.1 52.4,14.9 56.7,13.9 61.1,13.2 65.5,12.2 69.8,10.4 74.2,18.0 78.5,17.5 82.9,21.2 87.3,21.6 91.6,26.0 96.0,24.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
