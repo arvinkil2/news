@@ -2,11 +2,11 @@
 title: "France"
 date: "2026-12-19"
 lede: "Benchmark index, country ETF, currency and sovereign yields for France, refreshed every 15 minutes."
-data_as_of: "Dec 19, 8:53 AM ET"
-updated_iso: "2026-12-19T08:53:41.886730-05:00"
+data_as_of: "Dec 19, 9:02 AM ET"
+updated_iso: "2026-12-19T09:02:00.242563-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-19T08:53:41.886730-05:00">Dec 19, 8:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-19T09:02:00.242563-05:00">Dec 19, 9:02 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>CAC 40 (index)</td><td class="num">8,154 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.99%</span></td><td class="num"><span class="down">-0.92%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.3 4.4,17.8 8.7,26.0 13.1,19.7 17.5,20.0 21.8,23.2 26.2,16.3 30.5,13.8 34.9,14.1 39.3,10.5 43.6,2.9 48.0,2.5 52.4,3.5 56.7,3.6 61.1,5.5 65.5,2.0 69.8,8.2 74.2,9.8 78.5,10.6 82.9,15.5 87.3,21.4 91.6,18.1 96.0,13.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI France (EWQ)</td><td class="num">$41.0400 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.27%</span></td><td class="num"><span class="down">-2.36%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.9 4.8,23.5 9.6,16.8 14.4,13.7 19.2,12.4 24.0,10.6 28.8,11.5 33.6,10.2 38.4,4.5 43.2,4.5 48.0,5.3 52.8,2.4 57.6,3.9 62.4,2.0 67.2,14.0 72.0,13.6 76.8,15.8 81.6,22.6 86.4,26.0 91.2,23.1 96.0,22.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
