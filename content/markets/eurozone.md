@@ -2,11 +2,11 @@
 title: "Eurozone"
 date: "2026-12-19"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Eurozone, refreshed every 15 minutes."
-data_as_of: "Dec 18, 7:02 PM ET"
-updated_iso: "2026-12-18T19:02:14.539889-05:00"
+data_as_of: "Dec 18, 7:24 PM ET"
+updated_iso: "2026-12-18T19:24:18.836800-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T19:02:14.539889-05:00">Dec 18, 7:02 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T19:24:18.836800-05:00">Dec 18, 7:24 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>EURO STOXX 50 (index)</td><td class="num">6,051 <span class="gm-sub-inline">as of 2026-12-17, stale</span></td><td class="num"><span class="up">+1.72%</span></td><td class="num"><span class="down">-1.14%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.9 4.6,9.9 9.1,22.5 13.7,12.8 18.3,18.0 22.9,26.0 27.4,17.2 32.0,11.7 36.6,11.5 41.1,8.1 45.7,2.8 50.3,2.0 54.9,3.4 59.4,4.4 64.0,5.5 68.6,2.8 73.1,9.4 77.7,12.7 82.3,12.7 86.9,17.6 91.4,22.0 96.0,14.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>SPDR EURO STOXX 50 (FEZ)</td><td class="num">$62.10 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.15%</span></td><td class="num"><span class="down">-0.24%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.8 4.8,22.9 9.6,11.6 14.4,11.6 19.2,13.6 24.0,8.0 28.8,10.2 33.6,8.6 38.4,4.6 43.2,4.5 48.0,6.9 52.8,3.2 57.6,3.6 62.4,2.0 67.2,17.6 72.0,17.2 76.8,20.9 81.6,24.5 86.4,26.0 91.2,18.8 96.0,18.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>

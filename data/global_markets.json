@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:02:14.539889-05:00",
+ "updated": "2026-12-18T19:24:18.836800-05:00",
  "volatility": {
   "vix": {
    "value": 17.39,
@@ -438,8 +438,8 @@
    },
    "fx": {
     "value": 1.4423,
-    "change_1d": 0.4,
-    "change_1w": -0.11,
+    "change_1d": 0.11,
+    "change_1w": -0.3,
     "change_unit": "%",
     "history": [
      1.4299,
@@ -464,9 +464,10 @@
      1.4427,
      1.4424,
      1.4481,
+     1.4438,
      1.4423
     ],
-    "spark": "0.0,18.5 4.4,15.6 8.7,14.4 13.1,14.9 17.5,12.5 21.8,20.8 26.2,26.0 30.5,23.4 34.9,22.6 39.3,20.1 43.6,20.8 48.0,24.6 52.4,20.8 56.7,24.7 61.1,22.8 65.5,23.2 69.8,19.4 74.2,8.7 78.5,11.1 82.9,6.9 87.3,7.2 91.6,2.0 96.0,7.3",
+    "spark": "0.0,18.5 4.2,15.6 8.3,14.4 12.5,14.9 16.7,12.5 20.9,20.8 25.0,26.0 29.2,23.4 33.4,22.6 37.6,20.1 41.7,20.8 45.9,24.6 50.1,20.8 54.3,24.7 58.4,22.8 62.6,23.2 66.8,19.4 71.0,8.7 75.1,11.1 79.3,6.9 83.5,7.2 87.7,2.0 91.8,5.9 96.0,7.3",
     "up_1d": true,
     "as_of": "2026-12-19",
     "label": "USD/CAD",
@@ -4723,9 +4724,7 @@
   }
  ],
  "errors": [
-  "Germany y10 (official:DE): official official:DE: Remote end closed connection without response",
   "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
-  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
   "Saudi Arabia index (^TASI.SR): not enough data",
   "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
