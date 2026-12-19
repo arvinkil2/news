@@ -2,11 +2,11 @@
 title: "United Kingdom"
 date: "2026-12-19"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Kingdom, refreshed every 15 minutes."
-data_as_of: "Dec 18, 10:02 PM ET"
-updated_iso: "2026-12-18T22:02:11.781702-05:00"
+data_as_of: "Dec 18, 10:24 PM ET"
+updated_iso: "2026-12-18T22:24:17.356579-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T22:02:11.781702-05:00">Dec 18, 10:02 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T22:24:17.356579-05:00">Dec 18, 10:24 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE 100 (index)</td><td class="num">10,685 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.84%</span></td><td class="num"><span class="down">-0.98%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.2 4.4,22.0 8.7,26.0 13.1,20.9 17.5,21.4 21.8,22.9 26.2,16.0 30.5,12.6 34.9,12.7 39.3,9.3 43.6,4.1 48.0,4.0 52.4,2.1 56.7,2.0 61.1,3.0 65.5,2.0 69.8,5.8 74.2,9.1 78.5,10.4 82.9,16.2 87.3,20.3 91.6,16.5 96.0,13.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$44.9000 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.27%</span></td><td class="num"><span class="down">-3.07%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.3 4.8,22.8 9.6,17.9 14.4,15.7 19.2,14.1 24.0,9.6 28.8,10.8 33.6,10.1 38.4,5.5 43.2,6.1 48.0,4.5 52.8,3.8 57.6,3.4 62.4,2.0 67.2,10.6 72.0,12.9 76.8,15.3 81.6,23.0 86.4,26.0 91.2,22.6 96.0,21.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
