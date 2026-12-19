@@ -1,24 +1,36 @@
 ---
-title: "Houthis claim attacks on two Saudi oil refineries"
+title: "Houthis claim strikes on three Saudi power stations in Jazan"
 date: 2026-12-18T17:41:54-05:00
-last_updated: 2026-12-18T17:41:54-05:00
+last_updated: 2026-12-19T13:42:09-05:00
 beats: ["commodities"]
 regions: ["middle-east"]
 status: "developing"
 developing: true
-lede: "Yemen's Houthis said on Friday they attacked two Saudi oil refineries, two power stations and the Hawiyah gas plant, while Saudi Arabia confirmed only an attack on an electricity distribution station in Jazan."
-why_it_matters: "The claimed targets sit on the Red Sea export route Saudi Arabia has leaned on to bypass Hormuz, but with no confirmed disruption to production or exports, the claims alone do not yet move supply."
+lede: "Yemen's Houthis said on Saturday they struck three power stations in Saudi Arabia's Jazan region, and said Saudi airstrikes on gas facilities and a road in northern Sanaa killed seven people, in a second day of cross-border attacks on energy sites."
+why_it_matters: "Both sides are now targeting power and fuel infrastructure, and Saudi Arabia has confirmed a hit on a Jazan distribution station on Friday, but there is still no confirmed disruption to Saudi oil production or exports."
 featured: false
 evidence_grade: "C"
 sources:
+  - title: "Yemen's Houthis claim attacks on three power stations in Saudi Arabia's Jazan region"
+    publisher: "Xinhua"
+    url: "http://www.chinaview.cn/20261219/f7f11a8d7e9748759af2c0fd33633ea4/c.html"
+    published: "2026-12-19"
+  - title: "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations"
+    publisher: "Al Jazeera"
+    url: "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations"
+    published: "2026-12-19"
   - title: "Houthis Claim Attacks on Two Saudi Oil Refineries"
     publisher: "OilPrice.com"
     url: "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"
     published: "2026-12-18"
 tags: []
-data_as_of: "OilPrice.com report of December 18, 2026, read in full. The refinery and gas plant claims are the Houthis' own, relayed by their military spokesman, and have not been independently verified; Saudi authorities confirmed only the Jazan electricity station attack. Developing item."
+data_as_of: "Xinhua report of December 19, 2026, read in full, relaying statements by the Houthi military spokesman and the Houthi-run Al-Masirah channel. The Houthi claims of damage to the three Jazan power stations and the Sanaa casualty toll are the group's own and could not be independently verified; Saudi Arabia had not confirmed either, though its civil defence directorate warned of danger in Jazan and Najran on Saturday and later said the danger had passed. Developing item."
 update_bump: true
 ---
+
+Latest: Yemen's Houthis said on Saturday they struck three power stations at Sabya, Al-Madaya and Al-Usaylah in Saudi Arabia's southwestern Jazan region, claiming direct hits, extensive damage and widespread power outages. The group's military spokesman, Yahya Sarea, said the attacks were retaliation for Saudi airstrikes on power facilities in several Yemeni provinces. The Houthis also said Saudi airstrikes on gas tanker trailers at a gas station and a main road in the Bani al-Harith district of northern Sanaa killed seven people and wounded 13, damaging nearby homes, schools and shops. Saudi Arabia's civil defence directorate warned of potential danger in Jazan and Najran provinces on Saturday and later said the danger had passed in both. Bahrain, Qatar and the Muslim World League condemned the attack on the kingdom.
+
+Saudi Arabia's energy ministry said on Friday that a power distribution station in Al-Madaya in Jazan was hit by a hostile aerial projectile, causing a fire and disrupting supply to a very limited number of subscribers, with no injuries. That remains the only Saudi confirmation in two days of claimed attacks on energy infrastructure.
 
 Yemen's Houthis claimed attacks on Friday on a refinery and power station in Riyadh, a second refinery and power station in Jazan, and the Hawiyah gas plant in the Eastern Province, saying the strikes caused fires and significant damage. Saudi Arabia confirmed an attack on an electricity distribution station in Jazan, where civil defence officials had warned of a threat, but reported no damage to either refinery or to the gas plant, and there has been no confirmed disruption to Saudi oil production or exports.
 
