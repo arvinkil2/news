@@ -1,12 +1,12 @@
 ---
 title: "Three ships struck by drones off Romania, captain missing"
 date: 2026-12-18T16:41:24-05:00
-last_updated: 2026-12-18T16:41:24-05:00
+last_updated: 2026-12-19T10:42:08-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
-lede: "Drones struck three merchant vessels near Romania's Sulina Canal on Friday, Romanian officials said, leaving the captain of the tanker Oris Sofi missing, one crew member injured and Romania scrambling six fighter jets as drones breached its airspace."
-why_it_matters: "The strikes hit shipping in and near the territorial waters of a NATO member on the Danube route that now carries much of Ukraine's grain exports, extending the Black Sea maritime conflict onto allied territory days before holiday ceasefire windows are due to begin."
+lede: "European Commission President Ursula von der Leyen on Saturday condemned Russia's attacks on three commercial vessels in Romania's territorial waters, said the EU is mobilising an additional 70 million euros for search and rescue off Romania and Bulgaria, and will fast-track the Black Sea Maritime Security Hub."
+why_it_matters: "The Commission's statement puts the EU, not only Romania, on record over strikes in a NATO member's territorial waters, ties new money and a standing maritime security hub to the attacks, and presses for the announced Christmas ceasefire to cover the Black Sea."
 featured: true
 evidence_grade: "B"
 sources:
@@ -22,10 +22,16 @@ sources:
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea"
     published: "2026-12-18"
+  - title: "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea"
+    publisher: "European Commission"
+    url: "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
+    published: "2026-12-19"
 tags: []
-data_as_of: "Romanian Deputy Interior Minister Raed Arafat's statements and the Romanian defence ministry's account of December 18, 2026, as reported by Reuters and read in full, cross-checked against The Maritime Executive's report of the same day, also read in full. Romanian authorities did not in these reports formally attribute the drones; Russia has repeatedly denied targeting Ukraine's neighbours. Reports differ on the Oris Sofi's exact position, given as 6 nautical miles south of Sulina by the naval authority and 13 nautical miles, just outside territorial waters, in Arafat's later statement."
+data_as_of: "Romanian Deputy Interior Minister Raed Arafat's statements and the Romanian defence ministry's account of December 18, 2026, as reported by Reuters and read in full, cross-checked against The Maritime Executive's report of the same day, also read in full. Romanian authorities did not in these reports formally attribute the drones; Russia has repeatedly denied targeting Ukraine's neighbours. Reports differ on the Oris Sofi's exact position, given as 6 nautical miles south of Sulina by the naval authority and 13 nautical miles, just outside territorial waters, in Arafat's later statement. Updated December 19, 2026 from the European Commission statement STATEMENT/26/2887 of the same day, read in full."
 update_bump: true
 ---
+
+Latest: European Commission President Ursula von der Leyen on Saturday strongly condemned Russia's attacks on three commercial vessels in Romania's territorial waters, saying they threaten freedom of navigation and European security. She said Europe stands firmly by Romania and expressed sympathy for the family of the captain still missing at sea. As announced last month in Bucharest, the EU is mobilising an additional 70 million euros to strengthen search and rescue capacity off the coasts of Romania and Bulgaria, and will fast-track establishment of the Black Sea Maritime Security Hub. Von der Leyen said Black Sea security is a matter of security for the entire European Union, and that the announced Christmas ceasefire should also cover the waters and shores of the Black Sea and lead to a sustainable, just and lasting peace for Ukraine.
 
 Three merchant vessels were struck by drones near the entrance to Romania's Sulina Canal on Friday, Romanian officials said, in the sharpest single day of attacks yet on shipping working the Danube route to and from Ukraine.
 
