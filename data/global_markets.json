@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:54:24.733987-05:00",
+ "updated": "2026-12-18T23:01:53.563193-05:00",
  "volatility": {
   "vix": {
    "value": 17.39,
@@ -2854,7 +2854,52 @@
     "label": "USD/JPY",
     "symbol": "JPY=X"
    },
-   "yields": {}
+   "yields": {
+    "y10": {
+     "value": 2.7,
+     "change_1d": 8.7,
+     "change_1w": 2.0,
+     "change_unit": "bp",
+     "history": [
+      2.806,
+      2.696,
+      2.724,
+      2.748,
+      2.84,
+      2.841,
+      2.899,
+      2.927,
+      2.925,
+      2.916,
+      2.87,
+      2.838,
+      2.781,
+      2.713,
+      2.704,
+      2.709,
+      2.71,
+      2.724,
+      2.783,
+      2.81,
+      2.783,
+      2.771,
+      2.72,
+      2.694,
+      2.681,
+      2.586,
+      2.591,
+      2.621,
+      2.614,
+      2.701
+     ],
+     "spark": "0.0,10.5 3.3,18.3 6.6,16.3 9.9,14.6 13.2,8.1 16.6,8.1 19.9,4.0 23.2,2.0 26.5,2.1 29.8,2.8 33.1,6.0 36.4,8.3 39.7,12.3 43.0,17.1 46.3,17.7 49.7,17.3 53.0,17.3 56.3,16.3 59.6,12.1 62.9,10.2 66.2,12.1 69.5,13.0 72.8,16.6 76.1,18.4 79.4,19.3 82.8,26.0 86.1,25.6 89.4,23.5 92.7,24.0 96.0,17.9",
+     "up_1d": true,
+     "as_of": "2026-12-17",
+     "source": "official",
+     "publisher": "Japan Ministry of Finance",
+     "symbol": "official:JP"
+    }
+   }
   },
   {
    "slug": "china",
@@ -4686,7 +4731,9 @@
   }
  ],
  "errors": [
+  "Germany y10 (official:DE): official official:DE: Remote end closed connection without response",
   "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
+  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
   "Saudi Arabia index (^TASI.SR): not enough data",
   "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
