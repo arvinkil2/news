@@ -2,11 +2,11 @@
 title: "South Africa"
 date: "2026-12-19"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Africa, refreshed every 15 minutes."
-data_as_of: "Dec 18, 8:24 PM ET"
-updated_iso: "2026-12-18T20:24:15.195660-05:00"
+data_as_of: "Dec 18, 8:54 PM ET"
+updated_iso: "2026-12-18T20:54:33.213857-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T20:24:15.195660-05:00">Dec 18, 8:24 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-18T20:54:33.213857-05:00">Dec 18, 8:54 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE/JSE All Share (index)</td><td class="num">6,016 <span class="gm-sub-inline">as of 2026-12-17, stale</span></td><td class="num"><span class="down">-0.98%</span></td><td class="num"><span class="down">-5.96%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,13.3 4.8,17.8 9.6,22.5 14.4,16.2 19.2,19.0 24.0,26.0 28.8,18.6 33.6,9.7 38.4,9.8 43.2,8.8 48.0,6.4 52.8,7.2 57.6,7.0 62.4,5.7 67.2,5.6 72.0,2.0 76.8,10.2 81.6,11.3 86.4,16.1 91.2,17.1 96.0,19.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Africa (EZA)</td><td class="num">$59.29 <span class="gm-sub-inline">as of 2026-12-17, stale</span></td><td class="num"><span class="up">+1.51%</span></td><td class="num"><span class="down">-0.77%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.8 5.1,26.0 10.1,15.8 15.2,18.3 20.2,15.9 25.3,8.2 30.3,10.3 35.4,10.9 40.4,8.3 45.5,7.8 50.5,6.9 55.6,6.8 60.6,6.0 65.7,2.0 70.7,13.3 75.8,10.2 80.8,16.2 85.9,16.7 90.9,18.2 96.0,15.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
