@@ -1,12 +1,12 @@
 ---
-title: "Death toll in Indian coal mine explosion rises to 42"
+title: "Death toll in Indian coal mine explosion rises to 50"
 date: 2026-12-15T04:13:20-05:00
-last_updated: 2026-12-18T03:42:44-05:00
+last_updated: 2026-12-19T12:42:28-05:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine in West Bengal rose to 42 on Friday after rescuers located nine more bodies underground, Eastern Coalfields said, with 23 bodies recovered and 19 still to be brought to the surface."
+lede: "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine in West Bengal rose to 50 on Saturday, rescuers said, with about eight workers still missing six days after the blast."
 why_it_matters: "The blast at a mine run for Coal India's Eastern Coalfields under a private revenue-sharing contract, and the conflicting official tolls since, put India's coal mine safety enforcement and its contractor model under direct scrutiny."
 featured: false
 evidence_grade: "B"
@@ -39,10 +39,16 @@ sources:
     publisher: "Associated Press, via AINN"
     url: "https://pa.ainn.ai/stories/18f54bd182d55fdd5dfb8debe13b7fda"
     published: "2026-12-18"
+  - title: "Grief and anger mount as death toll rises to 50 in India mine blast"
+    publisher: "Reuters"
+    url: "https://wtbx.com/2026/12/18/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead/"
+    published: "2026-12-19"
 tags: []
-data_as_of: "Reuters and Associated Press reporting of December 15, 2026 from Asansol, read in full via search after the Arab News and Al Jazeera versions in the feed queue were blocked to this reader, updated with Reuters reporting of Tuesday evening, December 15, read in full via Newsreel, and with Reuters reporting of December 16, read in full via The Hindu BusinessLine, carrying Eastern Coalfields Limited's morning press bulletin of December 16 (status as at 08:30 hrs IST), and with Associated Press reporting of December 17, read in full via Netscape after the Al Jazeera version in the feed queue was blocked to this reader, and with Associated Press reporting of December 18, read in full via AINN after the Guardian and Al Jazeera versions in the feed queue were blocked to this reader, carrying Eastern Coalfields Limited's social media bulletin of December 18. Toll figures conflict between officials and are reported as given. Developing item."
+data_as_of: "Reuters and Associated Press reporting of December 15, 2026 from Asansol, read in full via search after the Arab News and Al Jazeera versions in the feed queue were blocked to this reader, updated with Reuters reporting of Tuesday evening, December 15, read in full via Newsreel, and with Reuters reporting of December 16, read in full via The Hindu BusinessLine, carrying Eastern Coalfields Limited's morning press bulletin of December 16 (status as at 08:30 hrs IST), and with Associated Press reporting of December 17, read in full via Netscape after the Al Jazeera version in the feed queue was blocked to this reader, and with Associated Press reporting of December 18, read in full via AINN after the Guardian and Al Jazeera versions in the feed queue were blocked to this reader, carrying Eastern Coalfields Limited's social media bulletin of December 18. Toll figures conflict between officials and are reported as given. Developing item, updated with Reuters reporting of December 19, 2026 from Asansol, read in full via WTBX after the Arab News version in the feed queue was blocked to this reader."
 update_bump: true
 ---
+
+Latest: rescuers said on Saturday that 50 bodies have now been located at the Chinakuri No. 3 mine, six days after the explosion, with about eight workers still missing of the roughly 60 initially reported missing, Reuters reported from Asansol. Water and pockets of toxic gas are still slowing access to the farthest sections of the mine, and Eastern Coalfields director of operations Chitranjan Kumar said pumping out accumulated water manually is taking time and rescuer safety has to come first. Relatives waiting at the site accused officials of withholding information, and Eastern Coalfields did not immediately respond to a request for comment on the criticism. If no one else survives, the disaster would be India's deadliest coal mine accident since 1995, when flooding killed 64 miners.
 
 Latest: the death toll rose to 42 on Friday after rescuers located nine more bodies underground, three overnight and six on Friday, Eastern Coalfields Limited said in a social media bulletin reported by the Associated Press. Twenty-three bodies have been recovered and 19 have yet to be brought to the surface, the company said. Toxic gases, damaged ventilation and debris-blocked passages continue to slow the effort to reach workers trapped since Sunday. Police have named seven people, including the private operator's owner, as suspects and arrested three of its officials on negligence charges; survivors and families have accused Innovative Mining Projects of ignoring warnings about gas buildup and faulty ventilation, and police have moved to stop two of the company's directors, believed to be on the run, from leaving the country. Coal and mines minister G. Kishan Reddy announced a nationwide safety audit of all mines, including privately operated ones, on Thursday, and Prime Minister Narendra Modi pledged support for the affected families.
 
