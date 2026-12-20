@@ -1,12 +1,12 @@
 ---
 title: "Hundreds of Artex AI hacking tools found exposed online"
 date: 2026-11-08T07:12:58-05:00
-last_updated: 2026-11-08T07:12:58-05:00
+last_updated: 2026-12-20T07:43:39-05:00
 beats: ["technology"]
 regions: ["global", "asia-pacific"]
 status: "story"
-lede: "Security firm Censys found more than 800 deployments of Artex, an open source AI penetration testing tool linked to several cyberattacks, publicly accessible on the internet without a password."
-why_it_matters: "The same misconfiguration problem defenders warn about in enterprise systems is now exposing the attackers' own AI tooling, complete with implants and attack data, which tells both sides how loosely autonomous hacking systems are being operated."
+lede: "CrowdStrike responded to 457 AI assisted cyberattacks in November, up from five in July, with the open source Artex tool linked to many of them, the Wall Street Journal reported on Sunday."
+why_it_matters: "Artex has moved from a novel penetration testing tool to a driver of attack volume against banks and insurers, forcing firms including JPMorgan Chase to divert technology work into defence."
 featured: false
 evidence_grade: "B"
 sources:
@@ -14,9 +14,18 @@ sources:
     publisher: "TechCrunch"
     url: "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/"
     published: "2026-11-06"
+  - title: "Chinese AI hacking tool fuels surge in attacks on global banks"
+    publisher: "Wall Street Journal, via Investing.com"
+    url: "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982"
+    published: "2026-12-20"
 tags: []
-data_as_of: "Censys scan findings published November 6, 2026 and reported the same day; Artex released publicly in July 2026. Attack attributions are as stated by Microsoft and CrowdStrike in the reporting."
+data_as_of: "Latest update from Wall Street Journal reporting of December 20, 2026, read in full via Investing.com; the December figures are single sourced to the Journal's reporting and have not been independently corroborated. Earlier material from Censys scan findings published November 6, 2026."
+update_bump: true
 ---
+
+## Latest
+
+The Wall Street Journal reported on Sunday that Artex, the open source AI security testing tool created by a researcher at Chinese firm ThreatBook and released in July, has been widely adopted by criminal hacking groups since its release. CrowdStrike responded to 457 AI assisted cyberattacks in November, compared with five in July, and those November cases were nearly half of all intrusions it handled that month. Investigators have linked Artex to the theft of personal information for 68,000 people from South Korean banks and to suspected use against vendors associated with JPMorgan Chase, Bank of America, Citigroup, Visa and Mastercard; JPMorgan has paused several technology projects to prioritise cybersecurity defence, and insurer Allstate took customer service, agent support and some sales systems offline in November after an Artex related incident. Artex was removed from GitHub in October after its developers learned of the misuse, though copies remain available, and ThreatBook maintains the tool has legitimate defensive uses.
 
 Cybersecurity firm Censys says it identified more than 800 distinct deployments of Artex, an open source autonomous penetration testing tool, that were accessible from the web without a password. Artex is a Chinese made system of AI agents that Microsoft has described as able to conduct cyberattacks from reconnaissance through data exfiltration with little human interaction. It has been publicly available since July and is used both by authorised testers and by attackers who cannot access the guarded cybersecurity models of Anthropic or OpenAI.
 
