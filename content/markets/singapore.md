@@ -2,11 +2,11 @@
 title: "Singapore"
 date: "2026-12-20"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Singapore, refreshed every 15 minutes."
-data_as_of: "Dec 20, 1:53 PM ET"
-updated_iso: "2026-12-20T13:53:24.413617-05:00"
+data_as_of: "Dec 20, 2:02 PM ET"
+updated_iso: "2026-12-20T14:02:06.966635-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-20T13:53:24.413617-05:00">Dec 20, 1:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-20T14:02:06.966635-05:00">Dec 20, 2:02 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Straits Times (index)</td><td class="num">4,705 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.38%</span></td><td class="num"><span class="down">-1.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.5 4.4,2.0 8.7,8.4 13.1,9.7 17.5,9.4 21.8,11.1 26.2,9.2 30.5,7.2 34.9,7.6 39.3,7.0 43.6,8.5 48.0,6.0 52.4,6.4 56.7,10.4 61.1,10.5 65.5,12.6 69.8,12.4 74.2,20.5 78.5,17.8 82.9,21.6 87.3,21.9 91.6,26.0 96.0,24.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Singapore (EWS)</td><td class="num">$26.5200 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="down">-0.19%</span></td><td class="num"><span class="down">-2.96%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,10.2 9.6,3.0 14.4,6.4 19.2,6.8 24.0,2.0 28.8,3.7 33.6,2.6 38.4,3.0 43.2,2.4 48.0,4.1 52.8,8.3 57.6,7.7 62.4,5.7 67.2,12.3 72.0,15.5 76.8,15.6 81.6,26.0 86.4,25.1 91.2,24.0 96.0,24.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
