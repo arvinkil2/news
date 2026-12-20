@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:53:19.286057-05:00",
+ "updated": "2026-12-20T06:01:48.890654-05:00",
  "volatility": {
   "vix": {
    "value": 17.39,
@@ -1371,7 +1371,52 @@
     "label": "EUR/USD",
     "symbol": "EURUSD=X"
    },
-   "yields": {}
+   "yields": {
+    "y10": {
+     "value": 3.18,
+     "change_1d": 4.0,
+     "change_1w": 5.0,
+     "change_unit": "bp",
+     "history": [
+      3.26,
+      3.24,
+      3.3,
+      3.29,
+      3.37,
+      3.38,
+      3.35,
+      3.36,
+      3.38,
+      3.32,
+      3.3,
+      3.27,
+      3.22,
+      3.25,
+      3.29,
+      3.26,
+      3.28,
+      3.33,
+      3.28,
+      3.24,
+      3.22,
+      3.21,
+      3.17,
+      3.17,
+      3.13,
+      3.12,
+      3.1,
+      3.09,
+      3.14,
+      3.18
+     ],
+     "spark": "0.0,11.9 3.3,13.6 6.6,8.6 9.9,9.4 13.2,2.8 16.6,2.0 19.9,4.5 23.2,3.7 26.5,2.0 29.8,7.0 33.1,8.6 36.4,11.1 39.7,15.2 43.0,12.8 46.3,9.4 49.7,11.9 53.0,10.3 56.3,6.1 59.6,10.3 62.9,13.6 66.2,15.2 69.5,16.1 72.8,19.4 76.1,19.4 79.4,22.7 82.8,23.5 86.1,25.2 89.4,26.0 92.7,21.9 96.0,18.6",
+     "up_1d": true,
+     "as_of": "2026-12-18",
+     "source": "official",
+     "publisher": "Deutsche Bundesbank",
+     "symbol": "official:DE"
+    }
+   }
   },
   {
    "slug": "eurozone",
@@ -4739,6 +4784,7 @@
  ],
  "errors": [
   "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
+  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
   "Saudi Arabia index (^TASI.SR): not enough data",
   "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
