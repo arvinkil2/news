@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:01:53.455590-05:00",
+ "updated": "2026-12-20T10:23:20.759018-05:00",
  "volatility": {
   "vix": {
    "value": 17.39,
@@ -4784,7 +4784,6 @@
  ],
  "errors": [
   "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
-  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
   "Saudi Arabia index (^TASI.SR): not enough data",
   "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
