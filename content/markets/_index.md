@@ -2,11 +2,11 @@
 title: "Global Markets"
 date: "2026-12-20"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 20, 3:53 PM ET"
-updated_iso: "2026-12-20T15:53:29.471491-05:00"
+data_as_of: "Market data as of Dec 20, 4:01 PM ET"
+updated_iso: "2026-12-20T16:01:58.075951-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-20T15:53:29.471491-05:00">Dec 20, 3:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-20T16:01:58.075951-05:00">Dec 20, 4:01 PM ET</time> - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">17.39</span><span class="gm-sub">1d <span class="down">-14.67%</span> / 1w <span class="down">-25.20%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.09%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
@@ -45,7 +45,7 @@ updated_iso: "2026-12-20T15:53:29.471491-05:00"
 <tr><td data-v="Netherlands"><a href="/markets/netherlands/">Netherlands</a></td><td data-v="AEX">AEX</td><td class="num" data-v="1116.69">1,117</td><td class="num" data-v="1.33"><span class="up">+1.33%</span></td><td class="num" data-v="1.34"><span class="up">+1.34%</span></td><td data-v="iShares MSCI Netherlands (EWN)">iShares MSCI Netherlands (EWN)</td><td class="num" data-v="61.21">61.21</td><td class="num" data-v="0.67"><span class="up">+0.67%</span></td><td data-v="EUR/USD">EUR/USD</td><td class="num" data-v="1.0669">1.0669</td><td class="num" data-v="-0.58"><span class="down">-0.58%</span></td></tr>
 <tr><td data-v="Switzerland"><a href="/markets/switzerland/">Switzerland</a></td><td data-v="SMI">SMI</td><td class="num" data-v="14810.32">14,810</td><td class="num" data-v="0.97"><span class="up">+0.97%</span></td><td class="num" data-v="-0.39"><span class="down">-0.39%</span></td><td data-v="iShares MSCI Switzerland (EWL)">iShares MSCI Switzerland (EWL)</td><td class="num" data-v="61.02">61.02</td><td class="num" data-v="0.3"><span class="up">+0.30%</span></td><td data-v="USD/CHF">USD/CHF</td><td class="num" data-v="0.8684">0.8684</td><td class="num" data-v="-0.19"><span class="down">-0.19%</span></td></tr>
 <tr><td data-v="Sweden"><a href="/markets/sweden/">Sweden</a></td><td data-v="OMX Stockholm 30">OMX Stockholm 30</td><td class="num" data-v="3282.43">3,282</td><td class="num" data-v="1.14"><span class="up">+1.14%</span></td><td class="num" data-v="-0.17"><span class="down">-0.17%</span></td><td data-v="iShares MSCI Sweden (EWD)">iShares MSCI Sweden (EWD)</td><td class="num" data-v="49.09">49.09</td><td class="num" data-v="1.32"><span class="up">+1.32%</span></td><td data-v="USD/SEK">USD/SEK</td><td class="num" data-v="10.541">10.5410</td><td class="num" data-v="0.02"><span class="up">+0.02%</span></td></tr>
-<tr><td data-v="Poland"><a href="/markets/poland/">Poland</a></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td data-v="iShares MSCI Poland (EPOL)">iShares MSCI Poland (EPOL)</td><td class="num" data-v="39.14">39.14</td><td class="num" data-v="-0.03"><span class="down">-0.03%</span></td><td data-v="USD/PLN">USD/PLN</td><td class="num" data-v="4.1446">4.1446</td><td class="num" data-v="-0.03"><span class="down">-0.03%</span></td></tr>
+<tr><td data-v="Poland"><a href="/markets/poland/">Poland</a></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td data-v="iShares MSCI Poland (EPOL)">iShares MSCI Poland (EPOL)</td><td class="num" data-v="39.14">39.14</td><td class="num" data-v="-0.03"><span class="down">-0.03%</span></td><td data-v="USD/PLN">USD/PLN</td><td class="num" data-v="4.143">4.1430</td><td class="num" data-v="0.0"><span class="up">+0.00%</span></td></tr>
 </tbody></table></div>
 <h3>Asia-Pacific</h3>
  <button type="button" class="bw-reset" data-reset-for="gm-eq-asia-pacific">Reset layout</button>
