@@ -1,12 +1,12 @@
 ---
 title: "Death toll in Indian coal mine explosion rises to 50"
 date: 2026-12-15T04:13:20-05:00
-last_updated: 2026-12-19T12:42:28-05:00
+last_updated: 2026-12-20T00:42:51-05:00
 beats: ["mining"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine in West Bengal rose to 50 on Saturday, rescuers said, with about eight workers still missing six days after the blast."
+lede: "Indian army divers joined the rescue at the Chinakuri No. 3 coal mine on Sunday, a week after the explosion that killed 50, with eight workers located in flooded sections and little hope of survivors."
 why_it_matters: "The blast at a mine run for Coal India's Eastern Coalfields under a private revenue-sharing contract, and the conflicting official tolls since, put India's coal mine safety enforcement and its contractor model under direct scrutiny."
 featured: false
 evidence_grade: "B"
@@ -43,10 +43,16 @@ sources:
     publisher: "Reuters"
     url: "https://wtbx.com/2026/12/18/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead/"
     published: "2026-12-19"
+  - title: "Army divers join India coal mine rescue, scant hope of survivors a week on"
+    publisher: "Reuters, via Arab News"
+    url: "https://www.arabnews.com/world/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on-3017127"
+    published: "2026-12-20"
 tags: []
-data_as_of: "Reuters and Associated Press reporting of December 15, 2026 from Asansol, read in full via search after the Arab News and Al Jazeera versions in the feed queue were blocked to this reader, updated with Reuters reporting of Tuesday evening, December 15, read in full via Newsreel, and with Reuters reporting of December 16, read in full via The Hindu BusinessLine, carrying Eastern Coalfields Limited's morning press bulletin of December 16 (status as at 08:30 hrs IST), and with Associated Press reporting of December 17, read in full via Netscape after the Al Jazeera version in the feed queue was blocked to this reader, and with Associated Press reporting of December 18, read in full via AINN after the Guardian and Al Jazeera versions in the feed queue were blocked to this reader, carrying Eastern Coalfields Limited's social media bulletin of December 18. Toll figures conflict between officials and are reported as given. Developing item, updated with Reuters reporting of December 19, 2026 from Asansol, read in full via WTBX after the Arab News version in the feed queue was blocked to this reader."
+data_as_of: "Reuters and Associated Press reporting of December 15, 2026 from Asansol, read in full via search after the Arab News and Al Jazeera versions in the feed queue were blocked to this reader, updated with Reuters reporting of Tuesday evening, December 15, read in full via Newsreel, and with Reuters reporting of December 16, read in full via The Hindu BusinessLine, carrying Eastern Coalfields Limited's morning press bulletin of December 16 (status as at 08:30 hrs IST), and with Associated Press reporting of December 17, read in full via Netscape after the Al Jazeera version in the feed queue was blocked to this reader, and with Associated Press reporting of December 18, read in full via AINN after the Guardian and Al Jazeera versions in the feed queue were blocked to this reader, carrying Eastern Coalfields Limited's social media bulletin of December 18. Toll figures conflict between officials and are reported as given. Developing item, updated with Reuters reporting of December 19, 2026 from Asansol, read in full via WTBX after the Arab News version in the feed queue was blocked to this reader, and with Reuters reporting of December 20, 2026 from Asansol, read in full via Arab News in the browser. The December 20 report gives 34 bodies recovered with further remains located, alongside the toll of 50 killed; those figures are reported as given and are not reconciled in the report."
 update_bump: true
 ---
+
+Latest: Indian army divers joined rescuers on Sunday in what Reuters described as the last leg of the operation, a week after the explosion, with little chance of finding survivors given the time elapsed and lethal gas concentrations underground. Water in the deepest sections is now the biggest obstacle, Eastern Coalfields chairman Satish Jha told Reuters, with eight workers located in flooded sections, power still cut because sparks could trigger another blast, and 34 bodies recovered with further remains located. Jha said Eastern Coalfields has sought to suspend the contract of the operator, Innovative Mining Projects, and take over the mine, saying company representatives went missing after the explosion; Innovative Mining did not respond to queries on those allegations.
 
 Latest: rescuers said on Saturday that 50 bodies have now been located at the Chinakuri No. 3 mine, six days after the explosion, with about eight workers still missing of the roughly 60 initially reported missing, Reuters reported from Asansol. Water and pockets of toxic gas are still slowing access to the farthest sections of the mine, and Eastern Coalfields director of operations Chitranjan Kumar said pumping out accumulated water manually is taking time and rescuer safety has to come first. Relatives waiting at the site accused officials of withholding information, and Eastern Coalfields did not immediately respond to a request for comment on the criticism. If no one else survives, the disaster would be India's deadliest coal mine accident since 1995, when flooding killed 64 miners.
 
