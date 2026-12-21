@@ -1,16 +1,28 @@
 ---
-title: "Blast at Serbian explosives factory kills at least 14, injures 1,600"
+title: "European investigators join Serbia probe into factory blast that killed 16"
 date: 2026-12-12T02:03:59-05:00
-last_updated: 2026-12-13T14:04:36-05:00
+last_updated: 2026-12-21T05:41:54-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Serbia's acting interior minister said a 14th body had been found after the Baric explosives plant blast, and Serbia increased security at military and defence industry facilities on Sunday, with more than 1,700 people injured and December 13 to 15 declared national days of mourning."
-why_it_matters: "The municipality of Obrenovac has declared a state of emergency, the whole of Baric has been evacuated and its town centre devastated, making this one of the most serious industrial accidents in Serbia in recent years, with the confirmed toll now at least 14 dead and 1,772 people having sought medical help, smaller detonations still occurring at the plant, and the government marking December 13 to 15 as national mourning days."
+lede: "A delegation from Eurojust, the EU agency for criminal justice cooperation, visited Serbia on Monday to help establish the cause of the Baric explosives plant blasts, which killed 16 people and injured more than 1,700."
+why_it_matters: "Serbia has internationalised the investigation into one of Europe's most serious industrial disasters in years: its organised crime prosecutors lead the probe, sabotage has not been ruled out, and the destroyed Prva Iskra plant was one of Europe's few producers of TNT, so its loss reaches defence supply chains well beyond Serbia."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "European investigators visit Serbia after explosives factory blasts kill 16 people"
+    publisher: "Associated Press"
+    url: "https://www.wmconnect.com/pf/story/0001/20261221/eb3a1ba59cf27137817f801964f90e32"
+    published: "2026-12-21"
+  - title: "EU investigators to arrive in Serbia to probe deadly munitions factory blast"
+    publisher: "Reuters"
+    url: "https://985theriver.com/2026/12/21/eu-investigators-to-arrive-in-serbia-to-probe-deadly-munitions-factory-blast/"
+    published: "2026-12-21"
+  - title: "President von der Leyen visits Serbia to express solidarity following the devastating explosion in Baric"
+    publisher: "European Commission"
+    url: "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890"
+    published: "2026-12-21"
   - title: "Serbia increases security at military facilities following deadly blasts, acting president says"
     publisher: "Associated Press, via Tri-City Record"
     url: "https://www.tricityrecordnm.com/articles/associated-press-new-mexico/serbian-rescuers-find-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/"
@@ -48,11 +60,15 @@ sources:
     url: "https://www.arabnews.com/world/several-blasts-in-serbian-explosives-factory-residents-evacuated-3016181"
     published: "2026-12-12"
 tags: []
-data_as_of: "Updated December 13, 2026 with an Associated Press report of the same day, read in full, reporting acting Interior Minister Ivica Dacic saying a 14th body had been found, an Indonesian citizen, and acting President Aleksandar Cupic saying security had been increased at military and defence industry facilities after a meeting of the top security council. Earlier updated December 13, 2026 with a TASS report (in Russian), read in full via the browser route after the text fetch was blocked, reporting Dragan Mikovich, head of the fire and rescue units administration in the emergency situations sector of Serbia's interior ministry, saying at a press conference that two more bodies were found near the plant on Sunday morning, bringing the death toll to 13, and that the danger of further explosions at the plant remains; RT and Kommersant carried the same toll figure. Earlier: TASS (in Russian) and CCTV International News via PRO Flash (in Chinese), both read in full, reporting caretaker Prime Minister Macut's statement after an emergency government meeting: 11 dead, 1,772 people had sought medical help as of 3 p.m. local time, and December 13 to 15 designated national mourning days. Earlier: Deutsche Welle's Spanish-language report of December 12, 2026 (in Spanish, with EFE and AFP), read in full via the browser route after the text fetch was blocked: police confirm at least 11 dead, including a firefighter, and 1,600 injured, and say more fatalities are very likely. Earlier: Deutsche Welle report of December 12, 2026, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full; Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
+data_as_of: "Updated December 21, 2026 with an Associated Press report of the same day, read in full via syndicated copy, and a Reuters report of the same day, read in full via syndicated copy. The European Commission press corner page for the von der Leyen visit could not be read directly; its contents were taken from the Commission's own statement as carried in search results and corroborated by the Reuters and Associated Press reporting. The New York Times report that US intelligence has assessed Russia's GRU was behind the blast is a single, uncorroborated intelligence assessment reported secondhand; Serbian officials told Reuters the cause is still unclear, and no government has published evidence. Earlier updated December 13, 2026 with an Associated Press report of the same day, read in full, reporting acting Interior Minister Ivica Dacic saying a 14th body had been found, an Indonesian citizen, and acting President Aleksandar Cupic saying security had been increased at military and defence industry facilities after a meeting of the top security council. Earlier updated December 13, 2026 with a TASS report (in Russian), read in full via the browser route after the text fetch was blocked, reporting Dragan Mikovich, head of the fire and rescue units administration in the emergency situations sector of Serbia's interior ministry, saying at a press conference that two more bodies were found near the plant on Sunday morning, bringing the death toll to 13, and that the danger of further explosions at the plant remains; RT and Kommersant carried the same toll figure. Earlier: TASS (in Russian) and CCTV International News via PRO Flash (in Chinese), both read in full, reporting caretaker Prime Minister Macut's statement after an emergency government meeting: 11 dead, 1,772 people had sought medical help as of 3 p.m. local time, and December 13 to 15 designated national mourning days. Earlier: Deutsche Welle's Spanish-language report of December 12, 2026 (in Spanish, with EFE and AFP), read in full via the browser route after the text fetch was blocked: police confirm at least 11 dead, including a firefighter, and 1,600 injured, and say more fatalities are very likely. Earlier: Deutsche Welle report of December 12, 2026, drawing on AP, AFP and Reuters, and Reuters report of December 12, 2026, read in full; Defence Minister Bratislav Gasic says sabotage has not been ruled out, with the investigation still to establish the cause. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+A delegation of European investigators from Eurojust, the European Union Agency for Criminal Justice Cooperation, was visiting Serbia on Monday after the country sought international assistance to establish the cause of the blasts at the Prva Iskra explosives plant in Baric, which killed 16 people and injured more than 1,700, the Associated Press reported. Eurojust spokesperson Jacobien Breukink said the delegation would meet Serbian authorities and that potential future legal requests would be discussed. Serbia's organised crime prosecutors, who lead the investigation, entered the charred site for the first time last Thursday and took possession of servers and computers, and officials have not ruled out sabotage; Britain and the US Federal Bureau of Investigation have also offered help. Acting President Aleksandar Cupic announced on Saturday that Serbia had asked for international assistance at prosecutors' request, and teams were assessing damage and the safety of houses in Baric on Monday.
+
+European Commission President Ursula von der Leyen visited Serbia last week and said the EU would mobilise 60 million euros to clean up the affected areas, rebuild damaged infrastructure and support workers and families affected by the tragedy, on top of emergency teams from Italy, Romania and Slovenia working in Baric under the EU Civil Protection Mechanism, which Serbia activated after the blast. The New York Times reported on Saturday that US intelligence has assessed that Russia's military intelligence agency, the GRU, was responsible for the blast; Serbian officials told Reuters the cause of the blast was still unclear, and Serbia will remain responsible for the main investigation, with the Eurojust team comparing data on suspected sabotage attacks across Europe.
 
 Serbia increased security at military and defence industry facilities on Sunday, acting President Aleksandar Cupic said after a meeting of the country's top security council, and acting Interior Minister Ivica Dacic said a 14th body had been found, an Indonesian citizen, the Associated Press reported. Interior Ministry official Dragan Mikovic said smaller detonations are still occurring in the factory, that the situation is completely under control, and that the rescue operation is continuing despite the lingering danger of further detonations, with police sealing off Baric and telling people not to return while emergency crews comb the area. Cupic said no cause is rejected outright, and authorities have not ruled out sabotage.
 
