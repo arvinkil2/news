@@ -2,11 +2,11 @@
 title: "China"
 date: "2026-12-21"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 21, 6:23 AM ET"
-updated_iso: "2026-12-21T06:23:11.826799-05:00"
+data_as_of: "Dec 21, 6:32 AM ET"
+updated_iso: "2026-12-21T06:32:03.754304-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-21T06:23:11.826799-05:00">Dec 21, 6:23 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-21T06:32:03.754304-05:00">Dec 21, 6:32 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,624 <span class="gm-sub-inline">as of 2026-12-21</span></td><td class="num"><span class="up">+0.12%</span></td><td class="num"><span class="down">-0.23%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.4 4.8,17.3 9.6,26.0 14.4,26.0 19.2,10.2 24.0,2.0 28.8,4.6 33.6,2.8 38.4,3.3 43.2,8.8 48.0,11.0 52.8,6.2 57.6,6.8 62.4,4.6 67.2,7.5 72.0,7.1 76.8,7.7 81.6,8.3 86.4,9.1 91.2,8.6 96.0,8.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI China (MCHI)</td><td class="num">$46.4100 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.32%</span></td><td class="num"><span class="down">-2.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,13.0 4.8,24.4 9.6,12.6 14.4,17.7 19.2,19.7 24.0,2.0 28.8,4.7 33.6,5.2 38.4,5.5 43.2,12.5 48.0,18.0 52.8,13.4 57.6,10.3 62.4,11.1 67.2,17.1 72.0,8.5 76.8,15.3 81.6,25.8 86.4,26.0 91.2,21.7 96.0,20.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -14,9 +14,9 @@ updated_iso: "2026-12-21T06:23:11.826799-05:00"
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>10Y benchmark yield</td><td class="num">1.51 <span class="unit">%</span></td><td class="num"><span class="up">+1.5</span> <span class="unit">bp</span></td><td class="num"><span class="down">-1.2</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.3 3.6,6.5 7.1,5.0 10.7,2.0 14.2,6.2 17.8,9.0 21.3,11.4 24.9,10.5 28.4,9.5 32.0,9.7 35.6,8.6 39.1,8.6 42.7,7.6 46.2,9.8 49.8,13.5 53.3,15.6 56.9,14.3 60.4,14.3 64.0,16.1 67.6,16.4 71.1,18.0 74.7,20.3 78.2,21.5 81.8,23.0 85.3,24.3 88.9,24.1 92.4,26.0 96.0,23.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">1.51 <span class="unit">%</span></td><td class="num"><span class="up">+1.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+0.7</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.3 3.4,6.5 6.9,5.0 10.3,2.0 13.7,6.2 17.1,9.0 20.6,11.4 24.0,10.5 27.4,9.5 30.9,9.7 34.3,8.6 37.7,8.6 41.1,7.6 44.6,9.8 48.0,13.5 51.4,15.6 54.9,14.3 58.3,14.3 61.7,16.1 65.1,16.4 68.6,18.0 72.0,20.3 75.4,21.5 78.9,23.0 82.3,24.3 85.7,24.1 89.1,26.0 92.6,23.6 96.0,21.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-12-18 (ChinaBond), the publisher's latest daily observation.</p>
+<p class="gm-method">10Y benchmark yield as of 2026-12-21 (ChinaBond), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-21</span> <a href="/stories/2026-12-21-china-lpr-held-19th-month/">China holds loan prime rates for a 19th month</a></p>
