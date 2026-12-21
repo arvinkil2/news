@@ -1,12 +1,12 @@
 ---
 title: "Ships waiting off Jeddah fall about 40 percent after Houthi threats"
 date: 2026-12-20T07:02:03-05:00
-last_updated: 2026-12-20T09:42:51-05:00
+last_updated: 2026-12-20T19:44:23-05:00
 beats: ["commodities"]
 regions: ["middle-east"]
 status: "story"
-lede: "The Saudi-led coalition said a Houthi drone attacked the Khazeen gas company in Jeddah on December 20, the first reported hit on the city's energy infrastructure in this round, after satellite radar counted 19 ships at the anchorage on December 15, about 40 percent below the usual range."
-why_it_matters: "A reported drone hit on a Jeddah gas facility moves the Houthi campaign from threats against shipping to a claimed strike on the port city's own energy infrastructure, even though no casualties or damage were reported and the port's berths stayed in use."
+lede: "The Saudi-led coalition said early on Monday that the Houthis attacked a pier at the port of Jazan, a second Saudi Red Sea port facility hit in two days after a drone struck a Jeddah gas company, while satellite radar counted 19 ships at the Jeddah anchorage on December 15, about 40 percent below the usual range."
+why_it_matters: "The Jazan pier attack extends the Houthi campaign from threats against shipping and a drone hit on a Jeddah gas facility to a second Saudi Red Sea port, though the coalition gave no casualty or damage figures for either strike and the Jeddah berths stayed in use."
 featured: true
 evidence_grade: "C"
 sources:
@@ -22,12 +22,18 @@ sources:
     publisher: "Al Jazeera, with AFP"
     url: "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
     published: "2026-12-20"
+  - title: "Pier at Jazan port attacked by Houthis: Coalition"
+    publisher: "Arab News"
+    url: "https://www.arabnews.com/saudi-arabia/pier-at-jazan-port-attacked-by-houthis-coalition-3017215"
+    published: "2026-12-20"
 tags: []
 update_bump: true
-data_as_of: "Windward MIOC satellite radar and imagery analysis of Jeddah anchorage and berths, passes to December 15, 2026, reported December 18, 2026. Single analytical source (Windward) carried by several outlets; figures are one firm's satellite counts, and the December 15 anchorage figure rests on a single radar pass. Houthi strike claims on Jeddah of December 9 and 12 are unconfirmed. December 20 update: Al Jazeera report of December 20, 2026, read in full, carrying the Saudi-led coalition spokesperson's statement on X; no Houthi claim of responsibility for the gas facility attack and no independent confirmation appear in that report, and no casualties or damage were reported."
+data_as_of: "Windward MIOC satellite radar and imagery analysis of Jeddah anchorage and berths, passes to December 15, 2026, reported December 18, 2026. Single analytical source (Windward) carried by several outlets; figures are one firm's satellite counts, and the December 15 anchorage figure rests on a single radar pass. Houthi strike claims on Jeddah of December 9 and 12 are unconfirmed. December 20 update: Al Jazeera report of December 20, 2026, read in full, carrying the Saudi-led coalition spokesperson's statement on X; no Houthi claim of responsibility for the gas facility attack and no independent confirmation appear in that report, and no casualties or damage were reported. December 20 evening update: Arab News report of December 20, 2026, read in full in the browser, carrying the coalition's statement on the Jazan pier attack; the report gave no weapon, no exact time and no casualty or damage figures for that attack, and carried no Houthi claim."
 ---
 
 ## Latest
+
+The Saudi-led coalition said early on Monday that the Houthis had attacked a pier at the port of Jazan City for Basic and Transformation Industries, in Saudi Arabia's south, Arab News reported. Coalition spokesperson Maj. Gen. Turki al-Malki said attacks on civilians and civilian objects would be met with a response. The report said Saudi Civil Defense had issued an early warning alert for Jazan two hours earlier; it gave no weapon, no exact time for the attack, and no casualty or damage figures, and it carried no Houthi claim of responsibility.
 
 The Saudi-led coalition said on December 20 that a drone launched by the Houthis attacked the Khazeen gas company in Jeddah, Al Jazeera reported, carrying a statement on X by coalition spokesperson Turki al-Malki. Al-Malki said authorities were responding to the incident and warned that attacks on civilians and civilian infrastructure would be met with a firm response. The report gave no casualties and no specific damage from the strike, and it carried no Houthi claim of responsibility and no independent confirmation. The attack was reported hours after the Houthis warned they would target Saudi Red Sea ports in response to coalition strikes on Ras Isa, and a day after the coalition said it had targeted three vessels it accused of smuggling supplies to Ras Isa.
 
