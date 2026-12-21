@@ -1,7 +1,7 @@
 ---
 title: "IRGC says two tankers hit mines in Strait of Hormuz"
 date: 2026-12-20T13:41:35-05:00
-last_updated: 2026-12-20T13:41:35-05:00
+last_updated: 2026-12-21T04:44:52-05:00
 beats: ["commodities"]
 regions: ["middle-east"]
 status: "developing"
@@ -19,10 +19,16 @@ sources:
     publisher: "Forwarder News, reporting AFP"
     url: "https://www.forwardernews.com/news/2026-12-19-hormuz-tanker-attacks-mines-or-drones"
     published: "2026-12-19"
+  - title: "Two more ships attacked in Hormuz as Iran remains defiant"
+    publisher: "Al Jazeera"
+    url: "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+    published: "2026-12-21"
 tags: []
-data_as_of: "Anadolu Agency report of December 20, 2026, in Turkish, read in full. The mine claim is the IRGC's alone: no vessel names, flags or casualties were given, and no maritime authority, shipping source or other government corroborated it in the report. Developing item."
+data_as_of: "Anadolu Agency report of December 20, 2026, in Turkish, read in full. The mine claim is the IRGC's alone: no vessel names, flags or casualties were given. Updated December 21 with Al Jazeera reporting UKMTO's account of a tanker struck on the bow on Sunday, its fire extinguished, with no casualties or environmental impact reported, and US Central Command's updated blockade totals; neither UKMTO nor CENTCOM attributed the tanker strike, and UKMTO's account does not confirm the IRGC's mine explanation. Developing item."
 update_bump: true
 ---
+
+UK Maritime Trade Operations reported on Monday that a tanker was struck by a projectile on its bow in the strait on Sunday and caught fire, and that the fire had since been extinguished, with no casualties or environmental impact reported, Al Jazeera reported on December 21. UKMTO did not name the vessel and did not say who fired the projectile, and its account does not confirm the Guards' mine explanation below. US Central Command said on Sunday that its blockade forces have now redirected 174 commercial vessels and disabled seven that tried to break the blockade of Iranian ports, up from 166 redirected in its early December tally.
 
 Iran's Islamic Revolutionary Guard Corps said two oil tankers struck naval mines in the Strait of Hormuz on Sunday afternoon, one west of the strait and the other north of Hengam Island, and that both exploded and caught fire. The Guards said the ships were travelling outside the designated shipping routes and warned that vessels ignoring its navigation rules would face measures; it named neither tanker and gave no information on crews or casualties.
 
