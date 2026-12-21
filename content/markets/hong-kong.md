@@ -2,15 +2,15 @@
 title: "Hong Kong"
 date: "2026-12-21"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Hong Kong, refreshed every 15 minutes."
-data_as_of: "Dec 20, 9:23 PM ET"
-updated_iso: "2026-12-20T21:23:24.707630-05:00"
+data_as_of: "Dec 20, 9:53 PM ET"
+updated_iso: "2026-12-20T21:53:20.308353-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-20T21:23:24.707630-05:00">Dec 20, 9:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-20T21:53:20.308353-05:00">Dec 20, 9:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Hang Seng (index)</td><td class="num">22,197 <span class="gm-sub-inline">as of 2026-12-21</span></td><td class="num"><span class="up">+0.86%</span></td><td class="num"><span class="down">-0.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.1 4.8,17.9 9.6,23.8 14.4,17.7 19.2,6.8 24.0,2.0 28.8,4.4 33.6,7.6 38.4,10.5 43.2,16.7 48.0,14.8 52.8,10.1 57.6,12.7 62.4,13.1 67.2,17.7 72.0,15.3 76.8,20.1 81.6,24.0 86.4,26.0 91.2,22.9 96.0,18.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Hang Seng (index)</td><td class="num">22,223 <span class="gm-sub-inline">as of 2026-12-21</span></td><td class="num"><span class="up">+0.98%</span></td><td class="num"><span class="down">-0.49%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.1 4.8,17.9 9.6,23.8 14.4,17.7 19.2,6.8 24.0,2.0 28.8,4.4 33.6,7.6 38.4,10.5 43.2,16.7 48.0,14.8 52.8,10.1 57.6,12.7 62.4,13.1 67.2,17.7 72.0,15.3 76.8,20.1 81.6,24.0 86.4,26.0 91.2,22.9 96.0,17.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Hong Kong (EWH)</td><td class="num">$21.4100 <span class="gm-sub-inline">as of 2026-12-18</span></td><td class="num"><span class="up">+0.33%</span></td><td class="num"><span class="down">-2.86%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.0 4.8,12.8 9.6,9.2 14.4,7.8 19.2,10.9 24.0,6.8 28.8,7.7 33.6,5.6 38.4,3.0 43.2,5.0 48.0,4.1 52.8,4.7 57.6,3.0 62.4,2.0 67.2,12.9 72.0,12.5 76.8,18.2 81.6,25.7 86.4,26.0 91.2,23.0 96.0,22.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/HKD</td><td class="num">7.8326 <span class="gm-sub-inline">as of 2026-12-21</span></td><td class="num"><span class="up">+0.02%</span></td><td class="num"><span class="down">-0.03%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.9 4.8,2.0 9.6,2.7 14.4,7.4 19.2,10.7 24.0,25.5 28.8,17.8 33.6,7.4 38.4,12.9 43.2,14.6 48.0,16.2 52.8,13.9 57.6,19.5 62.4,26.0 67.2,16.4 72.0,20.8 76.8,16.2 81.6,14.1 86.4,14.7 91.2,14.4 96.0,17.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/HKD</td><td class="num">7.8335 <span class="gm-sub-inline">as of 2026-12-21</span></td><td class="num"><span class="up">+0.01%</span></td><td class="num"><span class="down">-0.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.9 4.8,2.0 9.6,2.7 14.4,7.4 19.2,10.7 24.0,25.5 28.8,17.8 33.6,7.4 38.4,12.9 43.2,14.6 48.0,16.2 52.8,13.9 57.6,19.5 62.4,26.0 67.2,16.4 72.0,20.8 76.8,16.2 81.6,14.1 86.4,14.7 91.2,14.4 96.0,15.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -18,6 +18,7 @@ updated_iso: "2026-12-20T21:23:24.707630-05:00"
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-20</span> <a href="/stories/2026-12-20-hang-seng-tech-options-record-slump/">Hang Seng Tech slump drives record options trading in Hong Kong</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-hong-kong-passes-fund-carried-interest-tax-bill/">Hong Kong passes wider tax concessions for funds and carried interest</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-hkma-base-rate-4-5-percent-fed-hike/">Hong Kong sets base rate at 4.5 percent after Fed hike</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-05</span> <a href="/stories/2026-12-05-hong-kong-accountants-institute-hack-110000-members/">Hong Kong accountants&#x27; institute hack leaks 110,000 members&#x27; data</a></p>
@@ -25,5 +26,4 @@ updated_iso: "2026-12-20T21:23:24.707630-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-chinese-ai-firms-halt-hong-kong-ipo-plans/">Chinese AI firms halt Hong Kong listing plans</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-hong-kong-construction-cyberattack-500000-workers/">Hong Kong construction app breach may expose 500,000 workers</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-27</span> <a href="/stories/2026-11-27-hong-kong-dollar-six-month-high-hibor-jumps/">Hong Kong dollar hits six-month high as funding costs climb</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-26</span> <a href="/stories/2026-11-26-hong-kong-exports-jump-65-percent-fastest-since-1956/">Hong Kong exports jump 65.6 percent, fastest since 1956</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
