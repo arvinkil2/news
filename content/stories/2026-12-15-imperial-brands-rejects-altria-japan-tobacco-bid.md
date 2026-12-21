@@ -1,16 +1,20 @@
 ---
-title: "Imperial Brands board unanimously rejects 38 pound a share bid"
+title: "Altria and Japan Tobacco raise Imperial bid to 38.50 pounds a share"
 date: 2026-12-15T13:09:28-05:00
-last_updated: 2026-12-17T03:02:04-05:00
+last_updated: 2026-12-21T03:41:39-05:00
 beats: ["infra-deals"]
 regions: ["europe", "north-america", "asia-pacific"]
 status: "developing"
 developing: true
-lede: "Imperial Brands said on December 17 that its board had unanimously rejected Altria and Japan Tobacco's £38 a share cash proposal, valuing the group at about £28.8 billion ($36.74 billion), on the basis that it significantly undervalues the company."
-why_it_matters: "A combined Altria and Japan Tobacco deal for Imperial, whose brands include Davidoff, Gauloises and Kool, would be one of the tobacco industry's biggest in a decade. Imperial's chair said the board remains willing to consider any further proposal, and the bidders face a December 24 deadline under UK takeover rules to make a firm offer or walk away."
+lede: "Altria and Japan Tobacco on December 21 submitted a fourth, improved non-binding proposal of £38.50 a share in cash for Imperial Brands, worth up to £39.77 a share with permitted dividends, after the board rejected their £38 a share proposal without engagement."
+why_it_matters: "A combined Altria and Japan Tobacco deal for Imperial, whose brands include Davidoff, Gauloises and Kool, would be one of the tobacco industry's biggest in a decade. The fourth proposal, valuing Imperial at about £28.9 billion, is the consortium's last realistic chance to win the board over before the December 24 deadline under UK takeover rules to make a firm offer or walk away."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Altria Announces Further Improved Possible Offer for Imperial Brands plc, Rule 2.4 announcement, 21 December 2026"
+    publisher: "Altria Group, Inc. and Japan Tobacco Inc. via Business Wire (carried by Morningstar)"
+    url: "https://www.morningstar.com/news/business-wire/20261220907767/altria-announces-further-improved-possible-offer-for-imperial-brands-plc"
+    published: "2026-12-21"
   - title: "Imperial Brands PLC response to statement from Altria Group, Inc. and Japan Tobacco Inc., regulatory announcement, 17 December 2026"
     publisher: "Imperial Brands PLC via London Stock Exchange RNS (carried by Hargreaves Lansdown)"
     url: "https://online.hl.co.uk/shares/security_news/isbasic/1/persistbasic/1?articles=36424002&rq=rns_article&sedol=0454492"
@@ -28,11 +32,13 @@ sources:
     url: "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-takeover-bid-from-altria-and-japan-tobacco-ft-reports-5088018"
     published: "2026-12-15"
 tags: []
-data_as_of: "Imperial Brands PLC regulatory announcement of December 17, 2026 (response to the Altria and Japan Tobacco statement), read via its London Stock Exchange RNS text carried by Hargreaves Lansdown, and Reuters reporting of December 17, 2026, read via syndication after the original Investing.com feed link was blocked. The £38 a share proposal is unsolicited, non-binding and conditional. Developing item."
+data_as_of: "Altria Group and Japan Tobacco Rule 2.4 announcement of December 21, 2026 (further improved possible offer), read in full via Business Wire syndication on Morningstar; the Bloomberg and Investing.com feed items on the fourth proposal were not opened and were not used for figures or wording. The fourth proposal is non-binding and indicative, not a firm intention to make an offer, and Imperial's board had not responded at the time of writing. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+Altria and Japan Tobacco on December 21 submitted a fourth non-binding indicative proposal of £38.50 a share in cash for Imperial Brands, saying they were "very disappointed" that the board rejected their third proposal, at £38 a share, "without any engagement", and that the new price follows feedback from Imperial shareholders. Shareholders would also keep the FY26 third interim dividend of 41.68 pence and a final dividend of up to 41.68 pence, and, newly, any FY27 first interim dividend of up to 43.35 pence, taking the total value to up to £39.77 a share; the consortium put the aggregate premium at up to £9.5 billion against Imperial's three-month volume-weighted average equity value to November 25, and the increase over its first proposal at up to about £1.9 billion. The announcement, made under Rule 2.4 of the UK Takeover Code, is not a firm intention to make an offer, and the consortium said it "strongly proposes" a meeting with Imperial and its advisers. Altria must still announce a firm offer or walk away by 5.00 p.m. London time on December 24.
 
 Imperial Brands confirmed on December 17 that it received the £38 a share proposal on December 16 and that its board, together with its advisers, unanimously rejected it as significantly undervaluing the company; the proposal valued Imperial's entire share capital at approximately £28.8 billion. Chair John Rishton said the board "remains willing to consider any further proposal", and Imperial confirmed the two earlier proposals, at £36.40 a share on December 12 and £37.40 a share on December 15, were also rejected. Under Rule 2.6(a) of the UK Takeover Code, Altria must by 5.00 p.m. London time on December 24 either announce a firm intention to make an offer or announce that it does not intend to make one, unless the Takeover Panel extends the deadline. Altria and Japan Tobacco did not immediately respond to requests for comment on the rejection, Reuters reported.
 
