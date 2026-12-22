@@ -1,15 +1,20 @@
 ---
 title: "Eisenkot meets Trump at Mar-a-Lago with Iran first"
 date: 2026-12-22T07:05:08-05:00
-last_updated: 2026-12-22T07:05:08-05:00
+last_updated: 2026-12-22T18:44:26-05:00
+update_bump: true
 beats: ["politics"]
 regions: ["middle-east", "north-america"]
 status: "story"
-lede: "Israeli Prime Minister Gadi Eisenkot meets President Donald Trump at Mar-a-Lago on Tuesday, December 22, at 5 p.m. local time, their first face to face meeting since Eisenkot took office on December 10, with Iran at the top of the agenda."
-why_it_matters: "The meeting will set the terms of the US-Israel relationship under a new prime minister, including 3.8 billion dollars in annual US military aid and the next phase of Trump's 20-point Gaza plan."
+lede: "President Donald Trump and Israeli Prime Minister Gadi Eisenkot met at Mar-a-Lago on December 22, discussed Iran, Hamas and Hezbollah, and Trump said there was no immediate plan for military action against Iran, while leaving the future of US military aid to Israel open for discussion."
+why_it_matters: "Trump said he had agreed with Benjamin Netanyahu a year ago that military aid to Israel should end, and Netanyahu had proposed it, so the 3.8 billion dollars in annual aid is now an open item between Washington and the new Israeli government rather than a settled commitment."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Live reporting of the Trump and Eisenkot meeting at Mar-a-Lago, December 22, 2026"
+    publisher: "The New York Times"
+    url: "https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel"
+    published: "2026-12-22"
   - title: "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda"
     publisher: "Reuters"
     url: "https://krro.com/2026/12/22/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda/"
@@ -19,8 +24,16 @@ sources:
     url: "https://www.hawaiiantel.net/news/read/article/the_associated_press-trump_and_israels_eisenkot_to_discuss_iran_gaza_an-ap/vendor/privacy"
     published: "2026-12-22"
 tags: []
-data_as_of: "Meeting scheduled for December 22, 2026, 5 p.m. Florida time (2200 GMT), per Reuters and AP reporting of December 22 read via targeted search; the meeting had not taken place at the time of writing, so agenda items are reported as stated intentions, not outcomes"
+data_as_of: "Updated December 22, 2026 after the meeting, from New York Times live reporting updated 6:41 p.m. Eastern and Ynet reporting of the joint media appearance; no formal written readout from either government had been published at the time of the update. Original agenda reporting: Reuters and AP, December 22."
 ---
+
+## Latest
+
+The meeting took place on the evening of Tuesday, December 22. At the joint media appearance afterwards, Trump said the two had discussed Iran, Hamas and Hezbollah and called the talks very fertile. Asked about military action against Iran, he said there was no immediate plan at all and that they would see what happens. On Hamas disarmament, he said Eisenkot feels very strongly about Hamas and that hopefully they will disarm. Eisenkot called Trump the best friend of Israel and thanked him on behalf of all Israelis, without addressing substance at the appearance.
+
+Military aid came up at the arrival, before the talks. Asked whether halting military aid to Israel as early as next year was still on the table, Trump said he had agreed a year ago with former prime minister Benjamin Netanyahu that military aid should end, that Netanyahu himself had proposed it, and that he and Eisenkot would discuss it. No statement on aid from Eisenkot after the meeting was reported in the coverage read for this update.
+
+## Earlier
 
 President Donald Trump will host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday for their first face to face encounter, scheduled for 5 p.m. local time. Eisenkot took office on December 10 after ousting Benjamin Netanyahu following the October election, and he is the first Israeli prime minister Trump has worked with other than Netanyahu.
 
