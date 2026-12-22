@@ -2,11 +2,11 @@
 title: "Saudi Arabia"
 date: "2026-12-22"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 22, 1:23 AM ET"
-updated_iso: "2026-12-22T01:23:16.066894-05:00"
+data_as_of: "Dec 22, 1:53 AM ET"
+updated_iso: "2026-12-22T01:53:15.401952-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-22T01:23:16.066894-05:00">Dec 22, 1:23 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-22T01:53:15.401952-05:00">Dec 22, 1:53 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.9700 <span class="gm-sub-inline">as of 2026-12-21</span></td><td class="num"><span class="down">-0.47%</span></td><td class="num"><span class="down">-2.05%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.7 5.1,12.0 10.1,11.0 15.2,11.2 20.2,5.5 25.3,4.6 30.3,2.7 35.4,2.0 40.4,3.1 45.5,4.3 50.5,4.7 55.6,6.4 60.6,8.8 65.7,8.4 70.7,13.5 75.8,25.1 80.8,26.0 85.9,21.4 90.9,19.2 96.0,20.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.7506 <span class="gm-sub-inline">as of 2026-12-22</span></td><td class="num"><span class="down">-3.29%</span></td><td class="num"><span class="down">-2.90%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,23.7 4.6,25.1 9.1,23.9 13.7,23.8 18.3,23.9 22.9,21.8 27.4,21.8 32.0,21.9 36.6,22.4 41.1,22.9 45.7,26.0 50.3,24.7 54.9,23.6 59.4,23.4 64.0,23.5 68.6,21.7 73.1,21.6 77.7,21.9 82.3,21.1 86.9,9.5 91.4,24.2 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
