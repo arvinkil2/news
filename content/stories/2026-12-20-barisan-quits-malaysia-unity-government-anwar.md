@@ -1,12 +1,12 @@
 ---
 title: "Barisan Nasional quits Malaysia's unity government, ministers to resign"
 date: 2026-12-20T22:42:17-05:00
-last_updated: 2026-12-20T22:42:17-05:00
+last_updated: 2026-12-22T01:42:00-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "story"
-lede: "Barisan Nasional said on Monday it no longer supports Prime Minister Anwar Ibrahim's unity government and has lost confidence in him, with all of the coalition's ministers and deputy ministers agreeing to resign."
-why_it_matters: "The withdrawal of Barisan's 30 seats leaves Anwar with only a slim majority in the 222-seat parliament and strips him of the two-thirds needed for constitutional reforms, raising the prospect of an early election well before the February 2028 deadline."
+lede: "Malaysia's Treasury secretary-general Johan Mahmood Merican was sworn in as finance minister on Tuesday after Prime Minister Anwar Ibrahim reshuffled his cabinet following Barisan Nasional's withdrawal, with Anwar himself taking the home ministry."
+why_it_matters: "Anwar has given up the finance portfolio he held since 2022 and installed his Treasury secretary-general in it, a signal he intends to govern on without Barisan despite losing its 30 seats and his two-thirds majority, with an early election still possible before February 2028."
 featured: true
 evidence_grade: "B"
 sources:
@@ -18,14 +18,24 @@ sources:
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government"
     published: "2026-12-21"
+  - title: "Johan Merican, Amirudin Shari sworn in as Cabinet ministers"
+    publisher: "Malay Mail, via MalaysiaNow"
+    url: "https://malaysianow.net/johan-merican-amirudin-shari-sworn-in-as-cabinet-ministers/"
+    published: "2026-12-22"
+  - title: "Johan, Amirudin sworn in as federal ministers"
+    publisher: "The Edge Malaysia, via KLSE Screener"
+    url: "https://www.klsescreener.com/v2/news/view/1844751/johan-amirudin-sworn-in-as-federal-ministers"
+    published: "2026-12-22"
   - title: "BN pulls plug on Anwar's unity government, Zahid announces mass Cabinet resignations"
     publisher: "Malay Mail"
     url: "https://www.bangsar.net.my/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/"
     published: "2026-12-21"
 tags: []
-data_as_of: "Reuters report of December 21, 2026, read in full via syndication, reporting Barisan Nasional chairman Ahmad Zahid Hamidi's statement of the same day; corroborated by Malay Mail's report of the statement. The original Bloomberg item was blocked to this reader and was not used for figures or wording. Anwar's office had not responded at the time of writing."
+data_as_of: "Updated December 22, 2026 with Malay Mail reporting, read in full, of the swearing-in at Istana Negara the same day, corroborated by The Edge Malaysia; original Barisan reporting as previously cited."
 update_bump: true
 ---
+
+Latest: Tan Sri Johan Mahmood Merican was sworn in as finance minister before King Sultan Ibrahim at Istana Negara on Tuesday, taking over the Finance Ministry from Prime Minister Anwar Ibrahim under the cabinet reshuffle Anwar announced on Monday. Johan, 54, the former Treasury secretary-general, was sworn in as a senator at Parliament earlier on Tuesday morning for a three-year term ending in 2029 to enable his cabinet appointment. Datuk Seri Amirudin Shari, the Selangor menteri besar, was sworn in as a minister in the Prime Minister's Department, an appointment Anwar said will take effect only after the Sultan of Selangor appoints his successor. Under the reshuffle, Anwar takes over the Home Ministry, while Datuk Seri Saifuddin Nasution Ismail moves to rural and regional development, replacing Datuk Seri Ahmad Zahid Hamidi.
 
 Barisan Nasional will withdraw all of its ministers from Malaysia's government after losing confidence in Prime Minister Anwar Ibrahim, the coalition's chairman Ahmad Zahid Hamidi said in a statement on Monday, a move Reuters reported could lead to an early election. The coalition, which includes the once-dominant United Malays National Organisation (UMNO), no longer supports Anwar's unity government, Zahid said, and all Barisan ministers and deputy ministers have agreed to resign from their posts.
 
