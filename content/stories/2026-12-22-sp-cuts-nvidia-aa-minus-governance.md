@@ -20,7 +20,7 @@ sources:
     url: "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
     published: "2026-12-22"
 tags: []
-data_as_of: "S&P Global Ratings action, December 22, 2026, as reported the same day; the S&P release link is the agency's own ratings release as carried in the reports cited here. Developing item."
+data_as_of: "S&P Global Ratings action, December 22, 2026, as reported the same day from the agency's ratings release. Developing item."
 update_bump: true
 ---
 
