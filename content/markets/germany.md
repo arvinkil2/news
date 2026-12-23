@@ -2,11 +2,11 @@
 title: "Germany"
 date: "2026-12-23"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Germany, refreshed every 15 minutes."
-data_as_of: "Dec 22, 10:23 PM ET"
-updated_iso: "2026-12-22T22:23:17.605805-05:00"
+data_as_of: "Dec 22, 10:54 PM ET"
+updated_iso: "2026-12-22T22:54:20.499999-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-22T22:23:17.605805-05:00">Dec 22, 10:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-22T22:54:20.499999-05:00">Dec 22, 10:54 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>DAX (index)</td><td class="num">25,787 <span class="gm-sub-inline">as of 2026-12-21, stale</span></td><td class="num"><span class="up">+1.26%</span></td><td class="num"><span class="up">+1.69%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.0 4.8,20.0 9.6,26.0 14.4,16.3 19.2,12.1 24.0,13.3 28.8,9.9 33.6,5.3 38.4,5.1 43.2,3.1 48.0,5.3 52.8,6.1 57.6,2.0 62.4,9.0 67.2,14.4 72.0,13.6 76.8,17.7 81.6,23.7 86.4,17.1 91.2,11.6 96.0,5.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Germany (EWG)</td><td class="num">$39.9600 <span class="gm-sub-inline">as of 2026-12-21, stale</span></td><td class="num"><span class="up">+1.52%</span></td><td class="num"><span class="up">+1.99%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.6 5.1,11.8 10.1,11.7 15.2,7.2 20.2,10.3 25.3,8.2 30.3,7.0 35.4,6.9 40.4,7.0 45.5,3.9 50.5,3.6 55.6,2.0 60.6,17.0 65.7,18.7 70.7,21.0 75.8,24.6 80.8,26.0 85.9,20.4 90.9,19.2 96.0,13.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
