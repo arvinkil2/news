@@ -1,9 +1,10 @@
 ---
 title: "Rates also notable: Seychelles hold and Spanish growth"
 date: 2026-12-23T07:03:21-05:00
-last_updated: 2026-12-23T08:42:30-05:00
+last_updated: 2026-12-23T14:42:37-05:00
 beats: ["rates"]
-regions: ["global", "europe", "africa", "asia-pacific"]
+regions: ["global", "europe", "africa", "asia-pacific", "north-america"]
+update_bump: true
 status: "story"
 lede: "The Central Bank of Seychelles held its policy rate at a record low 1.75 percent for the first quarter of 2027, and Spain's economy grew 0.7 percent in the third quarter."
 why_it_matters: "Smaller central banks are holding at very different levels, from 1.75 percent in Seychelles to a tightening path in Sweden and Japan, while euro area growth and pipeline prices pull the ECB debate in opposite directions."
@@ -26,6 +27,10 @@ sources:
     publisher: "Statistics Netherlands (CBS)"
     url: "https://www.cbs.nl/en-gb/news/2026/52/house-prices-2-3-percent-higher-in-november-more-homes-sold"
     published: "2026-12-22"
+  - title: "Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026"
+    publisher: "Bank of Canada"
+    url: "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/"
+    published: "2026-12-23"
 tags: []
 data_as_of: "Releases of December 22 and 23, 2026. Seychelles item single-sourced to Bloomberg reporting of the central bank's briefing; the bank's own release was not in the queue."
 ---
@@ -38,4 +43,6 @@ data_as_of: "Releases of December 22 and 23, 2026. Seychelles item single-source
 
 **Dutch house prices rise 2.3 percent.** Prices of owner occupied homes in the Netherlands were on average 2.3 percent higher in November 2026 than a year earlier, and more homes were sold, Statistics Netherlands (CBS) reported. House price growth at that pace is well below the rates that forced the European Central Bank's earlier tightening cycle, and it leaves Dutch housing as a slow, not accelerating, channel into euro area financial conditions.
 
-**Still to come today.** US November PCE inflation was published at 8:30 a.m. Eastern and is covered in this edition's PCE story. The Bank of Canada's summary of deliberations for its December 9 decision, due at 1:30 p.m. Eastern, had not been published when this item was last updated.
+**Bank of Canada deliberations show a clear consensus to hike.** The Bank of Canada published the summary of Governing Council deliberations for its December 9 decision at 1:30 p.m. Eastern on December 23. Members debated raising the policy rate at that meeting or waiting for more information ahead of the January decision, and reached a clear consensus to raise it to 2.75 percent, the mid point of the neutral zone, because growth over the first three quarters of 2026 averaged 2.4 percent, well above potential, much of the economy's slack had been absorbed, and cost pressures built up over the previous eight months risked passing through to broader consumer prices. Members said that, having acted to manage upside inflation risks, they were prepared to assess incoming information before considering further adjustments, and that the future path would be guided by incoming data.
+
+**Still to come today.** US November PCE inflation was published at 8:30 a.m. Eastern and is covered in this edition's PCE story.
