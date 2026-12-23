@@ -2,11 +2,11 @@
 title: "United States"
 date: "2026-12-23"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 23, 5:24 AM ET"
-updated_iso: "2026-12-23T05:24:13.509930-05:00"
+data_as_of: "Dec 23, 5:54 AM ET"
+updated_iso: "2026-12-23T05:54:19.576576-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T05:24:13.509930-05:00">Dec 23, 5:24 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T05:54:19.576576-05:00">Dec 23, 5:54 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,349 <span class="gm-sub-inline">as of 2026-12-21, stale</span></td><td class="num"><span class="up">+0.66%</span></td><td class="num"><span class="up">+5.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.9 5.1,11.6 10.1,12.5 15.2,7.1 20.2,4.9 25.3,2.1 30.3,2.2 35.4,2.0 40.4,7.1 45.5,10.6 50.5,9.0 55.6,8.9 60.6,18.8 65.7,17.9 70.7,21.7 75.8,26.0 80.8,22.2 85.9,11.8 90.9,6.9 96.0,4.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">25,017 <span class="gm-sub-inline">as of 2026-12-21, stale</span></td><td class="num"><span class="up">+0.52%</span></td><td class="num"><span class="up">+7.33%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,13.7 5.1,18.1 10.1,20.0 15.2,13.2 20.2,8.8 25.3,4.7 30.3,6.1 35.4,5.1 40.4,12.4 45.5,17.0 50.5,14.4 55.6,14.0 60.6,23.1 65.7,20.0 70.7,23.5 75.8,26.0 80.8,21.7 85.9,9.5 90.9,3.6 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -20,6 +20,7 @@ updated_iso: "2026-12-23T05:24:13.509930-05:00"
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-23</span> <a href="/stories/2026-12-23-china-weighs-broader-rare-earth-curbs-us-chip-bill/">China weighs broader rare earth curbs over US chip bill</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-22</span> <a href="/stories/2026-12-22-us-10-year-yield-closes-above-5-percent/">US 10-year yield closes back above 5 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-22</span> <a href="/stories/2026-12-22-fda-rejects-camurus-oclaiz-third-time/">FDA rejects Camurus acromegaly drug Oclaiz for third time</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-22</span> <a href="/stories/2026-12-22-european-gas-prices-four-month-low-us-lng/">European gas prices near four month low on record US LNG</a></p>
@@ -27,5 +28,4 @@ updated_iso: "2026-12-23T05:24:13.509930-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-22</span> <a href="/stories/2026-12-22-us-consumer-confidence-falls-92-2-december/">US consumer confidence falls 10.2 points to 92.2 in December</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-22</span> <a href="/stories/2026-12-22-sp-cuts-nvidia-aa-minus-governance/">S&amp;P cuts Nvidia rating to AA minus on governance risk</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-22</span> <a href="/stories/2026-12-22-us-disables-ken-g-gulf-of-oman/">US forces disable cargo vessel Ken G off Iran</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-19</span> <a href="/stories/2026-12-19-turntag-industrial-malware-us-water/">New industrial malware Turntag used in US water attacks</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
