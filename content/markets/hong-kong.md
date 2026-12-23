@@ -2,15 +2,15 @@
 title: "Hong Kong"
 date: "2026-12-23"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Hong Kong, refreshed every 15 minutes."
-data_as_of: "Dec 23, 6:24 AM ET"
-updated_iso: "2026-12-23T06:24:13.653327-05:00"
+data_as_of: "Dec 23, 6:54 AM ET"
+updated_iso: "2026-12-23T06:54:15.780585-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T06:24:13.653327-05:00">Dec 23, 6:24 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T06:54:15.780585-05:00">Dec 23, 6:54 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Hang Seng (index)</td><td class="num">22,593 <span class="gm-sub-inline">as of 2026-12-23</span></td><td class="num"><span class="up">+1.70%</span></td><td class="num"><span class="up">+2.11%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.1 4.6,17.9 9.1,23.8 13.7,17.7 18.3,6.8 22.9,2.0 27.4,4.4 32.0,7.6 36.6,10.5 41.1,16.7 45.7,14.8 50.3,10.1 54.9,12.7 59.4,13.1 64.0,17.7 68.6,15.3 73.1,20.1 77.7,24.0 82.3,26.0 86.9,22.9 91.4,18.0 96.0,9.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Hong Kong (EWH)</td><td class="num">$21.4800 <span class="gm-sub-inline">as of 2026-12-21, stale</span></td><td class="num"><span class="up">+0.33%</span></td><td class="num"><span class="down">-0.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.2 5.1,7.8 10.1,10.9 15.2,6.8 20.2,7.7 25.3,5.6 30.3,3.0 35.4,5.0 40.4,4.1 45.5,4.7 50.5,3.0 55.6,2.0 60.6,12.9 65.7,12.5 70.7,18.2 75.8,25.7 80.8,26.0 85.9,23.0 90.9,22.0 96.0,20.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/HKD</td><td class="num">7.8363 <span class="gm-sub-inline">as of 2026-12-23</span></td><td class="num"><span class="down">-0.07%</span></td><td class="num"><span class="down">-0.02%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.9 4.4,2.0 8.7,2.7 13.1,7.4 17.5,10.7 21.8,25.5 26.2,17.8 30.5,7.4 34.9,12.9 39.3,14.6 43.6,16.2 48.0,13.9 52.4,19.5 56.7,26.0 61.1,16.4 65.5,20.8 69.8,16.2 74.2,14.1 78.5,14.7 82.9,14.4 87.3,14.1 91.6,20.3 96.0,11.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/HKD</td><td class="num">7.8369 <span class="gm-sub-inline">as of 2026-12-23</span></td><td class="num"><span class="down">-0.08%</span></td><td class="num"><span class="down">-0.03%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.9 4.4,2.0 8.7,2.7 13.1,7.4 17.5,10.7 21.8,25.5 26.2,17.8 30.5,7.4 34.9,12.9 39.3,14.6 43.6,16.2 48.0,13.9 52.4,19.5 56.7,26.0 61.1,16.4 65.5,20.8 69.8,16.2 74.2,14.1 78.5,14.7 82.9,14.4 87.3,14.1 91.6,20.3 96.0,10.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -18,6 +18,7 @@ updated_iso: "2026-12-23T06:24:13.653327-05:00"
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-23</span> <a href="/stories/2026-12-23-hkma-debut-yuan-tender-fully-taken/">Hong Kong banks take all 10 billion yuan in HKMA debut tender</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-20</span> <a href="/stories/2026-12-20-hang-seng-tech-options-record-slump/">Hang Seng Tech slump drives record options trading in Hong Kong</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-hong-kong-passes-fund-carried-interest-tax-bill/">Hong Kong passes wider tax concessions for funds and carried interest</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-hkma-base-rate-4-5-percent-fed-hike/">Hong Kong sets base rate at 4.5 percent after Fed hike</a></p>
@@ -25,5 +26,4 @@ updated_iso: "2026-12-23T06:24:13.653327-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-hong-kong-clp-power-capex-54-billion/">Hong Kong raises CLP Power capital spending to HK$54 billion</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-chinese-ai-firms-halt-hong-kong-ipo-plans/">Chinese AI firms halt Hong Kong listing plans</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-hong-kong-construction-cyberattack-500000-workers/">Hong Kong construction app breach may expose 500,000 workers</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-27</span> <a href="/stories/2026-11-27-hong-kong-dollar-six-month-high-hibor-jumps/">Hong Kong dollar hits six-month high as funding costs climb</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

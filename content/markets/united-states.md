@@ -2,11 +2,11 @@
 title: "United States"
 date: "2026-12-23"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 23, 6:24 AM ET"
-updated_iso: "2026-12-23T06:24:13.653327-05:00"
+data_as_of: "Dec 23, 6:54 AM ET"
+updated_iso: "2026-12-23T06:54:15.780585-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T06:24:13.653327-05:00">Dec 23, 6:24 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T06:54:15.780585-05:00">Dec 23, 6:54 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,349 <span class="gm-sub-inline">as of 2026-12-21, stale</span></td><td class="num"><span class="up">+0.66%</span></td><td class="num"><span class="up">+5.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.9 5.1,11.6 10.1,12.5 15.2,7.1 20.2,4.9 25.3,2.1 30.3,2.2 35.4,2.0 40.4,7.1 45.5,10.6 50.5,9.0 55.6,8.9 60.6,18.8 65.7,17.9 70.7,21.7 75.8,26.0 80.8,22.2 85.9,11.8 90.9,6.9 96.0,4.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">25,017 <span class="gm-sub-inline">as of 2026-12-21, stale</span></td><td class="num"><span class="up">+0.52%</span></td><td class="num"><span class="up">+7.33%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,13.7 5.1,18.1 10.1,20.0 15.2,13.2 20.2,8.8 25.3,4.7 30.3,6.1 35.4,5.1 40.4,12.4 45.5,17.0 50.5,14.4 55.6,14.0 60.6,23.1 65.7,20.0 70.7,23.5 75.8,26.0 80.8,21.7 85.9,9.5 90.9,3.6 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
