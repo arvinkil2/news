@@ -1,7 +1,7 @@
 ---
 title: "Treasury takes full $6 billion in 10 to 20 year buyback"
 date: 2026-12-22T01:42:00-05:00
-last_updated: 2026-12-22T15:41:36-05:00
+last_updated: 2026-12-23T07:03:21-05:00
 beats: ["rates"]
 regions: ["north-america"]
 status: "story"
