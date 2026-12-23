@@ -2,11 +2,11 @@
 title: "South Korea"
 date: "2026-12-23"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Korea, refreshed every 15 minutes."
-data_as_of: "Dec 23, 7:24 AM ET"
-updated_iso: "2026-12-23T07:24:14.434982-05:00"
+data_as_of: "Dec 23, 7:54 AM ET"
+updated_iso: "2026-12-23T07:54:12.201658-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T07:24:14.434982-05:00">Dec 23, 7:24 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T07:54:12.201658-05:00">Dec 23, 7:54 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>KOSPI (index)</td><td class="num">5,223 <span class="gm-sub-inline">as of 2026-12-23</span></td><td class="num"><span class="down">-1.26%</span></td><td class="num"><span class="up">+4.26%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.7 4.6,17.0 9.1,26.0 13.7,25.6 18.3,19.6 22.9,10.7 27.4,8.8 32.0,7.0 36.6,2.0 41.1,10.1 45.7,10.6 50.3,7.6 54.9,9.5 59.4,6.9 64.0,15.3 68.6,13.3 73.1,16.9 77.7,16.0 82.3,12.7 86.9,12.8 91.4,8.7 96.0,10.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Korea (EWY)</td><td class="num">$127.41 <span class="gm-sub-inline">as of 2026-12-21, stale</span></td><td class="num"><span class="up">+1.62%</span></td><td class="num"><span class="down">-8.65%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,15.0 5.1,18.4 10.1,19.4 15.2,14.9 20.2,9.0 25.3,6.1 30.3,6.6 35.4,2.0 40.4,6.8 45.5,9.4 50.5,7.8 55.6,4.9 60.6,10.2 65.7,10.6 70.7,12.5 75.8,26.0 80.8,23.2 85.9,19.7 90.9,21.9 96.0,20.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
