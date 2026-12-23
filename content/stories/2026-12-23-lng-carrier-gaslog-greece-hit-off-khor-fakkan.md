@@ -1,12 +1,12 @@
 ---
 title: "LNG carrier GasLog Greece hit by projectile off Khor Fakkan"
 date: 2026-12-23T07:03:53-05:00
-last_updated: 2026-12-23T07:03:53-05:00
+last_updated: 2026-12-23T13:42:03-05:00
 beats: ["commodities"]
 regions: ["middle-east"]
 status: "story"
-lede: "The LNG carrier GasLog Greece was struck by an unidentified projectile seven nautical miles southeast of Khor Fakkan on December 22, starting a fire that the crew extinguished, with no injuries or pollution reported."
-why_it_matters: "An LNG carrier hit east of Hormuz, in the anchorage waters used for ship-to-ship transfers, extends the attack pattern from oil tankers to gas shipping outside the strait itself."
+lede: "Attacks on Gulf shipping continued on December 23, with Iraqi authorities confirming the tankers Flora and Wildebeest were targeted by drones south of Basra, a day after the LNG carrier GasLog Greece was struck off Khor Fakkan."
+why_it_matters: "The attacks now reach Iraq's southern oil export terminals as well as LNG carriers east of Hormuz, widening the threat to the Gulf's energy exports beyond the strait itself."
 featured: false
 evidence_grade: "B"
 sources:
@@ -18,9 +18,16 @@ sources:
     publisher: "Bloomberg via gCaptain"
     url: "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/"
     published: "2026-12-22"
+  - title: "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught"
+    publisher: "gCaptain"
+    url: "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/"
+    published: "2026-12-23"
 tags: []
-data_as_of: "UKMTO advisory 261-26 and GasLog confirmation, incident at 0630 UTC December 22, 2026; a second Qatari-owned tanker, Al Shamal, was reported hit the same day; no party has been identified as responsible for either strike."
+update_bump: true
+data_as_of: "UKMTO advisories including 261-26, GasLog and Nakilat confirmations, and Iraqi authorities via gCaptain, December 23, 2026; no party has been identified as responsible for the strikes."
 ---
+
+**Latest.** UK Maritime Trade Operations issued three new attack warnings covering incidents on December 22 and 23, including two involving tankers near Iraq's southern oil export terminals. Iraqi authorities confirmed on Wednesday that the tankers Flora and Wildebeest were targeted by drones in Iraqi territorial waters south of Basra, with no casualties reported. The attacks follow Tuesday's incidents involving the tankers Ophelia I and Trident 9 off Iraq's principal oil export hub. Nakilat also confirmed that the Al Shamal, a 217,000 cubic metre Q-Flex LNG carrier jointly owned with Seapeak, was struck by an unidentified object on Tuesday in the Persian Gulf, with no crew injured.
 
 An attack in the Middle East targeted an LNG carrier managed by GasLog on December 22. The 174,000 cubic metre carrier GasLog Greece was struck by an unidentified projectile near Fujairah Anchorage, United Arab Emirates, at about 06:30 UTC, its manager GasLog Ltd confirmed.
 
