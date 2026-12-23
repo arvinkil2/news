@@ -1,12 +1,12 @@
 ---
 title: "Barisan Nasional quits Malaysia's unity government, ministers to resign"
 date: 2026-12-20T22:42:17-05:00
-last_updated: 2026-12-22T01:42:00-05:00
+last_updated: 2026-12-23T03:41:40-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "story"
-lede: "Malaysia's Treasury secretary-general Johan Mahmood Merican was sworn in as finance minister on Tuesday after Prime Minister Anwar Ibrahim reshuffled his cabinet following Barisan Nasional's withdrawal, with Anwar himself taking the home ministry."
-why_it_matters: "Anwar has given up the finance portfolio he held since 2022 and installed his Treasury secretary-general in it, a signal he intends to govern on without Barisan despite losing its 30 seats and his two-thirds majority, with an early election still possible before February 2028."
+lede: "Malaysia's Defence Minister Mohamed Khaled Nordin said on Wednesday he will resign effective December 24 in line with UMNO's directive, declining the deputy prime minister post Anwar Ibrahim had named him to after Barisan Nasional quit the unity government."
+why_it_matters: "Khaled was Anwar's chosen replacement for Ahmad Zahid Hamidi as deputy premier; his refusal closes the attempt to keep a senior UMNO figure in cabinet, confirms Barisan's exit is complete, and leaves the reshuffled government without a defence minister."
 featured: true
 evidence_grade: "B"
 sources:
@@ -30,12 +30,22 @@ sources:
     publisher: "Malay Mail"
     url: "https://www.bangsar.net.my/bn-pulls-plug-on-anwars-unity-government-zahid-announces-mass-cabinet-resignations/"
     published: "2026-12-21"
+  - title: "Malaysia Defense Minister Resigns Following Party's Cabinet Exit"
+    publisher: "Bloomberg"
+    url: "https://www.bloomberg.com/news/articles/2026-12-23/malaysia-defense-minister-resigns-following-party-s-cabinet-exit"
+    published: "2026-12-23"
+  - title: "Khaled sets final day as Defence Minister amid Cabinet shake-up"
+    publisher: "Scoop"
+    url: "https://www.scoop.my/news/306213/khaled-nordin-to-resign-as-defence-minister-tomorrow/"
+    published: "2026-12-23"
 tags: []
-data_as_of: "Updated December 22, 2026 with Malay Mail reporting, read in full, of the swearing-in at Istana Negara the same day, corroborated by The Edge Malaysia; original Barisan reporting as previously cited."
+data_as_of: "Updated December 23, 2026 with Scoop's report, read in full, of Khaled Nordin's remarks at the Defence Ministry the same day, corroborated by Malay Mail reporting; the Bloomberg item that surfaced it is paywalled to this reader. Earlier updates and original Barisan reporting as previously cited."
 update_bump: true
 ---
 
-Latest: Tan Sri Johan Mahmood Merican was sworn in as finance minister before King Sultan Ibrahim at Istana Negara on Tuesday, taking over the Finance Ministry from Prime Minister Anwar Ibrahim under the cabinet reshuffle Anwar announced on Monday. Johan, 54, the former Treasury secretary-general, was sworn in as a senator at Parliament earlier on Tuesday morning for a three-year term ending in 2029 to enable his cabinet appointment. Datuk Seri Amirudin Shari, the Selangor menteri besar, was sworn in as a minister in the Prime Minister's Department, an appointment Anwar said will take effect only after the Sultan of Selangor appoints his successor. Under the reshuffle, Anwar takes over the Home Ministry, while Datuk Seri Saifuddin Nasution Ismail moves to rural and regional development, replacing Datuk Seri Ahmad Zahid Hamidi.
+Latest: Defence Minister Datuk Seri Mohamed Khaled Nordin said on Wednesday that he will resign effective December 24, telling a gathering of Defence Ministry and armed forces personnel that today was his last day in the post. Khaled, an UMNO vice-president, said the decision followed his party's directive that its ministers and deputy ministers leave the unity government. His announcement ends the uncertainty left by Anwar's reshuffle, under which Khaled had been named deputy prime minister in place of Ahmad Zahid Hamidi with the King's consent; he was absent from the swearing-in ceremony at Istana Negara on Tuesday morning and will not take up the post.
+
+Earlier: Tan Sri Johan Mahmood Merican was sworn in as finance minister before King Sultan Ibrahim at Istana Negara on Tuesday, taking over the Finance Ministry from Prime Minister Anwar Ibrahim under the cabinet reshuffle Anwar announced on Monday. Johan, 54, the former Treasury secretary-general, was sworn in as a senator at Parliament earlier on Tuesday morning for a three-year term ending in 2029 to enable his cabinet appointment. Datuk Seri Amirudin Shari, the Selangor menteri besar, was sworn in as a minister in the Prime Minister's Department, an appointment Anwar said will take effect only after the Sultan of Selangor appoints his successor. Under the reshuffle, Anwar takes over the Home Ministry, while Datuk Seri Saifuddin Nasution Ismail moves to rural and regional development, replacing Datuk Seri Ahmad Zahid Hamidi.
 
 Barisan Nasional will withdraw all of its ministers from Malaysia's government after losing confidence in Prime Minister Anwar Ibrahim, the coalition's chairman Ahmad Zahid Hamidi said in a statement on Monday, a move Reuters reported could lead to an early election. The coalition, which includes the once-dominant United Malays National Organisation (UMNO), no longer supports Anwar's unity government, Zahid said, and all Barisan ministers and deputy ministers have agreed to resign from their posts.
 
