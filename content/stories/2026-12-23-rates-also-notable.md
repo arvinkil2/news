@@ -1,7 +1,7 @@
 ---
 title: "Rates also notable: Seychelles hold and Spanish growth"
 date: 2026-12-23T07:03:21-05:00
-last_updated: 2026-12-23T07:03:21-05:00
+last_updated: 2026-12-23T08:42:30-05:00
 beats: ["rates"]
 regions: ["global", "europe", "africa", "asia-pacific"]
 status: "story"
@@ -38,4 +38,4 @@ data_as_of: "Releases of December 22 and 23, 2026. Seychelles item single-source
 
 **Dutch house prices rise 2.3 percent.** Prices of owner occupied homes in the Netherlands were on average 2.3 percent higher in November 2026 than a year earlier, and more homes were sold, Statistics Netherlands (CBS) reported. House price growth at that pace is well below the rates that forced the European Central Bank's earlier tightening cycle, and it leaves Dutch housing as a slow, not accelerating, channel into euro area financial conditions.
 
-**Still to come today.** Two scheduled releases in this morning's calendar had not been published when this edition was written: US November PCE inflation, due at 8:30 a.m. Eastern, and the Bank of Canada's summary of deliberations for its December 9 decision, due at 1:30 p.m. Eastern. Both are covered as scheduled events, not as news, until the issuing bodies publish them.
+**Still to come today.** US November PCE inflation was published at 8:30 a.m. Eastern and is covered in this edition's PCE story. The Bank of Canada's summary of deliberations for its December 9 decision, due at 1:30 p.m. Eastern, had not been published when this item was last updated.
