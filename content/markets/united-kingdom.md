@@ -2,11 +2,11 @@
 title: "United Kingdom"
 date: "2026-12-23"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Kingdom, refreshed every 15 minutes."
-data_as_of: "Dec 22, 7:23 PM ET"
-updated_iso: "2026-12-22T19:23:51.505190-05:00"
+data_as_of: "Dec 22, 7:53 PM ET"
+updated_iso: "2026-12-22T19:53:24.154232-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-22T19:23:51.505190-05:00">Dec 22, 7:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-22T19:53:24.154232-05:00">Dec 22, 7:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE 100 (index)</td><td class="num">10,754 <span class="gm-sub-inline">as of 2026-12-21, stale</span></td><td class="num"><span class="up">+0.64%</span></td><td class="num"><span class="down">-0.04%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,23.7 4.8,24.2 9.6,26.0 14.4,18.1 19.2,14.2 24.0,14.3 28.8,10.4 33.6,4.4 38.4,4.3 43.2,2.1 48.0,2.1 52.8,3.2 57.6,2.0 62.4,6.4 67.2,10.2 72.0,11.6 76.8,18.3 81.6,23.0 86.4,18.6 91.2,14.8 96.0,11.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$45.6700 <span class="gm-sub-inline">as of 2026-12-22</span></td><td class="num"><span class="up">+0.77%</span></td><td class="num"><span class="up">+2.12%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.9 4.8,15.7 9.6,14.1 14.4,9.6 19.2,10.8 24.0,10.1 28.8,5.5 33.6,6.1 38.4,4.5 43.2,3.8 48.0,3.4 52.8,2.0 57.6,10.6 62.4,12.9 67.2,15.3 72.0,23.0 76.8,26.0 81.6,22.6 86.4,21.8 91.2,19.2 96.0,17.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
