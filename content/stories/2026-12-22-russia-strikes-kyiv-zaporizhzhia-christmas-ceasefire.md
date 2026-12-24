@@ -1,12 +1,12 @@
 ---
 title: "Russia strikes Kyiv and Zaporizhzhia before Christmas ceasefire"
 date: 2026-12-22T20:44:11-05:00
-last_updated: 2026-12-24T04:43:39-05:00
+last_updated: 2026-12-24T07:02:09-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "European leaders have called for a full and continuous ceasefire in Ukraine from December 24 to January 8, rather than the three short holiday pauses already agreed, as the first 48 hour Christmas pause took effect on Wednesday night."
+lede: "The first Christmas ceasefire appeared to be holding on Thursday morning, with a US monitoring mechanism reporting through European Command, as President Zelenskyy proposed merging the three 48 hour pauses into one uninterrupted two week truce and Russia accused Ukraine of violating the pause."
 why_it_matters: "The joint call widens the ask beyond the three pauses announced by President Trump, adds a demand for monitoring and attribution of violations, and puts the European signatories on record as ready to join negotiations with the United States, Ukraine and Russia."
 featured: false
 evidence_grade: "B"
@@ -31,6 +31,10 @@ sources:
     publisher: "Reuters, via KTWB"
     url: "https://ktwb.com/2026/12/23/kremlin-says-russia-will-stick-to-holiday-ceasefire/"
     published: "2026-12-23"
+  - title: "Christmas truce takes effect in war-weary Ukraine"
+    publisher: "Reuters"
+    url: "https://wdsm710.com/2026/12/24/us-to-monitor-christmas-ceasefire-in-ukraine-kyiv-says/"
+    published: "2026-12-24"
   - title: "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom"
     publisher: "European Commission"
     url: "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
@@ -41,6 +45,8 @@ update_bump: true
 ---
 
 ## Latest
+
+The first ceasefire appeared to be holding on Thursday, Reuters reported, after Kyiv's air force said Russia launched 52 attack drones between 6 p.m. and 11 p.m. on Wednesday, before the truce took effect, and reported no further strikes. Ukrainian negotiator David Arakhamia said the United States had launched a monitoring mechanism within its European Command, including representatives of Ukrainian and Russian military intelligence, that would report several times a day. President Zelenskyy said on Thursday that Kyiv had proposed extending the three 48 hour pauses, covering Christmas, New Year and Orthodox Christmas on January 7, to cover the entire two week period, adding that it would be even better not to return to war at all. Russia's defence ministry said its forces had strictly observed the ceasefire and accused Ukraine of continuing artillery fire and drone strikes against its positions, a claim reported by The Guardian; neither side's account of the first day has been independently verified.
 
 European leaders called for a full and continuous ceasefire on land, in the sky and at sea covering the whole period from December 24 to January 8, with a possible extension, in a joint statement issued in Brussels on December 23. The statement, by the presidents of the European Commission and the European Council, the president of France, the chancellor of Germany, the president of the Council of Ministers of Italy, and the prime ministers of Poland and the United Kingdom, welcomed the holiday ceasefires announced by President Trump for December 24 to 26, December 31 to January 2 and January 6 to 8, and said they hoped the pauses would end Russian strikes that again killed civilians and targeted energy and water infrastructure the previous day. The leaders welcomed President Zelenskyy's readiness to support a longer pause, said provisions were needed to monitor implementation and to verify and attribute possible violations, and said they stood ready to join negotiations with the United States, Ukraine and Russia to build on a ceasefire toward a just and lasting peace.
 
