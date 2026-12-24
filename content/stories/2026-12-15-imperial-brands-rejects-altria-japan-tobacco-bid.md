@@ -1,13 +1,13 @@
 ---
-title: "Altria and Japan Tobacco make final Imperial bid at 40 pounds"
+title: "Imperial board minded to recommend Altria Japan Tobacco bid"
 date: 2026-12-15T13:09:28-05:00
-last_updated: 2026-12-23T09:41:41-05:00
+last_updated: 2026-12-24T03:42:07-05:00
 beats: ["infra-deals"]
 regions: ["europe", "north-america", "asia-pacific"]
 status: "developing"
 developing: true
-lede: "Altria and Japan Tobacco on December 23 announced a best and final proposal of £40 a share in cash for Imperial Brands, worth up to £41.70 a share with permitted dividends and about £30.15 billion for the equity, a day before the December 24 deadline to make a firm offer or walk away."
-why_it_matters: "A combined Altria and Japan Tobacco deal for Imperial, whose brands include Davidoff, Gauloises and Kool, would be one of the tobacco industry's biggest in a decade. The bidders say the price will not be raised, so the contest now turns on whether shareholders press the board to seek an extension of the December 24 deadline and engage."
+lede: "Imperial Brands said on December 24 that its board would be minded to recommend Altria and Japan Tobacco's best and final proposal of £40 a share, worth about £30.2 billion, if a firm offer is made, and the deadline for a firm offer was extended to 5.00 p.m. on January 15, 2027."
+why_it_matters: "After four rejections, the board's change of position puts a recommended deal in reach for what would be the largest takeover of a London listed company since 2018, with the contest now turning on deliverability and regulatory commitments rather than price, which the bidders have declared final."
 featured: false
 evidence_grade: "B"
 sources:
@@ -39,12 +39,24 @@ sources:
     publisher: "Reuters via Investing.com"
     url: "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-takeover-bid-from-altria-and-japan-tobacco-ft-reports-5088018"
     published: "2026-12-15"
+  - title: "Imperial Brands board agrees to £30bn bid but begs extension"
+    publisher: "The Grocer"
+    url: "https://www.thegrocer.co.uk/news/imperial-brands-board-agrees-to-30bn-bid-but-begs-extension/727188.article"
+    published: "2026-12-24"
+  - title: "Imperial takeover on the cards as board 'minded to recommend' rivals' 'best and final' £30bn offer"
+    publisher: "The Business Desk"
+    url: "https://www.thebusinessdesk.com/south-west/news/51256-imperial-says-it-is-minded-to-recommend-rivals-best-and-final-30bn-offer"
+    published: "2026-12-24"
 tags: []
-data_as_of: "Altria Group and Japan Tobacco Rule 2.4 announcement of December 23, 2026 (best and final proposal), read in full via Business Wire syndication on TradingView; Reuters reporting used only for the share price reaction and the absence of an Imperial response. The best and final proposal is not a firm intention to make an offer under Rule 2.7, and Imperial's board had not responded at the time of writing. Developing item."
+data_as_of: "Imperial Brands statement of December 24, 2026, as reported in full by The Grocer and The Business Desk in this run; the statement says the board would be minded to recommend the £40 a share best and final proposal if a firm offer is made, subject to deliverability and other criteria, and that the put up or shut up deadline was extended to 5.00 p.m. on January 15, 2027. Earlier Altria and Japan Tobacco announcements and Imperial responses as previously cited."
 update_bump: true
 ---
 
 ## Latest
+
+Imperial Brands said on December 24 that, having rejected four earlier proposals, its board has now received a best and final proposal at a value it would be minded to recommend to shareholders, should a firm offer be made. Chair John Rishton said the board had engaged extensively with shareholders and constructively with Altria and Japan Tobacco, and would look closely at deliverability and other criteria before making any recommendation. Chief executive Lukas Paravicini said the financial terms reflected Imperial's strength as a growing, highly cash generating business, and that discussions on deliverability and other aspects continue.
+
+The company also extended the put up or shut up deadline for a firm offer to 5.00 p.m. on January 15, 2027, from December 24, to allow time for further engagement. Imperial's shares climbed more than 5 percent to £38.42 in early London trading. Under the bidders' plan, Japan Tobacco would take Imperial's United States business and Altria the rest of the group.
 
 Altria and Japan Tobacco on December 23 announced a best and final proposal of £40 a share in cash for Imperial Brands, their fifth proposal, made after receiving limited due diligence information from Imperial and taking account of shareholder feedback. The cash price is £3.60 a share above the value implied by their first proposal and a premium of 47.5 percent, equivalent to £9.7 billion, to Imperial's volume-weighted average share price of £27.12 in the three months to November 25, and of 32.0 percent to the November 25 closing price of £30.30. On the fully diluted share count of 753,778,736 shares stated in the announcement, the cash price values Imperial's equity at about £30.15 billion. Shareholders would also keep permitted dividends, including the FY26 third interim and final dividends of up to 41.68 pence each and FY27 and FY28 dividends of up to 43.35 pence and 45.08 pence each where declared and payable before completion; if completion falls between September 30 and December 31, 2027, those dividends add up to 170.06 pence, taking the total to £41.70 a share.
 
