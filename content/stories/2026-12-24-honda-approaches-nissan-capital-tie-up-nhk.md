@@ -1,7 +1,7 @@
 ---
 title: "Honda approaches Nissan on capital tie-up, NHK reports"
 date: 2026-12-24T01:42:36-05:00
-last_updated: 2026-12-24T01:42:36-05:00
+last_updated: 2026-12-24T01:44:51-05:00
 update_bump: true
 beats: ["infra-deals"]
 regions: ["asia-pacific"]
@@ -29,3 +29,6 @@ Honda Motor has approached Nissan Motor about strengthening ties, including thro
 The NHK report came a day after Reuters reported that Toyota Motor, the world's biggest automaker, had approached Nissan about cooperating on engines and offered to supply it with hybrid technology. Nissan shares were on track for their biggest one-day gain in two years on Thursday, rising 12.8 percent in afternoon trade, while Toyota shares fell 1.0 percent and Honda shares lost 2.4 percent.
 
 Reuters said the prospect of closer cooperation among Japan's biggest automakers could signal a major shift in the industry as Chinese electric vehicle makers such as BYD make inroads into markets in Southeast Asia, Europe and elsewhere.
+
+Investing.com's fuller account of the day's reports said the Financial Times had reported that Nissan had reopened early-stage merger discussions with Honda, nearly two years after an earlier combination attempt collapsed over Honda's proposal to make Nissan a wholly owned subsidiary, and that the Nikkei had reported the Toyota talks could involve Toyota taking a stake in Nissan. Toyota said it was not currently considering a capital alliance with Nissan, while not confirming or denying the reported engine discussions, and Nissan said it continuously evaluated opportunities to strengthen its competitiveness.
+
