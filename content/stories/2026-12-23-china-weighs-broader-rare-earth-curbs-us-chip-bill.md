@@ -1,14 +1,14 @@
 ---
 title: "China weighs broader rare earth curbs over US chip bill"
 date: 2026-12-23T05:40:38-05:00
-last_updated: 2026-12-23T21:41:18-05:00
+last_updated: 2026-12-24T14:41:12-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["asia-pacific", "north-america"]
 status: "developing"
 developing: true
-lede: "The United States and China agreed on Wednesday to extend the Busan trade truce by six months to July 10, 2027, Treasury Secretary Scott Bessent said, even as Beijing weighs broader rare earth curbs over US chip legislation."
-why_it_matters: "The extension pushes the truce deadline from January 10 to July 10, 2027 and removes the near term cliff over tariffs and mineral controls, but it does not settle the chip bill dispute, and China, which accounted for 91 percent of global refined rare earth output for magnets in 2024, is still weighing broader curbs."
+lede: "President Trump told NBC News on Thursday that he will sign the Export Controls Modernization Act and will not veto it, ending his earlier indecision over the chip export bill Beijing is weighing rare earth curbs against."
+why_it_matters: "A signature makes the tighter AI chip and chipmaking equipment controls law despite the six month extension of the Busan trade truce to July 10, 2027, and it leaves open whether China, which accounted for 91 percent of global refined rare earth output for magnets in 2024, answers with the broader curbs it has been weighing."
 featured: false
 evidence_grade: "C"
 sources:
@@ -32,11 +32,21 @@ sources:
     publisher: "Supply Chain Dive"
     url: "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/"
     published: "2026-12-23"
+  - title: "Trump says he will sign tighter export controls for AI chips despite concerns"
+    publisher: "GamesBeat, reporting NBC News"
+    url: "https://gamesbeat.com/trump-says-he-will-sign-tighter-export-controls-for-ai-chips-despite-concerns/"
+    published: "2026-12-24"
+  - title: "Trump to sign China AI chip crackdown bill despite retaliation threat"
+    publisher: "Investing.com"
+    url: "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+    published: "2026-12-24"
 tags: []
-data_as_of: "Reuters, December 23, 2026, read in full via a syndicated copy in this run. The report rests on unnamed people familiar with the matter, Reuters could not determine whether Beijing has decided to implement any measure or which markets would be targeted, and no Chinese official announcement of new curbs was cited, so the item is graded C. Developing item."
+data_as_of: "Reuters, December 23, 2026, read in full via a syndicated copy, for the rare earth reporting, which rests on unnamed people familiar with the matter and is graded C; NBC News interview with President Trump, December 24, 2026, read via GamesBeat and corroborated by Investing.com and Bloomberg reporting of the same interview, for the signing pledge. No signing date has been announced and no Chinese official announcement of new curbs was cited. Developing item."
 ---
 
 ## Latest
+
+President Trump said on Thursday that he will sign the Export Controls Modernization Act, the sweeping chip export control bill Congress passed unanimously this week, and ruled out a veto. "I think it's a bill that can cause lots of problems but I'm going to sign it," he told NBC News by phone from Florida. "I'm not going to do a veto." He said he would sign it soon, as it gets sent to him, and that his relationship with President Xi is great and the United States can live with the measure, GamesBeat reported from the NBC interview. The pledge reverses days of indecision: Trump had earlier criticised the rules as likely to cause a large scale trade war and hurt the US economy, and on Tuesday he declined to say whether he would sign. No signing date has been announced. China has threatened trade countermeasures against the controls, which tighten exports of advanced AI chips and chipmaking equipment to China and other countries of concern.
 
 The United States and China have agreed to a six month extension of the Busan trade agreement to July 10, 2027, Treasury Secretary Scott Bessent said on Wednesday in a joint statement with US Trade Representative Jamieson Greer on social media. The extension "avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries," Bessent said, adding that Washington would keep working with Beijing on a trading relationship that brings more production back to the US while safeguarding national security, Reuters reported. The statement came while President Trump weighs whether to sign the chip export legislation described below, and US officials have frequently complained that US companies are not receiving sufficient quantities of rare earths and other critical minerals from China under the Busan agreement, Reuters noted. Speaking at a bill signing ceremony at Mar-a-Lago on Wednesday, Trump said both sides would avoid further escalation on tariffs, CNBC reported. Chip stocks extended gains in the final minutes of Wednesday trading, with Nvidia closing up 4.4 percent, while US rare earth miner MP Materials gave up an earlier gain of as much as 11 percent to end nearly 2 percent lower, CNBC reported. CNBC also noted it remains unclear whether Washington will extend the suspension, a key Busan concession due to expire on January 10, of a rule meant to stop blacklisted companies circumventing US export controls through subsidiaries.
 
