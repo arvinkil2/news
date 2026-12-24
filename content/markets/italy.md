@@ -2,15 +2,15 @@
 title: "Italy"
 date: "2026-12-24"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Italy, refreshed every 15 minutes."
-data_as_of: "Dec 24, 7:02 AM ET"
-updated_iso: "2026-12-24T07:02:18.096846-05:00"
+data_as_of: "Dec 24, 7:23 AM ET"
+updated_iso: "2026-12-24T07:23:12.428857-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T07:02:18.096846-05:00">Dec 24, 7:02 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T07:23:12.428857-05:00">Dec 24, 7:23 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE MIB (index)</td><td class="num">51,193 <span class="gm-sub-inline">as of 2026-12-23</span></td><td class="num"><span class="up">+1.10%</span></td><td class="num"><span class="up">+6.08%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,15.2 4.4,20.7 8.7,26.0 13.1,19.2 17.5,13.7 21.8,13.6 26.2,9.6 30.5,6.7 34.9,8.7 39.3,9.9 43.6,10.7 48.0,10.7 52.4,6.5 56.7,10.5 61.1,13.9 65.5,13.8 69.8,17.3 74.2,19.8 78.5,13.9 82.9,10.6 87.3,7.2 91.6,5.4 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Italy (EWI)</td><td class="num">$55.56 <span class="gm-sub-inline">as of 2026-12-23</span></td><td class="num"><span class="up">+0.76%</span></td><td class="num"><span class="up">+5.83%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.6 4.8,14.3 9.6,7.1 14.4,9.2 19.2,6.8 24.0,3.8 28.8,7.7 33.6,9.3 38.4,6.2 43.2,5.2 48.0,2.0 52.8,12.9 57.6,14.3 62.4,16.0 67.2,23.6 72.0,26.0 76.8,20.4 81.6,19.9 86.4,14.1 91.2,10.8 96.0,8.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0695 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="down">-0.07%</span></td><td class="num"><span class="up">+0.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.1 4.4,2.8 8.7,2.2 13.1,2.0 17.5,5.1 21.8,9.1 26.2,11.1 30.5,12.2 34.9,14.7 39.3,14.0 43.6,10.1 48.0,10.5 52.4,8.4 56.7,18.8 61.1,17.0 65.5,20.3 69.8,19.0 74.2,26.0 78.5,21.3 82.9,25.3 87.3,23.2 91.6,23.5 96.0,24.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0696 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="down">-0.06%</span></td><td class="num"><span class="up">+0.23%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.1 4.4,2.8 8.7,2.2 13.1,2.0 17.5,5.1 21.8,9.1 26.2,11.1 30.5,12.2 34.9,14.7 39.3,14.0 43.6,10.1 48.0,10.5 52.4,8.4 56.7,18.8 61.1,17.0 65.5,20.3 69.8,19.0 74.2,26.0 78.5,21.3 82.9,25.3 87.3,23.2 91.6,23.5 96.0,24.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -20,6 +20,7 @@ updated_iso: "2026-12-24T07:02:18.096846-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-09-30 (Banca d&#x27;Italia), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-24</span> <a href="/stories/2026-12-24-italy-agcm-lucentis-pay-for-delay-ruling/">Italy finds Lucentis pay for delay deal broke EU rules</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-23</span> <a href="/stories/2026-12-23-italy-probes-google-microsoft-subscriptions/">Italy probes Google and Microsoft over subscription changes</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-13</span> <a href="/stories/2026-12-13-italy-industrial-production-october/">Italy industrial production edges up 0.2 percent in October</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-12</span> <a href="/stories/2026-12-12-italy-unemployment-rises-third-quarter/">Italy unemployment rate jumps to 6.3 percent in third quarter</a></p>
@@ -27,5 +28,4 @@ updated_iso: "2026-12-24T07:02:18.096846-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-italy-gdp-revised-up-third-quarter/">Italy GDP revised up as third quarter growth reaches 0.9 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-rates-also-notable/">Rates also notable: RBI bond coupon, surveys, Italy confidence</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-02</span> <a href="/stories/2026-12-02-italy-antitrust-clears-intesa-mps-conditions/">Italy clears Intesa takeover of Monte dei Paschi with conditions</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-eu-final-recovery-payments-italy-spain/">Brussels clears final recovery payments, Italy in full, three partial</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
