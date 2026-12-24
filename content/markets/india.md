@@ -2,15 +2,15 @@
 title: "India"
 date: "2026-12-24"
 lede: "Benchmark index, country ETF, currency and sovereign yields for India, refreshed every 15 minutes."
-data_as_of: "Dec 23, 8:53 PM ET"
-updated_iso: "2026-12-23T20:53:22.257377-05:00"
+data_as_of: "Dec 23, 9:03 PM ET"
+updated_iso: "2026-12-23T21:03:53.593877-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T20:53:22.257377-05:00">Dec 23, 8:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T21:03:53.593877-05:00">Dec 23, 9:03 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Nifty 50 (index)</td><td class="num">25,465 <span class="gm-sub-inline">as of 2026-12-22, stale</span></td><td class="num"><span class="down">-0.38%</span></td><td class="num"><span class="down">-1.68%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.8,11.9 9.6,10.0 14.4,18.3 19.2,2.0 24.0,9.7 28.8,16.4 33.6,17.0 38.4,15.5 43.2,8.9 48.0,8.4 52.8,7.6 57.6,14.9 62.4,8.9 67.2,8.6 72.0,9.5 76.8,16.5 81.6,16.7 86.4,14.6 91.2,19.6 96.0,22.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI India (INDA)</td><td class="num">$52.29 <span class="gm-sub-inline">as of 2026-12-22, stale</span></td><td class="num"><span class="down">-0.66%</span></td><td class="num"><span class="down">-1.77%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,16.5 5.1,6.8 10.1,15.9 15.2,2.0 20.2,11.7 25.3,15.3 30.3,21.2 35.4,19.7 40.4,11.5 45.5,6.2 50.5,9.2 55.6,22.6 60.6,4.5 65.7,4.7 70.7,6.2 75.8,15.3 80.8,10.8 85.9,12.7 90.9,18.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/INR</td><td class="num">92.75 <span class="gm-sub-inline">as of 2026-12-23</span></td><td class="num"><span class="down">-0.40%</span></td><td class="num"><span class="down">-0.80%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.8 4.6,6.5 9.1,20.4 13.7,15.2 18.3,2.0 22.9,19.6 27.4,13.4 32.0,2.1 36.6,20.1 41.1,2.4 45.7,8.4 50.3,12.9 54.9,14.0 59.4,7.9 64.0,16.9 68.6,21.8 73.1,26.0 77.7,23.9 82.3,19.0 86.9,18.8 91.4,17.0 96.0,7.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/INR</td><td class="num">92.83 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="down">-0.09%</span></td><td class="num"><span class="down">-0.80%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.8 4.4,6.5 8.7,20.4 13.1,15.2 17.5,2.0 21.8,19.6 26.2,13.4 30.5,2.1 34.9,20.1 39.3,2.4 43.6,8.4 48.0,12.9 52.4,14.0 56.7,7.9 61.1,16.9 65.5,21.8 69.8,26.0 74.2,23.9 78.5,19.0 82.9,18.8 87.3,17.0 91.6,7.9 96.0,5.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
