@@ -1,12 +1,12 @@
 ---
 title: "Russia strikes Kyiv and Zaporizhzhia before Christmas ceasefire"
 date: 2026-12-22T20:44:11-05:00
-last_updated: 2026-12-24T07:02:09-05:00
+last_updated: 2026-12-24T07:45:40-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "The first Christmas ceasefire appeared to be holding on Thursday morning, with a US monitoring mechanism reporting through European Command, as President Zelenskyy proposed merging the three 48 hour pauses into one uninterrupted two week truce and Russia accused Ukraine of violating the pause."
+lede: "The Christmas ceasefire faced its first conflicting claims on Thursday, as Kyiv said a Russian strike left Kramatorsk without power, water or gas, while a US monitoring mechanism reported through European Command and Russia accused Ukraine of violating the pause."
 why_it_matters: "The joint call widens the ask beyond the three pauses announced by President Trump, adds a demand for monitoring and attribution of violations, and puts the European signatories on record as ready to join negotiations with the United States, Ukraine and Russia."
 featured: false
 evidence_grade: "B"
@@ -39,12 +39,18 @@ sources:
     publisher: "European Commission"
     url: "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
     published: "2026-12-23"
+  - title: "City completely without power: Russia, on the first day of the truce, attacked a critical infrastructure facility in Kramatorsk"
+    publisher: "NV"
+    url: "https://nv.ua/ukraine/events/rosiya-u-pershiy-den-peremir-ya-atakuvala-ob-yekt-kritichnoji-infrastrukturi-kramatorska-50670741.html"
+    published: "2026-12-24"
 tags: []
 data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. Casualty figures are Ukrainian officials' counts, revised upward during December 23, and have not been independently verified. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+Ukrainian reporting later on Thursday contradicted the picture of a holding ceasefire. NV, citing Oleksandr Honcharenko, head of the Kramatorsk City Military Administration, reported that a Russian strike on a critical infrastructure facility in Kramatorsk, in Donetsk oblast, left the city completely without electricity, water and gas, and that a Russian drone had also been launched at Zaporizhzhia, where explosions were heard. NV cited DeepState analysts as reporting isolated FPV drone use and artillery fire in places, but no massive assaults. The Kramatorsk claim is a Ukrainian official's account reported by a Ukrainian outlet, it has not been independently verified, and it sits against the monitoring report above and Russia's accusation that Ukraine violated the pause.
 
 The first ceasefire appeared to be holding on Thursday, Reuters reported, after Kyiv's air force said Russia launched 52 attack drones between 6 p.m. and 11 p.m. on Wednesday, before the truce took effect, and reported no further strikes. Ukrainian negotiator David Arakhamia said the United States had launched a monitoring mechanism within its European Command, including representatives of Ukrainian and Russian military intelligence, that would report several times a day. President Zelenskyy said on Thursday that Kyiv had proposed extending the three 48 hour pauses, covering Christmas, New Year and Orthodox Christmas on January 7, to cover the entire two week period, adding that it would be even better not to return to war at all. Russia's defence ministry said its forces had strictly observed the ceasefire and accused Ukraine of continuing artillery fire and drone strikes against its positions, a claim reported by The Guardian; neither side's account of the first day has been independently verified.
 
