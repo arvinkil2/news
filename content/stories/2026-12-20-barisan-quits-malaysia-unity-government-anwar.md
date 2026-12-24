@@ -1,12 +1,12 @@
 ---
 title: "Barisan Nasional quits Malaysia's unity government, ministers to resign"
 date: 2026-12-20T22:42:17-05:00
-last_updated: 2026-12-23T03:41:40-05:00
+last_updated: 2026-12-23T23:41:31-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "story"
-lede: "Malaysia's Defence Minister Mohamed Khaled Nordin said on Wednesday he will resign effective December 24 in line with UMNO's directive, declining the deputy prime minister post Anwar Ibrahim had named him to after Barisan Nasional quit the unity government."
-why_it_matters: "Khaled was Anwar's chosen replacement for Ahmad Zahid Hamidi as deputy premier; his refusal closes the attempt to keep a senior UMNO figure in cabinet, confirms Barisan's exit is complete, and leaves the reshuffled government without a defence minister."
+lede: "Malaysia's King Sultan Ibrahim has ordered the ministers and deputy ministers who resigned after Barisan Nasional quit the unity government to remain in their posts, the national palace said on Thursday, citing the need to maintain government stability."
+why_it_matters: "The royal order puts the resigning Barisan ministers, including Defence Minister Mohamed Khaled Nordin, whose resignation was due to take effect on December 24, in the position of defying either their coalition's directive to leave or the King's instruction to stay, and it delays the cabinet rebuild Anwar had planned around the resignations."
 featured: true
 evidence_grade: "B"
 sources:
@@ -38,12 +38,22 @@ sources:
     publisher: "Scoop"
     url: "https://www.scoop.my/news/306213/khaled-nordin-to-resign-as-defence-minister-tomorrow/"
     published: "2026-12-23"
+  - title: "Malaysia's king orders cabinet ministers who quit to remain in government"
+    publisher: "Reuters"
+    url: "https://wtbx.com/2026/12/23/malaysias-king-orders-cabinet-ministers-who-quit-to-remain-in-government/"
+    published: "2026-12-24"
+  - title: "King to Umno Ministers and Deputy Ministers: Stay put!"
+    publisher: "Scoop"
+    url: "https://www.scoop.my/news/306266/king-to-umno-ministers-and-deputy-ministers-stay-put/"
+    published: "2026-12-24"
 tags: []
-data_as_of: "Updated December 23, 2026 with Scoop's report, read in full, of Khaled Nordin's remarks at the Defence Ministry the same day, corroborated by Malay Mail reporting; the Bloomberg item that surfaced it is paywalled to this reader. Earlier updates and original Barisan reporting as previously cited."
+data_as_of: "Updated December 24, 2026 (Malaysia) with Reuters reporting, read in full, of the national palace statement issued the same day, corroborated by Scoop's report of the King's decree. Earlier updates and original Barisan reporting as previously cited."
 update_bump: true
 ---
 
-Latest: Defence Minister Datuk Seri Mohamed Khaled Nordin said on Wednesday that he will resign effective December 24, telling a gathering of Defence Ministry and armed forces personnel that today was his last day in the post. Khaled, an UMNO vice-president, said the decision followed his party's directive that its ministers and deputy ministers leave the unity government. His announcement ends the uncertainty left by Anwar's reshuffle, under which Khaled had been named deputy prime minister in place of Ahmad Zahid Hamidi with the King's consent; he was absent from the swearing-in ceremony at Istana Negara on Tuesday morning and will not take up the post.
+Latest: Malaysia's King Sultan Ibrahim has ordered the ministers and deputy ministers who recently resigned from cabinet to remain in their posts, citing the need to maintain government stability, Reuters reported on Thursday. The national palace said the King had received from Prime Minister Anwar Ibrahim a list of the ministers and deputy ministers who had expressed their intention to resign, and asked them to remain so the government can serve out its full term. "Every member of the administration must discharge the duties and responsibilities entrusted to them with the utmost commitment and integrity, while prioritising the welfare of the people for the well-being of the nation," Sultan Ibrahim said, according to the palace. Anwar said on Tuesday he had secured enough parliamentary support to continue governing without Barisan Nasional, but would defer appointing new cabinet members until he had received the bloc's resignation letters. The order lands on the day Defence Minister Mohamed Khaled Nordin's resignation was due to take effect.
+
+Earlier: Defence Minister Datuk Seri Mohamed Khaled Nordin said on Wednesday that he will resign effective December 24, telling a gathering of Defence Ministry and armed forces personnel that today was his last day in the post. Khaled, an UMNO vice-president, said the decision followed his party's directive that its ministers and deputy ministers leave the unity government. His announcement ends the uncertainty left by Anwar's reshuffle, under which Khaled had been named deputy prime minister in place of Ahmad Zahid Hamidi with the King's consent; he was absent from the swearing-in ceremony at Istana Negara on Tuesday morning and will not take up the post.
 
 Earlier: Tan Sri Johan Mahmood Merican was sworn in as finance minister before King Sultan Ibrahim at Istana Negara on Tuesday, taking over the Finance Ministry from Prime Minister Anwar Ibrahim under the cabinet reshuffle Anwar announced on Monday. Johan, 54, the former Treasury secretary-general, was sworn in as a senator at Parliament earlier on Tuesday morning for a three-year term ending in 2029 to enable his cabinet appointment. Datuk Seri Amirudin Shari, the Selangor menteri besar, was sworn in as a minister in the Prime Minister's Department, an appointment Anwar said will take effect only after the Sultan of Selangor appoints his successor. Under the reshuffle, Anwar takes over the Home Ministry, while Datuk Seri Saifuddin Nasution Ismail moves to rural and regional development, replacing Datuk Seri Ahmad Zahid Hamidi.
 
