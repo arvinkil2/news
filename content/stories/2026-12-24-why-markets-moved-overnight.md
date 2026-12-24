@@ -1,13 +1,13 @@
 ---
-title: "Why markets moved overnight"
+title: "Why markets are moving today"
 date: 2026-12-24T07:09:43-05:00
-last_updated: 2026-12-24T07:09:43-05:00
-kicker: "Overnight markets"
+last_updated: 2026-12-24T12:30:44-05:00
+kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "Metals and chipmakers rose into Christmas Eve while crude kept giving back its war premium, and the one dramatic print in the tables, a 12 percent fall in natural gas, is a futures contract roll artefact rather than a real one-day move."
-why_it_matters: "The day's signal is in the split: industrial and precious metals are ending the year strong on supply disruption and the US-China trade truce, while energy prices soften as the immediate Iran risk fades."
+lede: "Tanker freight jumped and silver extended its Christmas Eve gain at midday, while crude kept easing and the tables' large natural gas fall remained a contract roll artefact, not a real price move."
+why_it_matters: "The midday picture is the morning's split, sharper: shipping and metals are pricing disruption and supply tightness, while crude and rare earth shares ease as the US-China trade truce and the absence of immediate US action on Iran remove near term risk premiums."
 evidence_grade: "B"
 sources:
   - title: "Yahoo Finance market data"
@@ -15,15 +15,19 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-12-24"
 tags: []
-data_as_of: "Market close December 23, 2026"
+data_as_of: "Midday December 24, 2026"
 ---
 
-Natural gas showed the largest move in the market tables, down 12.05 percent to $3.12 per million British thermal units. That print is not a genuine one-day fall: this morning's commodities reporting flags the table's gas change as a futures contract roll artefact, the same defect diagnosed on December 23, and no reporting supports a 12 percent drop in the underlying market.
+Natural gas showed the largest move in the fresh market tables, down 11.94 percent to $3.12 per million British thermal units. That print is not a genuine one-day fall: today's commodities reporting flags the table's gas change as a futures contract roll artefact, the same defect diagnosed on December 23, and no reporting in today's stories supports a 12 percent drop in the underlying market.
 
-Nvidia rose 4.36 percent to $140.81 and Broadcom rose 2.75 percent to $399.65, with semiconductors up 1.79 percent as a group. The lift fits the morning's biggest policy development, the extension of the US-China trade truce to July 2027, which this morning's politics and mining reporting shows easing export control fears across the chip and rare earth complex (see today's US-China trade truce story).
+Tanker freight rose 4.89 percent to $760.77, the largest genuine move in the tables. Today's tanker attacks story, which reports fresh drone strikes on tankers off Iraq's Basra export terminals and a further strike near Shinas, Oman, explains the tightness, and today's gold, silver and copper story noted tanker freight already up strongly on the week on attack driven tightness in Gulf shipping (see today's tanker attacks story).
 
-Silver futures rose 2.82 percent to $42.63 an ounce and gold futures rose 1.14 percent to $3,659.90 an ounce. Precious metals are ending the year as the commodity complex's strongest group, holding their gains even as crude gives back its war premium (see today's gold, silver and copper story).
+Silver futures rose 3.22 percent to $42.79 an ounce and copper rose 1.96 percent to $5.52 a pound, with gold futures up 0.84 percent to $3,649.10 an ounce. Today's gold, silver and copper story links the metals strength to thin Christmas Eve trade, copper support from the open-ended shutdown of Anglo American's Los Bronces mine in Chile, and precious metals holding gains even as crude gives back its war premium (see today's gold, silver and copper story).
 
-Copper rose 1.87 percent to $5.51 a pound, and BHP rose 2.05 percent among the miners. Copper has a concrete supply driver in this morning's reporting: the open-ended shutdown of Anglo American's Los Bronces mine in Chile, with no restart date set by the regulator (see today's Los Bronces update).
+Brent crude fell 2.64 percent to $88.26 a barrel in the tables, while WTI was down 0.30 percent to $81.05. The direction fits today's EIA crude stocks story, which reported a surprise 828,000 barrel build against an expected draw and noted crude already selling off after President Trump ruled out immediate military action against Iran, though the table's Brent level differs from Reuters reporting cited in that story and was not used there for prices (see today's EIA crude stocks story).
 
-The cross-market read is a calm, selective risk-on into the holiday. The dollar index barely moved, down 0.12 percent, and US yields were nearly flat on the day even as the 10-year held at 5.03 percent, a third straight close at or above 5 percent. What moved was specific: metals on supply tightness, chipmakers on trade relief, and energy lower as Washington signalled no immediate new action on Iran.
+Rare earth miners fell 1.68 percent. Today's rare earth stocks story explains the fall directly: Washington's extension of the trade truce with China to July 2027 eased supply fears and unwound Wednesday's rally, with individual rare earth shares down more sharply than the group measure (see today's rare earth stocks story).
+
+The Hang Seng rose 1.63 percent and the DAX rose 1.41 percent. Today's US-China trade truce story says markets took the six month extension to July 2027 as a risk positive in Asia trading, with regional stocks gaining; no story in today's files specifically explains the DAX move, and that is stated plainly here rather than inferred (see today's US-China trade truce story).
+
+The cross-market read is selective risk-on, not broad relief. Equities in Asia and Europe rose and metals stayed firm, the dollar index eased 0.29 percent, and US yields were essentially flat, with the 10-year at 5.03 percent, up 0.4 basis points on the day in the tables, still holding the level detailed in today's US 10-year yield story. What fell was what the truce and the Iran signal repriced: crude, rare earth scarcity premiums, and, in the tables only, a gas print that is an artefact.
