@@ -2,15 +2,15 @@
 title: "Japan"
 date: "2026-12-24"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Japan, refreshed every 15 minutes."
-data_as_of: "Dec 23, 9:03 PM ET"
-updated_iso: "2026-12-23T21:03:53.593877-05:00"
+data_as_of: "Dec 23, 9:23 PM ET"
+updated_iso: "2026-12-23T21:23:13.003298-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T21:03:53.593877-05:00">Dec 23, 9:03 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T21:23:13.003298-05:00">Dec 23, 9:23 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Nikkei 225 (index)</td><td class="num">60,582 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="down">-0.71%</span></td><td class="num"><span class="up">+4.39%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.5 4.6,26.0 9.1,23.5 13.7,17.1 18.3,10.0 22.9,8.5 27.4,7.1 32.0,2.0 36.6,10.7 41.1,12.4 45.7,10.3 50.3,13.8 54.9,11.4 59.4,23.1 64.0,17.3 68.6,19.8 73.1,20.7 77.7,11.6 82.3,7.9 86.9,2.9 91.4,5.1 96.0,7.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Nikkei 225 (index)</td><td class="num">60,405 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="down">-1.00%</span></td><td class="num"><span class="up">+4.09%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.5 4.6,26.0 9.1,23.5 13.7,17.1 18.3,10.0 22.9,8.5 27.4,7.1 32.0,2.0 36.6,10.7 41.1,12.4 45.7,10.3 50.3,13.8 54.9,11.4 59.4,23.1 64.0,17.3 68.6,19.8 73.1,20.7 77.7,11.6 82.3,7.9 86.9,2.9 91.4,5.1 96.0,8.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Japan (EWJ)</td><td class="num">$89.46 <span class="gm-sub-inline">as of 2026-12-22, stale</span></td><td class="num"><span class="up">+0.02%</span></td><td class="num"><span class="up">+5.25%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.3 5.1,18.1 10.1,11.8 15.2,8.8 20.2,5.4 25.3,4.3 30.3,2.0 35.4,5.9 40.4,10.2 45.5,9.8 50.5,8.1 55.6,18.6 60.6,18.2 65.7,21.2 70.7,26.0 75.8,24.5 80.8,14.2 85.9,13.3 90.9,10.5 96.0,10.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/JPY</td><td class="num">161.74 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="down">-0.08%</span></td><td class="num"><span class="up">+0.25%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,24.1 8.7,24.4 13.1,23.9 17.5,21.8 21.8,21.4 26.2,13.0 30.5,14.0 34.9,11.3 39.3,12.7 43.6,15.9 48.0,12.8 52.4,10.0 56.7,6.5 61.1,7.6 65.5,4.9 69.8,4.7 74.2,2.0 78.5,7.0 82.9,5.5 87.3,5.5 91.6,6.1 96.0,5.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/JPY</td><td class="num">161.72 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="down">-0.07%</span></td><td class="num"><span class="up">+0.26%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,24.1 8.7,24.4 13.1,23.9 17.5,21.8 21.8,21.4 26.2,13.0 30.5,14.0 34.9,11.3 39.3,12.7 43.6,15.9 48.0,12.8 52.4,10.0 56.7,6.5 61.1,7.6 65.5,4.9 69.8,4.7 74.2,2.0 78.5,7.0 82.9,5.5 87.3,5.5 91.6,6.1 96.0,5.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
