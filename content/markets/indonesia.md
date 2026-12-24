@@ -2,11 +2,11 @@
 title: "Indonesia"
 date: "2026-12-24"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Indonesia, refreshed every 15 minutes."
-data_as_of: "Dec 23, 8:23 PM ET"
-updated_iso: "2026-12-23T20:23:22.652838-05:00"
+data_as_of: "Dec 23, 8:53 PM ET"
+updated_iso: "2026-12-23T20:53:22.257377-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T20:23:22.652838-05:00">Dec 23, 8:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-23T20:53:22.257377-05:00">Dec 23, 8:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Jakarta Composite (index)</td><td class="num">5,186 <span class="gm-sub-inline">as of 2026-12-22, stale</span></td><td class="num"><span class="down">-0.10%</span></td><td class="num"><span class="up">+1.29%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.1 4.6,15.6 9.1,18.1 13.7,15.5 18.3,10.0 22.9,6.7 27.4,2.0 32.0,4.4 36.6,5.6 41.1,5.8 45.7,8.8 50.3,9.1 54.9,14.4 59.4,11.5 64.0,18.3 68.6,19.7 73.1,22.6 77.7,25.1 82.3,26.0 86.9,18.5 91.4,18.4 96.0,18.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$10.0900 <span class="gm-sub-inline">as of 2026-12-22, stale</span></td><td class="num"><span class="up">+0.00%</span></td><td class="num"><span class="up">+2.64%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.9 5.1,12.1 10.1,6.6 15.2,5.4 20.2,2.0 25.3,3.4 30.3,8.5 35.4,7.0 40.4,8.9 45.5,8.5 50.5,11.5 55.6,12.3 60.6,13.9 65.7,18.9 70.7,25.4 75.8,26.0 80.8,25.4 85.9,19.9 90.9,20.2 96.0,20.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
