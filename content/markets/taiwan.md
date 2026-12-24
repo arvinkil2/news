@@ -2,11 +2,11 @@
 title: "Taiwan"
 date: "2026-12-24"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Taiwan, refreshed every 15 minutes."
-data_as_of: "Dec 24, 1:23 AM ET"
-updated_iso: "2026-12-24T01:23:20.097515-05:00"
+data_as_of: "Dec 24, 1:53 AM ET"
+updated_iso: "2026-12-24T01:53:25.996039-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T01:23:20.097515-05:00">Dec 24, 1:23 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T01:53:25.996039-05:00">Dec 24, 1:53 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>TAIEX (index)</td><td class="num">38,040 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="up">+2.06%</span></td><td class="num"><span class="down">-0.59%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.8 4.4,17.5 8.7,13.7 13.1,13.0 17.5,5.7 21.8,4.0 26.2,5.2 30.5,2.0 34.9,6.4 39.3,14.8 43.6,14.4 48.0,15.8 52.4,14.8 56.7,23.1 61.1,22.3 65.5,26.0 69.8,22.9 74.2,17.3 78.5,16.6 82.9,12.2 87.3,15.6 91.6,21.3 96.0,18.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Taiwan (EWT)</td><td class="num">$75.01 <span class="gm-sub-inline">as of 2026-12-23</span></td><td class="num"><span class="down">-1.19%</span></td><td class="num"><span class="down">-0.45%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.9 4.8,13.0 9.6,9.6 14.4,5.3 19.2,2.0 24.0,4.9 28.8,2.3 33.6,6.4 38.4,11.5 43.2,10.3 48.0,8.4 52.8,13.3 57.6,14.1 62.4,16.0 67.2,26.0 72.0,21.4 76.8,16.3 81.6,18.1 86.4,17.5 91.2,20.8 96.0,21.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -21,6 +21,7 @@ updated_iso: "2026-12-24T01:23:20.097515-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-11-06 (Taipei Exchange (TPEx)), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-24</span> <a href="/stories/2026-12-24-china-maritime-enforcement-operation-east-taiwan/">China runs second maritime enforcement operation east of Taiwan</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-taiwan-japan-sign-economic-framework-agreement/">Taiwan and Japan sign economic framework agreement in Tokyo</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-orsted-wins-840-mw-taiwan-dadu-1/">Ørsted wins 840 MW Taiwan offshore wind award for Dadu 1</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-14</span> <a href="/stories/2026-12-14-taiwan-dollar-past-33-worst-in-asia/">Taiwan dollar slips past 33, worst performer in Asia this quarter</a></p>
@@ -28,5 +29,4 @@ updated_iso: "2026-12-24T01:23:20.097515-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-10</span> <a href="/stories/2026-12-10-nvidia-warns-possible-export-control-fines-taiwan/">Nvidia warns of possible export control fines over Taiwan deliveries</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-06-taiwan-us-probe-ai-server-transshipment-china/">Taiwan and US probe AI server transshipment to China</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-06</span> <a href="/stories/2026-12-07-taiwan-stocks-fall-asia-ai-selloff/">Taiwan stocks fall 5 percent as Asia extends AI selloff</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-ukraine-clears-taiwan-cement-ifcem-deal/">Ukraine clears Taiwan Cement move on Ivano-Frankivskcement</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
