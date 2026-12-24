@@ -2,11 +2,11 @@
 title: "Australia"
 date: "2026-12-24"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Australia, refreshed every 15 minutes."
-data_as_of: "Dec 24, 6:25 PM ET"
-updated_iso: "2026-12-24T18:25:19.974843-05:00"
+data_as_of: "Dec 24, 6:54 PM ET"
+updated_iso: "2026-12-24T18:54:37.503356-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T18:25:19.974843-05:00">Dec 24, 6:25 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T18:54:37.503356-05:00">Dec 24, 6:54 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/ASX 200 (index)</td><td class="num">9,027 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="up">+0.65%</span></td><td class="num"><span class="up">+3.47%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.3 4.4,26.0 8.7,22.4 13.1,18.8 17.5,13.9 21.8,10.4 26.2,6.9 30.5,4.1 34.9,2.0 39.3,3.0 43.6,3.3 48.0,6.0 52.4,5.3 56.7,16.7 61.1,17.1 65.5,18.5 69.8,24.5 74.2,24.4 78.5,21.1 82.9,16.7 87.3,15.9 91.6,11.9 96.0,8.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Australia (EWA)</td><td class="num">$27.2100 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="up">+0.82%</span></td><td class="num"><span class="up">+4.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.5 4.8,8.6 9.6,8.2 14.4,5.7 19.2,2.0 24.0,2.5 28.8,2.6 33.6,2.8 38.4,4.4 43.2,4.3 48.0,11.1 52.8,12.4 57.6,17.1 62.4,23.3 67.2,26.0 72.0,22.7 76.8,21.7 81.6,19.3 86.4,17.9 91.2,15.4 96.0,13.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
