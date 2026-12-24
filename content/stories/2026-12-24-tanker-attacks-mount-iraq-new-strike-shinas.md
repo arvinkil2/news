@@ -1,12 +1,12 @@
 ---
 title: "Tanker attacks mount off Iraq as another vessel struck near Oman"
 date: 2026-12-24T07:04:48-05:00
-last_updated: 2026-12-24T07:04:48-05:00
+last_updated: 2026-12-24T12:42:29-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "story"
-lede: "Iraqi authorities confirmed on December 23 that the tankers Flora and Wildebeest were hit by drones in Iraqi waters south of Basra, and a further tanker was struck by a projectile at anchor near Shinas, Oman, on December 24, with no casualties in either case."
-why_it_matters: "The attacks extend the campaign against Gulf energy shipping from the Hormuz anchorages to Iraq's export terminals and the Omani coast, keeping freight, insurance and European gas prices exposed even as crude prices fall."
+lede: "Two tankers were attacked off Oman on December 24, UKMTO said, one of them reporting multiple casualties, and India said two of its seafarers were missing and three injured after a projectile struck the Nicaragua-flagged MT Al Tarf at anchor off Shinas."
+why_it_matters: "The first reported crew casualties in this sequence raise the human and insurance cost of the campaign against Gulf shipping, which now runs from Iraq's export terminals to the Omani coast outside Hormuz."
 featured: true
 evidence_grade: "B"
 sources:
@@ -18,9 +18,20 @@ sources:
     publisher: "Reuters"
     url: "https://www.lse.co.uk/news/oil-falls-as-trump-rules-out-immediate-iran-action-9vaqzgqopu8jriv.html"
     published: "2026-12-24"
+  - title: "Two Tankers Attacked Off Oman, UKMTO Says"
+    publisher: "Reuters via gCaptain"
+    url: "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+    published: "2026-12-24"
+  - title: "Two Indian sailors missing, 3 injured as tanker attacked off Oman coast"
+    publisher: "The Business Standard, reporting India's Ministry of External Affairs"
+    url: "https://www.tbsnews.net/world/two-indian-sailors-missing-3-injured-tanker-attacked-oman-coast-1642401"
+    published: "2026-12-24"
 tags: []
-data_as_of: "UKMTO warnings and Iraqi authority confirmations for incidents on December 22 and 23, 2026; Reuters reporting December 24 on the Shinas incident. No party has claimed responsibility in the reporting read."
+update_bump: true
+data_as_of: "UKMTO warnings and Iraqi authority confirmations for incidents on December 22 and 23, 2026; Reuters via gCaptain, December 24, on the two Oman incidents, and India's Ministry of External Affairs via The Business Standard, December 24, on the Al Tarf crew. UKMTO's corrected Shinas account and India's account of which vessel the casualties came from do not yet line up. No party has claimed responsibility in the reporting read."
 ---
+Latest, December 24: UKMTO said two tankers were attacked off Oman on Thursday. One, at anchor 22 nautical miles north of Sohar, was struck by an unknown projectile and reported multiple casualties, with no environmental impact. At Shinas, UKMTO corrected its first report: the projectile hit a tug attached to an anchored tanker, and that tanker's crew were safe and accounted for. India's Ministry of External Affairs gave a different account of the Shinas anchorage, saying the Nicaragua-flagged tanker MT Al Tarf, with 13 Indian sailors aboard, was struck there: eight were evacuated ashore, three injured sailors were taken to hospitals in Sohar and Shinas, and two Indian seafarers remained missing, with Oman's coast guard searching for them. The two official accounts do not yet agree on which vessel the casualties came from.
+
 
 Attacks on commercial shipping in the Persian Gulf continued on December 23 and 24, with fresh strikes on oil tankers off southern Iraq, confirmation of another attack on an LNG carrier, and a new incident off Oman. The UK Maritime Trade Operations agency issued three new attack warnings covering incidents on December 22 and 23, including two involving tankers near Iraq's southern oil export terminals and another involving an LNG carrier in the Persian Gulf.
 
