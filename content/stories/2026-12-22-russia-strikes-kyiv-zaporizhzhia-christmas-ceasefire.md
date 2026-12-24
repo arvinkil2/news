@@ -1,13 +1,13 @@
 ---
 title: "Russia strikes Kyiv and Zaporizhzhia before Christmas ceasefire"
 date: 2026-12-22T20:44:11-05:00
-last_updated: 2026-12-24T07:45:40-05:00
+last_updated: 2026-12-24T13:42:58-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "The Christmas ceasefire faced its first conflicting claims on Thursday, as Kyiv said a Russian strike left Kramatorsk without power, water or gas, while a US monitoring mechanism reported through European Command and Russia accused Ukraine of violating the pause."
-why_it_matters: "The joint call widens the ask beyond the three pauses announced by President Trump, adds a demand for monitoring and attribution of violations, and puts the European signatories on record as ready to join negotiations with the United States, Ukraine and Russia."
+lede: "President Putin said on Thursday that no one had asked Russia to prolong the Christmas truce and that it was being substantially respected, while Ukraine's General Staff counted more than 100 violations and Kyiv said a Russian strike left Kramatorsk without power, water or gas."
+why_it_matters: "Putin's refusal, and the two sides' conflicting violation counts, leave the three short holiday pauses as the only agreed truces, with no agreed path to the longer ceasefire Kyiv and European leaders proposed."
 featured: false
 evidence_grade: "B"
 sources:
@@ -43,12 +43,18 @@ sources:
     publisher: "NV"
     url: "https://nv.ua/ukraine/events/rosiya-u-pershiy-den-peremir-ya-atakuvala-ob-yekt-kritichnoji-infrastrukturi-kramatorska-50670741.html"
     published: "2026-12-24"
+  - title: "Putin: 'No one asked us to prolong the truce.' And he casts doubt on Zelensky's 'legitimacy' to sign peace"
+    publisher: "ANSA, in Italian"
+    url: "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+    published: "2026-12-24"
 tags: []
-data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. Casualty figures are Ukrainian officials' counts, revised upward during December 23, and have not been independently verified. Developing item."
+data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. President Putin's December 24 television interview and Kremlin spokesman Dmitry Peskov's remarks via ANSA, in Italian, citing RIA Novosti, and Ukraine's General Staff violation count via RBC-Ukraine in the same report. Both sides' violation claims, and the casualty figures, are the parties' own counts and have not been independently verified. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+President Putin said on Thursday that no request had been made to Russia to extend the truce through to Orthodox Christmas on January 7, that the Christmas truce was being substantially respected by both sides with only minor violations and no deep strikes, and that he had just received a General Staff report to that effect, ANSA reported from his interview with Russian television. He also questioned President Zelenskyy's legitimacy to sign a peace agreement, saying Zelenskyy's five year mandate expired in 2024 and no elections have been held under martial law. Kremlin spokesman Dmitry Peskov said an extension had not been discussed and that three ceasefires had been agreed, for Catholic Christmas, New Year and Orthodox Christmas, with no other decisions taken. Ukraine's General Staff gave a different count, reported by RBC-Ukraine and carried by ANSA: more than 100 violations by Russia so far, most in the Donetsk region, more than half of them artillery shelling, with mortars, FPV drones and small arms also used, but no missiles, aerial bombs or mass drone attacks since the start of the day. Neither side's account has been independently verified.
 
 Ukrainian reporting later on Thursday contradicted the picture of a holding ceasefire. NV, citing Oleksandr Honcharenko, head of the Kramatorsk City Military Administration, reported that a Russian strike on a critical infrastructure facility in Kramatorsk, in Donetsk oblast, left the city completely without electricity, water and gas, and that a Russian drone had also been launched at Zaporizhzhia, where explosions were heard. NV cited DeepState analysts as reporting isolated FPV drone use and artillery fire in places, but no massive assaults. The Kramatorsk claim is a Ukrainian official's account reported by a Ukrainian outlet, it has not been independently verified, and it sits against the monitoring report above and Russia's accusation that Ukraine violated the pause.
 

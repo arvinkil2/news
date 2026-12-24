@@ -1,11 +1,11 @@
 ---
 title: "Tanker attacks mount off Iraq as another vessel struck near Oman"
 date: 2026-12-24T07:04:48-05:00
-last_updated: 2026-12-24T12:42:29-05:00
+last_updated: 2026-12-24T13:42:58-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "story"
-lede: "Two tankers were attacked off Oman on December 24, UKMTO said, one of them reporting multiple casualties, and India said two of its seafarers were missing and three injured after a projectile struck the Nicaragua-flagged MT Al Tarf at anchor off Shinas."
+lede: "Kuwait said its air defences were responding to hostile drones on December 24, as two tankers were attacked off Oman and India reported two seafarers missing after a projectile struck a tanker at anchor off Shinas."
 why_it_matters: "The first reported crew casualties in this sequence raise the human and insurance cost of the campaign against Gulf shipping, which now runs from Iraq's export terminals to the Omani coast outside Hormuz."
 featured: true
 evidence_grade: "B"
@@ -26,10 +26,16 @@ sources:
     publisher: "The Business Standard, reporting India's Ministry of External Affairs"
     url: "https://www.tbsnews.net/world/two-indian-sailors-missing-3-injured-tanker-attacked-oman-coast-1642401"
     published: "2026-12-24"
+  - title: "Kuwait army says intercepting hostile drones"
+    publisher: "AFP via Arab News"
+    url: "https://www.arabnews.com/middle-east/kuwait-army-says-intercepting-hostile-drones-3017686"
+    published: "2026-12-24"
 tags: []
 update_bump: true
-data_as_of: "UKMTO warnings and Iraqi authority confirmations for incidents on December 22 and 23, 2026; Reuters via gCaptain, December 24, on the two Oman incidents, and India's Ministry of External Affairs via The Business Standard, December 24, on the Al Tarf crew. UKMTO's corrected Shinas account and India's account of which vessel the casualties came from do not yet line up. No party has claimed responsibility in the reporting read."
+data_as_of: "UKMTO warnings and Iraqi authority confirmations for incidents on December 22 and 23, 2026; Reuters via gCaptain, December 24, on the two Oman incidents, and India's Ministry of External Affairs via The Business Standard, December 24, on the Al Tarf crew. Kuwaiti army statement on X, December 24, via AFP reporting in Arab News; the army gave no drone count, origin, or casualty or damage figures, and no party has claimed responsibility for Thursday's drones. UKMTO's corrected Shinas account and India's account of which vessel the casualties came from do not yet line up."
 ---
+Latest, December 24: Kuwait's army said on Thursday that its air defences were responding to hostile drone threats, in the latest attack on a Gulf country in this sequence, AFP reported. The army gave no number of drones and no origin for them, and no casualties or damage were reported for Thursday. Kuwait said it had been targeted by a missile and drone attack on Tuesday, with Iran's Revolutionary Guards claiming a strike on a US Patriot missile defence system at a base there. Sirens had also sounded early on Thursday in Manama, Bahrain's capital, with the interior ministry warning of a potential threat and no update following.
+
 Latest, December 24: UKMTO said two tankers were attacked off Oman on Thursday. One, at anchor 22 nautical miles north of Sohar, was struck by an unknown projectile and reported multiple casualties, with no environmental impact. At Shinas, UKMTO corrected its first report: the projectile hit a tug attached to an anchored tanker, and that tanker's crew were safe and accounted for. India's Ministry of External Affairs gave a different account of the Shinas anchorage, saying the Nicaragua-flagged tanker MT Al Tarf, with 13 Indian sailors aboard, was struck there: eight were evacuated ashore, three injured sailors were taken to hospitals in Sohar and Shinas, and two Indian seafarers remained missing, with Oman's coast guard searching for them. The two official accounts do not yet agree on which vessel the casualties came from.
 
 
