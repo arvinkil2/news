@@ -1,7 +1,7 @@
 ---
 title: "Trump says Cuba military decision comes within weeks"
 date: 2026-12-24T16:40:40-05:00
-last_updated: 2026-12-24T16:40:40-05:00
+last_updated: 2026-12-25T09:43:20-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["north-america", "latin-america"]
@@ -16,13 +16,19 @@ sources:
     publisher: "AFP via Times of Malta"
     url: "https://cdsnews.com/article/trump-to-decide-within-weeks-on-possible-cuba-military-action-646477/"
     published: "2026-12-24"
+  - title: "China asks the US to put an end to military threats against Cuba"
+    publisher: "Agencia EFE, via RPP"
+    url: "https://rpp.pe/mundo/china/china-pide-a-eeuu-que-ponga-fin-a-las-amenazas-militares-contra-cuba-noticia-1724335"
+    published: "2026-12-25"
   - title: "Trump says he'll soon decide on possible Cuba military action"
     publisher: "The Hill, via feed queue"
     url: "https://thehill.com/homenews/administration/5650000-trump-cuba-military-action/"
     published: "2026-12-24"
 tags: []
-data_as_of: "AFP reporting of President Trump's Christmas Eve phone call with NBC News, December 24, 2026, read in full in this run via the Times of Malta syndication after The Hill original was blocked to the text reader. Developing item."
+data_as_of: "Updated December 25, 2026: Agencia EFE reporting, in Spanish via RPP and read in full via the estate browser, of Chinese Foreign Ministry spokesperson Guo Jiakun's December 25 press conference remarks; original reporting AFP on President Trump's Christmas Eve phone call with NBC News, December 24, 2026. Developing item."
 ---
+
+**Latest (December 25):** China called on Washington to end its military threats against Cuba immediately. Foreign Ministry spokesperson Guo Jiakun told a regular press conference on Friday that Beijing will continue to firmly support Cuba in defence of its national sovereignty and against foreign interference, that the use or threat of force in international relations infringes the UN Charter and endangers regional and world peace, and that Washington must end every form of blockade and sanctions against the island. Cuban President Miguel Díaz-Canel, who has said his government still backs dialogue without yielding on sovereignty, on Thursday called for defence preparations to be intensified to avoid any kind of surprise.
 
 President Trump said on Thursday that he will decide in the "next couple of weeks" whether to launch any military operations against Cuba, telling NBC News in a Christmas Eve phone call: "We don't know, but over the next couple of weeks we'll figure it out." He said "nobody knows" whether US military action would precipitate a change in Cuba's communist leadership, and added: "We don't know if they are making weapons or anything, but we'll figure it out."
 
