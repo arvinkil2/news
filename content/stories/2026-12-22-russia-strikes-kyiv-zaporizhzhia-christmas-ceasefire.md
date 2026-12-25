@@ -1,12 +1,12 @@
 ---
 title: "Russia strikes Kyiv and Zaporizhzhia before Christmas ceasefire"
 date: 2026-12-22T20:44:11-05:00
-last_updated: 2026-12-25T07:01:12-05:00
+last_updated: 2026-12-25T08:41:25-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "The Christmas truce's second night passed without Russian long range air raids, but Ukraine's General Staff counted 101 clashes and 665 shellings on December 24, and the pause expires at 11:01 p.m. Kyiv time on December 25 with no extension agreed."
+lede: "Ukrainian police said Russian attacks on Christmas Eve killed two people and wounded six in Donetsk region, Russia's Defence Ministry claimed 3,210 Ukrainian violations of the Christmas truce in 24 hours, and the Kremlin said it has received no concrete proposal to extend the pause, which expires at 11:01 p.m. Kyiv time tonight."
 why_it_matters: "The pattern, deep strikes paused and front line fighting continuing at a reduced tempo, is what the remaining New Year and Orthodox Christmas pauses are likely to look like unless Moscow answers Kyiv's proposal for one continuous truce to January 8."
 featured: false
 evidence_grade: "B"
@@ -51,12 +51,18 @@ sources:
     publisher: "my.ua, in English, reporting Ukrainian official channels"
     url: "https://my.ua/en/news/cluster/2026-12-25-the-kremlin-claims-both-sides-are-observing-the-christmas-truce-despite-minor-violations-ukraine-counted-665-russian-shellings-on-the-truces-first-full-day"
     published: "2026-12-25"
+  - title: "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+    publisher: "Associated Press, via The Reflector"
+    url: "https://www.reflector.com/news/national/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_2990e093-3162-5c4b-a463-653a30e636ad.html"
+    published: "2026-12-25"
 tags: []
 data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. President Putin's December 24 television interview and Kremlin spokesman Dmitry Peskov's remarks via ANSA, in Italian, citing RIA Novosti, and Ukraine's General Staff violation count via RBC-Ukraine in the same report. Both sides' violation claims, and the casualty figures, are the parties' own counts and have not been independently verified. December 25 update: second day figures (101 clashes, 665 shellings, 4,033 kamikaze drones for December 24) are Ukraine's General Staff counts via my.ua, a Ukrainian outlet reporting official channels; treat with the same symmetric skepticism as the Russian counts. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+Ukrainian police said on Friday that Russian attacks on Christmas Eve killed two people and wounded six more in the eastern Donetsk region, and Ukraine's State Emergency Service said a separate drone attack wounded two people when it hit a residential building in Kherson, the Associated Press reported. The Donetsk deaths appear to be the same two December 24 deaths in Sloviansk and Malotaranivka reported in the update below. On the other side of the line, Yevgeny Balitsky, the Moscow installed head of the occupied part of Zaporizhzhia region, said a Ukrainian drone wounded a 15 year old boy there. Russia's Defence Ministry said Ukrainian forces had violated the ceasefire 3,210 times in the past 24 hours, a figure carried by the state news agency TASS and far above the 346 violations Moscow cited earlier; the Associated Press said it could not independently verify either side's claims. Kremlin spokesman Dmitry Peskov, speaking to journalists on Friday, said Moscow had received no concrete proposals on extending the ceasefire and that such topics could not be negotiated via the media, after President Zelenskyy proposed joining the three holiday pauses into one unbroken truce. Two further 48 hour pauses are scheduled for December 31 to January 2 and for Orthodox Christmas, January 6 to 8.
 
 The second night of the truce passed without a Russian long range air attack: Ukraine's Air Force had posted no tally of overnight Russian drones and missiles by early morning on December 25, and its General Staff listed no airstrikes, guided bombs or missile strikes in its report for December 24, against 56 airstrikes and 171 guided bombs recorded for December 23. Front line fighting continued at a lower tempo. The General Staff counted 101 clashes on December 24, down from 132 a day earlier, 665 Russian shellings, down from 2,069, and 4,033 Russian kamikaze drones, down from 6,936. Ukrainian officials reported that a Russian drone set two ninth floor apartments on fire in Kherson overnight, injuring four people across Kherson Oblast in the 24 hours to 6 a.m. on December 25, that Russia hit Zaporizhzhia Oblast 516 times over the previous day, injuring four, and that two residents of Donetsk Oblast were killed on December 24, in Sloviansk and Malotaranivka. These are Ukrainian officials' figures, reported by the Ukrainian outlet my.ua from official channels, and have not been independently verified; Russia's Defence Ministry had earlier accused Ukraine of 346 violations of the same pause. The 48 hour pause expires at 11:01 p.m. Kyiv time on December 25, and Moscow has not answered the proposal to run the three holiday pauses together into one continuous ceasefire.
 
