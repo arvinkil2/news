@@ -1,13 +1,13 @@
 ---
 title: "Russia strikes Kyiv and Zaporizhzhia before Christmas ceasefire"
 date: 2026-12-22T20:44:11-05:00
-last_updated: 2026-12-24T13:42:58-05:00
+last_updated: 2026-12-25T07:01:12-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "President Putin said on Thursday that no one had asked Russia to prolong the Christmas truce and that it was being substantially respected, while Ukraine's General Staff counted more than 100 violations and Kyiv said a Russian strike left Kramatorsk without power, water or gas."
-why_it_matters: "Putin's refusal, and the two sides' conflicting violation counts, leave the three short holiday pauses as the only agreed truces, with no agreed path to the longer ceasefire Kyiv and European leaders proposed."
+lede: "The Christmas truce's second night passed without Russian long range air raids, but Ukraine's General Staff counted 101 clashes and 665 shellings on December 24, and the pause expires at 11:01 p.m. Kyiv time on December 25 with no extension agreed."
+why_it_matters: "The pattern, deep strikes paused and front line fighting continuing at a reduced tempo, is what the remaining New Year and Orthodox Christmas pauses are likely to look like unless Moscow answers Kyiv's proposal for one continuous truce to January 8."
 featured: false
 evidence_grade: "B"
 sources:
@@ -47,12 +47,18 @@ sources:
     publisher: "ANSA, in Italian"
     url: "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
     published: "2026-12-24"
+  - title: "The Kremlin claims both sides are observing the Christmas truce, despite minor violations; Ukraine counted 665 Russian shellings on the truce's first full day"
+    publisher: "my.ua, in English, reporting Ukrainian official channels"
+    url: "https://my.ua/en/news/cluster/2026-12-25-the-kremlin-claims-both-sides-are-observing-the-christmas-truce-despite-minor-violations-ukraine-counted-665-russian-shellings-on-the-truces-first-full-day"
+    published: "2026-12-25"
 tags: []
-data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. President Putin's December 24 television interview and Kremlin spokesman Dmitry Peskov's remarks via ANSA, in Italian, citing RIA Novosti, and Ukraine's General Staff violation count via RBC-Ukraine in the same report. Both sides' violation claims, and the casualty figures, are the parties' own counts and have not been independently verified. Developing item."
+data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. President Putin's December 24 television interview and Kremlin spokesman Dmitry Peskov's remarks via ANSA, in Italian, citing RIA Novosti, and Ukraine's General Staff violation count via RBC-Ukraine in the same report. Both sides' violation claims, and the casualty figures, are the parties' own counts and have not been independently verified. December 25 update: second day figures (101 clashes, 665 shellings, 4,033 kamikaze drones for December 24) are Ukraine's General Staff counts via my.ua, a Ukrainian outlet reporting official channels; treat with the same symmetric skepticism as the Russian counts. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+The second night of the truce passed without a Russian long range air attack: Ukraine's Air Force had posted no tally of overnight Russian drones and missiles by early morning on December 25, and its General Staff listed no airstrikes, guided bombs or missile strikes in its report for December 24, against 56 airstrikes and 171 guided bombs recorded for December 23. Front line fighting continued at a lower tempo. The General Staff counted 101 clashes on December 24, down from 132 a day earlier, 665 Russian shellings, down from 2,069, and 4,033 Russian kamikaze drones, down from 6,936. Ukrainian officials reported that a Russian drone set two ninth floor apartments on fire in Kherson overnight, injuring four people across Kherson Oblast in the 24 hours to 6 a.m. on December 25, that Russia hit Zaporizhzhia Oblast 516 times over the previous day, injuring four, and that two residents of Donetsk Oblast were killed on December 24, in Sloviansk and Malotaranivka. These are Ukrainian officials' figures, reported by the Ukrainian outlet my.ua from official channels, and have not been independently verified; Russia's Defence Ministry had earlier accused Ukraine of 346 violations of the same pause. The 48 hour pause expires at 11:01 p.m. Kyiv time on December 25, and Moscow has not answered the proposal to run the three holiday pauses together into one continuous ceasefire.
 
 President Putin said on Thursday that no request had been made to Russia to extend the truce through to Orthodox Christmas on January 7, that the Christmas truce was being substantially respected by both sides with only minor violations and no deep strikes, and that he had just received a General Staff report to that effect, ANSA reported from his interview with Russian television. He also questioned President Zelenskyy's legitimacy to sign a peace agreement, saying Zelenskyy's five year mandate expired in 2024 and no elections have been held under martial law. Kremlin spokesman Dmitry Peskov said an extension had not been discussed and that three ceasefires had been agreed, for Catholic Christmas, New Year and Orthodox Christmas, with no other decisions taken. Ukraine's General Staff gave a different count, reported by RBC-Ukraine and carried by ANSA: more than 100 violations by Russia so far, most in the Donetsk region, more than half of them artillery shelling, with mortars, FPV drones and small arms also used, but no missiles, aerial bombs or mass drone attacks since the start of the day. Neither side's account has been independently verified.
 
