@@ -1,12 +1,12 @@
 ---
 title: "Tanker attacks mount off Iraq as another vessel struck near Oman"
 date: 2026-12-24T07:04:48-05:00
-last_updated: 2026-12-24T13:42:58-05:00
+last_updated: 2026-12-25T12:45:12-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "story"
-lede: "Kuwait said its air defences were responding to hostile drones on December 24, as two tankers were attacked off Oman and India reported two seafarers missing after a projectile struck a tanker at anchor off Shinas."
-why_it_matters: "The first reported crew casualties in this sequence raise the human and insurance cost of the campaign against Gulf shipping, which now runs from Iraq's export terminals to the Omani coast outside Hormuz."
+lede: "UKMTO said an unknown projectile hit an oil tanker 66 nautical miles off Jubail, Saudi Arabia, on December 25, starting a fire that was extinguished with all crew safe, extending the campaign against Gulf shipping to the Saudi coast."
+why_it_matters: "The Jubail strike puts Saudi Arabia's Gulf coast inside the attack pattern for the first time in this sequence, which now runs from Iraq's export terminals to the Omani coast outside Hormuz, raising the human and insurance cost of moving Gulf crude."
 featured: true
 evidence_grade: "B"
 sources:
@@ -26,14 +26,20 @@ sources:
     publisher: "The Business Standard, reporting India's Ministry of External Affairs"
     url: "https://www.tbsnews.net/world/two-indian-sailors-missing-3-injured-tanker-attacked-oman-coast-1642401"
     published: "2026-12-24"
+  - title: "Oil tanker hit by unknown projectile off Jubail, Saudi Arabia"
+    publisher: "Reuters, via Mosaique FM"
+    url: "https://www.mosaiquefm.net/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/1541553/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%A8%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%AC%D9%87%D9%88%D9%84-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AC%D8%A8%D9%8A%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+    published: "2026-12-25"
   - title: "Kuwait army says intercepting hostile drones"
     publisher: "AFP via Arab News"
     url: "https://www.arabnews.com/middle-east/kuwait-army-says-intercepting-hostile-drones-3017686"
     published: "2026-12-24"
 tags: []
 update_bump: true
-data_as_of: "UKMTO warnings and Iraqi authority confirmations for incidents on December 22 and 23, 2026; Reuters via gCaptain, December 24, on the two Oman incidents, and India's Ministry of External Affairs via The Business Standard, December 24, on the Al Tarf crew. Kuwaiti army statement on X, December 24, via AFP reporting in Arab News; the army gave no drone count, origin, or casualty or damage figures, and no party has claimed responsibility for Thursday's drones. UKMTO's corrected Shinas account and India's account of which vessel the casualties came from do not yet line up."
+data_as_of: "Updated December 25, 2026: UKMTO statement of December 25 on the Jubail incident, via Reuters reporting in Mosaique FM, in Arabic, read in full; UKMTO named no vessel, owner or attacker, and no Saudi confirmation had been reported. Earlier: UKMTO warnings and Iraqi authority confirmations for incidents on December 22 and 23, 2026; Reuters via gCaptain, December 24, on the two Oman incidents, and India's Ministry of External Affairs via The Business Standard, December 24, on the Al Tarf crew. Kuwaiti army statement on X, December 24, via AFP reporting in Arab News; the army gave no drone count, origin, or casualty or damage figures, and no party has claimed responsibility for Thursday's drones. UKMTO's corrected Shinas account and India's account of which vessel the casualties came from do not yet line up."
 ---
+
+Latest, December 25: UKMTO said an unknown projectile hit an oil tanker 66 nautical miles off Jubail, on Saudi Arabia's Gulf coast, on Friday, causing a fire that was extinguished. All crew were safe and no environmental impact was reported. UKMTO named no vessel and no party has claimed the strike, which extends the sequence of attacks on Gulf shipping to the Saudi coast.
 Latest, December 24: Kuwait's army said on Thursday that its air defences were responding to hostile drone threats, in the latest attack on a Gulf country in this sequence, AFP reported. The army gave no number of drones and no origin for them, and no casualties or damage were reported for Thursday. Kuwait said it had been targeted by a missile and drone attack on Tuesday, with Iran's Revolutionary Guards claiming a strike on a US Patriot missile defence system at a base there. Sirens had also sounded early on Thursday in Manama, Bahrain's capital, with the interior ministry warning of a potential threat and no update following.
 
 Latest, December 24: UKMTO said two tankers were attacked off Oman on Thursday. One, at anchor 22 nautical miles north of Sohar, was struck by an unknown projectile and reported multiple casualties, with no environmental impact. At Shinas, UKMTO corrected its first report: the projectile hit a tug attached to an anchored tanker, and that tanker's crew were safe and accounted for. India's Ministry of External Affairs gave a different account of the Shinas anchorage, saying the Nicaragua-flagged tanker MT Al Tarf, with 13 Indian sailors aboard, was struck there: eight were evacuated ashore, three injured sailors were taken to hospitals in Sohar and Shinas, and two Indian seafarers remained missing, with Oman's coast guard searching for them. The two official accounts do not yet agree on which vessel the casualties came from.
