@@ -2,11 +2,11 @@
 title: "Canada"
 date: "2026-12-25"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Canada, refreshed every 15 minutes."
-data_as_of: "Dec 25, 9:54 AM ET"
-updated_iso: "2026-12-25T09:54:28.952364-05:00"
+data_as_of: "Dec 25, 10:07 AM ET"
+updated_iso: "2026-12-25T10:07:25.264316-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-25T09:54:28.952364-05:00">Dec 25, 9:54 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-25T10:07:25.264316-05:00">Dec 25, 10:07 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/TSX Composite (index)</td><td class="num">35,460 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="up">+0.53%</span></td><td class="num"><span class="up">+2.69%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.4,23.0 8.7,19.5 13.1,13.7 17.5,12.2 21.8,11.6 26.2,5.8 30.5,4.9 34.9,5.1 39.3,7.3 43.6,5.6 48.0,2.0 52.4,13.7 56.7,15.5 61.1,20.0 65.5,22.4 69.8,22.1 74.2,18.1 78.5,14.6 82.9,12.1 87.3,12.2 91.6,7.7 96.0,5.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Canada (EWC)</td><td class="num">$58.09 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="up">+0.69%</span></td><td class="num"><span class="up">+3.62%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,16.0 4.8,9.9 9.6,10.9 14.4,9.1 19.2,3.2 24.0,4.0 28.8,2.4 33.6,5.1 38.4,3.2 43.2,2.0 48.0,14.5 52.8,15.2 57.6,20.1 62.4,24.7 67.2,26.0 72.0,21.7 76.8,18.4 81.6,15.5 86.4,14.0 91.2,10.4 96.0,7.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -14,9 +14,9 @@ updated_iso: "2026-12-25T09:54:28.952364-05:00"
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>10Y benchmark yield</td><td class="num">3.73 <span class="unit">%</span></td><td class="num"><span class="up">+0.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+15.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.6 3.3,2.0 6.6,5.2 9.9,5.2 13.2,6.0 16.6,5.2 19.9,14.8 23.2,15.6 26.5,16.4 29.8,18.0 33.1,18.8 36.4,14.8 39.7,14.0 43.0,6.8 46.3,2.8 49.7,2.8 53.0,8.4 56.3,10.0 59.6,13.2 62.9,20.4 66.2,22.8 69.5,22.8 72.8,26.0 76.1,25.2 79.4,23.6 82.8,16.4 86.1,14.8 89.4,10.8 92.7,11.6 96.0,11.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">3.70 <span class="unit">%</span></td><td class="num"><span class="down">-3.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+3.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 3.3,5.2 6.6,5.2 9.9,6.0 13.2,5.2 16.6,14.8 19.9,15.6 23.2,16.4 26.5,18.0 29.8,18.8 33.1,14.8 36.4,14.0 39.7,6.8 43.0,2.8 46.3,2.8 49.7,8.4 53.0,10.0 56.3,13.2 59.6,20.4 62.9,22.8 66.2,22.8 69.5,26.0 72.8,25.2 76.1,23.6 79.4,16.4 82.8,14.8 86.1,10.8 89.4,11.6 92.7,11.6 96.0,14.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-12-23 (Bank of Canada), the publisher's latest daily observation.</p>
+<p class="gm-method">10Y benchmark yield as of 2026-12-24 (Bank of Canada), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-rates-also-notable/">Rates also notable: Mexico jobs, Canada wholesale and energy</a></p>
