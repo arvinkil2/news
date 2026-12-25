@@ -2,11 +2,11 @@
 title: "Indonesia"
 date: "2026-12-25"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Indonesia, refreshed every 15 minutes."
-data_as_of: "Dec 24, 8:23 PM ET"
-updated_iso: "2026-12-24T20:23:19.505800-05:00"
+data_as_of: "Dec 24, 8:53 PM ET"
+updated_iso: "2026-12-24T20:53:31.750780-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T20:23:19.505800-05:00">Dec 24, 8:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T20:53:31.750780-05:00">Dec 24, 8:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Jakarta Composite (index)</td><td class="num">5,189 <span class="gm-sub-inline">as of 2026-12-23, stale</span></td><td class="num"><span class="up">+0.05%</span></td><td class="num"><span class="up">+2.23%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.1 4.4,15.6 8.7,18.1 13.1,15.5 17.5,10.0 21.8,6.7 26.2,2.0 30.5,4.4 34.9,5.6 39.3,5.8 43.6,8.8 48.0,9.1 52.4,14.4 56.7,11.5 61.1,18.3 65.5,19.7 69.8,22.6 74.2,25.1 78.5,26.0 82.9,18.5 87.3,18.4 91.6,18.8 96.0,18.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$10.1800 <span class="gm-sub-inline">as of 2026-12-23, stale</span></td><td class="num"><span class="up">+0.89%</span></td><td class="num"><span class="up">+3.88%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.1 5.1,6.6 10.1,5.4 15.2,2.0 20.2,3.4 25.3,8.5 30.3,7.0 35.4,8.9 40.4,8.5 45.5,11.5 50.5,12.3 55.6,13.9 60.6,18.9 65.7,25.4 70.7,26.0 75.8,25.4 80.8,19.9 85.9,20.2 90.9,20.2 96.0,18.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>

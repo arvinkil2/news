@@ -2,11 +2,11 @@
 title: "South Africa"
 date: "2026-12-25"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Africa, refreshed every 15 minutes."
-data_as_of: "Dec 24, 8:23 PM ET"
-updated_iso: "2026-12-24T20:23:19.505800-05:00"
+data_as_of: "Dec 24, 8:53 PM ET"
+updated_iso: "2026-12-24T20:53:31.750780-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T20:23:19.505800-05:00">Dec 24, 8:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-24T20:53:31.750780-05:00">Dec 24, 8:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE/JSE All Share (index)</td><td class="num">6,195 <span class="gm-sub-inline">as of 2026-12-23, stale</span></td><td class="num"><span class="up">+1.07%</span></td><td class="num"><span class="up">+1.96%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.0 4.8,26.0 9.6,18.6 14.4,9.7 19.2,9.8 24.0,8.8 28.8,6.4 33.6,7.2 38.4,7.0 43.2,5.7 48.0,5.6 52.8,2.0 57.6,10.2 62.4,11.3 67.2,16.1 72.0,17.1 76.8,19.9 81.6,18.3 86.4,14.1 91.2,14.6 96.0,11.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Africa (EZA)</td><td class="num">$60.95 <span class="gm-sub-inline">as of 2026-12-23, stale</span></td><td class="num"><span class="up">+1.74%</span></td><td class="num"><span class="up">+4.35%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.6 5.1,11.1 10.1,14.3 15.2,15.2 20.2,11.4 25.3,10.6 30.3,9.2 35.4,9.1 40.4,7.9 45.5,2.0 50.5,18.8 55.6,14.2 60.6,23.1 65.7,23.8 70.7,26.0 75.8,21.2 80.8,20.4 85.9,17.1 90.9,17.9 96.0,12.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
