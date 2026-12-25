@@ -1,13 +1,13 @@
 ---
 title: "Russia strikes Kyiv and Zaporizhzhia before Christmas ceasefire"
 date: 2026-12-22T20:44:11-05:00
-last_updated: 2026-12-25T10:42:39-05:00
+last_updated: 2026-12-25T17:42:32-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Ukrainian police said Russian attacks on Christmas Eve killed two people and wounded six in Donetsk region, Russia's Defence Ministry claimed 3,210 Ukrainian violations of the Christmas truce in 24 hours, and the Kremlin said it has received no concrete proposal to extend the pause, which expires at 11:01 p.m. Kyiv time tonight."
-why_it_matters: "The pattern, deep strikes paused and front line fighting continuing at a reduced tempo, is what the remaining New Year and Orthodox Christmas pauses are likely to look like unless Moscow answers Kyiv's proposal for one continuous truce to January 8."
+lede: "The 48 hour Christmas ceasefire expired at 11:01 p.m. Kyiv time on December 25, having largely held with no major long range strikes reported by either side, and Moscow rejected Ukrainian and European calls to extend it into one continuous truce through Orthodox Christmas on January 7."
+why_it_matters: "The truce's pattern, deep strikes paused and front line fighting continuing at a reduced tempo, is now the template for the remaining New Year and Orthodox Christmas pauses, after Moscow declined to merge them into one continuous ceasefire."
 featured: false
 evidence_grade: "B"
 sources:
@@ -59,12 +59,18 @@ sources:
     publisher: "Associated Press, via The Reflector"
     url: "https://www.reflector.com/news/national/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_2990e093-3162-5c4b-a463-653a30e636ad.html"
     published: "2026-12-25"
+  - title: "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end"
+    publisher: "Deutsche Welle"
+    url: "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-xml-mrss"
+    published: "2026-12-25"
 tags: []
-data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. President Putin's December 24 television interview and Kremlin spokesman Dmitry Peskov's remarks via ANSA, in Italian, citing RIA Novosti, and Ukraine's General Staff violation count via RBC-Ukraine in the same report. Both sides' violation claims, and the casualty figures, are the parties' own counts and have not been independently verified. December 25 update: second day figures (101 clashes, 665 shellings, 4,033 kamikaze drones for December 24) are Ukraine's General Staff counts via my.ua, a Ukrainian outlet reporting official channels; treat with the same symmetric skepticism as the Russian counts. Developing item."
+data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. President Putin's December 24 television interview and Kremlin spokesman Dmitry Peskov's remarks via ANSA, in Italian, citing RIA Novosti, and Ukraine's General Staff violation count via RBC-Ukraine in the same report. Both sides' violation claims, and the casualty figures, are the parties' own counts and have not been independently verified. December 25 update: second day figures (101 clashes, 665 shellings, 4,033 kamikaze drones for December 24) are Ukraine's General Staff counts via my.ua, a Ukrainian outlet reporting official channels; treat with the same symmetric skepticism as the Russian counts. Expiry update December 25: Deutsche Welle live reporting, read in full, on the 11:01 p.m. Kyiv time expiry, the absence of reported major strikes at expiry, and Moscow's rejection of an extension. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+The 48 hour Christmas ceasefire expired at 11:01 p.m. Kyiv time on December 25, Deutsche Welle reported, having largely held until its expiry despite violation accusations from both sides, with no major strike reported at or after the expiry in the reporting read for this update. United States European Command said earlier on Friday that no major long range strikes had been reported by either side since the ceasefire began. Moscow rejected Ukrainian and European calls to extend the pause: Kremlin spokesman Dmitry Peskov said no other decisions on an extension had been taken beyond the three agreed truces, and President Putin played down the suggestion, while President Zelenskyy had proposed keeping the ceasefire in place through Orthodox Christmas on January 7.
 
 Kremlin spokesman Dmitry Peskov said on Friday that Russia was observing the ceasefire and intended to continue doing so, and that Moscow hoped the two remaining pauses, for New Year and for Orthodox Christmas, would also succeed, Al Jazeera reported from Associated Press and Reuters reporting. The same report added a casualty claim from the Russian held side that had not appeared in the earlier updates: Vladimir Saldo, the Moscow installed head of the occupied part of Kherson region, said drone attacks on vehicles there killed a 48 year old truck driver and injured another driver. That claim is a Russian installed official’s account and has not been independently verified, and it sits alongside the Ukrainian casualty figures in the update below.
 
