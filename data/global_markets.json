@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:24:01.539353-05:00",
+ "updated": "2026-12-25T17:53:38.938451-05:00",
  "volatility": {
   "vix": {
    "value": 14.82,
@@ -75,7 +75,8 @@
     "up_1d": true,
     "as_of": "2026-12-24",
     "label": "S&P 500",
-    "symbol": "^GSPC"
+    "symbol": "^GSPC",
+    "stale": true
    },
    "index2": {
     "value": 25187.15,
@@ -109,7 +110,8 @@
     "up_1d": true,
     "as_of": "2026-12-24",
     "label": "Nasdaq Composite",
-    "symbol": "^IXIC"
+    "symbol": "^IXIC",
+    "stale": true
    },
    "etf": {
     "value": 740.23,
@@ -399,7 +401,8 @@
     "up_1d": true,
     "as_of": "2026-12-24",
     "label": "S&P/TSX Composite",
-    "symbol": "^GSPTSE"
+    "symbol": "^GSPTSE",
+    "stale": true
    },
    "index2": null,
    "etf": {
@@ -632,7 +635,8 @@
     "source": "official",
     "publisher": "Banco Central do Brasil",
     "label": "USD/BRL",
-    "symbol": "PTAX"
+    "symbol": "PTAX",
+    "stale": true
    },
    "yields": {
     "y2": {
