@@ -1,13 +1,13 @@
 ---
 title: "Finland shoots down unidentified object that crossed Russian border"
 date: 2026-12-23T13:42:59-05:00
-last_updated: 2026-12-23T13:42:59-05:00
+last_updated: 2026-12-25T07:46:46-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Finland's Air Force shot down an unidentified aerial object at 11:55 local time on December 23 after it crossed the eastern border with Russia and was tracked across central Finland, in what is thought to be the first such shoot-down over Finland since the Second World War."
-why_it_matters: "Senior Finnish defence officials declined to say whether the object came from Russia and said it posed no military threat, but President Alexander Stubb said the incident showed Finland is feeling the effects of a war waged close to its borders."
+lede: "Finland's president said on December 25 that the object shot down on December 23 was very likely a Russian Kh-101 cruise missile launched from an aircraft, while stressing there are no grounds to treat it as a deliberate act against Finland."
+why_it_matters: "The identification puts a Russian cruise missile inside NATO member Finland's airspace for about 35 minutes, even as Helsinki says it was not a deliberate act and poses no direct military threat to Finland."
 featured: false
 evidence_grade: "B"
 sources:
@@ -19,10 +19,20 @@ sources:
     publisher: "NRK"
     url: "https://www.nrk.no/artikkel/drone-eller-missil-skutt-ned-over-finland-1536858"
     published: "2026-12-23"
+  - title: "Stubb: Flygande objekt var truleg russisk"
+    publisher: "NRK"
+    url: "https://www.nrk.no/nyheter/stubb_-flygande-objekt-var-truleg-russisk-1.18098321"
+    published: "2026-12-25"
+  - title: "A Russian cruise missile was shot down over Finland on 23 December, Stubb"
+    publisher: "NV"
+    url: "https://nv.ua/world/countries/nad-finlyandiey-23-dekabrya-sbili-rossiyskuyu-krylatuyu-raketu-zapushchennuyu-s-samoleta-stubb-50670926.html"
+    published: "2026-12-25"
 tags: []
 update_bump: true
-data_as_of: "BBC News and NRK, December 23, 2026, both read in full, citing the Finnish Air Force and the Finnish Border Guard; the object's origin has not been identified by Finnish officials. Developing item."
+data_as_of: "Updated December 25, 2026: NRK and NV, both read in full, citing Finnish broadcaster Yle and the Office of the President of Finland on the investigation findings and President Stubb's December 25 press conference; original reporting BBC News and NRK, December 23, 2026. Developing item."
 ---
+**Latest (December 25):** President Alexander Stubb said the investigation has found the object was very likely a Russian Kh-101 cruise missile launched from an aircraft. It entered Finnish airspace from the southeast across the eastern border and spent about 35 minutes in Finnish airspace before a Finnish Hornet shot it down, near an explosives depot whose proximity influenced the decision to fire. Stubb said there are currently no grounds to consider the incursion a deliberate act directed against Finland and no direct military threat to Finland, that Finland has informed its allies and NATO Secretary General Mark Rutte as well as the United States, and that the Finnish Border Guard remains in contact with its Russian counterparts.
+
 
 Finland's Air Force shot down an unidentified aerial object at 11:55 local time on Wednesday after it crossed the country's eastern border with Russia. F/A-18 Hornet jets tracked the object, likely an unmanned aircraft or a missile, for a long time before intercepting it where the risk to the public was minimal, in a sparsely populated area at Havukkamäki in central Finland, about 440 kilometres north of Helsinki. Authorities cordoned off the area and police patrolled the scene. There were no injuries.
 
