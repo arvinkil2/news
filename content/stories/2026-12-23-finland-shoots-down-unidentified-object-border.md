@@ -1,13 +1,13 @@
 ---
 title: "Finland shoots down unidentified object that crossed Russian border"
 date: 2026-12-23T13:42:59-05:00
-last_updated: 2026-12-25T08:41:25-05:00
+last_updated: 2026-12-25T13:45:42-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "European Commission President Ursula von der Leyen said on December 25 that the object shot down over Finland was a missile charged with explosives, very likely from Russia, called the violation completely unacceptable, and said the EU will reinforce its eastern flank and present a European Security Strategy early in the new year."
-why_it_matters: "The identification puts a Russian cruise missile inside NATO member Finland's airspace for about 35 minutes, even as Helsinki says it was not a deliberate act and poses no direct military threat to Finland."
+lede: "Finland summoned Russia's ambassador on December 25 to demand an explanation, after President Stubb said the object shot down on December 23 was very likely a Russian Kh-101 cruise missile carrying explosives."
+why_it_matters: "The identification puts a Russian cruise missile inside NATO member Finland's airspace for about 35 minutes, and the ambassador summons turns the incursion into a direct diplomatic confrontation with Moscow, even as Helsinki says it was not a deliberate act and poses no direct military threat to Finland."
 featured: false
 evidence_grade: "B"
 sources:
@@ -31,10 +31,20 @@ sources:
     publisher: "European Commission"
     url: "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
     published: "2026-12-25"
+  - title: "Finland downed suspected Russian cruise missile, Stubb says"
+    publisher: "Deutsche Welle, with AFP and Reuters"
+    url: "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962"
+    published: "2026-12-25"
+  - title: "Finland says it likely shot down an armed Russian cruise missile"
+    publisher: "Al Jazeera, with AFP, AP and Reuters"
+    url: "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    published: "2026-12-25"
 tags: []
 update_bump: true
-data_as_of: "Updated December 25, 2026: NRK and NV, both read in full, citing Finnish broadcaster Yle and the Office of the President of Finland on the investigation findings and President Stubb's December 25 press conference; original reporting BBC News and NRK, December 23, 2026. Developing item."
+data_as_of: "Updated December 25, 2026: Deutsche Welle and Al Jazeera reports of December 25, both read in full, on the ambassador summons, the St. Petersburg air traffic control warning and allied statements; earlier updates from NRK and NV citing Yle and the Office of the President of Finland, and the European Commission statement of December 25; original reporting BBC News and NRK, December 23, 2026. Developing item."
 ---
+**Latest (December 25):** Finland's Foreign Ministry summoned Russia's ambassador to demand an explanation from Moscow, Foreign Minister Elina Valtonen announced on Friday. Finnish authorities also said Russian air traffic controllers in St. Petersburg had warned them an object was approaching Finnish airspace before the December 23 interception near Pihtipudas in central Finland. Kremlin spokesman Dmitry Peskov said on Thursday he would wait for an investigation before commenting. NATO Secretary General Mark Rutte said the alliance stands in full solidarity with Finland and blamed the incident on Russia's war in Ukraine, and EU foreign policy chief Kaja Kallas condemned Moscow, saying any threat to Finland's security concerns the whole bloc.
+
 **Latest (December 25):** President Alexander Stubb said the investigation has found the object was very likely a Russian Kh-101 cruise missile launched from an aircraft. It entered Finnish airspace from the southeast across the eastern border and spent about 35 minutes in Finnish airspace before a Finnish Hornet shot it down, near an explosives depot whose proximity influenced the decision to fire. Stubb said there are currently no grounds to consider the incursion a deliberate act directed against Finland and no direct military threat to Finland, that Finland has informed its allies and NATO Secretary General Mark Rutte as well as the United States, and that the Finnish Border Guard remains in contact with its Russian counterparts.
 
 

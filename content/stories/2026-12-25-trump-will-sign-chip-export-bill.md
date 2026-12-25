@@ -1,7 +1,7 @@
 ---
 title: "Trump says he will sign chip export bill despite reservations"
 date: 2026-12-25T07:01:12-05:00
-last_updated: 2026-12-25T07:01:12-05:00
+last_updated: 2026-12-25T13:45:42-05:00
 beats: ["politics"]
 regions: ["north-america", "asia-pacific"]
 status: "story"
@@ -18,9 +18,16 @@ sources:
     publisher: "Reuters, via TradingView"
     url: "https://www.tradingview.com/news/binance_news:442e7e2ad094b:0-trump-says-he-will-sign-ai-chip-export-bill-china-vows-countermeasures/"
     published: "2026-12-25"
+  - title: "Supply chain 'chaos': China warns US against signing export bill"
+    publisher: "Al Jazeera, with Reuters"
+    url: "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill"
+    published: "2026-12-25"
 tags: []
+update_bump: true
 data_as_of: "Trump statements of December 24, 2026, to NBC News and to reporters at Mar-a-Lago, as reported by the Associated Press (December 25) and Reuters (December 24). The bill, S. 6088, was presented to the president on December 21; no signature had been announced as of this edition, so the measure is announced, not enacted. China's reported consideration of rare earth export curbs is a Reuters report of a possible response, not a Chinese government announcement."
 ---
+
+**Latest (December 25):** China's commerce minister warned on Friday that the bill's unilateral measures would forcibly sever supply chains and could cause enormous shocks and chaos in international industrial and supply chains, raising corporate costs and disrupting collaborative research, Al Jazeera reported, echoing concerns the Ministry of Commerce first raised on Wednesday after Congress passed the bill.
 
 President Trump said on Thursday that he will sign the Export Controls Modernization Act of 2026, the legislation tightening restrictions on China's access to advanced American artificial intelligence chips, ending days of uncertainty over whether he would veto a bill Congress passed without a dissenting vote. "I'll sign it," Trump said at his Mar-a-Lago resort in Florida, adding that he would be reading the bill that night, shortly before Christmas. In a telephone interview with NBC News earlier on Thursday he said the bill "can cause lots of problems" but that he was going to sign it and would not veto it.
 
