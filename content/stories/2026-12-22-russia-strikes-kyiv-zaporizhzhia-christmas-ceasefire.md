@@ -1,7 +1,7 @@
 ---
 title: "Russia strikes Kyiv and Zaporizhzhia before Christmas ceasefire"
 date: 2026-12-22T20:44:11-05:00
-last_updated: 2026-12-25T08:41:25-05:00
+last_updated: 2026-12-25T10:42:39-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
@@ -51,6 +51,10 @@ sources:
     publisher: "my.ua, in English, reporting Ukrainian official channels"
     url: "https://my.ua/en/news/cluster/2026-12-25-the-kremlin-claims-both-sides-are-observing-the-christmas-truce-despite-minor-violations-ukraine-counted-665-russian-shellings-on-the-truces-first-full-day"
     published: "2026-12-25"
+  - title: "Russia says ceasefire holding as both sides report thousands of violations"
+    publisher: "Al Jazeera, reporting Associated Press and Reuters"
+    url: "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
+    published: "2026-12-25"
   - title: "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
     publisher: "Associated Press, via The Reflector"
     url: "https://www.reflector.com/news/national/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_2990e093-3162-5c4b-a463-653a30e636ad.html"
@@ -61,6 +65,8 @@ update_bump: true
 ---
 
 ## Latest
+
+Kremlin spokesman Dmitry Peskov said on Friday that Russia was observing the ceasefire and intended to continue doing so, and that Moscow hoped the two remaining pauses, for New Year and for Orthodox Christmas, would also succeed, Al Jazeera reported from Associated Press and Reuters reporting. The same report added a casualty claim from the Russian held side that had not appeared in the earlier updates: Vladimir Saldo, the Moscow installed head of the occupied part of Kherson region, said drone attacks on vehicles there killed a 48 year old truck driver and injured another driver. That claim is a Russian installed official’s account and has not been independently verified, and it sits alongside the Ukrainian casualty figures in the update below.
 
 Ukrainian police said on Friday that Russian attacks on Christmas Eve killed two people and wounded six more in the eastern Donetsk region, and Ukraine's State Emergency Service said a separate drone attack wounded two people when it hit a residential building in Kherson, the Associated Press reported. The Donetsk deaths appear to be the same two December 24 deaths in Sloviansk and Malotaranivka reported in the update below. On the other side of the line, Yevgeny Balitsky, the Moscow installed head of the occupied part of Zaporizhzhia region, said a Ukrainian drone wounded a 15 year old boy there. Russia's Defence Ministry said Ukrainian forces had violated the ceasefire 3,210 times in the past 24 hours, a figure carried by the state news agency TASS and far above the 346 violations Moscow cited earlier; the Associated Press said it could not independently verify either side's claims. Kremlin spokesman Dmitry Peskov, speaking to journalists on Friday, said Moscow had received no concrete proposals on extending the ceasefire and that such topics could not be negotiated via the media, after President Zelenskyy proposed joining the three holiday pauses into one unbroken truce. Two further 48 hour pauses are scheduled for December 31 to January 2 and for Orthodox Christmas, January 6 to 8.
 
