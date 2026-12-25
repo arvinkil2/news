@@ -2,11 +2,11 @@
 title: "Mexico"
 date: "2026-12-25"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Mexico, refreshed every 15 minutes."
-data_as_of: "Dec 25, 6:53 AM ET"
-updated_iso: "2026-12-25T06:53:22.494031-05:00"
+data_as_of: "Dec 25, 7:02 AM ET"
+updated_iso: "2026-12-25T07:02:22.304675-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-25T06:53:22.494031-05:00">Dec 25, 6:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-25T07:02:22.304675-05:00">Dec 25, 7:02 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>IPC (index)</td><td class="num">70,821 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="up">+0.07%</span></td><td class="num"><span class="up">+3.84%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,16.3 4.4,5.6 8.7,10.9 13.1,4.2 17.5,2.7 21.8,4.0 26.2,2.0 30.5,3.8 34.9,4.7 39.3,7.7 43.6,8.2 48.0,7.2 52.4,15.3 56.7,17.2 61.1,21.1 65.5,22.5 69.8,26.0 74.2,22.0 78.5,13.6 82.9,14.5 87.3,9.3 91.6,8.7 96.0,8.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Mexico (EWW)</td><td class="num">$71.22 <span class="gm-sub-inline">as of 2026-12-24</span></td><td class="num"><span class="up">+0.24%</span></td><td class="num"><span class="up">+4.46%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.9 4.8,3.5 9.6,4.4 14.4,5.3 19.2,2.0 24.0,6.0 28.8,7.3 33.6,9.2 38.4,9.5 43.2,7.0 48.0,16.0 52.8,15.3 57.6,17.5 62.4,23.1 67.2,26.0 72.0,22.2 76.8,19.9 81.6,17.5 86.4,13.9 91.2,12.6 96.0,12.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -20,6 +20,7 @@ updated_iso: "2026-12-25T06:53:22.494031-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-12-15 (Banco de México), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-rates-also-notable/">Rates also notable: Mexico jobs, Canada wholesale and energy</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-24</span> <a href="/stories/2026-12-24-rates-also-notable/">Rates also notable: Mexico trade surplus and German house prices</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-23</span> <a href="/stories/2026-12-23-mexico-inflation-jumps-4-68-percent-early-december/">Mexico inflation jumps to 4.68 percent in early December</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-23</span> <a href="/stories/2026-12-23-us-seeks-mexico-review-javid-workers-rights/">US seeks Mexico review of workers rights at Javid facility</a></p>
@@ -27,5 +28,4 @@ updated_iso: "2026-12-25T06:53:22.494031-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-brazil-canada-mexico-plan-group-counter-trump/">Brazil, Canada and Mexico plan group to counter Trump</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-12</span> <a href="/stories/2026-12-12-ustr-mexico-section-301-actionable-finding/">US finds Mexico excess capacity practices actionable under Section 301</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-grupo-carso-closes-fieldwood-mexico-lukoil/">Grupo Carso closes $600 million purchase of Lukoil&#x27;s Fieldwood Mexico</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-11</span> <a href="/stories/2026-12-11-project-jupiter-two-more-buildings-topped-out/">Two more Project Jupiter buildings topped out in New Mexico</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
