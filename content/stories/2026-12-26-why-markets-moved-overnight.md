@@ -1,13 +1,13 @@
 ---
-title: "Why markets moved overnight"
+title: "Why markets are moving today"
 date: 2026-12-26T07:19:07-05:00
-last_updated: 2026-12-26T07:19:07-05:00
-kicker: "Overnight markets"
+last_updated: 2026-12-26T12:30:43-05:00
+kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "Tanker freight jumped 6.22 percent in the last trading session before the Christmas break, the biggest move in the tables, as attacks on oil tankers around Iraq kept shipping costs climbing."
-why_it_matters: "With markets closed on December 25, the session that counts is December 24, and its pattern, freight and silver up, gas down, equities firm, is the one traders carry into the reopening."
+lede: "Markets are closed on Saturday, so the last traded prices are still the December 24 closes, where tanker freight jumped 6.22 percent, and the fresh news since then is Iran's uncorroborated claim that four tankers struck mines near Hormuz."
+why_it_matters: "There is no new price signal until trading resumes on Monday. What traders carry into that reopening is the December 24 pattern, freight and silver up, gas down, equities firm, plus a Hormuz claim that has not yet met a market."
 evidence_grade: "B"
 sources:
   - title: "Yahoo Finance market data"
@@ -15,15 +15,19 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-12-26"
 tags: []
-data_as_of: "Market close Wednesday, December 24, 2026"
+data_as_of: "Midday December 26, 2026"
 ---
 
-Tanker freight rose 6.22 percent, and is up 23.28 percent on the week, the largest move in the tables. The driver is in this morning's reporting: Iraq said attacks on oil tankers over the past few days have caused more than 700 million dollars in damage, with at least seven tankers hit off Iraq and the United Arab Emirates (see today's Iraq tanker story), and Saudi strikes on Yemen's Ras Isa fuel port continued on Friday (see today's Ras Isa story).
+Tanker freight rose 6.22 percent in the December 24 session, and is up 23.28 percent on the week, the largest move in the tables. The driver is in today's reporting: Iraq said attacks on oil tankers over the past few days have caused more than 700 million dollars in damage, with at least seven tankers hit off Iraq and the United Arab Emirates (see today's Iraq tanker story), Saudi strikes on Yemen's Ras Isa fuel port continued on Friday (see today's Ras Isa story), and Iranian state television said on Saturday that four tankers struck mines near the Strait of Hormuz, a claim with no vessel names or independent corroboration (see today's Iran Hormuz story).
 
-Silver futures rose 2.32 percent, with gold futures up 0.78 percent alongside. No clear single driver appears in this morning's reporting for the precious metals move.
+Natural gas fell 2.79 percent, extending a 4.52 percent fall on the week. No story in today's reporting explains the move. It runs against the escalation in energy shipping, which pushed freight higher and left gas lower.
 
-Natural gas fell 2.79 percent, extending a 4.52 percent fall on the week. No clear single driver appears in this morning's reporting; the move runs against the escalation in energy shipping, which pushed freight, not gas, higher.
+Silver futures rose 2.32 percent, with gold futures up 0.78 percent alongside. No clear single driver appears in today's reporting for the precious metals move.
 
-Equities closed the pre holiday session firm. Germany's DAX rose 1.41 percent, Microsoft rose 1.40 percent, Alphabet rose 1.21 percent and Apple rose 0.95 percent, with the S&P 500 up 0.71 percent and the Dow Jones up 0.86 percent. No single company story in this morning's reporting explains the broad rise. Semiconductors fell 0.96 percent against that tape, the one technology pocket that did not join it, and no clear single driver appears in this morning's reporting.
+Germany's DAX rose 1.41 percent, the strongest index move in the tables. No story in today's reporting explains the DAX rise.
 
-The cross market read is narrow rather than broad risk on. The moves with identifiable causes are in energy logistics, where tanker attacks are repricing freight, while the rest of the board, firm equities, softer gas, higher silver, looks like position carrying into a two day market closure rather than a response to fresh fundamentals.
+Microsoft rose 1.40 percent and Alphabet rose 1.21 percent, with Apple up 0.95 percent. No single company story in today's reporting explains the broad technology rise.
+
+Semiconductors fell 0.96 percent against that tape, the one technology pocket that did not join it. No clear single driver appears in today's reporting.
+
+The cross-market read is unchanged from the December 24 close because there has been no trading since. The moves with identifiable causes sit in energy logistics, where tanker attacks are repricing freight, while firm equities, softer gas and higher silver look like position carrying through the holiday closure. The Iran Hormuz claim arrived after the close, so its first price test is Monday's reopening.
