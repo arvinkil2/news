@@ -2,11 +2,11 @@
 title: "Global Markets"
 date: "2026-12-26"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Dec 26, 5:53 AM ET"
-updated_iso: "2026-12-26T05:53:21.749118-05:00"
+data_as_of: "Market data as of Dec 26, 6:02 AM ET"
+updated_iso: "2026-12-26T06:02:08.022709-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-26T05:53:21.749118-05:00">Dec 26, 5:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-26T06:02:08.022709-05:00">Dec 26, 6:02 AM ET</time> - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">14.82</span><span class="gm-sub">1d <span class="down">-5.48%</span> / 1w <span class="down">-27.28%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">0.93%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
@@ -28,7 +28,7 @@ updated_iso: "2026-12-26T05:53:21.749118-05:00"
 <tr><td data-v="United States"><a href="/markets/united-states/">United States</a></td><td data-v="S&amp;P 500">S&amp;P 500</td><td class="num" data-v="7430.93">7,431</td><td class="num" data-v="0.71"><span class="up">+0.71%</span></td><td class="num" data-v="3.26"><span class="up">+3.26%</span></td><td data-v="SPDR S&amp;P 500 (SPY)">SPDR S&amp;P 500 (SPY)</td><td class="num" data-v="740.23">740.23</td><td class="num" data-v="0.79"><span class="up">+0.79%</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td><td><span class="blank">-</span></td></tr>
 <tr><td data-v="Canada"><a href="/markets/canada/">Canada</a></td><td data-v="S&amp;P/TSX Composite">S&amp;P/TSX Composite</td><td class="num" data-v="35460.3">35,460</td><td class="num" data-v="0.53"><span class="up">+0.53%</span></td><td class="num" data-v="2.69"><span class="up">+2.69%</span></td><td data-v="iShares MSCI Canada (EWC)">iShares MSCI Canada (EWC)</td><td class="num" data-v="58.09">58.09</td><td class="num" data-v="0.69"><span class="up">+0.69%</span></td><td data-v="USD/CAD">USD/CAD</td><td class="num" data-v="1.4341">1.4341</td><td class="num" data-v="0.18"><span class="up">+0.18%</span></td></tr>
 <tr><td data-v="Brazil"><a href="/markets/brazil/">Brazil</a></td><td data-v="Ibovespa">Ibovespa</td><td class="num" data-v="166987.0">166,987</td><td class="num" data-v="0.63"><span class="up">+0.63%</span></td><td class="num" data-v="2.06"><span class="up">+2.06%</span></td><td data-v="iShares MSCI Brazil (EWZ)">iShares MSCI Brazil (EWZ)</td><td class="num" data-v="30.32">30.32</td><td class="num" data-v="0.3"><span class="up">+0.30%</span></td><td data-v="USD/BRL">USD/BRL</td><td class="num" data-v="5.6779">5.6779</td><td class="num" data-v="-0.37"><span class="down">-0.37%</span></td></tr>
-<tr><td data-v="Mexico"><a href="/markets/mexico/">Mexico</a></td><td data-v="IPC">IPC</td><td class="num" data-v="70820.65">70,821</td><td class="num" data-v="0.07"><span class="up">+0.07%</span></td><td class="num" data-v="3.84"><span class="up">+3.84%</span></td><td data-v="iShares MSCI Mexico (EWW)">iShares MSCI Mexico (EWW)</td><td class="num" data-v="71.22">71.22</td><td class="num" data-v="0.24"><span class="up">+0.24%</span></td><td data-v="USD/MXN">USD/MXN</td><td class="num" data-v="19.844">19.8440</td><td class="num" data-v="0.34"><span class="up">+0.34%</span></td></tr>
+<tr><td data-v="Mexico"><a href="/markets/mexico/">Mexico</a></td><td data-v="IPC">IPC</td><td class="num" data-v="70820.65">70,821</td><td class="num" data-v="0.07"><span class="up">+0.07%</span></td><td class="num" data-v="3.84"><span class="up">+3.84%</span></td><td data-v="iShares MSCI Mexico (EWW)">iShares MSCI Mexico (EWW)</td><td class="num" data-v="71.22">71.22</td><td class="num" data-v="0.24"><span class="up">+0.24%</span></td><td data-v="USD/MXN">USD/MXN</td><td class="num" data-v="19.85">19.8500</td><td class="num" data-v="0.31"><span class="up">+0.31%</span></td></tr>
 </tbody></table></div>
 <h3>Europe</h3>
  <button type="button" class="bw-reset" data-reset-for="gm-eq-europe">Reset layout</button>
