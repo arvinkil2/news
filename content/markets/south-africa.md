@@ -2,11 +2,11 @@
 title: "South Africa"
 date: "2026-12-26"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Africa, refreshed every 15 minutes."
-data_as_of: "Dec 25, 11:53 PM ET"
-updated_iso: "2026-12-25T23:53:19.746160-05:00"
+data_as_of: "Dec 26, 12:02 AM ET"
+updated_iso: "2026-12-26T00:02:05.133333-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-25T23:53:19.746160-05:00">Dec 25, 11:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-26T00:02:05.133333-05:00">Dec 26, 12:02 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE/JSE All Share (index)</td><td class="num">6,277 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+1.33%</span></td><td class="num"><span class="up">+4.34%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.0 4.6,26.0 9.1,18.6 13.7,9.7 18.3,9.8 22.9,8.8 27.4,6.4 32.0,7.2 36.6,7.0 41.1,5.7 45.7,5.6 50.3,2.0 54.9,10.2 59.4,11.3 64.0,16.1 68.6,17.1 73.1,19.9 77.7,18.3 82.3,14.1 86.9,14.6 91.4,11.5 96.0,7.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Africa (EZA)</td><td class="num">$61.33 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+0.62%</span></td><td class="num"><span class="up">+3.44%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,22.6 4.8,11.1 9.6,14.3 14.4,15.2 19.2,11.4 24.0,10.6 28.8,9.2 33.6,9.1 38.4,7.9 43.2,2.0 48.0,18.8 52.8,14.2 57.6,23.1 62.4,23.8 67.2,26.0 72.0,21.2 76.8,20.4 81.6,17.1 86.4,17.9 91.2,12.3 96.0,10.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
