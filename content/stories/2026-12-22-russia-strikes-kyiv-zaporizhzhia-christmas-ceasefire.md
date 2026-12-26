@@ -1,12 +1,12 @@
 ---
 title: "Russia strikes Kyiv and Zaporizhzhia before Christmas ceasefire"
 date: 2026-12-22T20:44:11-05:00
-last_updated: 2026-12-25T21:42:18-05:00
+last_updated: 2026-12-26T05:45:14-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Kyiv came under ballistic missile attack about an hour after the 48 hour Christmas ceasefire expired at 11:01 p.m. Kyiv time on December 25; Mayor Vitaliy Klitschko said an infrastructure facility was hit, power and water outages were reported in the capital, and no casualties or damage toll had been reported in the first reports."
+lede: "The toll from the ballistic missile attack on Kyiv about an hour after the Christmas ceasefire expired has emerged: Mayor Vitaliy Klitschko said one of the wounded died in hospital and 14 others were hurt, four seriously; Ukraine's air force said Russia also launched 73 drones, and Moscow confirmed the strikes, saying the target was a power plant."
 why_it_matters: "The strike ends the pause in deep strikes that held through the ceasefire and resumes the pattern the truce interrupted, days before the next agreed 48 hour pauses for New Year and Orthodox Christmas."
 featured: false
 evidence_grade: "B"
@@ -67,6 +67,14 @@ sources:
     publisher: "Al Jazeera, reporting AFP and Reuters"
     url: "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
     published: "2026-12-26"
+  - title: "Ukraine: Russian missiles hit Kyiv as Christmas truce ends"
+    publisher: "Deutsche Welle"
+    url: "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150"
+    published: "2026-12-26"
+  - title: "Ukraine: One dead and 13 injured from Russian attack on Kyiv after the Christmas ceasefire"
+    publisher: "ERT News, in Greek, reporting APE-MPE and Reuters"
+    url: "https://www.ertnews.gr/eidiseis/oukrania-enas-nekros-kai-13-traymaties-apo-rosiki-epithesi-sto-kievo-meta-ti-xristougenniatiki-ekexeiria/"
+    published: "2026-12-26"
   - title: "Ukraine: Russian missile attack on Kyiv shortly after the end of the Christmas ceasefire"
     publisher: "ERT News, in Greek"
     url: "https://www.ertnews.gr/eidiseis/diethni/oukrania-rosiki-pyrayliki-epithesi-sto-kievo-ligi-ora-meta-ti-liksi-tis-xristougenniatikis-ekexeirias/"
@@ -80,11 +88,13 @@ sources:
     url: "https://orf.at/stories/3452034/"
     published: "2026-12-26"
 tags: []
-data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. President Putin's December 24 television interview and Kremlin spokesman Dmitry Peskov's remarks via ANSA, in Italian, citing RIA Novosti, and Ukraine's General Staff violation count via RBC-Ukraine in the same report. Both sides' violation claims, and the casualty figures, are the parties' own counts and have not been independently verified. December 25 update: second day figures (101 clashes, 665 shellings, 4,033 kamikaze drones for December 24) are Ukraine's General Staff counts via my.ua, a Ukrainian outlet reporting official channels; treat with the same symmetric skepticism as the Russian counts. Expiry update December 25: Deutsche Welle live reporting, read in full, on the 11:01 p.m. Kyiv time expiry, the absence of reported major strikes at expiry, and Moscow's rejection of an extension. Post-expiry update December 25: ERT News, in Greek, Yonhap News Agency, in Korean, citing AFP, and ORF, in German, citing agencies, all read in full, on the ballistic missile attack on Kyiv shortly after the ceasefire expired; none of the three reports gave casualties, damage or an air defence tally for this strike, and no Russian comment on this strike had been reported. Damage update December 25: Al Jazeera, reporting AFP and Reuters and citing the Kyiv Independent, read in full via the estate browser, on the infrastructure facility hit and the reported power and water outages; it gave no casualty information and no missile tally for this strike, and no Russian comment on this strike. Developing item."
+data_as_of: "Ceasefire in force from 11:01 p.m. Kyiv time, December 23, 2026, per CNN and Reuters reporting of both defence ministries; strikes of December 22 to 23, 2026; Deutsche Welle, Al Jazeera and BBC reporting citing Kyiv mayor Vitaliy Klitschko and Ukraine's State Emergency Service. President Putin's December 24 television interview and Kremlin spokesman Dmitry Peskov's remarks via ANSA, in Italian, citing RIA Novosti, and Ukraine's General Staff violation count via RBC-Ukraine in the same report. Both sides' violation claims, and the casualty figures, are the parties' own counts and have not been independently verified. December 25 update: second day figures (101 clashes, 665 shellings, 4,033 kamikaze drones for December 24) are Ukraine's General Staff counts via my.ua, a Ukrainian outlet reporting official channels; treat with the same symmetric skepticism as the Russian counts. Expiry update December 25: Deutsche Welle live reporting, read in full, on the 11:01 p.m. Kyiv time expiry, the absence of reported major strikes at expiry, and Moscow's rejection of an extension. Post-expiry update December 25: ERT News, in Greek, Yonhap News Agency, in Korean, citing AFP, and ORF, in German, citing agencies, all read in full, on the ballistic missile attack on Kyiv shortly after the ceasefire expired; none of the three reports gave casualties, damage or an air defence tally for this strike, and no Russian comment on this strike had been reported. Damage update December 25: Al Jazeera, reporting AFP and Reuters and citing the Kyiv Independent, read in full via the estate browser, on the infrastructure facility hit and the reported power and water outages; it gave no casualty information and no missile tally for this strike, and no Russian comment on this strike. December 26 update: Deutsche Welle live reporting and ERT News, in Greek, reporting APE-MPE and Reuters, both read in full via the estate browser, on the casualty toll (Klitschko via Deutsche Welle: one wounded person died in hospital, 14 others hurt, four seriously; ERT gave one dead and 13 injured), the air force tally of 73 drones with 56 shot down, grid operator outages, and Russia's Defence Ministry confirmation and stated target. Developing item."
 update_bump: true
 ---
 
 ## Latest
+
+**Latest (December 26):** A casualty toll from the post-ceasefire strike on Kyiv has now been reported. Mayor Vitaliy Klitschko said one person wounded in the attack died in hospital and 14 others were hurt, four of them seriously, Deutsche Welle reported; ERT News, reporting APE-MPE and Reuters, gave a slightly lower count of one dead and 13 injured. Ukraine's air force said Russia attacked with an unspecified number of ballistic missiles and 73 drones, of which 56 were shot down, ERT reported, and the state grid operator said the overnight attack cut power in parts of Kyiv and for consumers in the Volyn, Zhytomyr and Zaporizhzhia regions. Russia's Defence Ministry confirmed the strikes on Kyiv and said the target was a power plant it alleged supplies military production facilities. Elsewhere overnight, officials in Zaporizhzhia said one woman was killed and two men wounded, Deutsche Welle reported, and authorities in Vinnytsia said two people were injured there, ERT reported. The casualty figures are Ukrainian officials' counts and have not been independently verified.
 
 **Latest (December 25):** Al Jazeera, reporting AFP and Reuters, added the first damage detail from the post-ceasefire strike: Klitschko said an unspecified infrastructure facility had been hit, and power and water outages were reported in Kyiv, in reporting the article attributed to the Kyiv Independent. The same report said no information was immediately available on casualties, and gave no tally of missiles launched or intercepted. That revises the earlier first reports, which had no damage or outage detail at all.
 
