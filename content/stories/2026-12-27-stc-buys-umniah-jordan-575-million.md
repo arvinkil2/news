@@ -9,7 +9,7 @@ status: "developing"
 developing: true
 lede: "Saudi Telecom Company (stc) has signed a binding agreement to buy Beyon's 96 percent stake in Jordanian operator Umniah for $575 million, in a deal that also brings stakes in payments firm UWallet and fibre operator FiberTech."
 why_it_matters: "The purchase gives the Saudi group a first operating foothold in Jordan and moves one of the country's three mobile operators from Bahraini to Saudi ownership, subject to Jordanian regulatory approvals."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "Beyon and stc Group announce agreement for the sale of Umniah"

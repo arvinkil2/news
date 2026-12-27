@@ -9,7 +9,7 @@ status: "developing"
 developing: true
 lede: "Serbians are voting in a snap presidential election on Sunday, with student-backed chemistry professor Radomir Saicic the frontrunner in a three-candidate field overshadowed by the December 12 factory blasts."
 why_it_matters: "A Saicic win would add the presidency to the Student List's October parliamentary victory while it still has to form a government by February 15, and would leave Aleksandar Vucic's SNS, in power for 14 years, holding neither office."
-featured: false
+featured: true
 evidence_grade: "B"
 sources:
   - title: "Serbia votes for president in shadow of factory blasts"
