@@ -1,14 +1,14 @@
 ---
 title: "Trump says Cuba military decision comes within weeks"
 date: 2026-12-24T16:40:40-05:00
-last_updated: 2026-12-25T09:43:20-05:00
+last_updated: 2026-12-27T18:45:08-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["north-america", "latin-america"]
 status: "developing"
 developing: true
-lede: "President Trump told NBC News in a Christmas Eve phone call that he will decide in the next couple of weeks whether to launch military operations against Cuba."
-why_it_matters: "The timetable narrows a pressure campaign Washington has run against Havana through 2026, and it puts a possible decision on force in early January rather than the two-year horizon Trump mentioned last week."
+lede: "Bipartisan lawmakers recoiled on Sunday from a possible war with Cuba as President Trump suggested action could be imminent, saying in a Fox News interview that the United States has a chance to free Cuba."
+why_it_matters: "The pushback, from Democrats and from Republicans including Bill Cassidy and Rand Paul, lands a week before Democrats take control of Congress and while Trump says his decision on military operations against Cuba comes within weeks."
 featured: false
 evidence_grade: "B"
 sources:
@@ -16,6 +16,10 @@ sources:
     publisher: "AFP via Times of Malta"
     url: "https://cdsnews.com/article/trump-to-decide-within-weeks-on-possible-cuba-military-action-646477/"
     published: "2026-12-24"
+  - title: "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats"
+    publisher: "CNBC"
+    url: "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
+    published: "2026-12-27"
   - title: "China asks the US to put an end to military threats against Cuba"
     publisher: "Agencia EFE, via RPP"
     url: "https://rpp.pe/mundo/china/china-pide-a-eeuu-que-ponga-fin-a-las-amenazas-militares-contra-cuba-noticia-1724335"
@@ -25,8 +29,10 @@ sources:
     url: "https://thehill.com/homenews/administration/5650000-trump-cuba-military-action/"
     published: "2026-12-24"
 tags: []
-data_as_of: "Updated December 25, 2026: Agencia EFE reporting, in Spanish via RPP and read in full via the estate browser, of Chinese Foreign Ministry spokesperson Guo Jiakun's December 25 press conference remarks; original reporting AFP on President Trump's Christmas Eve phone call with NBC News, December 24, 2026. Developing item."
+data_as_of: "Updated December 27, 2026: CNBC report of December 27, 2026, read in full via the estate browser in this run. Updated December 25, 2026: Agencia EFE reporting, in Spanish via RPP and read in full via the estate browser, of Chinese Foreign Ministry spokesperson Guo Jiakun's December 25 press conference remarks; original reporting AFP on President Trump's Christmas Eve phone call with NBC News, December 24, 2026. Developing item."
 ---
+
+**Latest (December 27):** Lawmakers from both parties recoiled from a possible war with Cuba as Trump intensified his threats, CNBC reported. Trump suggested on Sunday in a Fox News interview that action could be imminent, saying the United States has a chance to free Cuba, and reportedly saying Cuba's government is building more drones and missiles. Senator Ruben Gallego warned that even a war against a small country would kill US service members and innocent civilians. Representative Josh Gottheimer said Cuba's regime must end but that, absent an imminent threat, the answer is economic and diplomatic pressure, not military force. Senator Bill Cassidy said a preemptive attack should require congressional approval absent an imminent threat, and Senator Rand Paul asked that no new war be started while the last one is still being fought. CNBC cited a Wall Street Journal report from Wednesday that Trump is considering options including killing or capturing senior Cuban leaders or assaulting Cuban military defences.
 
 **Latest (December 25):** China called on Washington to end its military threats against Cuba immediately. Foreign Ministry spokesperson Guo Jiakun told a regular press conference on Friday that Beijing will continue to firmly support Cuba in defence of its national sovereignty and against foreign interference, that the use or threat of force in international relations infringes the UN Charter and endangers regional and world peace, and that Washington must end every form of blockade and sanctions against the island. Cuban President Miguel Díaz-Canel, who has said his government still backs dialogue without yielding on sovereignty, on Thursday called for defence preparations to be intensified to avoid any kind of surprise.
 

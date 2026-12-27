@@ -1,7 +1,7 @@
 ---
 title: "Serbia votes for president in shadow of factory blasts"
 date: 2026-12-27T06:42:35-05:00
-last_updated: 2026-12-27T15:43:17-05:00
+last_updated: 2026-12-27T18:45:08-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["europe"]
@@ -20,6 +20,10 @@ sources:
     publisher: "Al Jazeera"
     url: "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
     published: "2026-12-27"
+  - title: "In Serbia, former President Vucic said his party SNS will hold demonstrations soon"
+    publisher: "Anadolu Agency, in Turkish"
+    url: "https://www.aa.com.tr/tr/dunya/sirbistanda-eski-cumhurbaskani-vucic-partisi-snsnin-yakin-zamanda-gosteriler-duzenleyecegini-belirtti/4172792"
+    published: "2026-12-28"
   - title: "Serbia presidential election turnout reaches 30.17% by 6 p.m."
     publisher: "The Public Briefing, citing Associated Press, RTS and Serbian election officials"
     url: "https://thepublicbriefing.com/story/serbia-votes-for-president-as-student-backed-parliamentary-majority-se--ea0bbb0d8fde4f58"
@@ -29,8 +33,10 @@ sources:
     url: "https://civitastimes.com/en/world-politics/2026/12/serbia-turnout-far-below-october-level-in-presidential-vote-dec2026/"
     published: "2026-12-27"
 tags: []
-data_as_of: "Deutsche Welle report updated after polls closed on December 27, 2026, read in full via the estate browser in this run (with AFP and Reuters reporting and Crta preliminary data); earlier Deutsche Welle and Al Jazeera reports read in full in an earlier run, and turnout updates from Republic Electoral Commission briefings as reported in this run. Crta's 83.7 percent is a preliminary count, not an official final result. Developing item."
+data_as_of: "Deutsche Welle report updated after polls closed on December 27, 2026, read in full via the estate browser in this run (with AFP and Reuters reporting and Crta preliminary data); earlier Deutsche Welle and Al Jazeera reports read in full in an earlier run, and turnout updates from Republic Electoral Commission briefings as reported in this run. Crta's 83.7 percent is a preliminary count, not an official final result. Updated December 27, 2026: Anadolu Agency report, in Turkish, read in full via the estate browser in this run, reporting Aleksandar Vucic's post-close press remarks. Developing item."
 ---
+
+**Latest (December 27, evening):** Former president Aleksandar Vucic, whose SNS boycotted the election, congratulated Saicic and announced that SNS would begin holding demonstrations in less than 40 days, thanking citizens who heeded the boycott calls, Anadolu Agency reported. Vucic said he had expected turnout below 40 percent but had not imagined it could fall below 35 percent, and claimed Saicic received 480,000 to 500,000 fewer votes than the Student List won in October's general election. Ivica Dacic conceded defeat, saying his SPS-led coalition won around 10 percent, and Bogoljub Karic also congratulated the new president. No date, place or stated purpose for the SNS demonstrations was given.
 
 **Latest (December 27, after polls closed):** Polls closed at 20:00 local time and the Student List said its candidate, chemistry professor Radomir Saicic, was set to win the presidency. Pollster Crta, citing preliminary data, put Saicic at 83.7 percent of the vote, above the 50 percent needed to win outright, and put turnout at a record low 33.2 percent, against a record high 69 percent in October's parliamentary election. Deutsche Welle reported the vote wrapped up without major incidents or reports of irregularities. No official final result had been announced.
 
