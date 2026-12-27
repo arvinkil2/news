@@ -1,13 +1,13 @@
 ---
 title: "US Navy warship spotted off Cuba on Christmas Eve"
 date: 2026-12-26T13:42:26-05:00
-last_updated: 2026-12-27T11:43:16-05:00
+last_updated: 2026-12-27T17:44:45-05:00
 beats: ["politics"]
 regions: ["latin-america", "north-america"]
 status: "developing"
 developing: true
-lede: "Tracking data published on Sunday traces the US warship spotted off Cuba on December 24 around the island's eastern tip to a last tracked position about 90 kilometres from Guantanamo Bay on December 25, while the Pentagon calls the activity routine."
-why_it_matters: "The tracked route is the first positional account of the ship since the Christmas Eve sighting, and it lands while President Trump says he will decide within weeks on possible military action against Cuba, though US officials say no order for an operation has been issued."
+lede: "Senator Eric Schmitt said on Sunday the United States was likely to stick with strict economic sanctions on Cuba, as tracking data traced the US warship spotted off the island on December 24 to a last tracked position about 90 kilometres from Guantanamo Bay on December 25."
+why_it_matters: "A senior Republican on the Senate Armed Services Committee putting sanctions first tempers the strike fears raised by the warship sighting and tanker flights, while President Trump says he will decide within weeks on possible military action and US officials say no operation order has been issued."
 featured: false
 evidence_grade: "B"
 sources:
@@ -27,10 +27,16 @@ sources:
     publisher: "AFP, via Arab News"
     url: "https://www.arabnews.com/world/dominican-republic-seizes-fuel-shipment-bound-for-cuba-3017879"
     published: "2026-12-26"
+  - title: "Schmitt says US likely to stick with economic sanctions on Cuba"
+    publisher: "The Hill"
+    url: "https://thehill.com/homenews/senate/6303159-eric-schmitt-us-economic-sanctions-cuba/"
+    published: "2026-12-27"
 tags: []
-data_as_of: "CNBC report of December 26, 2026, read in full in the browser in this run, reporting a Reuters sighting report of December 25 and Miami Herald flight tracking; US Southern Command and the Defense Department had not publicly explained the ship's purpose or the tanker flights. Updated December 26, 2026: AFP report of December 26, 2026, via Arab News, read in full via the estate browser, reporting the Dominican Industry Ministry on the diesel seizure; the ministry gave no legal basis for the seizure and Cuba did not comment in the report. Updated December 27, 2026: Al Jazeera explainer of December 27, 2026, read in full via the estate browser, reporting its Sanad unit's tracking of the ship from Jacksonville on December 21 to a last tracked position on December 25; the article gives no position after tracking ceased that morning and no date for the Defense Department's routine-operations characterisation. Developing item."
+data_as_of: "CNBC report of December 26, 2026, read in full in the browser in this run, reporting a Reuters sighting report of December 25 and Miami Herald flight tracking; US Southern Command and the Defense Department had not publicly explained the ship's purpose or the tanker flights. Updated December 26, 2026: AFP report of December 26, 2026, via Arab News, read in full via the estate browser, reporting the Dominican Industry Ministry on the diesel seizure; the ministry gave no legal basis for the seizure and Cuba did not comment in the report. Updated December 27, 2026: Al Jazeera explainer of December 27, 2026, read in full via the estate browser, reporting its Sanad unit's tracking of the ship from Jacksonville on December 21 to a last tracked position on December 25; the article gives no position after tracking ceased that morning and no date for the Defense Department's routine-operations characterisation. Developing item. Updated December 27, 2026: The Hill report of December 27, 2026, read in full via the estate browser, reporting Senator Eric Schmitt on Fox News Sunday."
 update_bump: true
 ---
+
+**Latest (December 27):** Senator Eric Schmitt, a Republican member of the Senate Armed Services Committee, told Fox News Sunday that the United States was likely to stick with strict economic sanctions against Cuba, saying sanctions have been working and that is probably the course that will remain. Schmitt said Cuba is very isolated internationally, that the Venezuelan oil it relied on has effectively been cut off, and that the regime's days are likely numbered, and he said he did not believe a forward naval presence was anything particularly newsworthy. He added that all options should be on the table for any president and that whether congressional approval was needed would depend on the situation, while stressing that military action is not where things stand.
 
 **Latest (December 27):** The USS Hershel Woody Williams left Jacksonville, Florida, on December 21, reached Cuba's northern coast on December 23, rounded the island's eastern tip in the early hours of December 25 and headed west along the southern coast, Al Jazeera reported on Sunday, citing tracking by its Sanad investigation unit and a Copernicus Sentinel-2 satellite image of the December 24 sighting. The ship stopped appearing on tracking platforms at 06:11 Havana time on December 25, last tracked about 90 kilometres (56 miles) from the Guantanamo Bay Naval Base; the report gives no position after that. The US Department of Defense characterised the activity near Cuba as routine operations to protect US national security, unnamed US officials said no order for an operation had been issued, and Cuban President Miguel Diaz-Canel on Friday called for a high level of combat readiness.
 

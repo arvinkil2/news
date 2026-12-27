@@ -1,24 +1,38 @@
 ---
-title: "White House warns chip bill makes Taiwan attack inevitable"
+title: "Trump will let China chip curbs become law unsigned"
 date: 2026-12-27T14:44:22-05:00
-last_updated: 2026-12-27T14:44:22-05:00
+last_updated: 2026-12-27T17:44:45-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"
 developing: true
-lede: "The White House warned Republican members of Congress, in a text message sent on President Trump's behalf, that chip export legislation makes a Chinese attack on Taiwan inevitable, Axios reported on Sunday."
-why_it_matters: "The warning puts the administration in open conflict with a bill Congress passed unanimously, and frames a domestic export-control vote as the trigger for a war over the island where most advanced chips are made."
+lede: "President Trump signaled on Sunday that he will allow legislation restricting China's access to artificial intelligence chips to become law without signing it, calling the bill hostile and insulting to China, Bloomberg reported."
+why_it_matters: "The unsigned enactment would leave the unanimously passed export controls in force while the president distances himself from them, hours after the White House warned the bill made a Chinese attack on Taiwan inevitable."
 featured: false
-evidence_grade: "C"
+evidence_grade: "B"
 sources:
   - title: "Exclusive: White House warns chip bill makes Chinese attack on Taiwan 'inevitable'"
     publisher: "Axios"
     url: "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
     published: "2026-12-27"
+  - title: "Trump Signals He'll Allow China Chip Restrictions to Take Effect"
+    publisher: "Bloomberg"
+    url: "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect"
+    published: "2026-12-27"
+  - title: "Trump: 'I will not sign the China semiconductor export-control law'"
+    publisher: "Yonhap News Agency, in Korean"
+    url: "https://www.yna.co.kr/view/AKR20261228007700071"
+    published: "2026-12-28"
+  - title: "White House warns chip export bill could trigger Chinese attack on Taiwan: Report"
+    publisher: "The Hill"
+    url: "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
+    published: "2026-12-27"
 tags: []
-data_as_of: "Axios report of December 27, 2026, read in full via the estate browser in this run. Single-sourced: Axios attributes the message's contents to multiple unnamed people familiar with it, the sender is not named, and the White House comment in the article is from an unnamed official. Developing item."
+data_as_of: "Axios report of December 27, 2026, read in full via the estate browser in this run. Single-sourced: Axios attributes the message's contents to multiple unnamed people familiar with it, the sender is not named, and the White House comment in the article is from an unnamed official. Developing item. Updated December 27, 2026: Bloomberg report of December 27, 2026, read to the paywall via the estate browser (headline and opening paragraphs accessible), reporting Trump will let the legislation become law without signing it; Yonhap breaking headline of December 28, 2026 Korea time, in Korean, headline only with no article body, reporting the same no-signature position; The Hill report of December 27, 2026, read in full via the estate browser, reporting Trump had pledged not to veto the package."
 ---
+
+**Latest (December 27):** President Donald Trump signaled on Sunday that he will allow the chip export legislation to become law without signing it, Bloomberg reported, calling the bill hostile and insulting to China. Yonhap, in a breaking headline in Korean, reported the same position in Trump's words, that he will not sign the China semiconductor export-control law and that it will hit United States relations with China. The Hill reported that Trump had pledged not to veto the package and had said much of its enforcement would be left to him. Becoming law without a signature is neither a signing nor a veto, and no enactment date was given in the accessible Bloomberg text.
 
 The White House warned Republican members of Congress that legislation restricting chip exports makes a Chinese attack on Taiwan inevitable, Axios reported on Sunday, citing a text message sent on President Donald Trump's behalf over the holidays that called for an emergency meeting with members. The message argued that the bill had upended what Trump claims is the best relationship the United States has had with China, treated Taiwan as part of China, and warned that unless the legislation is reversed China would at minimum raid Taiwan to seize its chip plants and at worst launch a full invasion.
 
