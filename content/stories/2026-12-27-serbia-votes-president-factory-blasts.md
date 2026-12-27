@@ -1,18 +1,18 @@
 ---
 title: "Serbia votes for president in shadow of factory blasts"
 date: 2026-12-27T06:42:35-05:00
-last_updated: 2026-12-27T14:44:22-05:00
+last_updated: 2026-12-27T15:43:17-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Serbians are voting in a snap presidential election on Sunday, with student-backed chemistry professor Radomir Saicic the frontrunner in a three-candidate field overshadowed by the December 12 factory blasts."
-why_it_matters: "A Saicic win would add the presidency to the Student List's October parliamentary victory while it still has to form a government by February 15, and would leave Aleksandar Vucic's SNS, in power for 14 years, holding neither office."
+lede: "Student List candidate Radomir Saicic is set to win Serbia's presidential election, with pollster Crta's preliminary count putting him at 83.7 percent as polls closed on Sunday."
+why_it_matters: "A Saicic win adds the presidency to the Student List's October parliamentary victory while it still has to form a government by February 15, and leaves Aleksandar Vucic's SNS, in power for 14 years, holding neither office."
 featured: true
 evidence_grade: "B"
 sources:
-  - title: "Serbia votes for president in shadow of factory blasts"
+  - title: "Serbia: Student List's Radomir Saicic set to win presidential election"
     publisher: "Deutsche Welle"
     url: "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723"
     published: "2026-12-27"
@@ -29,8 +29,10 @@ sources:
     url: "https://civitastimes.com/en/world-politics/2026/12/serbia-turnout-far-below-october-level-in-presidential-vote-dec2026/"
     published: "2026-12-27"
 tags: []
-data_as_of: "Deutsche Welle and Al Jazeera reports of December 27, 2026, both read in full in an earlier run (with AFP and Reuters reporting); turnout update added from Republic Electoral Commission briefings as reported by RTV and Nova and by N1 and Tanjug, read in full in this run. No result expected before polls close at 20:00 local time. Developing item."
+data_as_of: "Deutsche Welle report updated after polls closed on December 27, 2026, read in full via the estate browser in this run (with AFP and Reuters reporting and Crta preliminary data); earlier Deutsche Welle and Al Jazeera reports read in full in an earlier run, and turnout updates from Republic Electoral Commission briefings as reported in this run. Crta's 83.7 percent is a preliminary count, not an official final result. Developing item."
 ---
+
+**Latest (December 27, after polls closed):** Polls closed at 20:00 local time and the Student List said its candidate, chemistry professor Radomir Saicic, was set to win the presidency. Pollster Crta, citing preliminary data, put Saicic at 83.7 percent of the vote, above the 50 percent needed to win outright, and put turnout at a record low 33.2 percent, against a record high 69 percent in October's parliamentary election. Deutsche Welle reported the vote wrapped up without major incidents or reports of irregularities. No official final result had been announced.
 
 Turnout reached 30.17 percent of registered voters by 18:00 local time, the Republic Electoral Commission said at its evening briefing, after 24.98 percent by 16:00 and 19.25 percent by 14:00. That is roughly half the pace of October's parliamentary election, when turnout had reached 56.38 percent by 16:00, and the final voter roll holds 6,448,150 people. Polls close at 20:00 local time, and no result can be known before then.
 
