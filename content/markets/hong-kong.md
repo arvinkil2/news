@@ -2,11 +2,11 @@
 title: "Hong Kong"
 date: "2026-12-27"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Hong Kong, refreshed every 15 minutes."
-data_as_of: "Dec 26, 11:23 PM ET"
-updated_iso: "2026-12-26T23:23:14.436264-05:00"
+data_as_of: "Dec 26, 11:53 PM ET"
+updated_iso: "2026-12-26T23:53:16.438155-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-26T23:23:14.436264-05:00">Dec 26, 11:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-26T23:53:16.438155-05:00">Dec 26, 11:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Hang Seng (index)</td><td class="num">22,697 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+0.46%</span></td><td class="num"><span class="up">+3.77%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.9 4.4,23.8 8.7,17.7 13.1,6.8 17.5,2.0 21.8,4.4 26.2,7.6 30.5,10.5 34.9,16.7 39.3,14.8 43.6,10.1 48.0,12.7 52.4,13.1 56.7,17.7 61.1,15.3 65.5,20.1 69.8,24.0 74.2,26.0 78.5,22.9 82.9,18.0 87.3,17.7 91.6,9.2 96.0,6.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Hong Kong (EWH)</td><td class="num">$22.1400 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+0.68%</span></td><td class="num"><span class="up">+3.75%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.9 4.8,6.8 9.6,7.7 14.4,5.6 19.2,3.0 24.0,5.0 28.8,4.1 33.6,4.7 38.4,3.0 43.2,2.0 48.0,12.9 52.8,12.5 57.6,18.2 62.4,25.7 67.2,26.0 72.0,23.0 76.8,22.0 81.6,20.9 86.4,15.0 91.2,13.3 96.0,11.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
@@ -18,6 +18,7 @@ updated_iso: "2026-12-26T23:23:14.436264-05:00"
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-26</span> <a href="/stories/2026-12-26-hong-kong-livi-bank-suspends-fps-transfers/">Hong Kong Livi Bank suspends app FPS transfers</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-23</span> <a href="/stories/2026-12-23-hkma-debut-yuan-tender-fully-taken/">Hong Kong banks take all 10 billion yuan in HKMA debut tender</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-20</span> <a href="/stories/2026-12-20-hang-seng-tech-options-record-slump/">Hang Seng Tech slump drives record options trading in Hong Kong</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-09</span> <a href="/stories/2026-12-09-hong-kong-passes-fund-carried-interest-tax-bill/">Hong Kong passes wider tax concessions for funds and carried interest</a></p>
@@ -25,5 +26,4 @@ updated_iso: "2026-12-26T23:23:14.436264-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-05</span> <a href="/stories/2026-12-05-hong-kong-accountants-institute-hack-110000-members/">Hong Kong accountants&#x27; institute hack leaks 110,000 members&#x27; data</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-hong-kong-clp-power-capex-54-billion/">Hong Kong raises CLP Power capital spending to HK$54 billion</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-04</span> <a href="/stories/2026-12-04-chinese-ai-firms-halt-hong-kong-ipo-plans/">Chinese AI firms halt Hong Kong listing plans</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-11-28</span> <a href="/stories/2026-11-28-hong-kong-construction-cyberattack-500000-workers/">Hong Kong construction app breach may expose 500,000 workers</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
