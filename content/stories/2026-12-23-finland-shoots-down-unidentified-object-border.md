@@ -1,13 +1,13 @@
 ---
 title: "Finland shoots down unidentified object that crossed Russian border"
 date: 2026-12-23T13:42:59-05:00
-last_updated: 2026-12-25T17:42:32-05:00
+last_updated: 2026-12-28T12:41:48-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Finland's Defence Ministry said a Russian military aircraft was suspected of violating Finnish airspace off Porvoo in the Gulf of Finland on Friday evening, a second incident in two days after the object shot down on December 23 was identified as very likely a Russian Kh-101 cruise missile."
-why_it_matters: "Two suspected Russian incursions in three days, one of them an armed cruise missile inside NATO member Finland's airspace for about 35 minutes, keep Helsinki's airspace under allied scrutiny even as Finland says the missile incursion was not a deliberate act and poses no direct military threat."
+lede: "Russian President Vladimir Putin told Finnish President Alexander Stubb in a phone call on Monday that the Russian cruise missile shot down over Finland on December 23 entered Finnish airspace because of a technical fault."
+why_it_matters: "Moscow has now accepted that the missile was Russian, but Finland is still demanding a full account of how an armed cruise missile crossed into a NATO member's airspace, and says further measures will be decided with its EU and NATO allies."
 featured: false
 evidence_grade: "B"
 sources:
@@ -43,10 +43,17 @@ sources:
     publisher: "NRK, in Norwegian"
     url: "https://www.nrk.no/artikkel/mistenker-at-russisk-fly-krenka-grensa-til-finland-1536934"
     published: "2026-12-25"
+  - title: "Putin to Stubb: The missile came to Finland because of a technical fault"
+    publisher: "Yle, in Finnish"
+    url: "https://yle.fi/a/74-20264241"
+    published: "2026-12-28"
 tags: []
 update_bump: true
-data_as_of: "Updated December 25, 2026: NRK report of December 25, in Norwegian, read in full, on the suspected Russian military aircraft violation off Porvoo in the Gulf of Finland, citing the Finnish Defence Ministry and the Finnish Border Guard via Yle; Deutsche Welle and Al Jazeera reports of December 25, both read in full, on the ambassador summons, the St. Petersburg air traffic control warning and allied statements; earlier updates from NRK and NV citing Yle and the Office of the President of Finland, and the European Commission statement of December 25; original reporting BBC News and NRK, December 23, 2026. Developing item."
+data_as_of: "Updated December 28, 2026: Yle report of December 28, 2026, in Finnish, read in full via the estate browser, citing the Office of the President of the Republic of Finland on the Stubb and Putin phone call. Earlier: Updated December 25, 2026: NRK report of December 25, in Norwegian, read in full, on the suspected Russian military aircraft violation off Porvoo in the Gulf of Finland, citing the Finnish Defence Ministry and the Finnish Border Guard via Yle; Deutsche Welle and Al Jazeera reports of December 25, both read in full, on the ambassador summons, the St. Petersburg air traffic control warning and allied statements; earlier updates from NRK and NV citing Yle and the Office of the President of Finland, and the European Commission statement of December 25; original reporting BBC News and NRK, December 23, 2026. Developing item."
 ---
+
+**Latest (December 28):** Russian President Vladimir Putin told Finnish President Alexander Stubb in a phone call on Monday that the Russian cruise missile shot down by the Finnish Air Force on December 23 entered Finnish airspace because of a technical fault, Yle reported, citing the Office of the President of Finland. The call took place at Putin's initiative and Finland had informed its allies in advance. Stubb told Putin that Finland will continue investigating the incident, demanded a full account from Russia and cooperation between the authorities, emphasised how dangerous the incident was and Russia's responsibility for it, and said nothing like it must happen again. Finland will continue to monitor its border and territory and will decide on further measures nationally and together with its EU and NATO allies.
+
 **Latest (December 25):** Finland's Defence Ministry said on Friday evening that a Russian military aircraft was suspected of violating Finnish airspace off Porvoo in the Gulf of Finland, briefly crossing to the Finnish side of the border, NRK reported, in a separate incident from the December 23 shoot-down. Defence Minister Antti Häkkänen said Finland takes the suspected territorial violation seriously and that an investigation was launched immediately; the Finnish Border Guard, which is responsible for the investigation, said the aircraft was inside Finnish airspace only for a moment and that the incident resembled earlier airspace violations in the area.
 
 **Latest (December 25):** Finland's Foreign Ministry summoned Russia's ambassador to demand an explanation from Moscow, Foreign Minister Elina Valtonen announced on Friday. Finnish authorities also said Russian air traffic controllers in St. Petersburg had warned them an object was approaching Finnish airspace before the December 23 interception near Pihtipudas in central Finland. Kremlin spokesman Dmitry Peskov said on Thursday he would wait for an investigation before commenting. NATO Secretary General Mark Rutte said the alliance stands in full solidarity with Finland and blamed the incident on Russia's war in Ukraine, and EU foreign policy chief Kaja Kallas condemned Moscow, saying any threat to Finland's security concerns the whole bloc.
