@@ -1,12 +1,12 @@
 ---
 title: "Barisan Nasional quits Malaysia's unity government, ministers to resign"
 date: 2026-12-20T22:42:17-05:00
-last_updated: 2026-12-23T23:41:31-05:00
+last_updated: 2026-12-27T21:42:53-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "story"
-lede: "Malaysia's King Sultan Ibrahim has ordered the ministers and deputy ministers who resigned after Barisan Nasional quit the unity government to remain in their posts, the national palace said on Thursday, citing the need to maintain government stability."
-why_it_matters: "The royal order puts the resigning Barisan ministers, including Defence Minister Mohamed Khaled Nordin, whose resignation was due to take effect on December 24, in the position of defying either their coalition's directive to leave or the King's instruction to stay, and it delays the cabinet rebuild Anwar had planned around the resignations."
+lede: "Barisan Nasional chairman Ahmad Zahid Hamidi said on Sunday, after meeting King Sultan Ibrahim, that the coalition's ministers and deputy ministers will remain in Malaysia's unity government in compliance with the King's decree, ending the exit he announced a week earlier."
+why_it_matters: "Barisan's reversal restores Anwar Ibrahim's governing coalition a week after its withdrawal cost him his two-thirds majority, but Zahid paired the stay with a call for elections by June 2027, keeping the dissolution question, and Anwar's room to govern to the February 2028 deadline, open."
 featured: true
 evidence_grade: "B"
 sources:
@@ -46,12 +46,18 @@ sources:
     publisher: "Scoop"
     url: "https://www.scoop.my/news/306266/king-to-umno-ministers-and-deputy-ministers-stay-put/"
     published: "2026-12-24"
+  - title: "Key Malaysian political coalition heeds king, agrees to stay in government"
+    publisher: "Al Jazeera, with AFP"
+    url: "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government"
+    published: "2026-12-28"
 tags: []
-data_as_of: "Updated December 24, 2026 (Malaysia) with Reuters reporting, read in full, of the national palace statement issued the same day, corroborated by Scoop's report of the King's decree. Earlier updates and original Barisan reporting as previously cited."
+data_as_of: "Updated December 27, 2026 (Toronto) with Al Jazeera and AFP reporting, read in full, of Zahid's Sunday statement after his audience with the King. Earlier updates and original Barisan reporting as previously cited."
 update_bump: true
 ---
 
-Latest: Malaysia's King Sultan Ibrahim has ordered the ministers and deputy ministers who recently resigned from cabinet to remain in their posts, citing the need to maintain government stability, Reuters reported on Thursday. The national palace said the King had received from Prime Minister Anwar Ibrahim a list of the ministers and deputy ministers who had expressed their intention to resign, and asked them to remain so the government can serve out its full term. "Every member of the administration must discharge the duties and responsibilities entrusted to them with the utmost commitment and integrity, while prioritising the welfare of the people for the well-being of the nation," Sultan Ibrahim said, according to the palace. Anwar said on Tuesday he had secured enough parliamentary support to continue governing without Barisan Nasional, but would defer appointing new cabinet members until he had received the bloc's resignation letters. The order lands on the day Defence Minister Mohamed Khaled Nordin's resignation was due to take effect.
+Latest: Barisan Nasional chairman Ahmad Zahid Hamidi said on Sunday that he had met King Sultan Ibrahim and that Barisan's ministers and deputy ministers will remain in their posts in compliance with the King's decree, Al Jazeera reported, citing AFP. Zahid expressed his gratitude to the King on Instagram and said remaining in government put national stability, continuity of the federal administration and public wellbeing first. He also said, after the audience, that elections could be held by June 2027; UMNO has been pressing Anwar to dissolve parliament and seek a fresh mandate. Anwar said on Sunday afternoon that he will meet the King on Monday to offer advice and receive the royal command, noting that ministerial appointments and the dissolution of parliament are subject to the prime minister's advice.
+
+Earlier: Malaysia's King Sultan Ibrahim has ordered the ministers and deputy ministers who recently resigned from cabinet to remain in their posts, citing the need to maintain government stability, Reuters reported on Thursday. The national palace said the King had received from Prime Minister Anwar Ibrahim a list of the ministers and deputy ministers who had expressed their intention to resign, and asked them to remain so the government can serve out its full term. "Every member of the administration must discharge the duties and responsibilities entrusted to them with the utmost commitment and integrity, while prioritising the welfare of the people for the well-being of the nation," Sultan Ibrahim said, according to the palace. Anwar said on Tuesday he had secured enough parliamentary support to continue governing without Barisan Nasional, but would defer appointing new cabinet members until he had received the bloc's resignation letters. The order lands on the day Defence Minister Mohamed Khaled Nordin's resignation was due to take effect.
 
 Earlier: Defence Minister Datuk Seri Mohamed Khaled Nordin said on Wednesday that he will resign effective December 24, telling a gathering of Defence Ministry and armed forces personnel that today was his last day in the post. Khaled, an UMNO vice-president, said the decision followed his party's directive that its ministers and deputy ministers leave the unity government. His announcement ends the uncertainty left by Anwar's reshuffle, under which Khaled had been named deputy prime minister in place of Ahmad Zahid Hamidi with the King's consent; he was absent from the swearing-in ceremony at Istana Negara on Tuesday morning and will not take up the post.
 
