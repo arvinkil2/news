@@ -2,14 +2,14 @@
 title: "Turkey"
 date: "2026-12-28"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Turkey, refreshed every 15 minutes."
-data_as_of: "Dec 28, 10:23 AM ET"
-updated_iso: "2026-12-28T10:23:14.444834-05:00"
+data_as_of: "Dec 28, 10:53 AM ET"
+updated_iso: "2026-12-28T10:53:36.482908-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T10:23:14.444834-05:00">Dec 28, 10:23 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T10:53:36.482908-05:00">Dec 28, 10:53 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>BIST 100 (index)</td><td class="num">11,043 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.27%</span></td><td class="num"><span class="down">-0.49%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.9 4.8,2.0 9.6,3.7 14.4,14.7 19.2,13.0 24.0,24.6 28.8,26.0 33.6,18.6 38.4,17.2 43.2,20.4 48.0,14.7 52.8,14.3 57.6,23.9 62.4,14.6 67.2,8.6 72.0,4.2 76.8,12.7 81.6,11.7 86.4,4.3 91.2,5.4 96.0,6.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI Turkey (TUR)</td><td class="num">$27.7300 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.41%</span></td><td class="num"><span class="down">-0.56%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.5 5.1,2.0 10.1,3.7 15.2,7.7 20.2,8.7 25.3,12.8 30.3,13.4 35.4,9.3 40.4,11.6 45.5,10.7 50.5,10.3 55.6,22.7 60.6,26.0 65.7,21.2 70.7,19.3 75.8,18.5 80.8,22.2 85.9,21.7 90.9,19.6 96.0,20.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Turkey (TUR)</td><td class="num">$27.7100 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.47%</span></td><td class="num"><span class="down">-0.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.5 5.1,2.0 10.1,3.7 15.2,7.7 20.2,8.7 25.3,12.8 30.3,13.4 35.4,9.3 40.4,11.6 45.5,10.7 50.5,10.3 55.6,22.7 60.6,26.0 65.7,21.2 70.7,19.3 75.8,18.5 80.8,22.2 85.9,21.7 90.9,19.6 96.0,20.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/TRY</td><td class="num">51.64 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.05%</span></td><td class="num"><span class="down">-0.46%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 5.1,25.0 10.1,24.2 15.2,23.4 20.2,20.6 25.3,20.7 30.3,19.6 35.4,18.3 40.4,20.1 45.5,15.0 50.5,14.5 55.6,15.7 60.6,13.5 65.7,12.9 70.7,8.7 75.8,11.2 80.8,7.2 85.9,6.4 90.9,2.7 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
