@@ -2,15 +2,15 @@
 title: "Japan"
 date: "2026-12-28"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Japan, refreshed every 15 minutes."
-data_as_of: "Dec 27, 8:23 PM ET"
-updated_iso: "2026-12-27T20:23:12.587379-05:00"
+data_as_of: "Dec 27, 8:53 PM ET"
+updated_iso: "2026-12-27T20:53:34.973572-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-27T20:23:12.587379-05:00">Dec 27, 8:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-27T20:53:34.973572-05:00">Dec 27, 8:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Nikkei 225 (index)</td><td class="num">60,078 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.28%</span></td><td class="num"><span class="down">-2.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.1 4.8,9.4 9.6,7.8 14.4,2.0 19.2,11.9 24.0,13.8 28.8,11.5 33.6,15.4 38.4,12.7 43.2,26.0 48.0,19.4 52.8,22.2 57.6,23.2 62.4,12.9 67.2,8.7 72.0,3.0 76.8,5.5 81.6,10.4 86.4,7.9 91.2,10.1 96.0,11.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Nikkei 225 (index)</td><td class="num">59,863 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.63%</span></td><td class="num"><span class="down">-2.57%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.1 4.8,9.4 9.6,7.8 14.4,2.0 19.2,11.9 24.0,13.8 28.8,11.5 33.6,15.4 38.4,12.7 43.2,26.0 48.0,19.4 52.8,22.2 57.6,23.2 62.4,12.9 67.2,8.7 72.0,3.0 76.8,5.5 81.6,10.4 86.4,7.9 91.2,10.1 96.0,12.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Japan (EWJ)</td><td class="num">$89.87 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+0.03%</span></td><td class="num"><span class="up">+1.70%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.1 4.8,11.8 9.6,8.8 14.4,5.4 19.2,4.3 24.0,2.0 28.8,5.9 33.6,10.2 38.4,9.8 43.2,8.1 48.0,18.6 52.8,18.2 57.6,21.2 62.4,26.0 67.2,24.5 72.0,14.2 76.8,13.3 81.6,10.5 86.4,10.4 91.2,9.1 96.0,9.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/JPY</td><td class="num">162.00 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.11%</span></td><td class="num"><span class="down">-0.31%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 5.1,25.5 10.1,15.3 15.2,16.6 20.2,13.2 25.3,15.0 30.3,18.8 35.4,15.1 40.4,11.8 45.5,7.4 50.5,8.8 55.6,5.5 60.6,5.3 65.7,2.0 70.7,8.0 75.8,6.2 80.8,6.2 85.9,7.0 90.9,5.1 96.0,3.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/JPY</td><td class="num">162.26 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.28%</span></td><td class="num"><span class="down">-0.48%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 5.1,25.6 10.1,15.8 15.2,17.0 20.2,13.8 25.3,15.5 30.3,19.2 35.4,15.6 40.4,12.4 45.5,8.3 50.5,9.6 55.6,6.5 60.6,6.2 65.7,3.1 70.7,8.8 75.8,7.1 80.8,7.1 85.9,7.8 90.9,6.0 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -19,6 +19,7 @@ updated_iso: "2026-12-27T20:23:12.587379-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-12-25 (Japan Ministry of Finance), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-27</span> <a href="/stories/2026-12-27-boj-summary-opinions-continue-raising-rates/">Bank of Japan opinions back further rate rises beyond 1.5 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-26</span> <a href="/stories/2026-12-26-chugai-enspryng-mogad-japan-first-approval/">Japan approves Enspryng as first treatment to prevent MOGAD relapse</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-26</span> <a href="/stories/2026-12-26-meiji-rynfobel-japan-approval/">Japan approves Meiji Seika antibiotic combination Rynfobel</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-japan-fy2027-tax-reform-key-points/">Japan publishes fiscal 2027 tax reform key points</a></p>
@@ -26,5 +27,4 @@ updated_iso: "2026-12-27T20:23:12.587379-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-japan-record-defense-budget-13-4-trillion-yen/">Japan&#x27;s cabinet approves record 13.4 trillion yen defense budget</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-boj-jgb-purchases-fall-2-1-trillion-january-march/">Bank of Japan cuts monthly bond purchases to 2.1 trillion yen</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-politics-also-notable/">Politics also notable: cybercrime treaty, Japan budgets, Dhaka jets</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-japan-30gw-power-infrastructure-ai-data-centers-2035/">Japan targets 30 gigawatts of power infrastructure for AI data centres</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
