@@ -1,13 +1,13 @@
 ---
 title: "United States strikes Cuban drone facility in Havana port"
 date: 2026-12-28T03:45:56-05:00
-last_updated: 2026-12-28T09:47:07-05:00
+last_updated: 2026-12-28T10:44:33-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["north-america", "latin-america"]
 status: "story"
-lede: "China and Russia condemned the United States strike on the Port of Havana as a violation of international law and pledged support for Cuba, joining Havana's account that one person was injured and that Cuba holds no offensive weapons against the United States."
-why_it_matters: "Condemnation from Beijing and Moscow, with an offer from Russia to help find a peaceful settlement, widens a single strike into a dispute at the United Nations, while airspace closures disrupt travel and Havana says it will seek to avoid escalation."
+lede: "Cuba's foreign minister declared diplomatic relations with the United States severed on Monday after the United States strike on a military facility in Havana, and Politico reported Havana would expel United States diplomats and stop accepting deportation flights."
+why_it_matters: "Severing relations removes the diplomatic channel restored a decade ago, ends deportation cooperation and leaves Americans in Cuba under an embassy shelter-in-place alert, on top of condemnation from China and Russia and airspace closures disrupting travel."
 featured: true
 evidence_grade: "B"
 sources:
@@ -47,15 +47,29 @@ sources:
     publisher: "Al Jazeera"
     url: "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
     published: "2026-12-28"
+  - title: "Cuba breaks off diplomatic ties with US: foreign minister"
+    publisher: "AFP, via Arab News"
+    url: "https://www.arabnews.com/world/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister-3018058"
+    published: "2026-12-28"
+  - title: "Cuba suspends diplomatic relations with the US"
+    publisher: "Politico"
+    url: "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
+    published: "2026-12-28"
+  - title: "US Embassy tells Americans in Cuba to shelter in place"
+    publisher: "The Hill"
+    url: "https://thehill.com/homenews/administration/6303702-us-embassy-issues-cuba-alert/"
+    published: "2026-12-28"
   - title: "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana"
     publisher: "Axios"
     url: "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes"
     published: "2026-12-28"
 tags: []
-data_as_of: "CNBC, Al Jazeera and Deutsche Welle reports of December 28, 2026, and AFP reports of December 27 and 28, 2026, via Arab News, all read in full via the estate browser. Update of December 28: Yonhap News Agency reports of December 28, 2026, in Korean, read in full via the estate browser; the injury figure and the denial of offensive weapons are President Diaz-Canel's account, and the aviation bans are reported by Yonhap citing AP and CNN. The target and weapons claims are President Trump's and United States officials' accounts, and Deutsche Welle said they could not immediately be independently verified. Second update of December 28: China's Ministry of Foreign Affairs statement of December 28, 2026, read in full, and the Axios report of December 28, 2026, read in full via the estate browser, for the Russian Foreign Ministry statement, President Macron's post and Ambassador Waltz's post. Third update of December 28: the Al Jazeera report of December 28, 2026, read in full via the estate browser, for the National Defense Council measures, the facility's ownership and the call for Cubans abroad to mobilise."
+data_as_of: "CNBC, Al Jazeera and Deutsche Welle reports of December 28, 2026, and AFP reports of December 27 and 28, 2026, via Arab News, all read in full via the estate browser. Update of December 28: Yonhap News Agency reports of December 28, 2026, in Korean, read in full via the estate browser; the injury figure and the denial of offensive weapons are President Diaz-Canel's account, and the aviation bans are reported by Yonhap citing AP and CNN. The target and weapons claims are President Trump's and United States officials' accounts, and Deutsche Welle said they could not immediately be independently verified. Second update of December 28: China's Ministry of Foreign Affairs statement of December 28, 2026, read in full, and the Axios report of December 28, 2026, read in full via the estate browser, for the Russian Foreign Ministry statement, President Macron's post and Ambassador Waltz's post. Third update of December 28: the Al Jazeera report of December 28, 2026, read in full via the estate browser, for the National Defense Council measures, the facility's ownership and the call for Cubans abroad to mobilise. Fourth update of December 28: the AFP report of December 28, 2026, via Arab News, the Politico report of December 28, 2026, and The Hill report of December 28, 2026, all read in full via the estate browser; AFP and Bloomberg describe the move as severing or breaking off ties, Politico describes it as suspending relations, and the expulsion of diplomats and the end of deportation flights are Politico's reporting."
 ---
 
-Latest: Al Jazeera reported that President Diaz-Canel said Cuba's National Defense Council is putting the necessary measures in place, that the facility struck belonged to the business arm of Cuba's armed forces, and that he urged Cubans abroad, particularly in the United States, to mobilise in defence of peace and the nation; Deputy Foreign Minister Anayansi Rodriguez Camejo called the strike an unjustified act of aggression and a flagrant violation of international law and the United Nations Charter.
+Latest: Foreign Minister Bruno Rodriguez, at a press conference in Havana on Monday, declared diplomatic relations with the United States severed, AFP reported via Arab News, saying the strike had injured one person. Politico reported the same announcement as a suspension of diplomatic relations, and said Cuba would expel United States diplomats and stop accepting deportation flights of Cuban nationals, halting all cooperation on deportations; Rodriguez also denied Cuba was developing weapons to attack the United States. The United States Embassy in Havana issued a security alert on Monday telling all American citizens in Cuba to shelter in place and remain out of visibility, and to avoid crowds and demonstrations and keep a low profile, The Hill reported.
+
+Al Jazeera reported that President Diaz-Canel said Cuba's National Defense Council is putting the necessary measures in place, that the facility struck belonged to the business arm of Cuba's armed forces, and that he urged Cubans abroad, particularly in the United States, to mobilise in defence of peace and the nation; Deputy Foreign Minister Anayansi Rodriguez Camejo called the strike an unjustified act of aggression and a flagrant violation of international law and the United Nations Charter.
 
 China and Russia condemned the strike on Monday. China's Foreign Ministry said the United States had again used force against a sovereign state, called the strike a serious violation of international law, Cuban sovereignty and the purposes and principles of the United Nations Charter, and urged Washington to stop its military operations, blockade and sanctions against Cuba; it said China would work with the international community to support Cuba in safeguarding its national sovereignty and security, and that no Chinese nationals were reported dead or injured. Russia's Foreign Ministry, in a statement reported by Axios, strongly condemned what it called a premeditated and entirely unprovoked unlawful use of force against a sovereign United Nations member state, and said Russia remains ready to help find peaceful solutions based on international law and non-interference. French President Emmanuel Macron, in a post on X reported by Axios, deplored the strikes and said military intervention never brings about the change that only peoples themselves can achieve. United States Ambassador to the United Nations Mike Waltz defended the strikes on X as fully consistent with what he called the Donroe Doctrine.
 
