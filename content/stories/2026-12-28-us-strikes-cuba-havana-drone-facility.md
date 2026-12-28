@@ -1,7 +1,7 @@
 ---
 title: "United States strikes Cuban drone facility in Havana port"
 date: 2026-12-28T03:45:56-05:00
-last_updated: 2026-12-28T11:40:58-05:00
+last_updated: 2026-12-28T14:42:30-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["north-america", "latin-america"]
@@ -67,9 +67,19 @@ sources:
     publisher: "European Commission"
     url: "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
     published: "2026-12-28"
+  - title: "US military attack on Cuba violates international law says UN chief"
+    publisher: "UN News"
+    url: "https://news.un.org/en/story/2026/12/1169081"
+    published: "2026-12-28"
+  - title: "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation"
+    publisher: "Reuters"
+    url: "https://wtbx.com/2026/12/28/un-chief-guterres-condemns-us-strikes-on-cuba-calls-for-de-escalation/"
+    published: "2026-12-28"
 tags: []
-data_as_of: "CNBC, Al Jazeera and Deutsche Welle reports of December 28, 2026, and AFP reports of December 27 and 28, 2026, via Arab News, all read in full via the estate browser. Update of December 28: Yonhap News Agency reports of December 28, 2026, in Korean, read in full via the estate browser; the injury figure and the denial of offensive weapons are President Diaz-Canel's account, and the aviation bans are reported by Yonhap citing AP and CNN. The target and weapons claims are President Trump's and United States officials' accounts, and Deutsche Welle said they could not immediately be independently verified. Second update of December 28: China's Ministry of Foreign Affairs statement of December 28, 2026, read in full, and the Axios report of December 28, 2026, read in full via the estate browser, for the Russian Foreign Ministry statement, President Macron's post and Ambassador Waltz's post. Third update of December 28: the Al Jazeera report of December 28, 2026, read in full via the estate browser, for the National Defense Council measures, the facility's ownership and the call for Cubans abroad to mobilise. Fourth update of December 28: the AFP report of December 28, 2026, via Arab News, the Politico report of December 28, 2026, and The Hill report of December 28, 2026, all read in full via the estate browser; AFP and Bloomberg describe the move as severing or breaking off ties, Politico describes it as suspending relations, and the expulsion of diplomats and the end of deportation flights are Politico's reporting. Fifth update of December 28: European Commission statement 26/2928 of December 28, 2026, read in full via the estate browser."
+data_as_of: "CNBC, Al Jazeera and Deutsche Welle reports of December 28, 2026, and AFP reports of December 27 and 28, 2026, via Arab News, all read in full via the estate browser. Update of December 28: Yonhap News Agency reports of December 28, 2026, in Korean, read in full via the estate browser; the injury figure and the denial of offensive weapons are President Diaz-Canel's account, and the aviation bans are reported by Yonhap citing AP and CNN. The target and weapons claims are President Trump's and United States officials' accounts, and Deutsche Welle said they could not immediately be independently verified. Second update of December 28: China's Ministry of Foreign Affairs statement of December 28, 2026, read in full, and the Axios report of December 28, 2026, read in full via the estate browser, for the Russian Foreign Ministry statement, President Macron's post and Ambassador Waltz's post. Third update of December 28: the Al Jazeera report of December 28, 2026, read in full via the estate browser, for the National Defense Council measures, the facility's ownership and the call for Cubans abroad to mobilise. Fourth update of December 28: the AFP report of December 28, 2026, via Arab News, the Politico report of December 28, 2026, and The Hill report of December 28, 2026, all read in full via the estate browser; AFP and Bloomberg describe the move as severing or breaking off ties, Politico describes it as suspending relations, and the expulsion of diplomats and the end of deportation flights are Politico's reporting. Fifth update of December 28: European Commission statement 26/2928 of December 28, 2026, read in full via the estate browser. Sixth update of December 28: UN News report of December 28, 2026, on Secretary-General Guterres's remarks, and the Reuters report of December 28, 2026, for President Trump's response at Mar-a-Lago."
 ---
+
+Latest: United Nations Secretary-General Antonio Guterres condemned the United States strikes on Cuba on Monday as a violation of international law, telling reporters at UN headquarters in New York that the United Nations Charter prohibits the threat or use of force against the territorial integrity or political independence of any state, and urging all parties to exercise maximum restraint and resolve their differences through dialogue. President Trump, asked about the allegation at Mar-a-Lago, said he was not aware of it and that human rights violations in Cuba, rather than the United States attack, represented a violation of international law, Reuters reported.
 
 Latest: European Commission President Ursula von der Leyen, in a statement issued in Brussels on Monday, said the Commission is actively monitoring the situation in Cuba after the United States military strikes, called for maximum restraint, rapid de-escalation and respect for international law, including the United Nations Charter, and urged all parties to avoid further military escalation and pursue diplomatic channels. The statement also noted the Cuban government's decades of repression and grave human rights violations, and said the Commission, through its member states, remains in contact with European citizens in Cuba, whose safety, and the protection of all civilians, remain its priority.
 
