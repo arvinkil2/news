@@ -2,13 +2,13 @@
 title: "Saudi Arabia"
 date: "2026-12-28"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 28, 12:23 PM ET"
-updated_iso: "2026-12-28T12:23:15.538793-05:00"
+data_as_of: "Dec 28, 12:53 PM ET"
+updated_iso: "2026-12-28T12:53:36.920887-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T12:23:15.538793-05:00">Dec 28, 12:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T12:53:36.920887-05:00">Dec 28, 12:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.4900 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.93%</span></td><td class="num"><span class="down">-1.89%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.5 5.1,4.6 10.1,2.7 15.2,2.0 20.2,3.1 25.3,4.3 30.3,4.7 35.4,6.4 40.4,8.8 45.5,8.4 50.5,13.5 55.6,25.1 60.6,26.0 65.7,21.4 70.7,19.2 75.8,20.9 80.8,20.3 85.9,22.8 90.9,22.7 96.0,25.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.4700 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.96%</span></td><td class="num"><span class="down">-1.92%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.5 5.1,4.6 10.1,2.7 15.2,2.0 20.2,3.1 25.3,4.3 30.3,4.7 35.4,6.4 40.4,8.8 45.5,8.3 50.5,13.4 55.6,25.0 60.6,25.9 65.7,21.3 70.7,19.1 75.8,20.8 80.8,20.2 85.9,22.7 90.9,22.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.7500 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-3.09%</span></td><td class="num"><span class="down">-1.08%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,21.8 5.1,21.8 10.1,21.8 15.2,22.4 20.2,22.9 25.3,26.0 30.3,24.7 35.4,23.6 40.4,23.4 45.5,23.5 50.5,21.7 55.6,21.6 60.6,21.9 65.7,21.1 70.7,9.4 75.8,24.2 80.8,22.8 85.9,22.8 90.9,23.0 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
