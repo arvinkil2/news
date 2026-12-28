@@ -1,7 +1,7 @@
 ---
 title: "Trump will let China chip curbs become law unsigned"
 date: 2026-12-27T14:44:22-05:00
-last_updated: 2026-12-27T17:44:45-05:00
+last_updated: 2026-12-27T23:43:52-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["north-america", "asia-pacific"]
@@ -24,13 +24,19 @@ sources:
     publisher: "Yonhap News Agency, in Korean"
     url: "https://www.yna.co.kr/view/AKR20261228007700071"
     published: "2026-12-28"
+  - title: "Asia stocks fall on U.S. bill targeting China's access to AI chips"
+    publisher: "Investing.com"
+    url: "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243"
+    published: "2026-12-27"
   - title: "White House warns chip export bill could trigger Chinese attack on Taiwan: Report"
     publisher: "The Hill"
     url: "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
     published: "2026-12-27"
 tags: []
-data_as_of: "Axios report of December 27, 2026, read in full via the estate browser in this run. Single-sourced: Axios attributes the message's contents to multiple unnamed people familiar with it, the sender is not named, and the White House comment in the article is from an unnamed official. Developing item. Updated December 27, 2026: Bloomberg report of December 27, 2026, read to the paywall via the estate browser (headline and opening paragraphs accessible), reporting Trump will let the legislation become law without signing it; Yonhap breaking headline of December 28, 2026 Korea time, in Korean, headline only with no article body, reporting the same no-signature position; The Hill report of December 27, 2026, read in full via the estate browser, reporting Trump had pledged not to veto the package."
+data_as_of: "Axios report of December 27, 2026, read in full via the estate browser in this run. Single-sourced: Axios attributes the message's contents to multiple unnamed people familiar with it, the sender is not named, and the White House comment in the article is from an unnamed official. Developing item. Updated December 27, 2026: Bloomberg report of December 27, 2026, read to the paywall via the estate browser (headline and opening paragraphs accessible), reporting Trump will let the legislation become law without signing it; Yonhap breaking headline of December 28, 2026 Korea time, in Korean, headline only with no article body, reporting the same no-signature position; The Hill report of December 27, 2026, read in full via the estate browser, reporting Trump had pledged not to veto the package. Updated December 27, 2026 (Toronto): Investing.com market report of December 27, 2026, read in full via the estate browser in this run, for the Monday Asia-session index and chip-stock moves; its live ticker strip showed slightly different, later values than its article text, and the article text figures are the ones used."
 ---
+
+**Latest (December 28, Asia session):** Asian shares fell on Monday as technology stocks led losses after Trump said he would let the chip legislation become law unsigned, Investing.com reported. South Korea's KOSPI fell more than 1 percent, with Samsung Electronics down 1.5 percent and SK Hynix down 2.2 percent; Hong Kong's Hang Seng slipped 1.2 percent and its technology sub-index fell nearly 3 percent, with SMIC down more than 5 percent; Japan's Nikkei 225 and TOPIX each edged down 0.2 percent, mainland Chinese indexes traded largely flat, and Nasdaq 100 futures were down 0.7 percent in Asian trading. Volumes were subdued in the holiday-shortened final week of the year, and Australian markets were closed for a public holiday.
 
 **Latest (December 27):** President Donald Trump signaled on Sunday that he will allow the chip export legislation to become law without signing it, Bloomberg reported, calling the bill hostile and insulting to China. Yonhap, in a breaking headline in Korean, reported the same position in Trump's words, that he will not sign the China semiconductor export-control law and that it will hit United States relations with China. The Hill reported that Trump had pledged not to veto the package and had said much of its enforcement would be left to him. Becoming law without a signature is neither a signing nor a veto, and no enactment date was given in the accessible Bloomberg text.
 
