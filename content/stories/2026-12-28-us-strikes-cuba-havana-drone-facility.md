@@ -1,13 +1,13 @@
 ---
 title: "United States strikes Cuban drone facility in Havana port"
 date: 2026-12-28T03:45:56-05:00
-last_updated: 2026-12-28T03:45:56-05:00
+last_updated: 2026-12-28T07:43:00-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["north-america", "latin-america"]
 status: "story"
-lede: "President Trump said United States forces carried out a precision strike on a military facility and naval shipyard in the Port of Havana that he said built and tested attack drones, and warned of a much more powerful attack if Cuba responds."
-why_it_matters: "A direct United States strike on Cuba is the first use of force after months of threats, oil pressure and a military buildup around the island, and it puts Havana, Washington and regional governments on a path where a Cuban response or a further American strike could follow quickly."
+lede: "Cuban President Miguel Diaz-Canel said the United States strike on the Port of Havana injured one person, that Cuba has never held offensive weapons to strike the United States, and that Cuba will seek to avoid escalation while its military stands ready to repel aggression; United States and European aviation authorities have closed Cuban airspace to passenger flights."
+why_it_matters: "Havana's first account gives the strike a limited reported toll and denies the drone threat Washington cited, while the airspace closures turn a single strike into a wider disruption and leave the next move with both governments."
 featured: true
 evidence_grade: "B"
 sources:
@@ -31,9 +31,21 @@ sources:
     publisher: "AFP, via Arab News"
     url: "https://www.arabnews.com/world/iran-condemns-us-military-aggression-against-cuba-3018008"
     published: "2026-12-27"
+  - title: "Cuban president: avoid escalation but repel aggression, United States claims are false"
+    publisher: "Yonhap News Agency, in Korean"
+    url: "https://www.yna.co.kr/view/AKR20261228165800087"
+    published: "2026-12-28"
+  - title: "United States and European aviation authorities ban passenger flights to Cuba"
+    publisher: "Yonhap News Agency, in Korean, citing AP and CNN"
+    url: "https://www.yna.co.kr/view/AKR20261228151051009"
+    published: "2026-12-28"
 tags: []
-data_as_of: "CNBC, Al Jazeera and Deutsche Welle reports of December 28, 2026, and AFP reports of December 27 and 28, 2026, via Arab News, all read in full via the estate browser in this run. The target and weapons claims are President Trump's and United States officials' accounts. Deutsche Welle said the claims could not immediately be independently verified, no report read gave a casualty figure, and Al Jazeera reported no immediate Cuban response to the announcement."
+data_as_of: "CNBC, Al Jazeera and Deutsche Welle reports of December 28, 2026, and AFP reports of December 27 and 28, 2026, via Arab News, all read in full via the estate browser. Update of December 28: Yonhap News Agency reports of December 28, 2026, in Korean, read in full via the estate browser; the injury figure and the denial of offensive weapons are President Diaz-Canel's account, and the aviation bans are reported by Yonhap citing AP and CNN. The target and weapons claims are President Trump's and United States officials' accounts, and Deutsche Welle said they could not immediately be independently verified."
 ---
+
+Latest: Cuban President Miguel Diaz-Canel, in a post on X reported by Yonhap, called the strike a limited one, said one person was injured and that Cuban firefighters had put out a small fire, and said the Cuban military is fully prepared to repel any aggression. He said the American pretext for the strike is false, that Cuba has never purchased or developed offensive weapons to strike the United States, and that Cuba will do everything possible to avoid military escalation; he also called on the United Nations to act to safeguard international peace and security. Cuba's Foreign Ministry condemned the strike as an act of aggression violating international law and the United Nations Charter.
+
+Yonhap, citing AP, also reported that the United States Federal Aviation Administration barred United States airlines from Cuban airspace until 3:00 p.m. Havana time on December 28, citing danger from ongoing military activity, and that the European Union Aviation Safety Agency barred flights in Cuban airspace until January 4, 2027, citing the presence and possible use of extensive weaponry and air-defence systems. CNN, as reported by Yonhap, said American Airlines cancelled all six of its direct Miami to Havana flights for the day.
 
 President Donald Trump said on Monday that United States forces had launched a precision strike against Cuba, destroying a military facility and naval shipyard in the Port of Havana where he said the Cuban government had been building, assembling and testing attack drones. In a Truth Social post he said the strike, carried out at his direction by the United States military and Southern Command, eliminated Cuba's offensive drone and missile program and all of its offensive weapons, and he called the operation completely successful. None of the reports read independently verified the extent of the damage, and none reported casualties.
 
