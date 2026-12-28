@@ -2,15 +2,15 @@
 title: "United States"
 date: "2026-12-28"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 28, 2:24 PM ET"
-updated_iso: "2026-12-28T14:24:12.129666-05:00"
+data_as_of: "Dec 28, 2:54 PM ET"
+updated_iso: "2026-12-28T14:54:30.724748-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T14:24:12.129666-05:00">Dec 28, 2:24 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T14:54:30.724748-05:00">Dec 28, 2:54 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>S&amp;P 500 (index)</td><td class="num">7,419 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.16%</span></td><td class="num"><span class="up">+1.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 5.1,3.2 10.1,3.3 15.2,3.1 20.2,8.0 25.3,11.3 30.3,9.8 35.4,9.7 40.4,19.2 45.5,18.3 50.5,21.9 55.6,26.0 60.6,22.4 65.7,12.5 70.7,7.8 75.8,5.7 80.8,7.0 85.9,4.3 90.9,2.0 96.0,2.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>Nasdaq Composite (index)</td><td class="num">25,080 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.43%</span></td><td class="num"><span class="up">+0.77%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.2 5.1,6.5 10.1,7.7 15.2,6.8 20.2,13.5 25.3,17.7 30.3,15.4 35.4,15.0 40.4,23.4 45.5,20.4 50.5,23.7 55.6,26.0 60.6,22.1 65.7,10.8 70.7,5.4 75.8,4.0 80.8,7.1 85.9,3.8 90.9,2.0 96.0,3.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>SPDR S&amp;P 500 (SPY)</td><td class="num">$738.75 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.20%</span></td><td class="num"><span class="up">+1.56%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.4 5.1,2.5 10.1,2.6 15.2,2.5 20.2,7.6 25.3,10.9 30.3,9.4 35.4,9.2 40.4,19.1 45.5,18.2 50.5,21.9 55.6,26.0 60.6,22.5 65.7,11.8 70.7,8.0 75.8,6.1 80.8,7.4 85.9,4.7 90.9,2.0 96.0,2.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>S&amp;P 500 (index)</td><td class="num">7,417 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.19%</span></td><td class="num"><span class="up">+1.58%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 5.1,3.2 10.1,3.3 15.2,3.1 20.2,8.0 25.3,11.3 30.3,9.8 35.4,9.7 40.4,19.2 45.5,18.3 50.5,21.9 55.6,26.0 60.6,22.4 65.7,12.5 70.7,7.8 75.8,5.7 80.8,7.0 85.9,4.3 90.9,2.0 96.0,2.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Nasdaq Composite (index)</td><td class="num">25,065 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.48%</span></td><td class="num"><span class="up">+0.71%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.2 5.1,6.5 10.1,7.7 15.2,6.8 20.2,13.5 25.3,17.7 30.3,15.4 35.4,15.0 40.4,23.4 45.5,20.4 50.5,23.7 55.6,26.0 60.6,22.1 65.7,10.8 70.7,5.4 75.8,4.0 80.8,7.1 85.9,3.8 90.9,2.0 96.0,3.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>SPDR S&amp;P 500 (SPY)</td><td class="num">$738.52 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.23%</span></td><td class="num"><span class="up">+1.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.4 5.1,2.5 10.1,2.6 15.2,2.5 20.2,7.6 25.3,10.9 30.3,9.4 35.4,9.2 40.4,19.1 45.5,18.2 50.5,21.9 55.6,26.0 60.6,22.5 65.7,11.8 70.7,8.0 75.8,6.1 80.8,7.4 85.9,4.7 90.9,2.0 96.0,2.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -20,7 +20,6 @@ updated_iso: "2026-12-28T14:24:12.129666-05:00"
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
-<p class="gm-story"><span class="gm-story-date">2026-12-28</span> <a href="/stories/2026-12-28-us-strikes-cuba-havana-drone-facility/">United States strikes Cuban drone facility in Havana port</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-28</span> <a href="/stories/2026-12-28-anglo-american-chile-copper-mine-shut/">Anglo American keeps Chile copper mine shut pending fixes</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-27</span> <a href="/stories/2026-12-27-china-completes-us-trade-barrier-probes/">China completes US trade barrier probes, withholds findings</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-26</span> <a href="/stories/2026-12-26-diesel-falls-below-five-dollars/">United States diesel average falls below five dollars a gallon</a></p>
@@ -28,4 +27,5 @@ updated_iso: "2026-12-28T14:24:12.129666-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-26</span> <a href="/stories/2026-12-26-us-warship-spotted-off-cuba-christmas-eve/">US Navy warship spotted off Cuba on Christmas Eve</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-un-rights-chief-us-somali-refugee-order/">UN rights chief condemns US order expelling Somali refugees</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-us-lng-45-billion-europe-zeebrugge/">United States eyes 45 billion dollars of LNG sales to Europe</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-uae-investors-exit-world-liberty-stakes/">UAE investors donate 49 percent World Liberty stake to US charity trust</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
