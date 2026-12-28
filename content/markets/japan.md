@@ -2,15 +2,15 @@
 title: "Japan"
 date: "2026-12-28"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Japan, refreshed every 15 minutes."
-data_as_of: "Dec 28, 6:54 AM ET"
-updated_iso: "2026-12-28T06:54:11.264609-05:00"
+data_as_of: "Dec 28, 7:02 AM ET"
+updated_iso: "2026-12-28T07:02:00.479880-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T06:54:11.264609-05:00">Dec 28, 6:54 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T07:02:00.479880-05:00">Dec 28, 7:02 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Nikkei 225 (index)</td><td class="num">59,947 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.49%</span></td><td class="num"><span class="down">-2.43%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.1 4.8,9.4 9.6,7.8 14.4,2.0 19.2,11.9 24.0,13.8 28.8,11.5 33.6,15.4 38.4,12.7 43.2,26.0 48.0,19.4 52.8,22.2 57.6,23.2 62.4,12.9 67.2,8.7 72.0,3.0 76.8,5.5 81.6,10.4 86.4,7.9 91.2,10.1 96.0,11.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Japan (EWJ)</td><td class="num">$89.87 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+0.03%</span></td><td class="num"><span class="up">+1.70%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.1 4.8,11.8 9.6,8.8 14.4,5.4 19.2,4.3 24.0,2.0 28.8,5.9 33.6,10.2 38.4,9.8 43.2,8.1 48.0,18.6 52.8,18.2 57.6,21.2 62.4,26.0 67.2,24.5 72.0,14.2 76.8,13.3 81.6,10.5 86.4,10.4 91.2,9.1 96.0,9.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/JPY</td><td class="num">162.67 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.53%</span></td><td class="num"><span class="down">-0.73%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 5.1,25.6 10.1,17.1 15.2,18.1 20.2,15.4 25.3,16.9 30.3,20.0 35.4,16.9 40.4,14.2 45.5,10.6 50.5,11.7 55.6,9.0 60.6,8.8 65.7,6.1 70.7,11.1 75.8,9.6 80.8,9.5 85.9,10.2 90.9,8.6 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/JPY</td><td class="num">162.69 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.54%</span></td><td class="num"><span class="down">-0.74%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 5.1,25.6 10.1,17.2 15.2,18.2 20.2,15.5 25.3,17.0 30.3,20.1 35.4,17.0 40.4,14.2 45.5,10.7 50.5,11.8 55.6,9.1 60.6,8.9 65.7,6.2 70.7,11.2 75.8,9.7 80.8,9.7 85.9,10.3 90.9,8.8 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -19,6 +19,7 @@ updated_iso: "2026-12-28T06:54:11.264609-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-12-25 (Japan Ministry of Finance), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-28</span> <a href="/stories/2026-12-28-boj-summary-opinions-december-meeting/">Bank of Japan publishes summary of December meeting opinions</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-27</span> <a href="/stories/2026-12-27-boj-summary-opinions-continue-raising-rates/">Bank of Japan opinions back further rate rises beyond 1.5 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-27</span> <a href="/stories/2026-12-28-japan-education-minister-seki-resigns/">Japan education minister Seki resigns over fundraising parties</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-26</span> <a href="/stories/2026-12-26-chugai-enspryng-mogad-japan-first-approval/">Japan approves Enspryng as first treatment to prevent MOGAD relapse</a></p>
@@ -26,5 +27,4 @@ updated_iso: "2026-12-28T06:54:11.264609-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-japan-fy2027-tax-reform-key-points/">Japan publishes fiscal 2027 tax reform key points</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-japan-growth-strategy-160-trillion-plan/">Japan&#x27;s cabinet approves 160 trillion yen growth investment plan</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-japan-record-defense-budget-13-4-trillion-yen/">Japan&#x27;s cabinet approves record 13.4 trillion yen defense budget</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-boj-jgb-purchases-fall-2-1-trillion-january-march/">Bank of Japan cuts monthly bond purchases to 2.1 trillion yen</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
