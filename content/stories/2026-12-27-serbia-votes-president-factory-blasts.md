@@ -1,7 +1,7 @@
 ---
 title: "Serbia votes for president in shadow of factory blasts"
 date: 2026-12-27T06:42:35-05:00
-last_updated: 2026-12-27T18:45:08-05:00
+last_updated: 2026-12-27T19:48:26-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["europe"]
@@ -12,6 +12,10 @@ why_it_matters: "A Saicic win adds the presidency to the Student List's October 
 featured: true
 evidence_grade: "B"
 sources:
+  - title: "Saicic preliminarily receives more than 80 percent in Serbia's presidential election"
+    publisher: "TASS, in Russian, citing the Republic Electoral Commission of Serbia"
+    url: "https://tass.ru/mezhdunarodnaya-panorama/28458095"
+    published: "2026-12-28"
   - title: "Serbia: Student List's Radomir Saicic set to win presidential election"
     publisher: "Deutsche Welle"
     url: "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723"
@@ -33,8 +37,10 @@ sources:
     url: "https://civitastimes.com/en/world-politics/2026/12/serbia-turnout-far-below-october-level-in-presidential-vote-dec2026/"
     published: "2026-12-27"
 tags: []
-data_as_of: "Deutsche Welle report updated after polls closed on December 27, 2026, read in full via the estate browser in this run (with AFP and Reuters reporting and Crta preliminary data); earlier Deutsche Welle and Al Jazeera reports read in full in an earlier run, and turnout updates from Republic Electoral Commission briefings as reported in this run. Crta's 83.7 percent is a preliminary count, not an official final result. Updated December 27, 2026: Anadolu Agency report, in Turkish, read in full via the estate browser in this run, reporting Aleksandar Vucic's post-close press remarks. Developing item."
+data_as_of: "Deutsche Welle report updated after polls closed on December 27, 2026, read in full via the estate browser in this run (with AFP and Reuters reporting and Crta preliminary data); earlier Deutsche Welle and Al Jazeera reports read in full in an earlier run, and turnout updates from Republic Electoral Commission briefings as reported in this run. Crta's 83.7 percent is a preliminary count, not an official final result. Updated December 27, 2026: Anadolu Agency report, in Turkish, read in full via the estate browser in this run, reporting Aleksandar Vucic's post-close press remarks. Developing item. Updated December 27, 2026 (later): TASS report in Russian, read in full via the estate browser in this run, citing Republic Electoral Commission partial-count figures (2,456 of 8,307 stations processed); TASS is a Russian state-affiliated outlet and the figures are the commission's as it reported them, not a final result."
 ---
+
+**Latest (December 27, official count under way):** Serbia's Republic Electoral Commission had Saicic at 81.81 percent of the vote after ballots from 2,456 of 8,307 polling stations, 29.57 percent, had been processed, TASS reported in Russian, citing the commission. Ivica Dacic stood at 10.24 percent and Bogoljub Karic at 4.87 percent in that partial official count, which is consistent with Crta's preliminary 83.7 percent reported below and is not a final result.
 
 **Latest (December 27, evening):** Former president Aleksandar Vucic, whose SNS boycotted the election, congratulated Saicic and announced that SNS would begin holding demonstrations in less than 40 days, thanking citizens who heeded the boycott calls, Anadolu Agency reported. Vucic said he had expected turnout below 40 percent but had not imagined it could fall below 35 percent, and claimed Saicic received 480,000 to 500,000 fewer votes than the Student List won in October's general election. Ivica Dacic conceded defeat, saying his SPS-led coalition won around 10 percent, and Bogoljub Karic also congratulated the new president. No date, place or stated purpose for the SNS demonstrations was given.
 
