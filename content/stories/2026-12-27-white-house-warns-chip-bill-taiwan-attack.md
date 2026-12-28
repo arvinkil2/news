@@ -1,14 +1,14 @@
 ---
 title: "Trump will let China chip curbs become law unsigned"
 date: 2026-12-27T14:44:22-05:00
-last_updated: 2026-12-27T23:43:52-05:00
+last_updated: 2026-12-28T01:43:45-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["north-america", "asia-pacific"]
 status: "developing"
 developing: true
-lede: "President Trump signaled on Sunday that he will allow legislation restricting China's access to artificial intelligence chips to become law without signing it, calling the bill hostile and insulting to China, Bloomberg reported."
-why_it_matters: "The unsigned enactment would leave the unanimously passed export controls in force while the president distances himself from them, hours after the White House warned the bill made a Chinese attack on Taiwan inevitable."
+lede: "Taiwan's foreign ministry rejected President Trump's description of Taiwan as part of China in a Truth Social post on Sunday and called his reported warning that chip export controls make a Chinese invasion inevitable false and unhelpful."
+why_it_matters: "A sitting United States president calling Taiwan part of China, and Taipei publicly rebuking him for it, cuts against the unofficial partnership Washington and Taipei both describe as the main deterrent to a Chinese attack, even as the chip controls he opposed become law without his signature."
 featured: false
 evidence_grade: "B"
 sources:
@@ -32,9 +32,19 @@ sources:
     publisher: "The Hill"
     url: "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
     published: "2026-12-27"
+  - title: "Trump calls Taiwan part of China in social media post"
+    publisher: "Reuters, via Investing.com"
+    url: "https://www.investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249"
+    published: "2026-12-27"
+  - title: "Taiwan rejects Trump's reported remarks on Chinese invasion"
+    publisher: "AFP, via Arab News"
+    url: "https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000"
+    published: "2026-12-27"
 tags: []
-data_as_of: "Axios report of December 27, 2026, read in full via the estate browser in this run. Single-sourced: Axios attributes the message's contents to multiple unnamed people familiar with it, the sender is not named, and the White House comment in the article is from an unnamed official. Developing item. Updated December 27, 2026: Bloomberg report of December 27, 2026, read to the paywall via the estate browser (headline and opening paragraphs accessible), reporting Trump will let the legislation become law without signing it; Yonhap breaking headline of December 28, 2026 Korea time, in Korean, headline only with no article body, reporting the same no-signature position; The Hill report of December 27, 2026, read in full via the estate browser, reporting Trump had pledged not to veto the package. Updated December 27, 2026 (Toronto): Investing.com market report of December 27, 2026, read in full via the estate browser in this run, for the Monday Asia-session index and chip-stock moves; its live ticker strip showed slightly different, later values than its article text, and the article text figures are the ones used."
+data_as_of: "Axios report of December 27, 2026, read in full via the estate browser in this run. Single-sourced: Axios attributes the message's contents to multiple unnamed people familiar with it, the sender is not named, and the White House comment in the article is from an unnamed official. Developing item. Updated December 27, 2026: Bloomberg report of December 27, 2026, read to the paywall via the estate browser (headline and opening paragraphs accessible), reporting Trump will let the legislation become law without signing it; Yonhap breaking headline of December 28, 2026 Korea time, in Korean, headline only with no article body, reporting the same no-signature position; The Hill report of December 27, 2026, read in full via the estate browser, reporting Trump had pledged not to veto the package. Updated December 27, 2026 (Toronto): Investing.com market report of December 27, 2026, read in full via the estate browser in this run, for the Monday Asia-session index and chip-stock moves; its live ticker strip showed slightly different, later values than its article text, and the article text figures are the ones used. Updated December 28, 2026 (Toronto): Reuters report of December 27, 2026, read in full via the estate browser in this run (Investing.com version), reporting Trump's Truth Social post and Taiwan's foreign ministry response; AFP report of December 27, 2026, via Arab News, read in full via the estate browser in this run, reporting the same ministry response."
 ---
+
+**Latest (December 28):** President Donald Trump referred to Taiwan as part of China in a Truth Social post on Sunday, writing that almost all chips are made in China (Taiwan), Reuters reported. The post criticised the chip export bill, said he would not sign it, and said it would do serious damage to relations with China; under the rule Reuters cited, the bill becomes law after 10 days even without his signature. Taiwan's foreign ministry responded that Taiwan and China are not subordinate to one another, that Taiwan is Taiwan, and that made in Taiwan means made in Taiwan. The ministry called the reported remarks false and unhelpful to Taiwan and the United States jointly securing leadership in the artificial intelligence democratic supply chain, described the partnership with Washington as symbiotic and as the most vital deterrent against China's threat to regional peace, and said Taiwan has the ability and willingness to maintain it. The White House, the State Department and China's foreign ministry did not immediately respond to requests for comment, Reuters said.
 
 **Latest (December 28, Asia session):** Asian shares fell on Monday as technology stocks led losses after Trump said he would let the chip legislation become law unsigned, Investing.com reported. South Korea's KOSPI fell more than 1 percent, with Samsung Electronics down 1.5 percent and SK Hynix down 2.2 percent; Hong Kong's Hang Seng slipped 1.2 percent and its technology sub-index fell nearly 3 percent, with SMIC down more than 5 percent; Japan's Nikkei 225 and TOPIX each edged down 0.2 percent, mainland Chinese indexes traded largely flat, and Nasdaq 100 futures were down 0.7 percent in Asian trading. Volumes were subdued in the holiday-shortened final week of the year, and Australian markets were closed for a public holiday.
 
