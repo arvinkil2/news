@@ -2,15 +2,15 @@
 title: "United Kingdom"
 date: "2026-12-28"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Kingdom, refreshed every 15 minutes."
-data_as_of: "Dec 28, 3:25 PM ET"
-updated_iso: "2026-12-28T15:25:06.578034-05:00"
+data_as_of: "Dec 28, 3:54 PM ET"
+updated_iso: "2026-12-28T15:54:26.588856-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T15:25:06.578034-05:00">Dec 28, 3:25 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T15:54:26.588856-05:00">Dec 28, 3:54 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE 100 (index)</td><td class="num">10,938 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+0.28%</span></td><td class="num"><span class="up">+3.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.2 4.4,26.0 8.7,18.1 13.1,14.2 17.5,14.3 21.8,10.4 26.2,4.4 30.5,4.3 34.9,2.1 39.3,2.1 43.6,3.2 48.0,2.0 52.4,6.4 56.7,10.2 61.1,11.6 65.5,18.3 69.8,23.0 74.2,18.6 78.5,14.8 82.9,11.8 87.3,9.7 91.6,5.1 96.0,3.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$46.5300 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.01%</span></td><td class="num"><span class="up">+3.62%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.8 5.1,10.1 10.1,5.5 15.2,6.1 20.2,4.5 25.3,3.8 30.3,3.4 35.4,2.0 40.4,10.6 45.5,12.9 50.5,15.3 55.6,23.0 60.6,26.0 65.7,22.6 70.7,21.8 75.8,19.2 80.8,17.0 85.9,14.2 90.9,11.5 96.0,11.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>GBP/USD</td><td class="num">1.2775 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="up">+0.19%</span></td><td class="num"><span class="down">-0.14%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,5.8 10.1,7.6 15.2,7.5 20.2,11.0 25.3,9.7 30.3,8.8 35.4,7.5 40.4,5.2 45.5,15.0 50.5,14.4 55.6,19.1 60.6,19.7 65.7,25.3 70.7,23.1 75.8,23.7 80.8,24.1 85.9,22.7 90.9,26.0 96.0,24.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$46.4400 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.18%</span></td><td class="num"><span class="up">+3.44%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.8 5.1,10.1 10.1,5.5 15.2,6.1 20.2,4.5 25.3,3.8 30.3,3.4 35.4,2.0 40.4,10.6 45.5,12.9 50.5,15.3 55.6,23.0 60.6,26.0 65.7,22.6 70.7,21.8 75.8,19.2 80.8,17.0 85.9,14.2 90.9,11.5 96.0,12.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>GBP/USD</td><td class="num">1.2771 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="up">+0.16%</span></td><td class="num"><span class="down">-0.17%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 5.1,5.8 10.1,7.6 15.2,7.5 20.2,11.0 25.3,9.7 30.3,8.8 35.4,7.5 40.4,5.2 45.5,15.0 50.5,14.4 55.6,19.1 60.6,19.7 65.7,25.3 70.7,23.1 75.8,23.7 80.8,24.1 85.9,22.7 90.9,26.0 96.0,24.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -20,11 +20,11 @@ updated_iso: "2026-12-28T15:25:06.578034-05:00"
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-28</span> <a href="/stories/2026-12-28-russia-strikes-ukraine-ceasefire-ends/">Russia strikes Ukraine minutes after Christmas ceasefire ends</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-28</span> <a href="/stories/2026-12-28-russian-attacks-kill-eight-ukraine-monday/">Russian attacks kill eight in Ukraine on Monday</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-27</span> <a href="/stories/2026-12-27-russian-attacks-kill-10-ukraine-drones/">Russian attacks kill 10 in Ukraine as drones cross borders</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-mining-also-notable/">Mining also notable: Allied Gold launches buyback, Kurmuk ramps up</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-24</span> <a href="/stories/2026-12-24-belgium-transfers-ten-f16-jets-ukraine/">Belgium transfers ten F-16 jets to Ukraine</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-23</span> <a href="/stories/2026-12-23-imf-ukraine-debt-unsustainable-financing-gap/">IMF calls Ukraine debt unsustainable despite new funding</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-23</span> <a href="/stories/2026-12-23-hmrc-ico-reprimand-8-5-million-records/">UK regulator reprimands HMRC over 8.5 million records</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-23</span> <a href="/stories/2026-12-23-spacex-slowed-starlink-ukraine-drone-use/">SpaceX says it slowed Starlink in Ukraine over drone use</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-22</span> <a href="/stories/2026-12-22-uk-borrowing-november-student-loan-recording/">UK borrowing falls in November on student loan recording</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
