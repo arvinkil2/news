@@ -1,16 +1,20 @@
 ---
 title: "Hasina party says she returns December 28 amid unrest"
 date: 2026-12-25T09:43:20-05:00
-last_updated: 2026-12-27T19:48:26-05:00
-lede: "A police officer was shot dead in Jessore and another seriously injured in Chittagong on Sunday as supporters of ousted prime minister Sheikh Hasina clashed with police a day before her party says she will cross from India at Benapole on December 28."
+last_updated: 2026-12-28T02:42:48-05:00
+lede: "Ousted prime minister Sheikh Hasina reached the Petrapole and Benapole border on Monday but failed to cross into Bangladesh, Deutsche Welle reported, after she was escorted to the immigration centre on the Indian side."
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-why_it_matters: "Hasina was sentenced to death in absentia and the government of Prime Minister Tarique Rahman is demanding her extradition from India, so her announced return sets up a direct confrontation days before she is due to cross the border."
+why_it_matters: "Hasina was sentenced to death in absentia and Dhaka says she faces arrest if she enters, so the failed crossing leaves her in India while her party's ban, her extradition demand and the unrest around her return all remain unresolved."
 featured: false
 evidence_grade: "B"
 sources:
+  - title: "Ousted PM Sheikh Hasina fails to cross into Bangladesh"
+    publisher: "Deutsche Welle, with Reuters"
+    url: "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475"
+    published: "2026-12-28"
   - title: "Deadly riots rock Bangladesh ahead of Sheikh Hasina's anticipated return"
     publisher: "Al Jazeera, reporting AFP and Reuters"
     url: "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
@@ -32,9 +36,11 @@ sources:
     url: "https://www.arabnews.com/world/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile-3017827"
     published: "2026-12-26"
 tags: []
-data_as_of: "Deutsche Welle reporting from Gopalganj, December 25, 2026, read in full via the estate browser after the text reader was blocked, corroborated by Al Jazeera and Arab News reporting of December 25. The December 28 return date is the Awami League's statement, not a confirmed arrival. December 26 update: AFP reporting published by Arab News, read in full via the estate browser, on the Faridpur rally and the Benapole security preparations; the crowd estimate is the police's, and no casualty toll for Saturday's clashes had been reported. Developing item. December 27 update: Al Jazeera report of December 27, 2026, reporting AFP and Reuters, read in full via the estate browser in this run; casualty and arrest figures are police and rights-group figures as reported there, and the army call-in in a Bloomberg headline was not verified in that report."
+data_as_of: "Deutsche Welle reporting from Gopalganj, December 25, 2026, read in full via the estate browser after the text reader was blocked, corroborated by Al Jazeera and Arab News reporting of December 25. The December 28 return date is the Awami League's statement, not a confirmed arrival. December 26 update: AFP reporting published by Arab News, read in full via the estate browser, on the Faridpur rally and the Benapole security preparations; the crowd estimate is the police's, and no casualty toll for Saturday's clashes had been reported. Developing item. December 27 update: Al Jazeera report of December 27, 2026, reporting AFP and Reuters, read in full via the estate browser in this run; casualty and arrest figures are police and rights-group figures as reported there, and the army call-in in a Bloomberg headline was not verified in that report. December 28 update: Deutsche Welle report of December 28, 2026, with Reuters, read in full via the estate browser after the text reader was blocked; Hasina is reported still on the Indian side, and no Monday casualty or arrest figures were reported in it."
 update_bump: true
 ---
+
+**Latest (December 28):** Sheikh Hasina arrived at the Petrapole and Benapole crossing in West Bengal on Monday for her planned return, her first public appearance in more than two years, but did not cross into Bangladesh. Deutsche Welle, reporting with Reuters, said she spoke to reporters after stepping out of a car and was escorted by authorities to the immigration centre, and that she urged Dhaka to lift the ban on the Awami League, release political prisoners and withdraw cases against party members. In Dhaka, chief prosecutor Aminul Islam said Bangladesh would pay no attention to what she says from India and that her death sentence would be carried out if she enters, while Prime Minister Tarique Rahman called a meeting of all political parties ahead of the attempted return. The report gave no new violence, casualty or arrest figures for Monday.
 
 **Latest (December 27):** A police officer was shot dead in Jessore district, on the Indian border, and another officer was seriously injured when a police vehicle was attacked in Chittagong on Sunday, police headquarters officials told AFP, in riots by supporters of Hasina's banned Awami League a day before her announced return through the Benapole crossing. Police also accused supporters of vandalising vehicles and arson in Mymensingh, Sunamganj and Noakhali districts. Bangladesh's chief prosecutor Aminul Islam, in Jessore on Sunday, warned Hasina faces immediate arrest on arrival under the crimes against humanity law, while West Bengal's chief minister promised her full security up to the border. Police and rights groups put the toll since mid-November, when Hasina announced her intention to return, at at least 26 people killed and thousands of Awami League supporters arrested. A Bloomberg headline reported the army had been called in; that deployment was not in the Al Jazeera report read in full and is not stated here as verified.
 
