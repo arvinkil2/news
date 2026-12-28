@@ -1,17 +1,25 @@
 ---
 title: "Serbia votes for president in shadow of factory blasts"
 date: 2026-12-27T06:42:35-05:00
-last_updated: 2026-12-27T19:48:26-05:00
+last_updated: 2026-12-28T04:41:43-05:00
 update_bump: true
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Student List candidate Radomir Saicic is set to win Serbia's presidential election, with pollster Crta's preliminary count putting him at 83.7 percent as polls closed on Sunday."
-why_it_matters: "A Saicic win adds the presidency to the Student List's October parliamentary victory while it still has to form a government by February 15, and leaves Aleksandar Vucic's SNS, in power for 14 years, holding neither office."
+lede: "Serbia's electoral commission put Radomir Saicic at 84.75 percent with results processed from 98.64 percent of polling stations, confirming the Student List candidate's first-round presidential win on turnout of about 33 percent."
+why_it_matters: "The near-complete official count settles the presidency for the Student List alongside its October parliamentary victory, while the government it must form by February 15 is still outstanding and Aleksandar Vucic's SNS, in power for 14 years, holds neither office."
 featured: true
 evidence_grade: "B"
 sources:
+  - title: "Student-backed candidate wins Serbia's presidential vote - prelim results"
+    publisher: "SeeNews, reporting the Republic Electoral Commission of Serbia"
+    url: "https://seenews.com/news/student-backed-candidate-wins-serbias-presidential-vote-prelim-results-1307432"
+    published: "2026-12-28"
+  - title: "Saicic leads in Serbia's presidential election after 98.64 percent of protocols processed"
+    publisher: "TASS, in Russian, citing the Republic Electoral Commission of Serbia"
+    url: "https://tass.ru/mezhdunarodnaya-panorama/28459111"
+    published: "2026-12-28"
   - title: "Saicic preliminarily receives more than 80 percent in Serbia's presidential election"
     publisher: "TASS, in Russian, citing the Republic Electoral Commission of Serbia"
     url: "https://tass.ru/mezhdunarodnaya-panorama/28458095"
@@ -37,8 +45,10 @@ sources:
     url: "https://civitastimes.com/en/world-politics/2026/12/serbia-turnout-far-below-october-level-in-presidential-vote-dec2026/"
     published: "2026-12-27"
 tags: []
-data_as_of: "Deutsche Welle report updated after polls closed on December 27, 2026, read in full via the estate browser in this run (with AFP and Reuters reporting and Crta preliminary data); earlier Deutsche Welle and Al Jazeera reports read in full in an earlier run, and turnout updates from Republic Electoral Commission briefings as reported in this run. Crta's 83.7 percent is a preliminary count, not an official final result. Updated December 27, 2026: Anadolu Agency report, in Turkish, read in full via the estate browser in this run, reporting Aleksandar Vucic's post-close press remarks. Developing item. Updated December 27, 2026 (later): TASS report in Russian, read in full via the estate browser in this run, citing Republic Electoral Commission partial-count figures (2,456 of 8,307 stations processed); TASS is a Russian state-affiliated outlet and the figures are the commission's as it reported them, not a final result."
+data_as_of: "Deutsche Welle report updated after polls closed on December 27, 2026, read in full via the estate browser in this run (with AFP and Reuters reporting and Crta preliminary data); earlier Deutsche Welle and Al Jazeera reports read in full in an earlier run, and turnout updates from Republic Electoral Commission briefings as reported in this run. Crta's 83.7 percent is a preliminary count, not an official final result. Updated December 27, 2026: Anadolu Agency report, in Turkish, read in full via the estate browser in this run, reporting Aleksandar Vucic's post-close press remarks. Developing item. Updated December 27, 2026 (later): TASS report in Russian, read in full via the estate browser in this run, citing Republic Electoral Commission partial-count figures (2,456 of 8,307 stations processed); TASS is a Russian state-affiliated outlet and the figures are the commission's as it reported them, not a final result. Updated December 28, 2026: SeeNews report of December 28, 2026, read in full, reporting the electoral commission's preliminary results from 98.64 percent of polling stations; the TASS item of the same date carrying the same commission figures could not be opened directly and the SeeNews account was used as the second route. The commission's consolidated final report is still to come."
 ---
+
+**Latest (December 28, near-complete official count):** Serbia's electoral commission put Radomir Saicic at 84.75 percent of votes cast, with results processed from 98.64 percent of the total 8,307 polling stations, SeeNews reported on Monday, citing the commission's data release. Caretaker interior minister Ivica Dacic stood at 8.51 percent and businessman Bogoljub Karic at 4.19 percent. Around 2.1 million of the 6.45 million eligible citizens voted, bringing turnout to about 33 percent. The figures are preliminary: the commission will publish a consolidated report on results from all polling stations within 96 hours of receiving the summary reports from local election commissions. Saicic, speaking late on Sunday, said the handling of the Baric factory blasts would be an opportunity to demonstrate the effectiveness of the new state apparatus in establishing accountability.
 
 **Latest (December 27, official count under way):** Serbia's Republic Electoral Commission had Saicic at 81.81 percent of the vote after ballots from 2,456 of 8,307 polling stations, 29.57 percent, had been processed, TASS reported in Russian, citing the commission. Ivica Dacic stood at 10.24 percent and Bogoljub Karic at 4.87 percent in that partial official count, which is consistent with Crta's preliminary 83.7 percent reported below and is not a final result.
 
