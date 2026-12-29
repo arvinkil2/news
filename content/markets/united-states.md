@@ -2,11 +2,11 @@
 title: "United States"
 date: "2026-12-29"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 29, 6:53 AM ET"
-updated_iso: "2026-12-29T06:53:16.736715-05:00"
+data_as_of: "Dec 29, 7:06 AM ET"
+updated_iso: "2026-12-29T07:06:03.279742-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T06:53:16.736715-05:00">Dec 29, 6:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T07:06:03.279742-05:00">Dec 29, 7:06 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,419 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.16%</span></td><td class="num"><span class="up">+1.61%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 5.1,3.2 10.1,3.3 15.2,3.1 20.2,8.0 25.3,11.3 30.3,9.8 35.4,9.7 40.4,19.2 45.5,18.3 50.5,21.9 55.6,26.0 60.6,22.4 65.7,12.5 70.7,7.8 75.8,5.7 80.8,7.0 85.9,4.3 90.9,2.0 96.0,2.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">25,091 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.38%</span></td><td class="num"><span class="up">+0.81%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.2 5.1,6.5 10.1,7.7 15.2,6.8 20.2,13.5 25.3,17.7 30.3,15.4 35.4,15.0 40.4,23.4 45.5,20.4 50.5,23.7 55.6,26.0 60.6,22.1 65.7,10.8 70.7,5.4 75.8,4.0 80.8,7.1 85.9,3.8 90.9,2.0 96.0,3.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -21,11 +21,11 @@ updated_iso: "2026-12-29T06:53:16.736715-05:00"
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-29</span> <a href="/stories/2026-12-29-endowus-client-data-breach-nightfall/">Endowus says client data stolen in vendor breach</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-29</span> <a href="/stories/2026-12-29-us-natural-gas-plunges-warm-weather-roll/">US natural gas plunges on warm forecasts, roll effects flagged</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-29</span> <a href="/stories/2026-12-29-virtus-475-million-congo-cobalt-plants/">Virtus lines up $475 million for Congo copper cobalt plants</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-29</span> <a href="/stories/2026-12-29-sherritt-shares-nearly-double-cuba-strikes/">Sherritt shares nearly double after US strikes on Cuba</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-29</span> <a href="/stories/2026-12-29-airbus-moves-100-sap-systems-into-cloud/">Airbus moves 100 SAP systems into the cloud</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-28</span> <a href="/stories/2026-12-28-anglo-american-chile-copper-mine-shut/">Anglo American keeps Chile copper mine shut pending fixes</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-28</span> <a href="/stories/2026-12-28-us-destroys-iranian-sea-drone-hormuz/">US destroys Iranian sea drone suspected of laying mines in Hormuz</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-27</span> <a href="/stories/2026-12-27-china-completes-us-trade-barrier-probes/">China completes US trade barrier probes, withholds findings</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-26</span> <a href="/stories/2026-12-26-diesel-falls-below-five-dollars/">United States diesel average falls below five dollars a gallon</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-26</span> <a href="/stories/2026-12-26-kataib-hezbollah-warns-residents-us-embassy-baghdad/">Kataib Hezbollah warns Baghdad residents to leave US embassy area</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-26</span> <a href="/stories/2026-12-26-us-warship-spotted-off-cuba-christmas-eve/">US Navy warship spotted off Cuba on Christmas Eve</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-25</span> <a href="/stories/2026-12-25-un-rights-chief-us-somali-refugee-order/">UN rights chief condemns US order expelling Somali refugees</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

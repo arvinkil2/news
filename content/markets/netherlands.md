@@ -2,15 +2,15 @@
 title: "Netherlands"
 date: "2026-12-29"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Netherlands, refreshed every 15 minutes."
-data_as_of: "Dec 29, 6:53 AM ET"
-updated_iso: "2026-12-29T06:53:16.736715-05:00"
+data_as_of: "Dec 29, 7:06 AM ET"
+updated_iso: "2026-12-29T07:06:03.279742-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T06:53:16.736715-05:00">Dec 29, 6:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T07:06:03.279742-05:00">Dec 29, 7:06 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>AEX (index)</td><td class="num">1,146 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="up">+0.10%</span></td><td class="num"><span class="up">+2.23%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.4 4.8,17.7 9.6,13.6 14.4,13.1 19.2,12.7 24.0,10.9 28.8,11.1 33.6,11.5 38.4,16.4 43.2,19.1 48.0,18.5 52.8,24.8 57.6,26.0 62.4,19.1 67.2,13.3 72.0,11.8 76.8,9.7 81.6,6.9 86.4,5.1 91.2,2.4 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>AEX (index)</td><td class="num">1,145 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="up">+0.02%</span></td><td class="num"><span class="up">+2.15%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.3 4.8,17.6 9.6,13.4 14.4,13.0 19.2,12.4 24.0,10.6 28.8,10.9 33.6,11.2 38.4,16.3 43.2,19.0 48.0,18.4 52.8,24.7 57.6,26.0 62.4,18.9 67.2,13.1 72.0,11.5 76.8,9.5 81.6,6.6 86.4,4.8 91.2,2.1 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Netherlands (EWN)</td><td class="num">$61.94 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.05%</span></td><td class="num"><span class="up">+1.19%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.0 5.1,8.8 10.1,8.2 15.2,4.4 20.2,8.1 25.3,5.9 30.3,4.9 35.4,6.3 40.4,23.2 45.5,18.5 50.5,22.8 55.6,26.0 60.6,21.7 65.7,10.9 70.7,7.8 75.8,7.3 80.8,8.9 85.9,6.7 90.9,2.0 96.0,2.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0686 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.12%</span></td><td class="num"><span class="up">+0.05%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,6.6 9.6,8.9 14.4,10.2 19.2,13.0 24.0,12.2 28.8,7.7 33.6,8.2 38.4,5.8 43.2,17.7 48.0,15.6 52.8,19.5 57.6,17.9 62.4,26.0 67.2,20.6 72.0,25.2 76.8,22.8 81.6,23.1 86.4,25.7 91.2,23.6 96.0,24.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0680 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.17%</span></td><td class="num"><span class="up">-0.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,6.6 9.6,8.9 14.4,10.2 19.2,13.0 24.0,12.2 28.8,7.7 33.6,8.2 38.4,5.8 43.2,17.7 48.0,15.6 52.8,19.5 57.6,17.9 62.4,26.0 67.2,20.6 72.0,25.2 76.8,22.8 81.6,23.1 86.4,25.7 91.2,23.6 96.0,25.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -19,6 +19,7 @@ updated_iso: "2026-12-29T06:53:16.736715-05:00"
 <p class="gm-method">10Y benchmark yield as of 2026-11-06 (Sveriges Riksbank), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
+<p class="gm-story"><span class="gm-story-date">2026-12-29</span> <a href="/stories/2026-12-29-netherlands-gdp-per-inhabitant-25-years-euro/">Netherlands GDP per inhabitant after 25 euro years</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-ec-adopts-social-climate-plans-croatia-netherlands/">Commission adopts social climate plans for Croatia and Netherlands</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-01</span> <a href="/stories/2026-12-01-netherlands-flash-inflation-eases-3-4-percent-november/">Netherlands flash inflation eases to 3.4 percent in November</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-11-23</span> <a href="/stories/2026-11-23-netherlands-house-price-growth-stalls-2-9/">Netherlands house price growth stalls at 2.9 percent</a></p>
