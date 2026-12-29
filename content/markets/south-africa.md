@@ -2,15 +2,15 @@
 title: "South Africa"
 date: "2026-12-29"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Africa, refreshed every 15 minutes."
-data_as_of: "Dec 28, 8:53 PM ET"
-updated_iso: "2026-12-28T20:53:19.815913-05:00"
+data_as_of: "Dec 28, 9:02 PM ET"
+updated_iso: "2026-12-28T21:02:02.230640-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T20:53:19.815913-05:00">Dec 28, 8:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T21:02:02.230640-05:00">Dec 28, 9:02 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE/JSE All Share (index)</td><td class="num">6,277 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+1.33%</span></td><td class="num"><span class="up">+4.34%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.5 5.6,11.1 11.3,7.9 16.9,9.0 22.6,8.7 28.2,6.9 33.9,6.8 39.5,2.0 45.2,12.9 50.8,14.4 56.5,20.9 62.1,22.3 67.8,26.0 73.4,23.8 79.1,18.2 84.7,18.9 90.4,14.7 96.0,9.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Africa (EZA)</td><td class="num">$61.33 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+0.62%</span></td><td class="num"><span class="up">+3.44%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.3 5.3,15.2 10.7,11.4 16.0,10.6 21.3,9.2 26.7,9.1 32.0,7.9 37.3,2.0 42.7,18.8 48.0,14.2 53.3,23.1 58.7,23.8 64.0,26.0 69.3,21.2 74.7,20.4 80.0,17.1 85.3,17.9 90.7,12.3 96.0,10.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/ZAR</td><td class="num">17.8468 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.78%</span></td><td class="num"><span class="down">-0.49%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.9 4.8,25.4 9.6,22.7 14.4,25.4 19.2,24.8 24.0,23.4 28.8,24.0 33.6,21.9 38.4,26.0 43.2,11.7 48.0,20.7 52.8,13.1 57.6,12.6 62.4,8.8 67.2,10.8 72.0,6.2 76.8,8.5 81.6,4.6 86.4,5.2 91.2,8.6 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/ZAR</td><td class="num">17.8484 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.79%</span></td><td class="num"><span class="down">-0.50%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,25.9 4.8,25.4 9.6,22.8 14.4,25.4 19.2,24.8 24.0,23.4 28.8,24.1 33.6,21.9 38.4,26.0 43.2,11.8 48.0,20.8 52.8,13.1 57.6,12.7 62.4,8.8 67.2,10.9 72.0,6.2 76.8,8.6 81.6,4.7 86.4,5.3 91.2,8.6 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
