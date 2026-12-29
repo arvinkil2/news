@@ -2,11 +2,11 @@
 title: "Saudi Arabia"
 date: "2026-12-29"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 29, 6:23 PM ET"
-updated_iso: "2026-12-29T18:23:22.911490-05:00"
+data_as_of: "Dec 29, 6:53 PM ET"
+updated_iso: "2026-12-29T18:53:26.653392-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T18:23:22.911490-05:00">Dec 29, 6:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T18:53:26.653392-05:00">Dec 29, 6:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.4700 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.12%</span></td><td class="num"><span class="down">-1.47%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.5 4.8,4.6 9.6,2.7 14.4,2.0 19.2,3.1 24.0,4.3 28.8,4.7 33.6,6.4 38.4,8.8 43.2,8.3 48.0,13.4 52.8,25.0 57.6,25.9 62.4,21.3 67.2,19.1 72.0,20.8 76.8,20.2 81.6,22.7 86.4,22.6 91.2,25.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.7520 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-3.23%</span></td><td class="num"><span class="down">-3.33%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,21.9 4.8,21.9 9.6,21.9 14.4,22.4 19.2,23.0 24.0,26.0 28.8,24.8 33.6,23.6 38.4,23.4 43.2,23.5 48.0,21.8 52.8,21.7 57.6,21.9 62.4,21.1 67.2,9.7 72.0,24.2 76.8,22.8 81.6,22.8 86.4,23.0 91.2,23.5 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
