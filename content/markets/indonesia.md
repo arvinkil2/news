@@ -2,13 +2,13 @@
 title: "Indonesia"
 date: "2026-12-29"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Indonesia, refreshed every 15 minutes."
-data_as_of: "Dec 28, 9:02 PM ET"
-updated_iso: "2026-12-28T21:02:02.230640-05:00"
+data_as_of: "Dec 28, 9:23 PM ET"
+updated_iso: "2026-12-28T21:23:49.161975-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T21:02:02.230640-05:00">Dec 28, 9:02 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T21:23:49.161975-05:00">Dec 28, 9:23 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>Jakarta Composite (index)</td><td class="num">5,189 <span class="gm-sub-inline">as of 2026-12-23, stale</span></td><td class="num"><span class="up">+0.05%</span></td><td class="num"><span class="up">+2.23%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.7 5.6,2.0 11.3,4.4 16.9,5.6 22.6,5.8 28.2,8.8 33.9,9.1 39.5,14.4 45.2,11.5 50.8,18.3 56.5,19.7 62.1,22.6 67.8,25.1 73.4,26.0 79.1,18.5 84.7,18.4 90.4,18.8 96.0,18.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>Jakarta Composite (index)</td><td class="num">5,147 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.82%</span></td><td class="num"><span class="up">+1.69%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.7 5.3,2.0 10.7,4.4 16.0,5.6 21.3,5.8 26.7,8.8 32.0,9.1 37.3,14.4 42.7,11.5 48.0,18.3 53.3,19.7 58.7,22.6 64.0,25.1 69.3,26.0 74.7,18.5 80.0,18.4 85.3,18.8 90.7,18.6 96.0,21.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$10.1900 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+0.10%</span></td><td class="num"><span class="up">+3.66%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.4 5.3,2.0 10.7,3.4 16.0,8.5 21.3,7.0 26.7,8.9 32.0,8.5 37.3,11.5 42.7,12.3 48.0,13.9 53.3,18.9 58.7,25.4 64.0,26.0 69.3,25.4 74.7,19.9 80.0,20.2 85.3,20.2 90.7,18.5 96.0,18.3" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/IDR</td><td class="num">18,458 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.25%</span></td><td class="num"><span class="down">-0.21%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.3 4.8,10.3 9.6,26.0 14.4,4.5 19.2,19.3 24.0,5.1 28.8,5.0 33.6,5.1 38.4,5.7 43.2,5.3 48.0,4.3 52.8,4.0 57.6,4.3 62.4,4.3 67.2,3.2 72.0,3.5 76.8,5.1 81.6,4.3 86.4,2.4 91.2,3.8 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>

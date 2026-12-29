@@ -2,14 +2,14 @@
 title: "Poland"
 date: "2026-12-29"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Poland, refreshed every 15 minutes."
-data_as_of: "Dec 28, 9:02 PM ET"
-updated_iso: "2026-12-28T21:02:02.230640-05:00"
+data_as_of: "Dec 28, 9:23 PM ET"
+updated_iso: "2026-12-28T21:23:49.161975-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T21:02:02.230640-05:00">Dec 28, 9:02 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-28T21:23:49.161975-05:00">Dec 28, 9:23 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Poland (EPOL)</td><td class="num">$40.5700 <span class="gm-sub-inline">as of 2026-12-24, stale</span></td><td class="num"><span class="up">+1.10%</span></td><td class="num"><span class="up">+3.63%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,8.9 5.3,2.8 10.7,2.0 16.0,5.6 21.3,6.2 26.7,2.4 32.0,7.1 37.3,7.2 42.7,18.1 48.0,17.4 53.3,17.3 58.7,23.5 64.0,26.0 69.3,19.3 74.7,19.3 80.0,15.8 85.3,16.3 90.7,13.7 96.0,11.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/PLN</td><td class="num">4.1521 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.58%</span></td><td class="num"><span class="down">-0.23%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.0 4.8,19.7 9.6,22.6 14.4,23.9 19.2,19.4 24.0,17.6 28.8,26.0 33.6,20.0 38.4,24.4 43.2,6.5 48.0,11.2 52.8,8.1 57.6,10.5 62.4,2.0 67.2,10.4 72.0,10.5 76.8,13.4 81.6,9.8 86.4,9.4 91.2,13.6 96.0,8.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/PLN</td><td class="num">4.1552 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.66%</span></td><td class="num"><span class="down">-0.30%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.0 4.8,19.7 9.6,22.6 14.4,23.9 19.2,19.4 24.0,17.6 28.8,26.0 33.6,20.0 38.4,24.4 43.2,6.5 48.0,11.2 52.8,8.1 57.6,10.5 62.4,2.0 67.2,10.4 72.0,10.5 76.8,13.4 81.6,9.8 86.4,9.4 91.2,13.6 96.0,7.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
