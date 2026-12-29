@@ -2,15 +2,15 @@
 title: "Netherlands"
 date: "2026-12-29"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Netherlands, refreshed every 15 minutes."
-data_as_of: "Dec 29, 4:23 AM ET"
-updated_iso: "2026-12-29T04:23:22.144866-05:00"
+data_as_of: "Dec 29, 4:53 AM ET"
+updated_iso: "2026-12-29T04:53:23.937485-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T04:23:22.144866-05:00">Dec 29, 4:23 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T04:53:23.937485-05:00">Dec 29, 4:53 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>AEX (index)</td><td class="num">1,147 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="up">+0.20%</span></td><td class="num"><span class="up">+2.33%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.5 4.8,17.9 9.6,13.8 14.4,13.4 19.2,12.9 24.0,11.2 28.8,11.4 33.6,11.7 38.4,16.6 43.2,19.2 48.0,18.7 52.8,24.8 57.6,26.0 62.4,19.2 67.2,13.6 72.0,12.0 76.8,10.0 81.6,7.2 86.4,5.5 91.2,2.9 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>AEX (index)</td><td class="num">1,147 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="up">+0.21%</span></td><td class="num"><span class="up">+2.34%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,20.5 4.8,17.9 9.6,13.8 14.4,13.4 19.2,12.9 24.0,11.2 28.8,11.4 33.6,11.7 38.4,16.6 43.2,19.2 48.0,18.7 52.8,24.8 57.6,26.0 62.4,19.2 67.2,13.6 72.0,12.0 76.8,10.0 81.6,7.2 86.4,5.5 91.2,2.9 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Netherlands (EWN)</td><td class="num">$61.94 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="down">-0.05%</span></td><td class="num"><span class="up">+1.19%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,11.0 5.1,8.8 10.1,8.2 15.2,4.4 20.2,8.1 25.3,5.9 30.3,4.9 35.4,6.3 40.4,23.2 45.5,18.5 50.5,22.8 55.6,26.0 60.6,21.7 65.7,10.9 70.7,7.8 75.8,7.3 80.8,8.9 85.9,6.7 90.9,2.0 96.0,2.2" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>EUR/USD</td><td class="num">1.0678 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.19%</span></td><td class="num"><span class="down">-0.02%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,6.6 9.6,8.9 14.4,10.2 19.2,13.0 24.0,12.2 28.8,7.7 33.6,8.2 38.4,5.8 43.2,17.7 48.0,15.6 52.8,19.5 57.6,17.9 62.4,26.0 67.2,20.6 72.0,25.2 76.8,22.8 81.6,23.1 86.4,25.7 91.2,23.6 96.0,25.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>EUR/USD</td><td class="num">1.0670 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.26%</span></td><td class="num"><span class="down">-0.10%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,6.6 9.6,8.8 14.4,10.1 19.2,13.0 24.0,12.1 28.8,7.7 33.6,8.1 38.4,5.7 43.2,17.6 48.0,15.5 52.8,19.3 57.6,17.8 62.4,25.8 67.2,20.4 72.0,25.0 76.8,22.6 81.6,23.0 86.4,25.5 91.2,23.4 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
