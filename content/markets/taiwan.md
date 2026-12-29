@@ -2,11 +2,11 @@
 title: "Taiwan"
 date: "2026-12-29"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Taiwan, refreshed every 15 minutes."
-data_as_of: "Dec 29, 7:53 AM ET"
-updated_iso: "2026-12-29T07:53:20.235154-05:00"
+data_as_of: "Dec 29, 8:02 AM ET"
+updated_iso: "2026-12-29T08:02:05.664018-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T07:53:20.235154-05:00">Dec 29, 7:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T08:02:05.664018-05:00">Dec 29, 8:02 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>TAIEX (index)</td><td class="num">38,774 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="up">+2.39%</span></td><td class="num"><span class="down">-1.89%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.7 4.8,4.0 9.6,5.2 14.4,2.0 19.2,6.4 24.0,14.8 28.8,14.4 33.6,15.8 38.4,14.8 43.2,23.1 48.0,22.3 52.8,26.0 57.6,22.9 62.4,17.3 67.2,16.6 72.0,12.2 76.8,15.6 81.6,21.3 86.4,18.2 91.2,18.9 96.0,15.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Taiwan (EWT)</td><td class="num">$75.88 <span class="gm-sub-inline">as of 2026-12-28</span></td><td class="num"><span class="up">+0.57%</span></td><td class="num"><span class="down">-3.44%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.3 5.1,2.0 10.1,4.9 15.2,2.3 20.2,6.4 25.3,11.5 30.3,10.3 35.4,8.4 40.4,13.3 45.5,14.1 50.5,16.0 55.6,26.0 60.6,21.4 65.7,16.3 70.7,18.1 75.8,17.5 80.8,20.8 85.9,21.8 90.9,21.3 96.0,20.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
