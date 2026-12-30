@@ -1,13 +1,13 @@
 ---
-title: "Hasina party says she returns December 28 amid unrest"
+title: "Bangladesh toll reaches 17 after Hasina return bid"
 date: 2026-12-25T09:43:20-05:00
-last_updated: 2026-12-28T02:42:48-05:00
-lede: "Ousted prime minister Sheikh Hasina reached the Petrapole and Benapole border on Monday but failed to cross into Bangladesh, Deutsche Welle reported, after she was escorted to the immigration centre on the Indian side."
+last_updated: 2026-12-29T23:43:06-05:00
+lede: "The death toll from violence around ousted prime minister Sheikh Hasina's failed return from India rose to at least 17 on Tuesday, authorities said, as the government launched a nationwide joint security operation involving the army, police and Border Guard Bangladesh."
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-why_it_matters: "Hasina was sentenced to death in absentia and Dhaka says she faces arrest if she enters, so the failed crossing leaves her in India while her party's ban, her extradition demand and the unrest around her return all remain unresolved."
+why_it_matters: "The joint operation and scores of arrests, including a former national cricket captain turned Awami League lawmaker, raise the risk of a wider campaign of reprisals against Hasina supporters across a country of 170 million people."
 featured: false
 evidence_grade: "B"
 sources:
@@ -35,10 +35,20 @@ sources:
     publisher: "Arab News, reporting AFP"
     url: "https://www.arabnews.com/world/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile-3017827"
     published: "2026-12-26"
+  - title: "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricket captain among those arrested"
+    publisher: "Reuters, via Channel News Asia"
+    url: "https://wamdnews.com/news/cna-en%3AptvEYsOoXEAoa_u5"
+    published: "2026-12-29"
+  - title: "Bangladesh death toll rises to 17 as government launches joint security operation"
+    publisher: "BSS via PTI, reported by Daily World Today"
+    url: "https://www.dailyworldtoday.live/articles/breaking-bangladesh-death-toll-17-joint-operation-mashrafe-remand-2026/"
+    published: "2026-12-30"
 tags: []
 data_as_of: "Deutsche Welle reporting from Gopalganj, December 25, 2026, read in full via the estate browser after the text reader was blocked, corroborated by Al Jazeera and Arab News reporting of December 25. The December 28 return date is the Awami League's statement, not a confirmed arrival. December 26 update: AFP reporting published by Arab News, read in full via the estate browser, on the Faridpur rally and the Benapole security preparations; the crowd estimate is the police's, and no casualty toll for Saturday's clashes had been reported. Developing item. December 27 update: Al Jazeera report of December 27, 2026, reporting AFP and Reuters, read in full via the estate browser in this run; casualty and arrest figures are police and rights-group figures as reported there, and the army call-in in a Bloomberg headline was not verified in that report. December 28 update: Deutsche Welle report of December 28, 2026, with Reuters, read in full via the estate browser after the text reader was blocked; Hasina is reported still on the Indian side, and no Monday casualty or arrest figures were reported in it."
 update_bump: true
 ---
+
+**Latest (December 29):** The death toll from the violence around Sheikh Hasina's failed return rose to at least 17, authorities said on Tuesday, with at least nine people killed and nearly 100 injured, many with gunshot wounds, near Gopalganj, her political stronghold, according to hospital authorities, and eight more dead in other districts, according to police. The unrest spread across about a quarter of Bangladesh's 64 districts. Former national cricket captain Mashrafe Bin Mortaza, a former Awami League lawmaker, and his father were arrested over an alleged crude bomb attack on police, and a Dhaka court placed them on six-day remand on Tuesday. Home Minister Salahuddin Ahmed announced a nationwide joint security operation involving the army, police, the Special Response Battalion, Border Guard Bangladesh and intelligence agencies, effective immediately, the state news agency BSS reported via PTI. In Dhaka, protesters partially demolished the Awami League headquarters with a bulldozer on Monday evening before setting fire to the remaining sections.
 
 **Latest (December 28):** Sheikh Hasina arrived at the Petrapole and Benapole crossing in West Bengal on Monday for her planned return, her first public appearance in more than two years, but did not cross into Bangladesh. Deutsche Welle, reporting with Reuters, said she spoke to reporters after stepping out of a car and was escorted by authorities to the immigration centre, and that she urged Dhaka to lift the ban on the Awami League, release political prisoners and withdraw cases against party members. In Dhaka, chief prosecutor Aminul Islam said Bangladesh would pay no attention to what she says from India and that her death sentence would be carried out if she enters, while Prime Minister Tarique Rahman called a meeting of all political parties ahead of the attempted return. The report gave no new violence, casualty or arrest figures for Monday.
 
