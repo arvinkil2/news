@@ -1,12 +1,12 @@
 ---
 title: "UN chief condemns Cuba strikes at emergency Council session"
 date: 2026-12-29T07:02:54-05:00
-last_updated: 2026-12-29T17:41:28-05:00
+last_updated: 2026-12-30T02:43:40-05:00
 beats: ["politics"]
 regions: ["latin-america","north-america","europe"]
 status: "story"
-lede: "Britain said it had seen no evidence that would justify the United States strikes on Cuba under international law and could not support them, joining the condemnation voiced at the UN Security Council, while two laden LNG tankers diverted away from the Florida Straits."
-why_it_matters: "A close US ally breaking publicly with Washington widens the diplomatic cost of the strikes, and the first LNG diversions show the crisis starting to price into the shipping routes that carry US gas exports past Cuba."
+lede: "United States Ambassador Mike Waltz defended the strikes at the UN Security Council as protection against Cuban one-way attack drones, offering no new evidence, while Cuba's representative called the attack totally illegal and Ukraine's president mocked Russia's condemnation."
+why_it_matters: "Washington's case at the Council rested on the same drone claims it has not publicly evidenced, and with Britain and France also withholding support, the United States defended the strikes in near isolation among the Council's permanent members."
 featured: true
 evidence_grade: "B"
 sources:
@@ -26,10 +26,16 @@ sources:
     publisher: "Reuters, via gCaptain"
     url: "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/"
     published: "2026-12-29"
+  - title: "US defends Havana shipyard strike at emergency UN meeting"
+    publisher: "BBC, via Brussels Reporter"
+    url: "https://brusselsreporter.com/globe/2026/defends-cuba-strike-china-and/"
+    published: "2026-12-29"
 tags: []
-data_as_of: "CBC News live coverage of the Security Council session on December 29, 2026, read in full via TerraMonitor; the UK Government's position statement published on GOV.UK on December 29, 2026, read in full; Reuters reporting on LNG tanker movements carried by gCaptain on December 29, 2026, read in full. Statements by Russian and Chinese representatives are reported as those states' positions at the session. The earlier version of this story misdated the meeting to December 30; it was held on Tuesday, December 29."
+data_as_of: "CBC News live coverage of the Security Council session on December 29, 2026, read in full via TerraMonitor; the UK Government's position statement published on GOV.UK on December 29, 2026, read in full; Reuters reporting on LNG tanker movements carried by gCaptain on December 29, 2026, read in full. Statements by Russian and Chinese representatives are reported as those states' positions at the session. The earlier version of this story misdated the meeting to December 30; it was held on Tuesday, December 29. Update of December 30: BBC report of the session, read in full via Brussels Reporter and cross-checked against the same BBC copy via The Asian News Post, for Ambassador Waltz's defence, the Cuban representative's response, the German government's position and President Zelensky's comment after the meeting; the MercoPress copy of this item in the feed queue was blocked to this reader and the BBC report was used instead."
 update_bump: true
 ---
+
+Latest: United States Ambassador Mike Waltz told the Council the strikes were intended to protect United States territory and international shipping lanes, saying Cuba was developing critical infrastructure to produce one-way attack drones capable of hitting Florida and commercial shipping, and that Washington would not tolerate an offensive military capability off its shores. He offered no new evidence for the claims, and also urged Cubans to demand the freedom to choose their own leaders. Cuba's representative, Ernesto Soberon Guzman, said Cuba was a small, peaceful country that posed no threat to any nation, called the attack totally illegal and an extremely grave violation of international law, and described Washington's justification as utterly slanderous and false. Germany's government said it had not received sufficient information to suggest a military intervention would be consistent with international law. After the meeting, Ukrainian President Volodymyr Zelensky called it cynical and plain stupid for Russia to condemn the United States attack while its full-scale invasion of Ukraine continued, the BBC reported.
 
 Latest: The UK Government said on Tuesday it had not seen evidence that would justify the US strikes under international law, that it cannot support the military action, and that it was neither informed in advance nor involved. The Prime Minister said Britain is focusing on de-escalation and diplomacy, and the Foreign Secretary said Cuba's problems will not be solved militarily; Britain also restated its opposition to the US embargo and said the US remains its closest ally. Separately, two laden LNG tankers, the Pearl LNG and the BW Magnolia, changed course away from the Florida Straits toward the Yucatan Channel, ship tracking data cited by Reuters showed, in a possible sign of rising concern about maritime security after the strikes; six LNG vessels were still underway through the Florida Straits.
 
