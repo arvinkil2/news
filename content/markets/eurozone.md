@@ -2,11 +2,11 @@
 title: "Eurozone"
 date: "2026-12-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Eurozone, refreshed every 15 minutes."
-data_as_of: "Dec 29, 7:00 PM ET"
-updated_iso: "2026-12-29T19:00:50.564783-05:00"
+data_as_of: "Dec 29, 7:24 PM ET"
+updated_iso: "2026-12-29T19:24:09.217943-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T19:00:50.564783-05:00">Dec 29, 7:00 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T19:24:09.217943-05:00">Dec 29, 7:24 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>EURO STOXX 50 (index)</td><td class="num">6,291 <span class="gm-sub-inline">as of 2026-12-28, stale</span></td><td class="num"><span class="up">+0.79%</span></td><td class="num"><span class="up">+3.96%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,15.9 5.3,12.8 10.7,7.6 16.0,6.9 21.3,8.3 26.7,9.2 32.0,10.2 37.3,7.6 42.7,13.9 48.0,17.1 53.3,17.1 58.7,21.8 64.0,26.0 69.3,18.8 74.7,13.9 80.0,11.2 85.3,10.3 90.7,5.4 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>SPDR EURO STOXX 50 (FEZ)</td><td class="num">$63.47 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.33%</span></td><td class="num"><span class="up">+1.37%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.2 4.8,8.6 9.6,4.6 14.4,4.5 19.2,6.9 24.0,3.2 28.8,3.6 33.6,2.0 38.4,17.6 43.2,17.2 48.0,20.9 52.8,24.5 57.6,26.0 62.4,18.8 67.2,18.2 72.0,14.8 76.8,13.3 81.6,10.3 86.4,5.9 91.2,7.6 96.0,9.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
