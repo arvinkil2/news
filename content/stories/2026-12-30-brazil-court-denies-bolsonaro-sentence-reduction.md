@@ -16,7 +16,7 @@ sources:
     url: "https://wncy.com/2026/12/30/brazils-supreme-court-justice-denies-request-to-lower-ex-president-bolsonaros-sentence/"
     published: "2026-12-30"
 tags: []
-data_as_of: "Reuters report of December 30, 2026 on the court document, read in full via a syndicated copy after the original wire items in the feed queue were blocked to this reader; corroborated by Brazilian reporting on the same decision. Developing item."
+data_as_of: "Reuters report of December 30, 2026 on the court document, read in full via a syndicated copy of the wire item and corroborated by Brazilian reporting on the same decision. Developing item."
 update_bump: true
 ---
 
