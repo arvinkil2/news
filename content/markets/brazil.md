@@ -2,11 +2,11 @@
 title: "Brazil"
 date: "2026-12-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 30, 5:24 PM ET"
-updated_iso: "2026-12-30T17:24:18.681639-05:00"
+data_as_of: "Dec 30, 5:54 PM ET"
+updated_iso: "2026-12-30T17:54:37.081669-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T17:24:18.681639-05:00">Dec 30, 5:24 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T17:54:37.081669-05:00">Dec 30, 5:54 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Ibovespa (index)</td><td class="num">168,104 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="down">-0.07%</span></td><td class="num"><span class="up">+0.43%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,7.6 9.6,10.6 14.4,13.6 19.2,14.2 24.0,16.3 28.8,18.1 33.6,17.5 38.4,21.3 43.2,21.9 48.0,24.4 52.8,26.0 57.6,24.3 62.4,22.1 67.2,22.1 72.0,18.6 76.8,20.7 81.6,19.2 86.4,19.2 91.2,17.3 96.0,17.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$29.9800 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="down">-0.89%</span></td><td class="num"><span class="up">+0.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,5.5 9.1,7.6 13.7,12.1 18.3,13.2 22.9,13.9 27.4,15.6 32.0,13.0 36.6,18.4 41.1,17.9 45.7,20.1 50.3,26.0 54.9,25.6 59.4,21.3 64.0,20.9 68.6,18.5 73.1,19.5 77.7,18.0 82.3,17.5 86.9,18.6 91.4,17.9 96.0,19.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -21,11 +21,11 @@ updated_iso: "2026-12-30T17:24:18.681639-05:00"
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-30</span> <a href="/stories/2026-12-30-grains-rebound-crop-estimates-cut/">Grains rebound as Brazil and Russia crop estimates fall</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-30</span> <a href="/stories/2026-12-30-brazil-court-denies-bolsonaro-sentence-reduction/">Brazil court justice denies Bolsonaro bid to cut sentence</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-29</span> <a href="/stories/2026-12-29-brazil-unemployment-record-low-5-percent/">Brazil unemployment falls to record low 5.0 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-24</span> <a href="/stories/2026-12-24-brazil-inflation-preview-5-08-percent-december/">Brazil inflation preview closes 2026 at 5.08 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-22</span> <a href="/stories/2026-12-22-ero-copper-tucuma-shutdown-extends-brazil/">Ero Copper faces extended shutdown at Tucuma in Brazil</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-22</span> <a href="/stories/2026-12-22-brazil-rare-earth-court-rulings-meteoric-viridis/">Brazil court rulings split two rare earth developers</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-18</span> <a href="/stories/2026-12-18-brazil-central-bank-halves-2027-growth-forecast/">Brazil central bank halves 2027 growth forecast to 0.7 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-16</span> <a href="/stories/2026-12-16-brazil-weighs-rare-earth-export-curbs/">Brazil weighs rare earth export curbs in tariff retaliation</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-15</span> <a href="/stories/2026-12-15-brazil-canada-mexico-plan-group-counter-trump/">Brazil, Canada and Mexico plan group to counter Trump</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
