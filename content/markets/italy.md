@@ -2,11 +2,11 @@
 title: "Italy"
 date: "2026-12-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Italy, refreshed every 15 minutes."
-data_as_of: "Dec 30, 2:23 AM ET"
-updated_iso: "2026-12-30T02:23:27.588074-05:00"
+data_as_of: "Dec 30, 2:53 AM ET"
+updated_iso: "2026-12-30T02:53:32.376250-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T02:23:27.588074-05:00">Dec 30, 2:23 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T02:53:32.376250-05:00">Dec 30, 2:53 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE MIB (index)</td><td class="num">51,583 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="up">+0.36%</span></td><td class="num"><span class="up">+3.63%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.5 5.1,13.9 10.1,10.3 15.2,12.8 20.2,14.2 25.3,15.1 30.3,15.1 35.4,10.2 40.4,15.0 45.5,19.0 50.5,18.8 55.6,22.9 60.6,26.0 65.7,18.9 70.7,15.1 75.8,11.0 80.8,8.8 85.9,4.8 90.9,3.3 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Italy (EWI)</td><td class="num">$55.63 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.23%</span></td><td class="num"><span class="up">+1.94%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.2 4.8,6.8 9.6,3.8 14.4,7.7 19.2,9.3 24.0,6.2 28.8,5.2 33.6,2.0 38.4,12.9 43.2,14.3 48.0,16.0 52.8,23.6 57.6,26.0 62.4,20.4 67.2,19.9 72.0,14.1 76.8,10.8 81.6,8.4 86.4,2.8 91.2,7.3 96.0,8.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
