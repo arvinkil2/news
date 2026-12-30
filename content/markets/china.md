@@ -2,11 +2,11 @@
 title: "China"
 date: "2026-12-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 30, 4:54 AM ET"
-updated_iso: "2026-12-30T04:54:15.064841-05:00"
+data_as_of: "Dec 30, 5:02 AM ET"
+updated_iso: "2026-12-30T05:02:15.256436-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T04:54:15.064841-05:00">Dec 30, 4:54 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T05:02:15.256436-05:00">Dec 30, 5:02 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,584 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="up">+0.59%</span></td><td class="num"><span class="up">+0.14%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,6.2 8.7,3.3 13.1,4.1 17.5,13.1 21.8,16.7 26.2,8.9 30.5,9.8 34.9,6.3 39.3,11.0 43.6,10.3 48.0,11.3 52.4,12.4 56.7,13.6 61.1,12.9 65.5,12.0 69.8,16.2 74.2,21.0 78.5,20.0 82.9,25.2 87.3,26.0 91.6,24.2 96.0,20.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI China (MCHI)</td><td class="num">$46.6300 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.55%</span></td><td class="num"><span class="down">-0.28%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,2.5 9.6,2.9 14.4,10.7 19.2,17.0 24.0,11.8 28.8,8.3 33.6,9.2 38.4,16.0 43.2,6.2 48.0,13.9 52.8,25.7 57.6,26.0 62.4,21.1 67.2,19.2 72.0,14.7 76.8,12.9 81.6,7.9 86.4,3.9 91.2,13.0 96.0,16.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -14,9 +14,9 @@ updated_iso: "2026-12-30T04:54:15.064841-05:00"
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>10Y benchmark yield</td><td class="num">1.53 <span class="unit">%</span></td><td class="num"><span class="down">-1.4</span> <span class="unit">bp</span></td><td class="num"><span class="up">+1.1</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 3.6,4.5 7.1,4.7 10.7,3.4 14.2,3.4 17.8,2.0 21.3,4.9 24.9,9.7 28.4,12.4 32.0,10.8 35.6,10.8 39.1,13.1 42.7,13.5 46.2,15.6 49.8,18.5 53.3,20.1 56.9,22.2 60.4,23.7 64.0,23.5 67.6,26.0 71.1,22.8 74.7,20.6 78.2,19.2 81.8,19.2 85.3,15.6 88.9,12.6 92.4,13.5 96.0,16.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">1.56 <span class="unit">%</span></td><td class="num"><span class="up">+2.8</span> <span class="unit">bp</span></td><td class="num"><span class="up">+3.8</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 3.4,4.5 6.9,4.7 10.3,3.4 13.7,3.4 17.1,2.0 20.6,4.9 24.0,9.7 27.4,12.4 30.9,10.8 34.3,10.8 37.7,13.1 41.1,13.5 44.6,15.6 48.0,18.5 51.4,20.1 54.9,22.2 58.3,23.7 61.7,23.5 65.1,26.0 68.6,22.8 72.0,20.6 75.4,19.2 78.9,19.2 82.3,15.6 85.7,12.6 89.1,13.5 92.6,16.9 96.0,10.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-12-29 (ChinaBond), the publisher's latest daily observation.</p>
+<p class="gm-method">10Y benchmark yield as of 2026-12-30 (ChinaBond), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2026-12-30</span> <a href="/stories/2026-12-30-china-antelope-reef-runway-nears-completion/">China runway on Antelope Reef on track for 2027 completion</a></p>
