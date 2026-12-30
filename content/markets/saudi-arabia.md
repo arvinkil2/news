@@ -2,11 +2,11 @@
 title: "Saudi Arabia"
 date: "2026-12-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 30, 6:02 PM ET"
-updated_iso: "2026-12-30T18:02:28.681724-05:00"
+data_as_of: "Dec 30, 6:24 PM ET"
+updated_iso: "2026-12-30T18:24:45.132791-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T18:02:28.681724-05:00">Dec 30, 6:02 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T18:24:45.132791-05:00">Dec 30, 6:24 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.3600 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="down">-0.33%</span></td><td class="num"><span class="down">-1.97%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.4 4.6,4.5 9.1,2.7 13.7,2.0 18.3,3.1 22.9,4.2 27.4,4.6 32.0,6.2 36.6,8.4 41.1,8.0 45.7,12.9 50.3,23.9 54.9,24.8 59.4,20.4 64.0,18.4 68.6,20.0 73.1,19.4 77.7,21.7 82.3,21.6 86.9,24.5 91.4,24.9 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.7535 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="down">-3.33%</span></td><td class="num"><span class="down">-3.16%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,21.9 4.6,21.9 9.1,22.0 13.7,22.5 18.3,23.0 22.9,26.0 27.4,24.8 32.0,23.6 36.6,23.4 41.1,23.5 45.7,21.8 50.3,21.7 54.9,22.0 59.4,21.2 64.0,9.9 68.6,24.2 73.1,22.9 77.7,22.9 82.3,23.1 86.9,23.6 91.4,24.0 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
