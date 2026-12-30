@@ -1,20 +1,20 @@
 ---
 title: "China"
-date: "2026-12-29"
+date: "2026-12-30"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 29, 6:53 PM ET"
-updated_iso: "2026-12-29T18:53:26.653392-05:00"
+data_as_of: "Dec 29, 7:00 PM ET"
+updated_iso: "2026-12-29T19:00:50.564783-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T18:53:26.653392-05:00">Dec 29, 6:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-29T19:00:50.564783-05:00">Dec 29, 7:00 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,554 <span class="gm-sub-inline">as of 2026-12-28, stale</span></td><td class="num"><span class="down">-0.11%</span></td><td class="num"><span class="down">-1.95%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,6.2 9.6,3.3 14.4,4.1 19.2,13.1 24.0,16.7 28.8,8.9 33.6,9.8 38.4,6.3 43.2,11.0 48.0,10.3 52.8,11.3 57.6,12.4 62.4,13.6 67.2,12.9 72.0,12.0 76.8,16.2 81.6,21.0 86.4,20.0 91.2,25.2 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI China (MCHI)</td><td class="num">$46.6300 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="down">-0.55%</span></td><td class="num"><span class="down">-0.28%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,2.5 9.6,2.9 14.4,10.7 19.2,17.0 24.0,11.8 28.8,8.3 33.6,9.2 38.4,16.0 43.2,6.2 48.0,13.9 52.8,25.7 57.6,26.0 62.4,21.1 67.2,19.2 72.0,14.7 76.8,12.9 81.6,7.9 86.4,3.9 91.2,13.0 96.0,16.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/CNY</td><td class="num">6.6609 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="up">+0.66%</span></td><td class="num"><span class="up">+0.66%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.1 4.8,24.1 9.6,24.4 14.4,25.7 19.2,26.0 24.0,21.2 28.8,23.1 33.6,19.3 38.4,19.5 43.2,17.5 48.0,17.5 52.8,17.5 57.6,7.0 62.4,2.0 67.2,4.7 72.0,4.7 76.8,4.7 81.6,4.7 86.4,4.7 91.2,4.7 96.0,25.6" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/CNY</td><td class="num">6.7052 <span class="gm-sub-inline">as of 2026-12-29</span></td><td class="num"><span class="up">-0.00%</span></td><td class="num"><span class="up">-0.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.1 4.8,24.1 9.6,24.4 14.4,25.7 19.2,26.0 24.0,21.2 28.8,23.1 33.6,19.3 38.4,19.5 43.2,17.5 48.0,17.5 52.8,17.5 57.6,7.0 62.4,2.0 67.2,4.7 72.0,4.7 76.8,4.7 81.6,4.7 86.4,4.7 91.2,4.7 96.0,4.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>10Y benchmark yield</td><td class="num">1.53 <span class="unit">%</span></td><td class="num"><span class="down">-1.4</span> <span class="unit">bp</span></td><td class="num"><span class="up">+1.1</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,7.0 3.4,5.8 6.9,4.5 10.3,4.7 13.7,3.4 17.1,3.4 20.6,2.0 24.0,4.9 27.4,9.7 30.9,12.4 34.3,10.8 37.7,10.8 41.1,13.1 44.6,13.5 48.0,15.6 51.4,18.5 54.9,20.1 58.3,22.2 61.7,23.7 65.1,23.5 68.6,26.0 72.0,22.8 75.4,20.6 78.9,19.2 82.3,19.2 85.7,15.6 89.1,12.6 92.6,13.5 96.0,16.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">1.53 <span class="unit">%</span></td><td class="num"><span class="down">-1.4</span> <span class="unit">bp</span></td><td class="num"><span class="up">+1.1</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 3.6,4.5 7.1,4.7 10.7,3.4 14.2,3.4 17.8,2.0 21.3,4.9 24.9,9.7 28.4,12.4 32.0,10.8 35.6,10.8 39.1,13.1 42.7,13.5 46.2,15.6 49.8,18.5 53.3,20.1 56.9,22.2 60.4,23.7 64.0,23.5 67.6,26.0 71.1,22.8 74.7,20.6 78.2,19.2 81.8,19.2 85.3,15.6 88.9,12.6 92.4,13.5 96.0,16.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <p class="gm-method">10Y benchmark yield as of 2026-12-29 (ChinaBond), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
