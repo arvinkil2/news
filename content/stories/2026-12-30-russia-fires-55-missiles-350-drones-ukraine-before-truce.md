@@ -1,12 +1,12 @@
 ---
 title: "Russia fires 55 missiles and 350 drones at Ukraine before truce"
 date: 2026-12-30T06:41:21-05:00
-last_updated: 2026-12-30T06:41:21-05:00
+last_updated: 2026-12-30T10:41:12-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
-lede: "Ukraine's air force said Russia launched 15 ballistic missiles, 40 cruise missiles and 350 drones from Tuesday evening to Wednesday midday, hours before a 48 hour New Year truce begins, cutting power in Kyiv and nine other regions and leaving more than 420,000 families without electricity."
-why_it_matters: "The barrage repeats the pattern set before the Christmas pause, a maximum effort strike on energy, heating and water in the hours before a US mediated truce takes effect, and it tests whether the second of the three holiday pauses holds from tonight."
+lede: "Russia and Ukraine each handed over 350 prisoners of war in Belarus on Wednesday, the first half of a two day exchange, on a day when Russia had launched 15 ballistic missiles, 40 cruise missiles and 350 drones at Ukraine, cutting power in Kyiv and nine other regions."
+why_it_matters: "The exchange shows the US mediated prisoner channel completing as scheduled even on a day of maximum effort strikes, and the second half on Thursday, 350 from each side, completes the 700 for 700 stage before the New Year truce is tested."
 featured: true
 evidence_grade: "B"
 sources:
@@ -22,10 +22,21 @@ sources:
     publisher: "The New York Times"
     url: "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
     published: "2026-12-30"
+  - title: "Russia Ukraine Prisoner Swap: 350 POWs Each Freed in Belarus"
+    publisher: "EIB News, reporting Russia's Defence Ministry and President Zelensky"
+    url: "https://www.eibnews.com/2026/12/russia-ukraine-prisoner-swap-350-pows.html"
+    published: "2026-12-30"
+  - title: "Russia and Ukraine POW exchange underway in Belarus"
+    publisher: "Deutsche Welle"
+    url: "https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-xml-mrss"
+    published: "2026-12-30"
 tags: []
 data_as_of: "Ukraine Air Force figures as reported by Geopolitiki on December 30, 2026, read in full; the air force said its figures are preliminary. Casualty and damage figures are Ukrainian officials' accounts, reported by my.ua on December 30 and read in full; Russia's defence ministry account is carried in the same reporting. Neither side's claims have been independently verified in full, so the item is graded B."
 update_bump: true
 ---
+## Latest
+
+Russia and Ukraine swapped 350 prisoners of war each in Belarus on Wednesday, December 30, Russia's defence ministry said, and President Volodymyr Zelensky confirmed that 350 Ukrainian servicemen had come home, calling it the third stage of a large scale prisoner swap and thanking American partners for their mediation. A further exchange of 350 prisoners from each side is expected in Belarus on Thursday, December 31, which would bring the two day total to 1,400 prisoners, 700 released by each side, and, combined with 2,004 prisoners exchanged in mid-December, the full operation to 3,404. The deal was brokered by the United States, with the United Arab Emirates also helping, after talks in Abu Dhabi in November.
 
 Russia launched one of its largest combined attacks of the winter at Ukraine in the hours before the New Year truce, firing 15 ballistic missiles, 40 cruise missiles and 350 drones between 6 p.m. on Tuesday and 11:30 a.m. on Wednesday, Ukraine's air force said. Air defences shot down or neutralised 2 ballistic missiles, 38 cruise missiles and 310 drones, the air force said, and its figures are preliminary.
 
