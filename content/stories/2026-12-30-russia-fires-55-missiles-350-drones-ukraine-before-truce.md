@@ -1,12 +1,12 @@
 ---
 title: "Russia fires 55 missiles and 350 drones at Ukraine before truce"
 date: 2026-12-30T06:41:21-05:00
-last_updated: 2026-12-31T08:41:00-05:00
+last_updated: 2026-12-31T12:41:56-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
-lede: "Russia and Ukraine exchanged another 350 prisoners each on December 31, completing the two day 700 for 700 swap, while Moscow claimed 420 violations of the New Year ceasefire, a claim with no Ukrainian response cited."
-why_it_matters: "The completed swap brings the December operation to 1,702 prisoners returned by each side, the largest of the war, even as the two sides' accounts of whether the 48 hour truce is holding directly conflict."
+lede: "Kharkiv's mayor said a Russian drone killed a child in a car on December 31, Ukraine's first named breach claim of the New Year ceasefire, as Russia claimed 420 Ukrainian violations and the two day 700 for 700 prisoner swap completed."
+why_it_matters: "The completed swap brings the December operation to 1,702 prisoners returned by each side, the largest of the war, even as each side now accuses the other of breaking the 48 hour truce and neither accusation has been independently verified."
 featured: true
 evidence_grade: "B"
 sources:
@@ -42,11 +42,17 @@ sources:
     publisher: "Anadolu Agency, in Turkish, reporting a Russian Defence Ministry statement"
     url: "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti/4176986"
     published: "2026-12-31"
+  - title: "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners"
+    publisher: "Al Jazeera, reporting AFP, AP and Reuters"
+    url: "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
+    published: "2026-12-31"
 tags: []
-data_as_of: "Ukraine Air Force figures as reported by Geopolitiki on December 30, 2026, read in full; the air force said its figures are preliminary. Casualty and damage figures are Ukrainian officials' accounts, reported by my.ua on December 30 and read in full; Russia's defence ministry account is carried in the same reporting. Neither side's claims have been independently verified in full, so the item is graded B. Update of December 30 evening: BBC report on the ceasefire taking effect, read in full via the estate browser route after the direct fetch was blocked, for the 11 p.m. Kyiv start, the Putin Trump call and the Abu Dhabi talks; the Lgov casualty figures in that report are the Kursk regional governor's account, a party to the conflict, and are reported as his claim. Update of December 31: Anadolu Agency report, in Turkish, read in full via the estate browser route after the direct fetch was blocked, reporting a Russian Defence Ministry statement claiming 420 ceasefire violations; that claim is a conflict party's account, cites no Ukrainian response and names no locations, and has not been independently verified, so that update alone is grade C. Update of December 31 morning: Zot News report, read in full, on the completed December 31 prisoner exchange, reporting both President Zelensky and Russia's defence ministry; the exchange figures are confirmed by both sides, while the ceasefire accounts in the same report conflict."
+data_as_of: "Ukraine Air Force figures as reported by Geopolitiki on December 30, 2026, read in full; the air force said its figures are preliminary. Casualty and damage figures are Ukrainian officials' accounts, reported by my.ua on December 30 and read in full; Russia's defence ministry account is carried in the same reporting. Neither side's claims have been independently verified in full, so the item is graded B. Update of December 30 evening: BBC report on the ceasefire taking effect, read in full via the estate browser route after the direct fetch was blocked, for the 11 p.m. Kyiv start, the Putin Trump call and the Abu Dhabi talks; the Lgov casualty figures in that report are the Kursk regional governor's account, a party to the conflict, and are reported as his claim. Update of December 31: Anadolu Agency report, in Turkish, read in full via the estate browser route after the direct fetch was blocked, reporting a Russian Defence Ministry statement claiming 420 ceasefire violations; that claim is a conflict party's account, cites no Ukrainian response and names no locations, and has not been independently verified, so that update alone is grade C. Update of December 31 morning: Zot News report, read in full, on the completed December 31 prisoner exchange, reporting both President Zelensky and Russia's defence ministry; the exchange figures are confirmed by both sides, while the ceasefire accounts in the same report conflict. Update of December 31 midday: Al Jazeera report, read in full via the estate browser route after the direct fetch was blocked, carrying Kharkiv Mayor Ihor Terekhov's account of a fatal drone strike on a car; that is a Ukrainian official's claim, from a party to the conflict, with no Russian response cited and no independent verification, so that update alone is grade C."
 update_bump: true
 ---
 ## Latest
+
+Kharkiv Mayor Ihor Terekhov said on Thursday, December 31 that a Russian drone struck a car in the city, killing a child and wounding the child's father, who was driving, and another of his children, and that Russian forces then struck the same spot with a second drone, Al Jazeera reported, citing AFP, AP and Reuters reporting. Al Jazeera cited no Russian response to the Kharkiv claim and no time for the strikes, and the claim has not been independently verified; it is a Ukrainian official's account, from a party to the conflict. The same report said Russia's defence ministry acknowledged that fighting intensity along the front line had decreased, that AFP reporters in Kyiv heard no air raid sirens on Thursday, and that UN human rights chief Volker Turk urged both sides to respect the ceasefire fully.
 
 Russia and Ukraine exchanged another 350 prisoners of war each on Thursday, December 31, completing the two day swap of 700 from each side, President Volodymyr Zelensky announced and Russia's defence ministry confirmed, Zot News reported. All of the Ukrainian servicemen released on December 31 were soldiers, sergeants and sailors, aged 21 to 59, according to Ukraine's Coordination Headquarters for the Treatment of Prisoners of War, and Ombudsman Dmytro Lubinets said it was the 78th exchange since the full scale invasion. Combined with the mid December exchanges, the December operation has returned 1,702 prisoners on each side, and Ukrainian negotiator Davyd Arakhamia said a further exchange of 500 from each side has been agreed and is tentatively scheduled for around January 7.
 
