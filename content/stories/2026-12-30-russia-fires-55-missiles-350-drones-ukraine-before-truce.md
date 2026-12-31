@@ -1,12 +1,12 @@
 ---
 title: "Russia fires 55 missiles and 350 drones at Ukraine before truce"
 date: 2026-12-30T06:41:21-05:00
-last_updated: 2026-12-30T10:41:12-05:00
+last_updated: 2026-12-30T20:43:07-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
-lede: "Russia and Ukraine each handed over 350 prisoners of war in Belarus on Wednesday, the first half of a two day exchange, on a day when Russia had launched 15 ballistic missiles, 40 cruise missiles and 350 drones at Ukraine, cutting power in Kyiv and nine other regions."
-why_it_matters: "The exchange shows the US mediated prisoner channel completing as scheduled even on a day of maximum effort strikes, and the second half on Thursday, 350 from each side, completes the 700 for 700 stage before the New Year truce is tested."
+lede: "The second 48 hour ceasefire between Russia and Ukraine took effect at 11 p.m. Kyiv time on Wednesday, hours after Russia launched 15 ballistic missiles, 40 cruise missiles and 350 drones at Ukraine and the two sides swapped 350 prisoners each in Belarus."
+why_it_matters: "The truce is the second of three holiday pauses agreed with US mediation, and Presidents Putin and Trump spoke by phone before it began about a new round of talks in Abu Dhabi in January, while President Zelensky publicly rejected the suggestion that Putin wants to end the war."
 featured: true
 evidence_grade: "B"
 sources:
@@ -30,11 +30,17 @@ sources:
     publisher: "Deutsche Welle"
     url: "https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-xml-mrss"
     published: "2026-12-30"
+  - title: "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+    publisher: "BBC"
+    url: "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    published: "2026-12-30"
 tags: []
-data_as_of: "Ukraine Air Force figures as reported by Geopolitiki on December 30, 2026, read in full; the air force said its figures are preliminary. Casualty and damage figures are Ukrainian officials' accounts, reported by my.ua on December 30 and read in full; Russia's defence ministry account is carried in the same reporting. Neither side's claims have been independently verified in full, so the item is graded B."
+data_as_of: "Ukraine Air Force figures as reported by Geopolitiki on December 30, 2026, read in full; the air force said its figures are preliminary. Casualty and damage figures are Ukrainian officials' accounts, reported by my.ua on December 30 and read in full; Russia's defence ministry account is carried in the same reporting. Neither side's claims have been independently verified in full, so the item is graded B. Update of December 30 evening: BBC report on the ceasefire taking effect, read in full via the estate browser route after the direct fetch was blocked, for the 11 p.m. Kyiv start, the Putin Trump call and the Abu Dhabi talks; the Lgov casualty figures in that report are the Kursk regional governor's account, a party to the conflict, and are reported as his claim."
 update_bump: true
 ---
 ## Latest
+
+The second 48 hour ceasefire between Russia and Ukraine took effect at 11 p.m. Kyiv time on Wednesday, December 30, and is due to run until the evening of January 1, the BBC reported. It is the second of three holiday truces agreed with US mediation: the first, on December 24 and 25, largely held, and a third is set for Orthodox Christmas on January 6 and 7. The BBC reported no violations or strikes after this truce took effect. In the hours before it began, Presidents Vladimir Putin and Donald Trump held a phone call, their eighth this year, and discussed a new round of negotiations in Abu Dhabi in January, Kremlin aide Yury Ushakov said; President Zelensky later rejected President Trump's suggestion that Putin would like to end the war, saying Putin instead wants to inflict pain on Ukraine. Ukrainian authorities said a further exchange of 500 prisoners has already been agreed for early January. The BBC also reported the Kursk regional governor's claim that a Ukrainian drone strike on Lgov killed 18 people, including a four year old child, and injured 40; that is the governor's account, from a party to the conflict, and has not been independently verified.
 
 Russia and Ukraine swapped 350 prisoners of war each in Belarus on Wednesday, December 30, Russia's defence ministry said, and President Volodymyr Zelensky confirmed that 350 Ukrainian servicemen had come home, calling it the third stage of a large scale prisoner swap and thanking American partners for their mediation. A further exchange of 350 prisoners from each side is expected in Belarus on Thursday, December 31, which would bring the two day total to 1,400 prisoners, 700 released by each side, and, combined with 2,004 prisoners exchanged in mid-December, the full operation to 3,404. The deal was brokered by the United States, with the United Arab Emirates also helping, after talks in Abu Dhabi in November.
 
