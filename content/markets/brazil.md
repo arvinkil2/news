@@ -2,11 +2,11 @@
 title: "Brazil"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Brazil, refreshed every 15 minutes."
-data_as_of: "Dec 31, 11:02 AM ET"
-updated_iso: "2026-12-31T11:02:03.802200-05:00"
+data_as_of: "Dec 31, 11:25 AM ET"
+updated_iso: "2026-12-31T11:25:15.422155-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T11:02:03.802200-05:00">Dec 31, 11:02 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T11:25:15.422155-05:00">Dec 31, 11:25 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Ibovespa (index)</td><td class="num">168,104 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="down">-0.07%</span></td><td class="num"><span class="up">+0.43%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,7.6 9.6,10.6 14.4,13.6 19.2,14.2 24.0,16.3 28.8,18.1 33.6,17.5 38.4,21.3 43.2,21.9 48.0,24.4 52.8,26.0 57.6,24.3 62.4,22.1 67.2,22.1 72.0,18.6 76.8,20.7 81.6,19.2 86.4,19.2 91.2,17.3 96.0,17.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Brazil (EWZ)</td><td class="num">$30.1000 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.42%</span></td><td class="num"><span class="down">-0.41%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,5.5 8.7,7.6 13.1,12.1 17.5,13.2 21.8,13.9 26.2,15.6 30.5,13.0 34.9,18.4 39.3,17.9 43.6,20.1 48.0,26.0 52.4,25.6 56.7,21.3 61.1,20.9 65.5,18.5 69.8,19.5 74.2,18.0 78.5,17.5 82.9,18.6 87.3,17.9 91.6,19.3 96.0,18.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
