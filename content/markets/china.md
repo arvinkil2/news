@@ -2,15 +2,15 @@
 title: "China"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for China, refreshed every 15 minutes."
-data_as_of: "Dec 31, 1:23 PM ET"
-updated_iso: "2026-12-31T13:23:18.557804-05:00"
+data_as_of: "Dec 31, 1:54 PM ET"
+updated_iso: "2026-12-31T13:54:23.583539-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T13:23:18.557804-05:00">Dec 31, 1:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T13:54:23.583539-05:00">Dec 31, 1:54 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Shanghai Composite (index)</td><td class="num">3,584 <span class="gm-sub-inline">as of 2026-12-30, stale</span></td><td class="num"><span class="up">+0.59%</span></td><td class="num"><span class="up">+0.14%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,6.2 8.7,3.3 13.1,4.1 17.5,13.1 21.8,16.7 26.2,8.9 30.5,9.8 34.9,6.3 39.3,11.0 43.6,10.3 48.0,11.3 52.4,12.4 56.7,13.6 61.1,12.9 65.5,12.0 69.8,16.2 74.2,21.0 78.5,20.0 82.9,25.2 87.3,26.0 91.6,24.2 96.0,20.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI China (MCHI)</td><td class="num">$47.2900 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.87%</span></td><td class="num"><span class="up">+0.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.4,2.5 8.7,2.9 13.1,10.7 17.5,17.0 21.8,11.8 26.2,8.3 30.5,9.2 34.9,16.0 39.3,6.2 43.6,13.9 48.0,25.7 52.4,26.0 56.7,21.1 61.1,19.2 65.5,14.7 69.8,12.9 74.2,7.9 78.5,3.9 82.9,13.0 87.3,16.4 91.6,13.2 96.0,7.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/CNY</td><td class="num">6.6536 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.77%</span></td><td class="num"><span class="up">+0.77%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,21.7 4.4,21.7 8.7,21.9 13.1,23.1 17.5,23.3 21.8,19.1 26.2,20.8 30.5,17.3 34.9,17.5 39.3,15.8 43.6,15.8 48.0,15.8 52.4,6.4 56.7,2.0 61.1,4.4 65.5,4.4 69.8,4.4 74.2,4.4 78.5,4.4 82.9,4.4 87.3,4.4 91.6,4.4 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/CNY</td><td class="num">6.6543 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.76%</span></td><td class="num"><span class="up">+0.76%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,21.9 4.4,21.9 8.7,22.2 13.1,23.3 17.5,23.6 21.8,19.3 26.2,21.0 30.5,17.5 34.9,17.7 39.3,15.9 43.6,15.9 48.0,15.9 52.4,6.5 56.7,2.0 61.1,4.5 65.5,4.5 69.8,4.5 74.2,4.5 78.5,4.5 82.9,4.5 87.3,4.5 91.6,4.5 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
@@ -26,5 +26,5 @@ updated_iso: "2026-12-31T13:23:18.557804-05:00"
 <p class="gm-story"><span class="gm-story-date">2026-12-31</span> <a href="/stories/2026-12-31-xi-china-growth-about-4-6-percent-2026/">Xi says China growth expected at about 4.6 percent</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-31</span> <a href="/stories/2026-12-31-pentagon-china-launch-on-warning-nuclear/">Pentagon sees China pursuing launch on warning nuclear posture</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-31</span> <a href="/stories/2026-12-31-china-adopts-revised-central-bank-law-2027/">China adopts revised central bank law effective April 2027</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-30</span> <a href="/stories/2026-12-30-china-antelope-reef-runway-nears-completion/">China runway on Antelope Reef on track for 2027 completion</a></p>
+<p class="gm-story"><span class="gm-story-date">2026-12-31</span> <a href="/stories/2026-12-31-china-2027-tariff-plan-936-items-below-mfn/">China sets below-MFN tariff rates on 936 items for 2027</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>
