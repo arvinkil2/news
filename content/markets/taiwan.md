@@ -2,11 +2,11 @@
 title: "Taiwan"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Taiwan, refreshed every 15 minutes."
-data_as_of: "Dec 31, 6:23 AM ET"
-updated_iso: "2026-12-31T06:23:10.918614-05:00"
+data_as_of: "Dec 31, 6:53 AM ET"
+updated_iso: "2026-12-31T06:53:16.648557-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T06:23:10.918614-05:00">Dec 31, 6:23 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T06:53:16.648557-05:00">Dec 31, 6:53 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>TAIEX (index)</td><td class="num">38,835 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="down">-0.62%</span></td><td class="num"><span class="up">+4.20%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.7 4.4,4.0 8.7,5.2 13.1,2.0 17.5,6.4 21.8,14.8 26.2,14.4 30.5,15.8 34.9,14.8 39.3,23.1 43.6,22.3 48.0,26.0 52.4,22.9 56.7,17.3 61.1,16.6 65.5,12.2 69.8,15.6 74.2,21.3 78.5,18.2 82.9,18.9 87.3,15.2 91.6,14.0 96.0,15.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Taiwan (EWT)</td><td class="num">$75.65 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="down">-1.23%</span></td><td class="num"><span class="down">-0.34%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.3 4.6,2.0 9.1,4.9 13.7,2.3 18.3,6.4 22.9,11.5 27.4,10.3 32.0,8.4 36.6,13.3 41.1,14.1 45.7,16.0 50.3,26.0 54.9,21.4 59.4,16.3 64.0,18.1 68.6,17.5 73.1,20.8 77.7,21.8 82.3,21.3 86.9,20.9 91.4,20.1 96.0,21.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
