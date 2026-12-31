@@ -2,11 +2,11 @@
 title: "Hong Kong"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Hong Kong, refreshed every 15 minutes."
-data_as_of: "Dec 31, 5:23 PM ET"
-updated_iso: "2026-12-31T17:23:24.716361-05:00"
+data_as_of: "Dec 31, 6:02 PM ET"
+updated_iso: "2026-12-31T18:02:18.151350-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T17:23:24.716361-05:00">Dec 31, 5:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T18:02:18.151350-05:00">Dec 31, 6:02 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Hang Seng (index)</td><td class="num">22,724 <span class="gm-sub-inline">as of 2026-12-30, stale</span></td><td class="num"><span class="up">+1.01%</span></td><td class="num"><span class="up">+2.22%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,4.4 9.1,7.6 13.7,10.5 18.3,16.7 22.9,14.8 27.4,10.1 32.0,12.7 36.6,13.1 41.1,17.7 45.7,15.3 50.3,20.1 54.9,24.0 59.4,26.0 64.0,22.9 68.6,18.0 73.1,17.7 77.7,9.2 82.3,6.8 86.9,14.1 91.4,11.5 96.0,6.2" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Hong Kong (EWH)</td><td class="num">$22.1600 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.14%</span></td><td class="num"><span class="up">+0.77%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.6 4.6,3.0 9.1,5.0 13.7,4.1 18.3,4.7 22.9,3.0 27.4,2.0 32.0,12.9 36.6,12.5 41.1,18.2 45.7,25.7 50.3,26.0 54.9,23.0 59.4,22.0 64.0,20.9 68.6,15.0 73.1,13.3 77.7,11.0 82.3,12.0 86.9,11.6 91.4,11.2 96.0,10.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
