@@ -2,11 +2,11 @@
 title: "Indonesia"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Indonesia, refreshed every 15 minutes."
-data_as_of: "Dec 30, 9:03 PM ET"
-updated_iso: "2026-12-30T21:03:15.934793-05:00"
+data_as_of: "Dec 30, 9:24 PM ET"
+updated_iso: "2026-12-30T21:24:58.806408-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T21:03:15.934793-05:00">Dec 30, 9:03 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-30T21:24:58.806408-05:00">Dec 30, 9:24 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Jakarta Composite (index)</td><td class="num">5,121 <span class="gm-sub-inline">as of 2026-12-29, stale</span></td><td class="num"><span class="down">-1.03%</span></td><td class="num"><span class="down">-1.37%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.7 5.1,2.0 10.1,4.4 15.2,5.6 20.2,5.8 25.3,8.8 30.3,9.1 35.4,14.4 40.4,11.5 45.5,18.3 50.5,19.7 55.6,22.6 60.6,25.1 65.7,26.0 70.7,18.5 75.8,18.4 80.8,18.8 85.9,18.6 90.9,19.5 96.0,22.6" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Indonesia (EIDO)</td><td class="num">$10.0800 <span class="gm-sub-inline">as of 2026-12-29, stale</span></td><td class="num"><span class="down">-0.30%</span></td><td class="num"><span class="down">-0.10%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.4 4.8,2.0 9.6,3.4 14.4,8.5 19.2,7.0 24.0,8.9 28.8,8.5 33.6,11.5 38.4,12.3 43.2,13.9 48.0,18.9 52.8,25.4 57.6,26.0 62.4,25.4 67.2,19.9 72.0,20.2 76.8,20.2 81.6,18.5 86.4,18.3 91.2,19.9 96.0,20.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
