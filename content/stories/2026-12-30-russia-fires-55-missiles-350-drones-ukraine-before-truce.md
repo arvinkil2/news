@@ -1,12 +1,12 @@
 ---
 title: "Russia fires 55 missiles and 350 drones at Ukraine before truce"
 date: 2026-12-30T06:41:21-05:00
-last_updated: 2026-12-30T20:43:07-05:00
+last_updated: 2026-12-31T07:47:46-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
-lede: "The second 48 hour ceasefire between Russia and Ukraine took effect at 11 p.m. Kyiv time on Wednesday, hours after Russia launched 15 ballistic missiles, 40 cruise missiles and 350 drones at Ukraine and the two sides swapped 350 prisoners each in Belarus."
-why_it_matters: "The truce is the second of three holiday pauses agreed with US mediation, and Presidents Putin and Trump spoke by phone before it began about a new round of talks in Abu Dhabi in January, while President Zelensky publicly rejected the suggestion that Putin wants to end the war."
+lede: "Russia's defence ministry said on December 31 that Ukraine had violated the New Year ceasefire 420 times, a claim reported by Anadolu with no Ukrainian response cited and no locations named, while the 48 hour truce runs to January 2 Moscow time."
+why_it_matters: "The claim is Moscow's account alone, from a party to the conflict, and it has not been independently verified. Whether the second holiday pause holds is the near term test for the proposed continuous truce and for energy and grain risk pricing into January."
 featured: true
 evidence_grade: "B"
 sources:
@@ -34,11 +34,17 @@ sources:
     publisher: "BBC"
     url: "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     published: "2026-12-30"
+  - title: "Russia: Ukraine violated the ceasefire declared for the New Year 420 times"
+    publisher: "Anadolu Agency, in Turkish, reporting a Russian Defence Ministry statement"
+    url: "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti/4176986"
+    published: "2026-12-31"
 tags: []
-data_as_of: "Ukraine Air Force figures as reported by Geopolitiki on December 30, 2026, read in full; the air force said its figures are preliminary. Casualty and damage figures are Ukrainian officials' accounts, reported by my.ua on December 30 and read in full; Russia's defence ministry account is carried in the same reporting. Neither side's claims have been independently verified in full, so the item is graded B. Update of December 30 evening: BBC report on the ceasefire taking effect, read in full via the estate browser route after the direct fetch was blocked, for the 11 p.m. Kyiv start, the Putin Trump call and the Abu Dhabi talks; the Lgov casualty figures in that report are the Kursk regional governor's account, a party to the conflict, and are reported as his claim."
+data_as_of: "Ukraine Air Force figures as reported by Geopolitiki on December 30, 2026, read in full; the air force said its figures are preliminary. Casualty and damage figures are Ukrainian officials' accounts, reported by my.ua on December 30 and read in full; Russia's defence ministry account is carried in the same reporting. Neither side's claims have been independently verified in full, so the item is graded B. Update of December 30 evening: BBC report on the ceasefire taking effect, read in full via the estate browser route after the direct fetch was blocked, for the 11 p.m. Kyiv start, the Putin Trump call and the Abu Dhabi talks; the Lgov casualty figures in that report are the Kursk regional governor's account, a party to the conflict, and are reported as his claim. Update of December 31: Anadolu Agency report, in Turkish, read in full via the estate browser route after the direct fetch was blocked, reporting a Russian Defence Ministry statement claiming 420 ceasefire violations; that claim is a conflict party's account, cites no Ukrainian response and names no locations, and has not been independently verified, so that update alone is grade C."
 update_bump: true
 ---
 ## Latest
+
+Russia's defence ministry said Ukraine violated the New Year ceasefire 420 times, Anadolu Agency reported on December 31, in Turkish. The ministry said Russian troops had strictly adhered to the ceasefire from 00:01 Moscow time on President Vladimir Putin's instruction and stayed in their previous positions, that fighting intensity along the front line had in general decreased, and that Ukrainian units in some areas continued artillery fire and drone attacks on Russian positions. It said 407 drones were used, 257 of them in first person view type attacks, that all the drones were destroyed, that 79 munitions were dropped by drone onto Russian positions, and that there were 13 artillery and mortar attacks. Anadolu cited no Ukrainian response and no other source, named no locations, and reported no casualties. That is Moscow's account, from a party to the conflict, and it has not been independently verified.
 
 The second 48 hour ceasefire between Russia and Ukraine took effect at 11 p.m. Kyiv time on Wednesday, December 30, and is due to run until the evening of January 1, the BBC reported. It is the second of three holiday truces agreed with US mediation: the first, on December 24 and 25, largely held, and a third is set for Orthodox Christmas on January 6 and 7. The BBC reported no violations or strikes after this truce took effect. In the hours before it began, Presidents Vladimir Putin and Donald Trump held a phone call, their eighth this year, and discussed a new round of negotiations in Abu Dhabi in January, Kremlin aide Yury Ushakov said; President Zelensky later rejected President Trump's suggestion that Putin would like to end the war, saying Putin instead wants to inflict pain on Ukraine. Ukrainian authorities said a further exchange of 500 prisoners has already been agreed for early January. The BBC also reported the Kursk regional governor's claim that a Ukrainian drone strike on Lgov killed 18 people, including a four year old child, and injured 40; that is the governor's account, from a party to the conflict, and has not been independently verified.
 
