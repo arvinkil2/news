@@ -1,12 +1,12 @@
 ---
 title: "Russia fires 55 missiles and 350 drones at Ukraine before truce"
 date: 2026-12-30T06:41:21-05:00
-last_updated: 2026-12-31T07:47:46-05:00
+last_updated: 2026-12-31T08:41:00-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "story"
-lede: "Russia's defence ministry said on December 31 that Ukraine had violated the New Year ceasefire 420 times, a claim reported by Anadolu with no Ukrainian response cited and no locations named, while the 48 hour truce runs to January 2 Moscow time."
-why_it_matters: "The claim is Moscow's account alone, from a party to the conflict, and it has not been independently verified. Whether the second holiday pause holds is the near term test for the proposed continuous truce and for energy and grain risk pricing into January."
+lede: "Russia and Ukraine exchanged another 350 prisoners each on December 31, completing the two day 700 for 700 swap, while Moscow claimed 420 violations of the New Year ceasefire, a claim with no Ukrainian response cited."
+why_it_matters: "The completed swap brings the December operation to 1,702 prisoners returned by each side, the largest of the war, even as the two sides' accounts of whether the 48 hour truce is holding directly conflict."
 featured: true
 evidence_grade: "B"
 sources:
@@ -34,15 +34,21 @@ sources:
     publisher: "BBC"
     url: "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     published: "2026-12-30"
+  - title: "Ukraine and Russia complete 700-for-700 POW swap as New Year ceasefire appears to hold"
+    publisher: "Zot News, reporting President Zelensky, Ukraine's Coordination Headquarters and Russia's Defence Ministry"
+    url: "https://zot.news/article/second-48-hour-ceasefire-between-ukraine-russia-takes-effect-nffky"
+    published: "2026-12-31"
   - title: "Russia: Ukraine violated the ceasefire declared for the New Year 420 times"
     publisher: "Anadolu Agency, in Turkish, reporting a Russian Defence Ministry statement"
     url: "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti/4176986"
     published: "2026-12-31"
 tags: []
-data_as_of: "Ukraine Air Force figures as reported by Geopolitiki on December 30, 2026, read in full; the air force said its figures are preliminary. Casualty and damage figures are Ukrainian officials' accounts, reported by my.ua on December 30 and read in full; Russia's defence ministry account is carried in the same reporting. Neither side's claims have been independently verified in full, so the item is graded B. Update of December 30 evening: BBC report on the ceasefire taking effect, read in full via the estate browser route after the direct fetch was blocked, for the 11 p.m. Kyiv start, the Putin Trump call and the Abu Dhabi talks; the Lgov casualty figures in that report are the Kursk regional governor's account, a party to the conflict, and are reported as his claim. Update of December 31: Anadolu Agency report, in Turkish, read in full via the estate browser route after the direct fetch was blocked, reporting a Russian Defence Ministry statement claiming 420 ceasefire violations; that claim is a conflict party's account, cites no Ukrainian response and names no locations, and has not been independently verified, so that update alone is grade C."
+data_as_of: "Ukraine Air Force figures as reported by Geopolitiki on December 30, 2026, read in full; the air force said its figures are preliminary. Casualty and damage figures are Ukrainian officials' accounts, reported by my.ua on December 30 and read in full; Russia's defence ministry account is carried in the same reporting. Neither side's claims have been independently verified in full, so the item is graded B. Update of December 30 evening: BBC report on the ceasefire taking effect, read in full via the estate browser route after the direct fetch was blocked, for the 11 p.m. Kyiv start, the Putin Trump call and the Abu Dhabi talks; the Lgov casualty figures in that report are the Kursk regional governor's account, a party to the conflict, and are reported as his claim. Update of December 31: Anadolu Agency report, in Turkish, read in full via the estate browser route after the direct fetch was blocked, reporting a Russian Defence Ministry statement claiming 420 ceasefire violations; that claim is a conflict party's account, cites no Ukrainian response and names no locations, and has not been independently verified, so that update alone is grade C. Update of December 31 morning: Zot News report, read in full, on the completed December 31 prisoner exchange, reporting both President Zelensky and Russia's defence ministry; the exchange figures are confirmed by both sides, while the ceasefire accounts in the same report conflict."
 update_bump: true
 ---
 ## Latest
+
+Russia and Ukraine exchanged another 350 prisoners of war each on Thursday, December 31, completing the two day swap of 700 from each side, President Volodymyr Zelensky announced and Russia's defence ministry confirmed, Zot News reported. All of the Ukrainian servicemen released on December 31 were soldiers, sergeants and sailors, aged 21 to 59, according to Ukraine's Coordination Headquarters for the Treatment of Prisoners of War, and Ombudsman Dmytro Lubinets said it was the 78th exchange since the full scale invasion. Combined with the mid December exchanges, the December operation has returned 1,702 prisoners on each side, and Ukrainian negotiator Davyd Arakhamia said a further exchange of 500 from each side has been agreed and is tentatively scheduled for around January 7.
 
 Russia's defence ministry said Ukraine violated the New Year ceasefire 420 times, Anadolu Agency reported on December 31, in Turkish. The ministry said Russian troops had strictly adhered to the ceasefire from 00:01 Moscow time on President Vladimir Putin's instruction and stayed in their previous positions, that fighting intensity along the front line had in general decreased, and that Ukrainian units in some areas continued artillery fire and drone attacks on Russian positions. It said 407 drones were used, 257 of them in first person view type attacks, that all the drones were destroyed, that 79 munitions were dropped by drone onto Russian positions, and that there were 13 artillery and mortar attacks. Anadolu cited no Ukrainian response and no other source, named no locations, and reported no casualties. That is Moscow's account, from a party to the conflict, and it has not been independently verified.
 
