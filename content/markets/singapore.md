@@ -2,11 +2,11 @@
 title: "Singapore"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Singapore, refreshed every 15 minutes."
-data_as_of: "Dec 31, 1:01 PM ET"
-updated_iso: "2026-12-31T13:01:53.187503-05:00"
+data_as_of: "Dec 31, 1:23 PM ET"
+updated_iso: "2026-12-31T13:23:18.557804-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T13:01:53.187503-05:00">Dec 31, 1:01 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T13:23:18.557804-05:00">Dec 31, 1:23 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Straits Times (index)</td><td class="num">4,858 <span class="gm-sub-inline">as of 2026-12-30, stale</span></td><td class="num"><span class="down">-0.64%</span></td><td class="num"><span class="up">+1.55%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.9 4.6,3.2 9.1,5.1 13.7,2.0 18.3,2.5 22.9,7.3 27.4,7.5 32.0,10.0 36.6,9.8 41.1,19.4 45.7,16.2 50.3,20.7 54.9,21.1 59.4,26.0 64.0,24.7 68.6,19.6 73.1,18.9 77.7,17.3 82.3,15.9 86.9,15.7 91.4,11.2 96.0,13.5" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Singapore (EWS)</td><td class="num">$26.8400 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.04%</span></td><td class="num"><span class="down">-0.45%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.3 4.4,2.1 8.7,2.6 13.1,2.0 17.5,3.7 21.8,7.9 26.2,7.4 30.5,5.3 34.9,12.1 39.3,15.3 43.6,15.4 48.0,26.0 52.4,25.1 56.7,23.9 61.1,24.5 65.5,21.3 69.8,21.7 74.2,19.5 78.5,17.8 82.9,18.6 87.3,16.3 91.6,21.0 96.0,20.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
