@@ -1,8 +1,8 @@
 ---
 title: "BEIGNET INVESTOR LLC 990AAXQG4"
-date: "2026-12-30"
+date: "2026-12-31"
 lede: "Trades, fund marks, terms and call schedule for 990AAXQG4."
-data_as_of: "Trades to 30 Dec 2026; fund marks to 30 Sep 2025"
+data_as_of: "Trades to 31 Dec 2026; fund marks to 30 Sep 2025"
 ---
 
 <p class="bond-navrow"><a href="/leverage/bond-watch/">Bond Price Watch</a> / <a href="/leverage/issuer/beignet/">Beignet</a> / BEIGNET INVESTOR LLC</p>
