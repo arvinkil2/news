@@ -1,14 +1,14 @@
 ---
 title: "South Korea bought a record $18 billion to slow the won"
 date: 2026-12-31T05:41:43-05:00
-last_updated: 2026-12-31T05:41:43-05:00
+last_updated: 2026-12-31T07:02:41-05:00
 beats: ["rates"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
 lede: "South Korea's foreign exchange authorities bought a net $17,999 million in the third quarter of 2026, the Bank of Korea said on Thursday, the largest quarterly dollar purchase since disclosure began in 2019."
 why_it_matters: "The buying reverses three quarters of dollar sales to defend the won and shows Seoul leaning against the currency's rebound, which took the won up 14.2 percent in the third quarter after it touched its weakest level since 2009 in June."
-featured: false
+featured: true
 evidence_grade: "A"
 sources:
   - title: "FX market stabilization measure (2026.3Q)"

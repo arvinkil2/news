@@ -1,11 +1,10 @@
 ---
 title: "SK hynix orders ASML DUV scanners for 6.53 billion euros"
 date: 2026-12-31T04:42:03-05:00
-last_updated: 2026-12-31T04:42:03-05:00
+last_updated: 2026-12-31T07:02:10-05:00
 beats: ["technology"]
 regions: ["asia-pacific", "europe"]
-status: "developing"
-developing: true
+status: "story"
 lede: "SK hynix decided on December 30 to acquire deep ultraviolet scanners from ASML Netherlands for 6.53 billion euros, or 9.31 trillion won, to support memory semiconductor production, it said in a Form 6-K filing."
 why_it_matters: "The order, equal to 5.3 percent of SK hynix's total assets, locks in lithography capacity for the next two years of memory production as AI demand keeps equipment lead times long."
 featured: false
@@ -16,7 +15,7 @@ sources:
     url: "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
     published: "2026-12-30"
 tags: []
-data_as_of: "SK hynix Form 6-K filed December 30, 2026, read in full; all figures, the counterparty and the schedule are from the filing itself. Developing item."
+data_as_of: "SK hynix Form 6-K filed December 30, 2026, read in full; all figures, the counterparty and the schedule are from the filing itself."
 update_bump: true
 ---
 
