@@ -2,11 +2,11 @@
 title: "Poland"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Poland, refreshed every 15 minutes."
-data_as_of: "Dec 31, 6:23 PM ET"
-updated_iso: "2026-12-31T18:23:31.362591-05:00"
+data_as_of: "Dec 31, 6:53 PM ET"
+updated_iso: "2026-12-31T18:53:26.325322-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T18:23:31.362591-05:00">Dec 31, 6:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T18:53:26.325322-05:00">Dec 31, 6:53 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Poland (EPOL)</td><td class="num">$40.2300 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="down">-0.74%</span></td><td class="num"><span class="up">+0.25%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.8 4.6,2.0 9.1,5.6 13.7,6.2 18.3,2.4 22.9,7.1 27.4,7.2 32.0,18.1 36.6,17.4 41.1,17.3 45.7,23.5 50.3,26.0 54.9,19.3 59.4,19.3 64.0,15.8 68.6,16.3 73.1,13.7 77.7,11.1 82.3,11.6 86.9,9.1 91.4,11.4 96.0,13.1" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/PLN</td><td class="num">4.2030 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="down">-0.84%</span></td><td class="num"><span class="down">-1.37%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,24.3 4.4,20.7 8.7,23.2 13.1,24.2 17.5,20.5 21.8,18.9 26.2,26.0 30.5,21.0 34.9,24.6 39.3,9.5 43.6,13.5 48.0,10.9 52.4,13.0 56.7,5.7 61.1,12.8 65.5,12.9 69.8,15.4 74.2,12.3 78.5,12.0 82.9,15.6 87.3,11.4 91.6,8.3 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
