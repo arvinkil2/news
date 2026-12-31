@@ -2,11 +2,11 @@
 title: "Saudi Arabia"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 31, 12:02 AM ET"
-updated_iso: "2026-12-31T00:02:05.384010-05:00"
+data_as_of: "Dec 31, 12:23 AM ET"
+updated_iso: "2026-12-31T00:23:17.165067-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T00:02:05.384010-05:00">Dec 31, 12:02 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T00:23:17.165067-05:00">Dec 31, 12:23 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.3600 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="down">-0.33%</span></td><td class="num"><span class="down">-1.97%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.4 4.6,4.5 9.1,2.7 13.7,2.0 18.3,3.1 22.9,4.2 27.4,4.6 32.0,6.2 36.6,8.4 41.1,8.0 45.7,12.9 50.3,23.9 54.9,24.8 59.4,20.4 64.0,18.4 68.6,20.0 73.1,19.4 77.7,21.7 82.3,21.6 86.9,24.5 91.4,24.9 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.7525 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="down">-3.31%</span></td><td class="num"><span class="down">-3.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,21.9 4.4,21.9 8.7,21.9 13.1,22.4 17.5,23.0 21.8,26.0 26.2,24.8 30.5,23.6 34.9,23.4 39.3,23.5 43.6,21.8 48.0,21.7 52.4,21.9 56.7,21.2 61.1,9.8 65.5,24.2 69.8,22.9 74.2,22.9 78.5,23.0 82.9,23.5 87.3,24.0 91.6,24.0 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
