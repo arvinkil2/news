@@ -2,11 +2,11 @@
 title: "United States"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Dec 31, 5:53 AM ET"
-updated_iso: "2026-12-31T05:53:11.451520-05:00"
+data_as_of: "Dec 31, 6:01 AM ET"
+updated_iso: "2026-12-31T06:01:49.859662-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T05:53:11.451520-05:00">Dec 31, 5:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T06:01:49.859662-05:00">Dec 31, 6:01 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,331 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="down">-0.84%</span></td><td class="num"><span class="up">+0.18%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.8 4.6,3.2 9.1,3.3 13.7,3.1 18.3,8.0 22.9,11.3 27.4,9.8 32.0,9.7 36.6,19.2 41.1,18.3 45.7,21.9 50.3,26.0 54.9,22.4 59.4,12.5 64.0,7.8 68.6,5.7 73.1,7.0 77.7,4.3 82.3,2.0 86.9,2.5 91.4,3.7 96.0,6.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">24,730 <span class="gm-sub-inline">as of 2026-12-30</span></td><td class="num"><span class="down">-0.83%</span></td><td class="num"><span class="down">-0.07%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.2 4.6,6.5 9.1,7.7 13.7,6.8 18.3,13.5 22.9,17.7 27.4,15.4 32.0,15.0 36.6,23.4 41.1,20.4 45.7,23.7 50.3,26.0 54.9,22.1 59.4,10.8 64.0,5.4 68.6,4.0 73.1,7.1 77.7,3.8 82.3,2.0 86.9,3.1 91.4,4.9 96.0,7.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
