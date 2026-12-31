@@ -1,13 +1,13 @@
 ---
-title: "Why markets moved overnight"
+title: "Why markets are moving today"
 date: 2026-12-31T07:06:15-05:00
-last_updated: 2026-12-31T07:06:15-05:00
-kicker: "Overnight markets"
+last_updated: 2026-12-31T12:30:46-05:00
+kicker: "Markets today"
 movers_note: true
 status: "story"
 featured: true
-lede: "Copper surged 10.53 percent and oil jumped as the US refined copper tariff and Iran strike reports hit thin year-end markets"
-why_it_matters: "Energy and metals are carrying the risk signal into the last session of 2026 while large-cap technology drifts lower"
+lede: "Copper held an 11.33 percent surge to $6.05 a pound at midday, while oil extended its Iran-driven rise and the US ten-year yield climbed to 5.18 percent"
+why_it_matters: "Tariff and strike-risk news is still setting prices in physical commodities and bonds on the last session of 2026, while equities and technology drift lower"
 evidence_grade: "B"
 sources:
   - title: "Yahoo Finance market data"
@@ -15,15 +15,15 @@ sources:
     url: "https://finance.yahoo.com"
     published: "2026-12-31"
 tags: []
-data_as_of: "Market close December 30, 2026"
+data_as_of: "Midday December 31, 2026"
 ---
 
-Copper was the standout mover, up 10.53 percent to $6.00 a pound in the market tables, after the United States imposed a 15 percent tariff on refined copper imports taking effect January 1, 2027. Comex prices rose even more sharply in spot trading, and miners surged (see today's US refined copper tariff story and the mining beat's copper tariff story).
+Copper remained the standout mover at midday, up 11.33 percent to $6.05 a pound in the market tables, after the United States imposed a 15 percent tariff on refined copper imports taking effect January 1, 2027 (see today's US refined copper tariff story). Copper miners rose 7.65 percent alongside it, extending the overnight repricing in which Freeport-McMoRan rose 14 percent and Southern Copper gained 8 percent (see today's copper tariff miners story).
 
-WTI crude rose 6.16 percent to $81.06 a barrel and Brent crude rose 2.75 percent to $89.42, as reports that the US president was weighing strikes on Iran lifted energy prices and pushed the US ten-year yield above 5.1 percent (see today's oil and rates stories). Tanker freight rose 4.72 percent alongside the shipping risk around the Strait of Hormuz.
+WTI crude rose 6.0 percent to $80.94 a barrel and Brent crude rose 3.4 percent to $89.99 in the tables, as reports that President Trump is weighing fresh strikes on Iran kept the supply risk bid in place through midday (see today's oil story). Tanker freight rose 5.15 percent alongside the shipping risk around the Strait of Hormuz described in that story.
 
-Silver futures rose 4.82 percent to $42.22 an ounce, a partial rebound within a weak year for precious metals overall (see today's gold story). The move sits against miner indexes that closed lower in the tables, with silver miners down 2.07 percent and copper miners down 2.01 percent.
+Silver futures rose 6.2 percent to $42.77 an ounce, and silver miners rose 2.88 percent, a further gain within a weak year for precious metals overall (see today's gold story and the commodities roundup, which recorded silver gaining alongside the copper tariff shock).
 
-Technology was the soft spot. Nvidia fell 2.46 percent and Meta fell 2.34 percent, with semiconductors down 1.54 percent, continuing the drift lower recorded in today's technology dashboard. No clear single driver for the technology moves appears in this morning's reporting.
+Rates moved with oil. The US five-year yield rose 14.3 basis points to 5.01 percent and the ten-year yield rose 12.7 basis points to 5.18 percent in the tables, extending the morning move that took the ten-year above 5.1 percent (see today's ten-year yield story). The thirty-year yield rose 9.9 basis points to 5.57 percent.
 
-The cross-market read is a supply and geopolitics bid in physical commodities against softer growth-sensitive equities: metals and energy rose on tariff and strike-risk news, bond yields pushed higher with oil, and large-cap technology eased in thin year-end trading.
+The cross-market read is still a supply and geopolitics bid in physical assets against softer growth-sensitive prices: copper, oil and precious metals rose on tariff and strike-risk news, bond yields pushed higher with oil, and the S&P 500 fell 1.28 percent with semiconductors down 2.01 percent in thin year-end trading. No story published today explains the technology decline, and none is claimed here.
