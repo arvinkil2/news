@@ -2,14 +2,14 @@
 title: "Saudi Arabia"
 date: "2026-12-31"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Dec 31, 10:54 AM ET"
-updated_iso: "2026-12-31T10:54:25.450165-05:00"
+data_as_of: "Dec 31, 11:02 AM ET"
+updated_iso: "2026-12-31T11:02:03.802200-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T10:54:25.450165-05:00">Dec 31, 10:54 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T11:02:03.802200-05:00">Dec 31, 11:02 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.4700 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.33%</span></td><td class="num"><span class="down">-0.95%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.4 4.4,4.5 8.7,2.7 13.1,2.0 17.5,3.1 21.8,4.2 26.2,4.6 30.5,6.2 34.9,8.4 39.3,8.0 43.6,12.9 48.0,23.9 52.4,24.8 56.7,20.4 61.1,18.4 65.5,20.0 69.8,19.4 74.2,21.7 78.5,21.6 82.9,24.5 87.3,24.9 91.6,26.0 96.0,24.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
-<tr><td>USD/SAR</td><td class="num">3.7526 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="down">-3.31%</span></td><td class="num"><span class="down">-3.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,21.9 4.4,21.9 8.7,21.9 13.1,22.4 17.5,23.0 21.8,26.0 26.2,24.8 30.5,23.6 34.9,23.4 39.3,23.5 43.6,21.8 48.0,21.7 52.4,21.9 56.7,21.2 61.1,9.8 65.5,24.2 69.8,22.9 74.2,22.9 78.5,23.0 82.9,23.6 87.3,24.0 91.6,24.0 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.4200 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.16%</span></td><td class="num"><span class="down">-1.11%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.4 4.4,4.5 8.7,2.7 13.1,2.0 17.5,3.1 21.8,4.2 26.2,4.6 30.5,6.2 34.9,8.4 39.3,8.0 43.6,12.9 48.0,23.9 52.4,24.8 56.7,20.4 61.1,18.4 65.5,20.0 69.8,19.4 74.2,21.7 78.5,21.6 82.9,24.5 87.3,24.9 91.6,26.0 96.0,25.4" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
+<tr><td>USD/SAR</td><td class="num">3.7525 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="down">-3.31%</span></td><td class="num"><span class="down">-3.13%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,21.9 4.4,21.9 8.7,21.9 13.1,22.4 17.5,23.0 21.8,26.0 26.2,24.8 30.5,23.6 34.9,23.4 39.3,23.5 43.6,21.8 48.0,21.7 52.4,21.9 56.7,21.2 61.1,9.8 65.5,24.2 69.8,22.9 74.2,22.9 78.5,23.0 82.9,23.5 87.3,24.0 91.6,24.0 96.0,2.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
