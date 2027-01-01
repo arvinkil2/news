@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:24:06.363618-05:00",
+ "updated": "2027-01-01T12:53:45.924236-05:00",
  "volatility": {
   "vix": {
    "value": 17.69,
@@ -1004,7 +1004,8 @@
     "up_1d": true,
     "as_of": "2026-12-31",
     "label": "FTSE 100",
-    "symbol": "^FTSE"
+    "symbol": "^FTSE",
+    "stale": true
    },
    "index2": null,
    "etf": {
