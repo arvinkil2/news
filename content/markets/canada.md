@@ -2,11 +2,11 @@
 title: "Canada"
 date: "2027-01-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Canada, refreshed every 15 minutes."
-data_as_of: "Jan 1, 9:53 AM ET"
-updated_iso: "2027-01-01T09:53:48.622030-05:00"
+data_as_of: "Jan 1, 10:00 AM ET"
+updated_iso: "2027-01-01T10:00:54.666464-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T09:53:48.622030-05:00">Jan 1, 9:53 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T10:00:54.666464-05:00">Jan 1, 10:00 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P/TSX Composite (index)</td><td class="num">35,173 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="down">-0.41%</span></td><td class="num"><span class="up">+0.63%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,14.0 4.6,13.3 9.1,6.5 13.7,5.4 18.3,5.6 22.9,8.3 27.4,6.2 32.0,2.0 36.6,15.7 41.1,17.9 45.7,23.2 50.3,26.0 54.9,25.7 59.4,20.9 64.0,16.8 68.6,13.9 73.1,14.0 77.7,8.7 82.3,5.6 86.9,4.4 91.4,7.9 96.0,10.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Canada (EWC)</td><td class="num">$57.17 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="down">-0.71%</span></td><td class="num"><span class="down">-0.90%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,9.1 4.6,3.2 9.1,4.0 13.7,2.4 18.3,5.1 22.9,3.2 27.4,2.0 32.0,14.5 36.6,15.2 41.1,20.1 45.7,24.7 50.3,26.0 54.9,21.7 59.4,18.4 64.0,15.5 68.6,14.0 73.1,10.4 77.7,7.7 82.3,8.1 86.9,8.6 91.4,11.2 96.0,14.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -14,9 +14,9 @@ updated_iso: "2027-01-01T09:53:48.622030-05:00"
 </tbody></table>
 <h2>Sovereign yields</h2>
 <table class="market-table"><thead><tr><th>Tenor</th><th>Yield</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
-<tr><td>10Y benchmark yield</td><td class="num">3.72 <span class="unit">%</span></td><td class="num"><span class="down">-2.0</span> <span class="unit">bp</span></td><td class="num"><span class="down">-2.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.5 3.3,5.3 6.6,4.5 9.9,14.4 13.2,15.2 16.6,16.1 19.9,17.7 23.2,18.6 26.5,14.4 29.8,13.6 33.1,6.1 36.4,2.0 39.7,2.0 43.0,7.8 46.3,9.4 49.7,12.8 53.0,20.2 56.3,22.7 59.6,22.7 62.9,26.0 66.2,25.2 69.5,23.5 72.8,16.1 76.1,14.4 79.4,10.3 82.8,11.1 86.1,11.1 89.4,13.6 92.7,10.3 96.0,11.9" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
+<tr><td>10Y benchmark yield</td><td class="num">3.83 <span class="unit">%</span></td><td class="num"><span class="up">+11.0</span> <span class="unit">bp</span></td><td class="num"><span class="up">+10.0</span> <span class="unit">bp</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.3 3.3,4.5 6.6,14.4 9.9,15.2 13.2,16.1 16.6,17.7 19.9,18.6 23.2,14.4 26.5,13.6 29.8,6.1 33.1,2.0 36.4,2.0 39.7,7.8 43.0,9.4 46.3,12.8 49.7,20.2 53.0,22.7 56.3,22.7 59.6,26.0 62.9,25.2 66.2,23.5 69.5,16.1 72.8,14.4 76.1,10.3 79.4,11.1 82.8,11.1 86.1,13.6 89.4,10.3 92.7,11.9 96.0,2.8" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 </tbody></table>
-<p class="gm-method">10Y benchmark yield as of 2026-12-30 (Bank of Canada), the publisher's latest daily observation.</p>
+<p class="gm-method">10Y benchmark yield as of 2026-12-31 (Bank of Canada), the publisher's latest daily observation.</p>
 <h2>Recent coverage</h2>
 <p class="gm-method">Stories whose headline names this market, newest first.</p>
 <p class="gm-story"><span class="gm-story-date">2027-01-01</span> <a href="/stories/2027-01-01-canada-two-year-yield-soars-74-basis-points-2026/">Canada two-year yield soars 74 basis points in 2026</a></p>
