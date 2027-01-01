@@ -1,13 +1,13 @@
 ---
 title: "US sets 15 percent tariff on refined copper from January 1"
 date: 2026-12-31T01:42:01-05:00
-last_updated: 2026-12-31T10:41:46-05:00
+last_updated: 2027-01-01T07:01:21-05:00
 beats: ["commodities"]
 regions: ["north-america", "global"]
 status: "developing"
 developing: true
-lede: "A White House proclamation signed December 30 imposes a 15 percent tariff on imports of refined copper from January 1, 2027, and Comex copper jumped as much as 18.6 percent in response."
-why_it_matters: "The duty takes effect tomorrow and doubles to 30 percent in 2028, repricing the US copper premium overnight and pulling metal toward the United States while Shanghai stocks sit at 19,493 tonnes."
+lede: "The 15 percent US tariff on refined copper took effect at 12:01 a.m. eastern time on January 1, 2027, and copper held near $5.98 a pound in the January 1 market table, up 10.11 percent on the day."
+why_it_matters: "The duty is now live and doubles to 30 percent in 2028, so importers face the higher rate on every cargo entered from today while exemption talks with suppliers such as Chile are only starting."
 featured: true
 evidence_grade: "A"
 sources:
@@ -23,14 +23,26 @@ sources:
     publisher: "Financial Times"
     url: "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
     published: "2026-12-31"
+  - title: "Trump announces 15 percent tariff on copper imports to US"
+    publisher: "Al Jazeera"
+    url: "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+    published: "2027-01-01"
+  - title: "US to install 15% tariff on refined copper starting Jan. 1"
+    publisher: "Supply Chain Dive"
+    url: "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/"
+    published: "2027-01-01"
   - title: "Chile Vows to Raise Concerns With US Over Trump's Copper Tariffs"
     publisher: "Bloomberg"
     url: "https://www.bloomberg.com/news/articles/2026-12-31/chile-vows-to-raise-concerns-with-us-over-trump-s-copper-tariffs"
     published: "2026-12-31"
 tags: []
-data_as_of: "White House proclamation of December 30, 2026; prices are overnight trading on December 31, 2026, not settlements. The Mining.com item was flagged single-source in gaps.json; its price figures are corroborated by the market table (copper $6.09 a pound, up 12.06 percent) and the Financial Times."
+data_as_of: "White House proclamation of December 30, 2026; tariff in effect from 12:01 a.m. ET on January 1, 2027. Copper price is the estate market table updated January 1, 2027 at 06:00 ET (copper $5.98 a pound, up 10.11 percent on the day), not a settlement."
 update_bump: true
 ---
+
+## Latest
+
+The tariff took effect at 12:01 a.m. eastern time on January 1, 2027, as scheduled in the December 30 proclamation, and January 1 reporting from Al Jazeera and Supply Chain Dive confirmed the 15 percent rate now applies to refined copper imports entered for consumption from today. Copper in the estate market table, updated at 06:00 ET on January 1, stood at $5.98 a pound, up 10.11 percent on the day and 10.54 percent on the week, holding most of the December 31 surge rather than unwinding it. No exemption agreement with any supplier had been announced by the time of this update.
 
 President Donald Trump signed a proclamation on December 30 imposing a 15 percent ad valorem tariff on imports of refined copper products, including copper alloys, for goods entered for consumption on or after 12:01 a.m. eastern time on January 1, 2027, the White House said. The rate runs through December 31, 2027 and rises to 30 percent from January 1, 2028, in each case on top of other applicable duties, unless the action is reduced, modified or terminated.
 

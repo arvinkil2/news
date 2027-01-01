@@ -1,12 +1,12 @@
 ---
 title: "Yamal LNG slows as tankers idle before EU ban"
 date: 2026-12-31T07:04:24-05:00
-last_updated: 2026-12-31T11:41:27-05:00
+last_updated: 2027-01-01T07:01:21-05:00
 beats: ["commodities"]
 regions: ["europe", "asia-pacific", "africa"]
 status: "story"
-lede: "The Yamal Arc7 carrier Georgiy Brusilov was approaching the Clean Horizon off Morocco on Thursday for an apparent ship to ship transfer, hours before the EU ban on Russian LNG takes full effect."
-why_it_matters: "A transfer off Africa would be a new transshipment route for Yamal, which took about 80 percent of its exports to Europe in the first 11 months of 2026 and faces the January 1 ban short of tankers and insurance for the longer pivot to Asia."
+lede: "The European Union ban on Russian LNG took full effect on January 1, 2027, ending imports under long term contracts and closing EU terminals to Yamal cargoes."
+why_it_matters: "Yamal sent about 80 percent of its exports to Europe in the first 11 months of 2026 and now has to reroute that volume to Asia and Turkey with too few icebreaking tankers and shrinking insurance cover."
 featured: false
 evidence_grade: "B"
 sources:
@@ -18,16 +18,28 @@ sources:
     publisher: "OilPrice.com"
     url: "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html"
     published: "2026-12-30"
+  - title: "Europe's Ban on Russian LNG Is Now Complete. The Tankers Raced to Beat It"
+    publisher: "EU Insider"
+    url: "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027"
+    published: "2027-01-01"
+  - title: "Russian LNG ban starts in EU, ending 15% of LNG imports"
+    publisher: "The Turkish Post"
+    url: "https://turkishpost.com.tr/en/2027/01/01/russian-lng-ban-eu-takes-effect/"
+    published: "2027-01-01"
   - title: "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban"
     publisher: "gCaptain"
     url: "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/"
     published: "2026-12-31"
 tags: []
-data_as_of: "Urgewald vessel and loading counts for the week to December 27, 2026, published December 30; Kpler 2027 export estimate as reported. Update of December 31: gCaptain report, read in full, based on ship tracking data it reviewed; the transfer off Morocco was described as apparent and preparing, not completed."
+data_as_of: "EU Regulation (EU) 2026/261 full ban in effect January 1, 2027; Urgewald vessel and loading counts for January to November 2026 and the week to December 27, 2026. January 1 update from EU Insider and The Turkish Post reporting on the ban taking effect."
 update_bump: true
 ---
 
-## Latest
+## Latest: the ban is now in force
+
+The full EU ban took effect on January 1, 2027 under Regulation (EU) 2026/261, adopted on January 26, 2026. Imports under short term contracts have been banned since April 25, 2026; the January 1 step removes the exemption for long term contracts signed before June 17, 2025, which carried most of the volume. Importers must now show where gas was produced before it enters the EU, and member state penalties must reach at least 40 million euros, 3.5 percent of worldwide turnover, or 300 percent of the transaction value. The European Commission can suspend the ban for up to four weeks at a time only in a declared supply emergency.
+
+Britain added a parallel measure the same day: its maritime services ban, including insurance, now covers Russian LNG sold under the older long term contracts, even when the cargo is bound for Asia. In Zeebrugge, where Yamal gas used to be unloaded, terminal operator Fluxys is offering the freed capacity to other customers from January 1. France was the largest EU buyer of Yamal LNG in January to November 2026 at 6.10 million tons, ahead of Belgium at 3.27 million tons, Spain at 3.19 million tons and the Netherlands at 1.40 million tons, on Urgewald ship tracking figures. Russia's deputy prime minister Alexander Novak said the gas would go to other countries, and Novatek has a contract to supply Turkey starting January 1, 2027, with a Vietnam contract covering about 500,000 tons a year. Pipeline gas is the next deadline: long term Russian pipeline contracts end on September 30, 2027, or November 1 if storage is running low.
 
 The Arc7 icebreaking carrier Georgiy Brusilov was approaching the Clean Horizon off Morocco's Atlantic coast on Thursday, apparently preparing a ship to ship transfer of a Yamal LNG cargo loaded on December 21, gCaptain reported from ship tracking data. If completed, it would be the first known ship to ship transfer of Yamal LNG involving an Arc7 carrier off Africa. The Clean Horizon, which had discharged at Huelva in Spain, was signalling Jorf Lasfar in Morocco, and both vessels are managed by the Greek company Dynagas. gCaptain said Morocco could become an additional transshipment point in winter, keeping transfers outside the Mediterranean and positioning cargoes for voyages around South Africa to Asia.
 
