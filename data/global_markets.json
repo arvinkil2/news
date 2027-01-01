@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:23:24.823587-05:00",
+ "updated": "2027-01-01T17:52:53.045240-05:00",
  "volatility": {
   "vix": {
    "value": 17.69,
@@ -76,7 +76,8 @@
     "up_1d": false,
     "as_of": "2026-12-31",
     "label": "S&P 500",
-    "symbol": "^GSPC"
+    "symbol": "^GSPC",
+    "stale": true
    },
    "index2": {
     "value": 24493.17,
@@ -111,7 +112,8 @@
     "up_1d": false,
     "as_of": "2026-12-31",
     "label": "Nasdaq Composite",
-    "symbol": "^IXIC"
+    "symbol": "^IXIC",
+    "stale": true
    },
    "etf": {
     "value": 723.41,
@@ -401,7 +403,8 @@
     "up_1d": false,
     "as_of": "2026-12-31",
     "label": "S&P/TSX Composite",
-    "symbol": "^GSPTSE"
+    "symbol": "^GSPTSE",
+    "stale": true
    },
    "index2": null,
    "etf": {
@@ -631,7 +634,8 @@
     "source": "official",
     "publisher": "Banco Central do Brasil",
     "label": "USD/BRL",
-    "symbol": "PTAX"
+    "symbol": "PTAX",
+    "stale": true
    },
    "yields": {
     "y2": {
@@ -2715,7 +2719,8 @@
     "up_1d": false,
     "as_of": "2026-12-31",
     "label": "USD/PLN",
-    "symbol": "PLN=X"
+    "symbol": "PLN=X",
+    "stale": true
    },
    "yields": {
     "y10": {
@@ -3635,7 +3640,8 @@
     "up_1d": false,
     "as_of": "2026-12-31",
     "label": "USD/TWD",
-    "symbol": "TWD=X"
+    "symbol": "TWD=X",
+    "stale": true
    },
    "yields": {
     "y10": {
@@ -4728,7 +4734,8 @@
     "up_1d": true,
     "as_of": "2026-12-31",
     "label": "USD/SAR",
-    "symbol": "SAR=X"
+    "symbol": "SAR=X",
+    "stale": true
    },
    "yields": {}
   },
@@ -4808,7 +4815,8 @@
     "up_1d": true,
     "as_of": "2026-12-31",
     "label": "USD/AED",
-    "symbol": "AED=X"
+    "symbol": "AED=X",
+    "stale": true
    },
    "yields": {}
   }
