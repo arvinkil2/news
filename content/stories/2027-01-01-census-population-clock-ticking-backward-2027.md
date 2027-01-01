@@ -1,13 +1,13 @@
 ---
 title: "Census population clock enters 2027 ticking backward"
 date: 2027-01-01T06:42:28-05:00
-last_updated: 2027-01-01T06:42:28-05:00
+last_updated: 2027-01-01T06:43:20-05:00
 beats: ["politics"]
 regions: ["north-america", "global"]
 status: "developing"
 developing: true
 lede: "The Census Bureau projected the US population at 342,471,583 at midnight on January 1, up just 0.1 percent in a year, and said its population clock will enter 2027 ticking backward as net international migration turns negative."
-why_it_matters: "Monthly US population declines projected for early 2027 mark a break from a century of uninterrupted growth, driven by historically low net international migration."
+why_it_matters: "Monthly US population declines projected for early 2027, driven by historically low net international migration, would be a sharp break from the growth the clock normally records."
 featured: false
 evidence_grade: "A"
 sources:
