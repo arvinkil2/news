@@ -1,7 +1,7 @@
 ---
 title: "Also notable in politics on January 1"
 date: 2027-01-01T07:01:10-05:00
-last_updated: 2027-01-01T07:01:10-05:00
+last_updated: 2027-01-01T08:42:31-05:00
 beats: ["politics"]
 regions: ["africa", "north-america", "europe"]
 status: "story"
@@ -26,4 +26,4 @@ Nigeria election appeals. Former president Goodluck Jonathan said no election vi
 
 Tinubu re-election positioning. Magnus Abe and legislators said Rivers state is safe for President Tinubu's re-election, BusinessDay reported on January 1, while other ruling party figures mobilised for his re-election in Oyo state. These are supporters' claims about states they do not control outright, and no vote or party decision accompanied them.
 
-Russia Ukraine truce expiry. The second 48 hour New Year ceasefire between Russia and Ukraine, covered in full in the December 30 story and updated in place through December 31 with the completed 700 for 700 prisoner swap and competing breach claims, was due to end on the evening of January 1. No new development beyond the scheduled expiry had been reported when this roundup was written.
+Russia Ukraine truce expiry. The second 48 hour New Year ceasefire between Russia and Ukraine, covered in full in the December 30 story and updated in place through December 31 with the completed 700 for 700 prisoner swap and competing breach claims, was due to end on the evening of January 1. On January 1 both sides published much larger violation tallies, Ukraine's general staff reporting six civilians killed, and that development is covered in the December 30 story, updated in place.
