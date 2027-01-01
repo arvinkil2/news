@@ -1,13 +1,13 @@
 ---
 title: "Finland shoots down unidentified object that crossed Russian border"
 date: 2026-12-23T13:42:59-05:00
-last_updated: 2026-12-28T12:41:48-05:00
+last_updated: 2027-01-01T16:47:29-05:00
 beats: ["politics"]
 regions: ["europe"]
 status: "developing"
 developing: true
-lede: "Russian President Vladimir Putin told Finnish President Alexander Stubb in a phone call on Monday that the Russian cruise missile shot down over Finland on December 23 entered Finnish airspace because of a technical fault."
-why_it_matters: "Moscow has now accepted that the missile was Russian, but Finland is still demanding a full account of how an armed cruise missile crossed into a NATO member's airspace, and says further measures will be decided with its EU and NATO allies."
+lede: "Finland joined NATO's Integrated Air and Missile Defence system on January 1, Defence Minister Antti Häkkänen said, giving Helsinki access to the alliance's shared air picture a week after a Russian cruise missile was shot down over Finland."
+why_it_matters: "The step plugs Finland's radars and fighters into the alliance's common air defence system in peacetime, a direct institutional consequence of the December 23 missile incursion, and an AWACS surveillance aircraft is due in Finland this month."
 featured: false
 evidence_grade: "B"
 sources:
@@ -47,10 +47,16 @@ sources:
     publisher: "Yle, in Finnish"
     url: "https://yle.fi/a/74-20264241"
     published: "2026-12-28"
+  - title: "After the downing of a Russian missile, Finland joined NATO's air defence and missile defence system"
+    publisher: "NV, in Russian, reporting Yle"
+    url: "https://nv.ua/world/geopolitics/finlyandiya-priyednalasya-do-sistemi-ppo-nato-novi-spromozhnosti-ta-reakciya-na-raketu-50672547.html"
+    published: "2027-01-01"
 tags: []
 update_bump: true
-data_as_of: "Updated December 28, 2026: Yle report of December 28, 2026, in Finnish, read in full via the estate browser, citing the Office of the President of the Republic of Finland on the Stubb and Putin phone call. Earlier: Updated December 25, 2026: NRK report of December 25, in Norwegian, read in full, on the suspected Russian military aircraft violation off Porvoo in the Gulf of Finland, citing the Finnish Defence Ministry and the Finnish Border Guard via Yle; Deutsche Welle and Al Jazeera reports of December 25, both read in full, on the ambassador summons, the St. Petersburg air traffic control warning and allied statements; earlier updates from NRK and NV citing Yle and the Office of the President of Finland, and the European Commission statement of December 25; original reporting BBC News and NRK, December 23, 2026. Developing item."
+data_as_of: "Updated January 1, 2027: NV report of January 1, 2027, in Russian, read in full via the estate browser route after a direct fetch was blocked, reporting Defence Minister Antti Häkkänen's interview with Yle on Finland joining NATO's Integrated Air and Missile Defence system; the same integration was carried the same day by other Ukrainian outlets and by Vedomosti, in Russian. Earlier: Updated December 28, 2026: Yle report of December 28, 2026, in Finnish, read in full via the estate browser, citing the Office of the President of the Republic of Finland on the Stubb and Putin phone call. Earlier: Updated December 25, 2026: NRK report of December 25, in Norwegian, read in full, on the suspected Russian military aircraft violation off Porvoo in the Gulf of Finland, citing the Finnish Defence Ministry and the Finnish Border Guard via Yle; Deutsche Welle and Al Jazeera reports of December 25, both read in full, on the ambassador summons, the St. Petersburg air traffic control warning and allied statements; earlier updates from NRK and NV citing Yle and the Office of the President of Finland, and the European Commission statement of December 25; original reporting BBC News and NRK, December 23, 2026. Developing item."
 ---
+
+**Latest (January 1):** Finland joined NATO's Integrated Air and Missile Defence system on January 1, Defence Minister Antti Häkkänen told the broadcaster Yle on Friday, NV reported. Finland is now integrated into the alliance's air defence command structure: it will receive shared air situation data, in particular from Norway to the north and from the Baltic region on its eastern border, and will pass its own data to allies, drawn from radars, surveillance sensors, satellites and AWACS aircraft. One AWACS aircraft will arrive in Finland in January; Häkkänen said it can detect low flying targets within a radius of 400 kilometres and medium altitude targets within 520 kilometres. Air operations in northern Europe are directed from a headquarters established in 2025 at Bodø in Norway, subordinate to the alliance command at Norfolk in the United States, but the decision on the use of force stays with Finland, given by the Defence Ministry or, in an emergency, by the Defence Forces command. Unlike the Baltic states, Finland will not host foreign NATO troops or equipment permanently to control its airspace and relies on its own capabilities, with Swedish Gripen fighters, which have patrolled the Finnish border area since the autumn, the main support against drones. Häkkänen said the Kh-101 incidents, three missiles that flew into Poland in November and the one shot down over Finland on December 23, showed an effective NATO air defence system is necessary in peacetime as well. NV also reported that Häkkänen said on December 29 that Finland will buy a drone radar detection system worth 85 million dollars from the Dutch manufacturer Robin Radar.
 
 **Latest (December 28):** Russian President Vladimir Putin told Finnish President Alexander Stubb in a phone call on Monday that the Russian cruise missile shot down by the Finnish Air Force on December 23 entered Finnish airspace because of a technical fault, Yle reported, citing the Office of the President of Finland. The call took place at Putin's initiative and Finland had informed its allies in advance. Stubb told Putin that Finland will continue investigating the incident, demanded a full account from Russia and cooperation between the authorities, emphasised how dangerous the incident was and Russia's responsibility for it, and said nothing like it must happen again. Finland will continue to monitor its border and territory and will decide on further measures nationally and together with its EU and NATO allies.
 
