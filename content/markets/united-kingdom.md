@@ -2,11 +2,11 @@
 title: "United Kingdom"
 date: "2027-01-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Kingdom, refreshed every 15 minutes."
-data_as_of: "Jan 1, 10:00 AM ET"
-updated_iso: "2027-01-01T10:00:54.666464-05:00"
+data_as_of: "Jan 1, 10:23 AM ET"
+updated_iso: "2027-01-01T10:23:53.511550-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T10:00:54.666464-05:00">Jan 1, 10:00 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T10:23:53.511550-05:00">Jan 1, 10:23 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE 100 (index)</td><td class="num">10,960 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.11%</span></td><td class="num"><span class="up">+1.46%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,16.1 4.6,11.6 9.1,4.7 13.7,4.6 18.3,2.1 22.9,2.1 27.4,3.3 32.0,2.0 36.6,7.0 41.1,11.3 45.7,13.0 50.3,20.6 54.9,26.0 59.4,21.0 64.0,16.6 68.6,13.2 73.1,10.8 77.7,5.5 82.3,4.0 86.9,3.6 91.4,3.5 96.0,2.9" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI United Kingdom (EWU)</td><td class="num">$45.9000 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.17%</span></td><td class="num"><span class="down">-0.46%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.1 4.6,5.5 9.1,6.1 13.7,4.5 18.3,3.8 22.9,3.4 27.4,2.0 32.0,10.6 36.6,12.9 41.1,15.3 45.7,23.0 50.3,26.0 54.9,22.6 59.4,21.8 64.0,19.2 68.6,17.0 73.1,14.2 77.7,11.5 82.3,11.8 86.9,14.0 91.4,16.0 96.0,15.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
