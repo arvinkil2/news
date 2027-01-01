@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:23:53.511550-05:00",
+ "updated": "2027-01-01T10:54:04.240733-05:00",
  "volatility": {
   "vix": {
    "value": 17.69,
@@ -4500,7 +4500,8 @@
     "up_1d": false,
     "as_of": "2026-12-31",
     "label": "FTSE/JSE All Share",
-    "symbol": "^JN0U.JO"
+    "symbol": "^JN0U.JO",
+    "stale": true
    },
    "index2": null,
    "etf": {
