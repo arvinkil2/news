@@ -2,11 +2,11 @@
 title: "Global Markets"
 date: "2027-01-01"
 lede: "Benchmark equity indices, US-listed country ETFs, currencies and sovereign yields for 27 markets, refreshed every 15 minutes."
-data_as_of: "Market data as of Jan 1, 10:54 AM ET"
-updated_iso: "2027-01-01T10:54:04.240733-05:00"
+data_as_of: "Market data as of Jan 1, 11:01 AM ET"
+updated_iso: "2027-01-01T11:01:02.104174-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T10:54:04.240733-05:00">Jan 1, 10:54 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T11:01:02.104174-05:00">Jan 1, 11:01 AM ET</time> - refreshed every 15 minutes</p>
 <div class="gm-strip">
 <div class="gm-strip-item"><span class="stat-label">VIX</span><span class="stat-value">17.69</span><span class="gm-sub">1d <span class="up">+5.17%</span> / 1w <span class="up">+12.82%</span></span></div>
 <div class="gm-strip-item"><span class="stat-label">Implied daily move</span><span class="stat-value">1.11%</span><span class="gm-sub">S&amp;P 500, one-day</span></div>
@@ -108,7 +108,6 @@ updated_iso: "2027-01-01T10:54:04.240733-05:00"
 <colgroup><col style="width:170px"><col style="width:80px"><col style="width:80px"><col style="width:80px"><col style="width:92px"><col style="width:130px"></colgroup>
 <thead><tr><th>Country</th><th data-num="1">2Y %</th><th data-num="1">10Y %</th><th data-num="1">30Y %</th><th data-num="1">10Y 1d, bp</th><th data-num="1">Spread to UST, bp</th></tr></thead>
 <tbody>
-<tr><td data-v="Japan"><a href="/markets/japan/">Japan</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="2.77">2.77</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="-0.9"><span class="down">-0.9</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="China"><a href="/markets/china/">China</a></td><td class="num"><span class="blank">-</span></td><td class="num" data-v="1.56">1.56</td><td class="num"><span class="blank">-</span></td><td class="num" data-v="0.5"><span class="up">+0.5</span></td><td class="num" data-v="-350">-350</td></tr>
 <tr><td data-v="Hong Kong"><a href="/markets/hong-kong/">Hong Kong</a></td><td class="num" data-v="3.35">3.35</td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td><td class="num"><span class="blank">-</span></td></tr>
 <tr><td data-v="Taiwan"><a href="/markets/taiwan/">Taiwan</a></td><td class="num" data-v="1.54">1.54</td><td class="num" data-v="2.03">2.03</td><td class="num" data-v="1.89">1.89</td><td class="num" data-v="0.0"><span class="up">+0.0</span></td><td class="num"><span class="blank">-</span></td></tr>
