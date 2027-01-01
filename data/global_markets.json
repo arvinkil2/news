@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:23:09.604657-05:00",
+ "updated": "2027-01-01T09:53:48.622030-05:00",
  "volatility": {
   "vix": {
    "value": 17.69,
@@ -4430,7 +4430,8 @@
     "up_1d": true,
     "as_of": "2026-12-31",
     "label": "BIST 100",
-    "symbol": "XU100.IS"
+    "symbol": "XU100.IS",
+    "stale": true
    },
    "index2": null,
    "etf": {
