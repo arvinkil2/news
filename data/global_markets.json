@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:02:14.790174-05:00",
+ "updated": "2027-01-01T05:24:19.777901-05:00",
  "volatility": {
   "vix": {
    "value": 17.69,
@@ -3230,9 +3230,9 @@
    "group": "asia-pacific",
    "region_tag": "asia-pacific",
    "index": {
-    "value": 25292.8,
-    "change_1d": -0.07,
-    "change_1w": 0.05,
+    "value": 25275.5,
+    "change_1d": -0.14,
+    "change_1w": -0.02,
     "change_unit": "%",
     "history": [
      25893.25,
@@ -3257,9 +3257,9 @@
      25274.85,
      25078.65,
      25309.9,
-     25292.8
+     25275.5
     ],
-    "spark": "0.0,3.9 4.4,10.0 8.7,10.5 13.1,9.2 17.5,3.1 21.8,2.8 26.2,2.0 30.5,8.6 34.9,3.1 39.3,2.9 43.6,3.7 48.0,10.0 52.4,10.2 56.7,8.4 61.1,12.9 65.5,15.5 69.8,13.9 74.2,20.5 78.5,17.5 82.9,20.7 87.3,26.0 91.6,19.7 96.0,20.2",
+    "spark": "0.0,3.9 4.4,10.0 8.7,10.5 13.1,9.2 17.5,3.1 21.8,2.8 26.2,2.0 30.5,8.6 34.9,3.1 39.3,2.9 43.6,3.7 48.0,10.0 52.4,10.2 56.7,8.4 61.1,12.9 65.5,15.5 69.8,13.9 74.2,20.5 78.5,17.5 82.9,20.7 87.3,26.0 91.6,19.7 96.0,20.7",
     "up_1d": false,
     "as_of": "2027-01-01",
     "label": "Nifty 50",
@@ -4734,9 +4734,7 @@
   }
  ],
  "errors": [
-  "Germany y10 (official:DE): official official:DE: Remote end closed connection without response",
   "Poland index (^WIG20): yahoo ^WIG20: HTTP Error 404: Not Found",
-  "South Korea y10 (official:KR): official official:KR: HTTP Error 403: Forbidden",
   "Saudi Arabia index (^TASI.SR): not enough data",
   "United Arab Emirates index (^DFMGI): yahoo ^DFMGI: HTTP Error 404: Not Found"
  ],
