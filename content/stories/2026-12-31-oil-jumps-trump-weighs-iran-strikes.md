@@ -1,12 +1,12 @@
 ---
 title: "Oil jumps more than 5 percent as Trump weighs Iran strikes"
 date: 2026-12-31T07:04:24-05:00
-last_updated: 2026-12-31T11:41:27-05:00
+last_updated: 2026-12-31T23:41:29-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "story"
-lede: "Iran's foreign minister Abbas Araqchi said on Thursday that Iran is ready for war, more ready than at any time before, as President Trump weighs resuming strikes and oil rose more than 5 percent."
-why_it_matters: "Tehran's answer, and new Qatar and Oman de-escalation talks reported the same day, set the terms on which the last trading day of 2026 priced a possible return to open warfare, with Hormuz still disrupted."
+lede: "President Trump said on Thursday night that there was “nothing imminent” planned against Iran, while Tehran said it plans to host a meeting of regional countries on dialogue, after oil rose more than 5 percent on reports he was weighing fresh strikes."
+why_it_matters: "Trump’s own words lower the near term strike risk that the last trading day of 2026 had priced in, and the proposed regional meeting gives the de-escalation push a date and a guest list, with Hormuz still disrupted."
 featured: true
 evidence_grade: "B"
 sources:
@@ -22,12 +22,18 @@ sources:
     publisher: "Reuters, via KTWB"
     url: "https://ktwb.com/2026/12/31/iran-says-new-us-attack-would-threaten-the-whole-region/"
     published: "2026-12-31"
+  - title: "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks"
+    publisher: "Reuters via The Hindu BusinessLine"
+    url: "https://www.thehindubusinessline.com/news/world/trump-says-nothing-imminent-planned-for-iran/article71878854.ece"
+    published: "2027-01-01"
 tags: []
-data_as_of: "Prices at 0903 GMT on December 31, 2026, intraday, not settlements; Iranian and Houthi claims in the body are unconfirmed and flagged as such. Update of December 31: Reuters report, read in full via KTWB, on Foreign Minister Araqchi's remarks in Minab, the Qatar and Oman talks as stated by Doha, and Iran's military tanker claim, which Reuters said it could not verify."
+data_as_of: "Prices at 0903 GMT on December 31, 2026, intraday, not settlements; Iranian and Houthi claims in the body are unconfirmed and flagged as such. Update of December 31: Reuters report, read in full via KTWB, on Foreign Minister Araqchi's remarks in Minab, the Qatar and Oman talks as stated by Doha, and Iran's military tanker claim, which Reuters said it could not verify. Late update, January 1, 2027: Reuters report, read in full via The Hindu BusinessLine, on President Trump's Mar-a-Lago remarks on Thursday night, Iran's planned regional meeting, and the Qatar emir's call with Trump as stated by the emir's office; the same Trump remarks were carried by Yonhap, in Korean, whose own page was blocked to this reader."
 update_bump: true
 ---
 
 ## Latest
+
+President Trump said on Thursday night that there was “nothing imminent” planned against Iran, Reuters reported. Asked whether the United States planned fresh strikes, he said no action was imminent but that Iran was “misbehaving”, speaking to reporters on the red carpet at Mar-a-Lago before a New Year party. Iran’s foreign ministry spokesperson told state television that Tehran planned to host a meeting with regional countries to show “seriousness and good faith” in pursuing dialogue; Axios reported the meeting would take place on Sunday with the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan. Qatar’s emir, Sheikh Tamim bin Hamad Al Thani, spoke with Trump by phone on Thursday about de-escalation, containing the regional conflict and freedom of navigation, according to the emir’s office.
 
 "Do not threaten us. We are ready for war, more ready than any time before," Iran's foreign minister Abbas Araqchi said on Thursday, speaking in Minab at the site of a girls' school bombed during the US and Israeli strikes, Reuters reported. Araqchi said any new attacks would threaten the wider Middle East, that he could see no seriousness on the US side about an agreement to end the war, and that reports of President Trump considering new strikes were aimed at undermining diplomatic efforts. Qatar and Oman, which have acted as mediators, are holding new discussions to try to de-escalate the situation, Doha said on Thursday.
 
