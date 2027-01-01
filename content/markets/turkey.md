@@ -2,11 +2,11 @@
 title: "Turkey"
 date: "2027-01-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Turkey, refreshed every 15 minutes."
-data_as_of: "Dec 31, 8:53 PM ET"
-updated_iso: "2026-12-31T20:53:20.075707-05:00"
+data_as_of: "Dec 31, 9:01 PM ET"
+updated_iso: "2026-12-31T21:01:48.200109-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T20:53:20.075707-05:00">Dec 31, 8:53 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2026-12-31T21:01:48.200109-05:00">Dec 31, 9:01 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>BIST 100 (index)</td><td class="num">11,517 <span class="gm-sub-inline">as of 2026-12-30, stale</span></td><td class="num"><span class="up">+0.36%</span></td><td class="num"><span class="up">+5.18%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,18.1 4.4,12.6 8.7,13.5 13.1,19.7 17.5,18.8 21.8,25.2 26.2,26.0 30.5,21.9 34.9,21.1 39.3,22.9 43.6,19.7 48.0,19.5 52.4,24.8 56.7,19.6 61.1,16.3 65.5,13.8 69.8,18.6 74.2,18.0 78.5,13.9 82.9,14.5 87.3,15.3 91.6,3.2 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Turkey (TUR)</td><td class="num">$28.6700 <span class="gm-sub-inline">as of 2026-12-30, stale</span></td><td class="num"><span class="down">-0.21%</span></td><td class="num"><span class="up">+4.14%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.8,3.7 9.6,7.7 14.4,8.7 19.2,12.8 24.0,13.4 28.8,9.3 33.6,11.6 38.4,10.7 43.2,10.3 48.0,22.7 52.8,26.0 57.6,21.2 62.4,19.3 67.2,18.5 72.0,22.2 76.8,21.7 81.6,19.6 86.4,20.3 91.2,12.3 96.0,12.8" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
