@@ -15,12 +15,8 @@ sources:
     publisher: "Reuters via The Sen Times"
     url: "https://thesentimes.com/growth-sacrifice-from-rate-hikes-low-rbi-chief-tells-times-of-india/"
     published: "2027-01-01"
-  - title: "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike"
-    publisher: "Bloomberg"
-    url: "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike"
-    published: "2027-01-01"
 tags: []
-data_as_of: "Times of India interview published January 1, 2027 (India time), reported by Reuters and read in full via The Sen Times syndicated copy on January 1; Bloomberg’s own page was blocked to this reader, and its headline was verified only through the Reuters account of the same interview. Developing item."
+data_as_of: "Times of India interview published January 1, 2027 (India time), reported by Reuters and read in full via The Sen Times syndicated copy on January 1. Developing item."
 update_bump: true
 ---
 

@@ -27,7 +27,7 @@ sources:
     url: "https://www.thehindubusinessline.com/news/world/trump-says-nothing-imminent-planned-for-iran/article71878854.ece"
     published: "2027-01-01"
 tags: []
-data_as_of: "Prices at 0903 GMT on December 31, 2026, intraday, not settlements; Iranian and Houthi claims in the body are unconfirmed and flagged as such. Update of December 31: Reuters report, read in full via KTWB, on Foreign Minister Araqchi's remarks in Minab, the Qatar and Oman talks as stated by Doha, and Iran's military tanker claim, which Reuters said it could not verify. Late update, January 1, 2027: Reuters report, read in full via The Hindu BusinessLine, on President Trump's Mar-a-Lago remarks on Thursday night, Iran's planned regional meeting, and the Qatar emir's call with Trump as stated by the emir's office; the same Trump remarks were carried by Yonhap, in Korean, whose own page was blocked to this reader."
+data_as_of: "Prices at 0903 GMT on December 31, 2026, intraday, not settlements; Iranian and Houthi claims in the body are unconfirmed and flagged as such. Update of December 31: Reuters report, read in full via KTWB, on Foreign Minister Araqchi's remarks in Minab, the Qatar and Oman talks as stated by Doha, and Iran's military tanker claim, which Reuters said it could not verify. Late update, January 1, 2027: Reuters report, read in full via The Hindu BusinessLine, on President Trump's Mar-a-Lago remarks on Thursday night, Iran's planned regional meeting, and the Qatar emir's call with Trump as stated by the emir's office; the same Trump remarks were also carried by Yonhap, in Korean."
 update_bump: true
 ---
 
