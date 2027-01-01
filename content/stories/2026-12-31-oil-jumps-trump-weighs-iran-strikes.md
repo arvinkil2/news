@@ -1,7 +1,7 @@
 ---
 title: "Oil jumps more than 5 percent as Trump weighs Iran strikes"
 date: 2026-12-31T07:04:24-05:00
-last_updated: 2027-01-01T13:42:39-05:00
+last_updated: 2027-01-01T18:41:51-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "story"
@@ -36,6 +36,8 @@ update_bump: true
 ---
 
 ## Latest
+
+The question this story tracked was settled on Friday evening: the United States and Israel launched major strikes against Iran, US and Israeli officials told Axios, and President Trump announced the attack in a Truth Social post. Coverage of the strikes themselves is in the separate story, "United States and Israel launch major strikes against Iran". Most markets are closed for the January 1 holiday, so the oil move priced on Thursday has not yet been tested against the confirmed escalation.
 
 President Trump spoke with Israeli Prime Minister Gadi Eisenkot on Thursday about Iran, and was expected to convene another meeting with his top national security team on Friday, January 1, Axios reported, citing two US officials and another source with knowledge of the call. No decision on resuming major combat operations had been made: Trump made no decision at a Wednesday meeting on Iran options, told Axios on Thursday morning he had not decided, and said on Thursday evening that nothing was imminent. If he decides to proceed, Israel is expected to join the strikes, Axios reported. Britain's Foreign Office said on Friday that UK staff had been temporarily withdrawn from Iran as a precaution, with the Tehran embassy operating remotely, and Israeli officials said on Friday morning that the Israeli military was on high alert but had not been told of any final Trump decision. The Israeli prime minister's office declined to comment to Axios and the White House did not immediately respond.
 
