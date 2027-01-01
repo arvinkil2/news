@@ -2,11 +2,11 @@
 title: "United States"
 date: "2027-01-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United States, refreshed every 15 minutes."
-data_as_of: "Jan 1, 6:23 PM ET"
-updated_iso: "2027-01-01T18:23:47.362749-05:00"
+data_as_of: "Jan 1, 6:54 PM ET"
+updated_iso: "2027-01-01T18:54:48.865280-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T18:23:47.362749-05:00">Jan 1, 6:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T18:54:48.865280-05:00">Jan 1, 6:54 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>S&amp;P 500 (index)</td><td class="num">7,266 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="down">-0.90%</span></td><td class="num"><span class="down">-1.53%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.2 4.6,3.3 9.1,3.1 13.7,8.0 18.3,11.3 22.9,9.8 27.4,9.7 32.0,19.2 36.6,18.3 41.1,21.9 45.7,26.0 50.3,22.4 54.9,12.5 59.4,7.8 64.0,5.7 68.6,7.0 73.1,4.3 77.7,2.0 82.3,2.5 86.9,3.7 91.4,6.4 96.0,9.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>Nasdaq Composite (index)</td><td class="num">24,493 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="down">-0.96%</span></td><td class="num"><span class="down">-2.14%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,6.5 4.6,7.7 9.1,6.8 13.7,13.5 18.3,17.7 22.9,15.4 27.4,15.0 32.0,23.4 36.6,20.4 41.1,23.7 45.7,26.0 50.3,22.1 54.9,10.8 59.4,5.4 64.0,4.0 68.6,7.1 73.1,3.8 77.7,2.0 82.3,3.1 86.9,4.9 91.4,7.3 96.0,10.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
@@ -25,7 +25,7 @@ updated_iso: "2027-01-01T18:23:47.362749-05:00"
 <p class="gm-story"><span class="gm-story-date">2027-01-01</span> <a href="/stories/2027-01-01-life-sciences-also-notable/">Life sciences also notable: Evolus filler approval, Elicio update</a></p>
 <p class="gm-story"><span class="gm-story-date">2027-01-01</span> <a href="/stories/2027-01-01-usda-food-prices-rise-2027-outlook/">USDA forecasts US food prices up 3.2 percent in 2027</a></p>
 <p class="gm-story"><span class="gm-story-date">2027-01-01</span> <a href="/stories/2027-01-01-us-intelligence-cuba-china-drones/">US intelligence says Cuba relies on China for drones</a></p>
+<p class="gm-story"><span class="gm-story-date">2027-01-01</span> <a href="/stories/2027-01-01-us-israel-launch-major-strikes-iran/">United States and Israel launch major strikes against Iran</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-31</span> <a href="/stories/2026-12-31-us-refined-copper-tariff-15-percent-2027/">US sets 15 percent tariff on refined copper from January 1</a></p>
 <p class="gm-story"><span class="gm-story-date">2026-12-31</span> <a href="/stories/2026-12-31-airbus-scaleway-migration-70-apps-end-2028/">Airbus sets end 2028 for sensitive cloud migration</a></p>
-<p class="gm-story"><span class="gm-story-date">2026-12-31</span> <a href="/stories/2026-12-31-globalfoundries-fdx-fusion-north-america-push/">GlobalFoundries takes European FDX platform to US customers</a></p>
 <p class="data-vintage">Sources: Yahoo Finance, Cboe and Nasdaq (labelled US index rows), FRED (US Treasury yields) and official national publishers (benchmark yields; Brazil's exchange rate is the Banco Central do Brasil PTAX fixing). The date beside each value is the latest bar in the series used; a value marked stale predates the market's last completed session. A missing row means no reliable free source exists for that instrument.</p>

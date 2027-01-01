@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:23:47.362749-05:00",
+ "updated": "2027-01-01T18:54:48.865280-05:00",
  "volatility": {
   "vix": {
    "value": 17.69,
@@ -767,7 +767,8 @@
     "up_1d": false,
     "as_of": "2026-12-31",
     "label": "IPC",
-    "symbol": "^MXX"
+    "symbol": "^MXX",
+    "stale": true
    },
    "index2": null,
    "etf": {
