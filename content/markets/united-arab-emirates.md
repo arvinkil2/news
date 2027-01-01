@@ -2,11 +2,11 @@
 title: "United Arab Emirates"
 date: "2027-01-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for United Arab Emirates, refreshed every 15 minutes."
-data_as_of: "Jan 1, 2:23 PM ET"
-updated_iso: "2027-01-01T14:23:16.885977-05:00"
+data_as_of: "Jan 1, 2:52 PM ET"
+updated_iso: "2027-01-01T14:52:58.655535-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T14:23:16.885977-05:00">Jan 1, 2:23 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T14:52:58.655535-05:00">Jan 1, 2:52 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI UAE (UAE)</td><td class="num">$23.3700 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.34%</span></td><td class="num"><span class="up">+1.92%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,20.4 9.1,16.3 13.7,22.3 18.3,16.6 22.9,18.1 27.4,13.3 32.0,23.4 36.6,12.1 41.1,6.9 45.7,16.6 50.3,8.7 54.9,7.6 59.4,10.6 64.0,20.0 68.6,21.5 73.1,18.5 77.7,11.8 82.3,3.9 86.9,5.8 91.4,5.0 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/AED</td><td class="num">3.6715 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">-0.00%</span></td><td class="num"><span class="up">-0.00%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,26.0 4.6,26.0 9.1,2.0 13.7,2.0 18.3,26.0 22.9,26.0 27.4,26.0 32.0,26.0 36.6,26.0 41.1,26.0 45.7,26.0 50.3,26.0 54.9,26.0 59.4,2.0 64.0,26.0 68.6,26.0 73.1,26.0 77.7,26.0 82.3,26.0 86.9,26.0 91.4,26.0 96.0,26.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
