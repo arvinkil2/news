@@ -1,12 +1,12 @@
 ---
 title: "Oil jumps more than 5 percent as Trump weighs Iran strikes"
 date: 2026-12-31T07:04:24-05:00
-last_updated: 2026-12-31T23:41:29-05:00
+last_updated: 2027-01-01T13:42:39-05:00
 beats: ["commodities"]
 regions: ["middle-east", "global"]
 status: "story"
-lede: "President Trump said on Thursday night that there was “nothing imminent” planned against Iran, while Tehran said it plans to host a meeting of regional countries on dialogue, after oil rose more than 5 percent on reports he was weighing fresh strikes."
-why_it_matters: "Trump’s own words lower the near term strike risk that the last trading day of 2026 had priced in, and the proposed regional meeting gives the de-escalation push a date and a guest list, with Hormuz still disrupted."
+lede: "President Trump spoke with Israel's prime minister on Thursday about Iran and was expected to convene another meeting with his national security team on Friday, Axios reported, a day after he said there was “nothing imminent” planned against Iran."
+why_it_matters: "No decision on fresh strikes had been made as of Friday, Axios reported, but the question is staying live in Washington while Britain temporarily withdrew its staff from Iran and Israel's military stayed on high alert, with Hormuz still disrupted."
 featured: true
 evidence_grade: "B"
 sources:
@@ -26,12 +26,18 @@ sources:
     publisher: "Reuters via The Hindu BusinessLine"
     url: "https://www.thehindubusinessline.com/news/world/trump-says-nothing-imminent-planned-for-iran/article71878854.ece"
     published: "2027-01-01"
+  - title: "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran"
+    publisher: "Axios"
+    url: "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes"
+    published: "2027-01-01"
 tags: []
-data_as_of: "Prices at 0903 GMT on December 31, 2026, intraday, not settlements; Iranian and Houthi claims in the body are unconfirmed and flagged as such. Update of December 31: Reuters report, read in full via KTWB, on Foreign Minister Araqchi's remarks in Minab, the Qatar and Oman talks as stated by Doha, and Iran's military tanker claim, which Reuters said it could not verify. Late update, January 1, 2027: Reuters report, read in full via The Hindu BusinessLine, on President Trump's Mar-a-Lago remarks on Thursday night, Iran's planned regional meeting, and the Qatar emir's call with Trump as stated by the emir's office; the same Trump remarks were also carried by Yonhap, in Korean."
+data_as_of: "Prices at 0903 GMT on December 31, 2026, intraday, not settlements; Iranian and Houthi claims in the body are unconfirmed and flagged as such. Update of December 31: Reuters report, read in full via KTWB, on Foreign Minister Araqchi's remarks in Minab, the Qatar and Oman talks as stated by Doha, and Iran's military tanker claim, which Reuters said it could not verify. Late update, January 1, 2027: Reuters report, read in full via The Hindu BusinessLine, on President Trump's Mar-a-Lago remarks on Thursday night, Iran's planned regional meeting, and the Qatar emir's call with Trump as stated by the emir's office; the same Trump remarks were also carried by Yonhap, in Korean. Update of January 1 midday: Axios report, read in full via the estate browser route after a direct fetch was blocked, citing two US officials and another source with knowledge of the Trump Eisenkot call, a US official on Friday's expected meeting, and Israeli officials on alert levels; the White House did not immediately respond to Axios and the Israeli prime minister's office declined to comment, and no decision on strikes is reported, so that update alone is grade C."
 update_bump: true
 ---
 
 ## Latest
+
+President Trump spoke with Israeli Prime Minister Gadi Eisenkot on Thursday about Iran, and was expected to convene another meeting with his top national security team on Friday, January 1, Axios reported, citing two US officials and another source with knowledge of the call. No decision on resuming major combat operations had been made: Trump made no decision at a Wednesday meeting on Iran options, told Axios on Thursday morning he had not decided, and said on Thursday evening that nothing was imminent. If he decides to proceed, Israel is expected to join the strikes, Axios reported. Britain's Foreign Office said on Friday that UK staff had been temporarily withdrawn from Iran as a precaution, with the Tehran embassy operating remotely, and Israeli officials said on Friday morning that the Israeli military was on high alert but had not been told of any final Trump decision. The Israeli prime minister's office declined to comment to Axios and the White House did not immediately respond.
 
 President Trump said on Thursday night that there was “nothing imminent” planned against Iran, Reuters reported. Asked whether the United States planned fresh strikes, he said no action was imminent but that Iran was “misbehaving”, speaking to reporters on the red carpet at Mar-a-Lago before a New Year party. Iran’s foreign ministry spokesperson told state television that Tehran planned to host a meeting with regional countries to show “seriousness and good faith” in pursuing dialogue; Axios reported the meeting would take place on Sunday with the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan. Qatar’s emir, Sheikh Tamim bin Hamad Al Thani, spoke with Trump by phone on Thursday about de-escalation, containing the regional conflict and freedom of navigation, according to the emir’s office.
 
