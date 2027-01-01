@@ -2,11 +2,11 @@
 title: "South Africa"
 date: "2027-01-01"
 lede: "Benchmark index, country ETF, currency and sovereign yields for South Africa, refreshed every 15 minutes."
-data_as_of: "Jan 1, 12:54 AM ET"
-updated_iso: "2027-01-01T00:54:09.046747-05:00"
+data_as_of: "Jan 1, 1:01 AM ET"
+updated_iso: "2027-01-01T01:01:56.247692-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T00:54:09.046747-05:00">Jan 1, 12:54 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T01:01:56.247692-05:00">Jan 1, 1:01 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>FTSE/JSE All Share (index)</td><td class="num">6,120 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="down">-0.33%</span></td><td class="num"><span class="down">-1.21%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,12.5 4.6,11.1 9.1,7.9 13.7,9.0 18.3,8.7 22.9,6.9 27.4,6.8 32.0,2.0 36.6,12.9 41.1,14.4 45.7,20.9 50.3,22.3 54.9,26.0 59.4,23.8 64.0,18.2 68.6,18.9 73.1,14.7 77.7,9.6 82.3,16.1 86.9,16.1 91.4,18.2 96.0,19.4" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI South Africa (EZA)</td><td class="num">$59.25 <span class="gm-sub-inline">as of 2026-12-31</span></td><td class="num"><span class="up">+0.14%</span></td><td class="num"><span class="down">-2.79%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,15.2 4.6,11.4 9.1,10.6 13.7,9.2 18.3,9.1 22.9,7.9 27.4,2.0 32.0,18.8 36.6,14.2 41.1,23.1 45.7,23.8 50.3,26.0 54.9,21.2 59.4,20.4 64.0,17.1 68.6,17.9 73.1,12.3 77.7,10.2 82.3,14.2 86.9,17.4 91.4,21.9 96.0,21.5" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
