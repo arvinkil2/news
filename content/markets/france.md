@@ -2,11 +2,11 @@
 title: "France"
 date: "2027-01-02"
 lede: "Benchmark index, country ETF, currency and sovereign yields for France, refreshed every 15 minutes."
-data_as_of: "Jan 1, 9:00 PM ET"
-updated_iso: "2027-01-01T21:00:57.316823-05:00"
+data_as_of: "Jan 1, 9:22 PM ET"
+updated_iso: "2027-01-01T21:22:56.067412-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T21:00:57.316823-05:00">Jan 1, 9:00 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T21:22:56.067412-05:00">Jan 1, 9:22 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>CAC 40 (index)</td><td class="num">8,378 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="down">-0.32%</span></td><td class="num"><span class="up">+0.27%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,17.6 4.4,13.5 8.7,4.8 13.1,4.4 17.5,5.5 21.8,5.6 26.2,7.8 30.5,3.8 34.9,10.8 39.3,12.7 43.6,13.6 48.0,19.2 52.4,26.0 56.7,22.2 61.1,17.3 65.5,13.2 69.8,10.4 74.2,5.0 78.5,3.4 82.9,2.2 87.3,2.5 91.6,2.0 96.0,3.7" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI France (EWQ)</td><td class="num">$41.7100 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="down">-0.52%</span></td><td class="num"><span class="down">-1.25%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,10.2 4.6,4.5 9.1,4.5 13.7,5.3 18.3,2.4 22.9,3.9 27.4,2.0 32.0,14.0 36.6,13.6 41.1,15.8 45.7,22.6 50.3,26.0 54.9,23.1 59.4,22.1 64.0,16.5 68.6,14.0 73.1,11.8 77.7,6.7 82.3,10.3 86.9,12.3 91.4,14.4 96.0,16.3" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
