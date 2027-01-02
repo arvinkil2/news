@@ -2,11 +2,11 @@
 title: "India"
 date: "2027-01-02"
 lede: "Benchmark index, country ETF, currency and sovereign yields for India, refreshed every 15 minutes."
-data_as_of: "Jan 1, 7:00 PM ET"
-updated_iso: "2027-01-01T19:00:56.282321-05:00"
+data_as_of: "Jan 1, 7:23 PM ET"
+updated_iso: "2027-01-01T19:23:01.486497-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T19:00:56.282321-05:00">Jan 1, 7:00 PM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-01T19:23:01.486497-05:00">Jan 1, 7:23 PM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>Nifty 50 (index)</td><td class="num">25,310 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="up">+0.92%</span></td><td class="num"><span class="down">-0.85%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,3.9 4.6,10.0 9.1,10.5 13.7,9.2 18.3,3.1 22.9,2.8 27.4,2.0 32.0,8.6 36.6,3.1 41.1,2.9 45.7,3.7 50.3,10.0 54.9,10.2 59.4,8.4 64.0,12.9 68.6,15.5 73.1,13.9 77.7,20.5 82.3,17.5 86.9,20.7 91.4,26.0 96.0,19.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI India (INDA)</td><td class="num">$51.09 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="down">-0.08%</span></td><td class="num"><span class="down">-2.24%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,5.7 4.6,7.5 9.1,10.5 13.7,9.8 18.3,5.6 22.9,2.9 27.4,4.4 32.0,11.3 36.6,2.0 41.1,2.1 45.7,2.9 50.3,7.5 54.9,5.2 59.4,6.2 64.0,9.2 68.6,13.0 73.1,13.4 77.7,16.8 82.3,19.0 86.9,21.1 91.4,25.6 96.0,26.0" fill="none" stroke="#b42318" stroke-width="1.5"/></svg></td></tr>
