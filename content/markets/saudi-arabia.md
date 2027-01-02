@@ -2,11 +2,11 @@
 title: "Saudi Arabia"
 date: "2027-01-02"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Saudi Arabia, refreshed every 15 minutes."
-data_as_of: "Jan 2, 2:00 AM ET"
-updated_iso: "2027-01-02T02:00:45.780595-05:00"
+data_as_of: "Jan 2, 2:22 AM ET"
+updated_iso: "2027-01-02T02:22:59.046539-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-02T02:00:45.780595-05:00">Jan 2, 2:00 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-02T02:22:59.046539-05:00">Jan 2, 2:22 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>iShares MSCI Saudi Arabia (KSA)</td><td class="num">$33.4500 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="up">+0.27%</span></td><td class="num"><span class="down">-1.01%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,4.5 4.6,2.7 9.1,2.0 13.7,3.1 18.3,4.2 22.9,4.6 27.4,6.2 32.0,8.4 36.6,8.0 41.1,12.9 45.7,23.9 50.3,24.8 54.9,20.4 59.4,18.4 64.0,20.0 68.6,19.4 73.1,21.7 77.7,21.6 82.3,24.5 86.9,24.9 91.4,26.0 96.0,25.1" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>USD/SAR</td><td class="num">3.6325 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="up">-0.00%</span></td><td class="num"><span class="up">+0.17%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.9 4.6,20.0 9.1,20.7 13.7,21.5 18.3,26.0 22.9,24.2 27.4,22.5 32.0,22.2 36.6,22.3 41.1,19.8 45.7,19.6 50.3,20.0 54.9,18.8 59.4,2.0 64.0,23.4 68.6,21.4 73.1,21.4 77.7,21.6 82.3,22.4 86.9,23.0 91.4,23.0 96.0,23.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
