@@ -2,11 +2,11 @@
 title: "Turkey"
 date: "2027-01-02"
 lede: "Benchmark index, country ETF, currency and sovereign yields for Turkey, refreshed every 15 minutes."
-data_as_of: "Jan 2, 11:00 AM ET"
-updated_iso: "2027-01-02T11:00:57.896367-05:00"
+data_as_of: "Jan 2, 11:22 AM ET"
+updated_iso: "2027-01-02T11:22:48.523735-05:00"
 ---
 
-<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-02T11:00:57.896367-05:00">Jan 2, 11:00 AM ET</time> - refreshed every 15 minutes</p>
+<p class="market-table-updated">Updated as of <time class="tz-time" data-tzfmt="datetz" datetime="2027-01-02T11:22:48.523735-05:00">Jan 2, 11:22 AM ET</time> - refreshed every 15 minutes</p>
 <table class="market-table"><thead><tr><th>Instrument</th><th>Last</th><th>1d</th><th>1w</th><th>30-day trend</th></tr></thead><tbody>
 <tr><td>BIST 100 (index)</td><td class="num">11,762 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="up">+2.13%</span></td><td class="num"><span class="up">+6.02%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,19.9 4.2,15.6 8.3,16.3 12.5,21.1 16.7,20.4 20.9,25.4 25.0,26.0 29.2,22.8 33.4,22.2 37.6,23.6 41.7,21.1 45.9,20.9 50.1,25.1 54.3,21.1 58.4,18.5 62.6,16.5 66.8,20.2 71.0,19.8 75.1,16.6 79.3,17.1 83.5,17.7 87.7,8.3 91.8,7.4 96.0,2.0" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
 <tr><td>iShares MSCI Turkey (TUR)</td><td class="num">$29.2900 <span class="gm-sub-inline">as of 2026-12-31, stale</span></td><td class="num"><span class="up">+2.16%</span></td><td class="num"><span class="up">+6.20%</span></td><td><svg class="spark" width="96" height="28" viewBox="0 0 96 28" aria-hidden="true"><polyline points="0.0,2.0 4.6,3.7 9.1,7.7 13.7,8.7 18.3,12.8 22.9,13.4 27.4,9.3 32.0,11.6 36.6,10.7 41.1,10.3 45.7,22.7 50.3,26.0 54.9,21.2 59.4,19.3 64.0,18.5 68.6,22.2 73.1,21.7 77.7,19.6 82.3,20.3 86.9,12.3 91.4,12.8 96.0,7.7" fill="none" stroke="#1a7f37" stroke-width="1.5"/></svg></td></tr>
