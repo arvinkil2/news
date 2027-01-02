@@ -1,12 +1,12 @@
 ---
 title: "United States and Israel launch major strikes against Iran"
 date: 2027-01-01T18:41:36-05:00
-last_updated: 2027-01-01T19:42:05-05:00
+last_updated: 2027-01-01T20:41:48-05:00
 beats: ["politics"]
 regions: ["middle-east", "north-america"]
 status: "story"
-lede: "The United States and Israel launched major strikes against Iran on Friday, and Israel attempted to assassinate Supreme Leader Mojtaba Khamenei in Mashhad, Axios reported, as Iranian state media reported explosions in Tehran, Mashhad and several other cities and Israel reported Iranian ballistic missiles launched in response."
-why_it_matters: "The strikes resume a war that began last February and had settled into a blockade and Hormuz skirmishes, reopening the risk to Gulf energy flows at a moment when most markets are closed for the January 1 holiday and cannot price it until trading resumes."
+lede: "Iran's retaliation for Friday's US and Israeli strikes widened across the region early on Saturday, as the United Arab Emirates said its air defences were dealing with a missile threat and Jordan said its forces were responding to missiles that had entered its airspace."
+why_it_matters: "Missile threats reaching the Emirates and Jordan take the resumed war beyond Iran and Israel and into the airspace of Gulf and neighbouring states, raising the risk to regional energy facilities and air routes while most markets remain closed for the January 1 holiday and cannot price it until trading resumes."
 featured: true
 evidence_grade: "B"
 sources:
@@ -30,12 +30,30 @@ sources:
     publisher: "UK Government"
     url: "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027"
     published: "2027-01-01"
+  - title: "UAE issues missile threat alert, gives all-clear minutes later as US and Israel strike Iran"
+    publisher: "Gulf Business"
+    url: "https://gulfbusiness.com/en/2027/uae/uae-issues-missile-threat-alert-gives-all-clear-minutes-later-as-us-and-israel-strike-iran/"
+    published: "2027-01-02"
+  - title: "Iran strikes back after U.S.-Israel attack, as explosions reported across Middle East"
+    publisher: "Xinhua"
+    url: "http://www.chinaview.cn/20270102/b2381525aad74b9292d410120b4dacae/c.html"
+    published: "2027-01-02"
+  - title: "Explosions Heard in Dubai as UAE, Jordan Activate Air Defenses"
+    publisher: "Seoul Economic Daily"
+    url: "https://en.sedaily.com/world/2027/01/02/uae-detects-missile-threat-jordan-says-it-is-responding-to"
+    published: "2027-01-02"
 tags: []
-data_as_of: "Axios reports of January 1, 2027, read in full via the estate browser route after a direct fetch was blocked, citing US and Israeli officials and, for the Mashhad attempt, three sources briefed on the issue; The War Zone report of January 1, 2027, read in full, quoting President Trump's Truth Social statement and the Israel Defense Forces; UK government readout of the Prime Minister's call with President Trump on January 1, 2027, read in full on gov.uk; Iranian state media reports of explosions carried by Arab News, TASS and Interfax, in Russian, and Yonhap, in Korean. The Pentagon declined to comment to The War Zone and US Central Command had not immediately responded, no casualty figures have been published, and whether the attempt on Mojtaba Khamenei succeeded is not reported, so the item is graded B."
+data_as_of: "Update of January 2, 2027: Gulf Business report of January 2, 2027, read in full, quoting the UAE Ministry of Interior statements on X; Xinhua report of January 2, 2027, read in full, carrying the IRGC statement via IRIB and local media reports from Iraq and Jordan; Seoul Economic Daily report of January 2, 2027, read in full, reporting AFP and Al Mamlaka; Yonhap breaking flashes of January 2, 2027, in Korean, were blocked to this reader on the first route and are corroborated by the Seoul Economic Daily and Gulf Business accounts. The IRGC account is a party to the conflict and is reported as its claim. Earlier sourcing: Axios reports of January 1, 2027, read in full via the estate browser route after a direct fetch was blocked, citing US and Israeli officials and, for the Mashhad attempt, three sources briefed on the issue; The War Zone report of January 1, 2027, read in full, quoting President Trump's Truth Social statement and the Israel Defense Forces; UK government readout of the Prime Minister's call with President Trump on January 1, 2027, read in full on gov.uk; Iranian state media reports of explosions carried by Arab News, TASS and Interfax, in Russian, and Yonhap, in Korean. The Pentagon declined to comment to The War Zone and US Central Command had not immediately responded, no casualty figures have been published, and whether the attempt on Mojtaba Khamenei succeeded is not reported, so the item is graded B."
 update_bump: true
 ---
 
 ## Latest
+
+Iran's retaliation widened beyond Israel early on Saturday. The United Arab Emirates' Ministry of Interior said shortly after 4 a.m. local time that its air defence systems were dealing with a missile threat, and an emergency notification told residents to take shelter in a safe building away from windows, doors and open areas, Gulf Business reported. Around ten minutes later the ministry told residents the situation was safe and that they could resume normal activities while remaining cautious; it did not specify the origin of the threat or give details of any interceptions. Explosions were heard in Dubai and residents reported seeing at least one interceptor launched, the Seoul Economic Daily reported, citing the New York Times and AFP.
+
+Jordan's armed forces were responding to missiles that had entered the country's airspace, government spokesperson Mohammad al-Momani said, adding that Jordan would not tolerate violations of its airspace, Jordanian state television reported via Yonhap and the Seoul Economic Daily. Neither the Emirates nor Jordan identified who had launched the missiles.
+
+Iran's Islamic Revolutionary Guard Corps said it had launched the first wave of missile and drone strikes against US and Israeli targets under an operation it named Fath al-Mobin, in a statement carried by the state-run IRIB news agency and reported by Xinhua. The Guards said the United States and Israel had failed to achieve their objectives and that Iran would determine how and when the war ends. Xinhua also reported explosions in Iraq, including Baghdad and Karbala, and local media reports that four sites across Iraq had been targeted, including the chief of staff headquarters of the Popular Mobilisation Forces; who was responsible for the Iraq strikes was not established in those reports.
 
 Israel attempted to assassinate Iran's Supreme Leader Mojtaba Khamenei in Mashhad, Axios reported, citing three sources briefed on the issue. Axios gave no information on whether the attempt succeeded or on Khamenei's condition, and characterised it as the second attempt in less than a year to kill Iran's supreme leader: the first, at the outset of the war, killed Mojtaba Khamenei's father. In London, Prime Minister Andy Burnham spoke to President Trump on Friday evening and pressed for all alternatives to military action to be considered, reiterated the need for Iran to engage in meaningful diplomacy, and underlined the need for restraint on all sides, the UK government said in its readout of the call.
 
