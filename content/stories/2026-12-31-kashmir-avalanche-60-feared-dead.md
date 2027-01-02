@@ -1,13 +1,13 @@
 ---
-title: "Kashmir avalanche toll rises to 72, police say, with 10 still missing"
+title: "Kashmir avalanche toll passes 80, with 10 still missing"
 date: 2026-12-31T04:42:03-05:00
-last_updated: 2027-01-01T15:41:30-05:00
+last_updated: 2027-01-02T09:41:30-05:00
 beats: ["politics"]
 regions: ["asia-pacific"]
 status: "developing"
 developing: true
-lede: "The death toll from avalanches in Indian-administered Kashmir's Gurez valley has risen to 72, police said on Friday, with 10 people still missing after rescue teams reached villages cut off by the heaviest snowfall in decades."
-why_it_matters: "The toll is now a count of recovered bodies across five villages rather than an estimate for one, and the chief minister has ordered an inquiry into an alleged delay to avalanche mitigation work, so the disaster is becoming a test of the region's preparedness as well as its rescue effort."
+lede: "The death toll from avalanches in Indian-administered Kashmir has passed 80, All India Radio said on Saturday, with 10 people still missing and 107 rescued in the Gurez and Tulail areas of Bandipora district."
+why_it_matters: "The toll has risen past the police count of 72 recovered bodies in a day, with the army now flying heavy lift aircraft into the valley, and the chief minister has ordered an inquiry into an alleged delay to avalanche mitigation work, so the disaster is becoming a test of the region's preparedness as well as its rescue effort."
 featured: false
 evidence_grade: "B"
 sources:
@@ -23,10 +23,20 @@ sources:
     publisher: "Al Jazeera"
     url: "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss"
     published: "2027-01-01"
+  - title: "Death toll in avalanches in Indian-controlled Kashmir tops 80: media"
+    publisher: "Xinhua, via NAMPA"
+    url: "https://www.nampa.org/text/23103661"
+    published: "2027-01-02"
+  - title: "Avalanches Kill 84 Across Kashmir As Army Intensifies Gurez Rescue Operations"
+    publisher: "AirNews.in"
+    url: "https://www.airnews.in/articles/52232cb17e-avalanches-kill-84-across-kashmir-as-army-intensifies-gurez-rescue-operations"
+    published: "2027-01-02"
 tags: []
-data_as_of: "Updated January 1, 2027 with Al Jazeera reporting of the Jammu and Kashmir Police statement of January 1, read in full via a syndicated copy after aljazeera.com was blocked to this reader, corroborated by Agence France-Presse reporting of the same police statement; original December 31 reporting by Reuters via SRN News. Developing item."
+data_as_of: "Updated January 2, 2027 (09:41 Toronto) with Xinhua reporting of January 2, 2027, read in full via NAMPA, citing All India Radio for a toll above 80, 10 missing and 107 rescued, and AirNews.in reporting Divisional Commissioner Anshul Garg confirming 84 deaths; the two counts differ in scope, Garg's including army personnel and snow clearance teams. Earlier updates as previously noted. Developing item."
 update_bump: true
 ---
+
+Latest: The death toll from the avalanches in the Gurez and Tulail areas of Bandipora district, about 160 kilometres north of Srinagar, has exceeded 80, All India Radio said on Saturday, with 10 people reported missing and 107 people rescued so far, Xinhua reported. AirNews.in put the confirmed toll at 84, citing Divisional Commissioner Anshul Garg, and said the toll in Gund Gul Sheikh alone had climbed to 51 after rescuers recovered four more bodies, with six villagers still missing there. The Indian Army has deployed heavy lift aircraft and specialised teams alongside the air force, the National Disaster Response Force and the Border Roads Organisation to evacuate stranded residents and restore communications, AirNews.in said.
 
 Latest: Jammu and Kashmir Police said on Friday that 72 bodies had been recovered from avalanches across the Gurez and Tulail valleys, with 10 people still missing: 47 bodies from Gund Gul Sheikh village, where eight people remain missing, 13 from Abdulahan village, six from Badogam, four from Angaikot and two from Mazgund. Police said 120 civilians had been evacuated, and Chief Minister Omar Abdullah ordered an inquiry into the alleged delay and rejection of forest clearance for avalanche mitigation work at Gund Gul Sheikh, to be completed within seven days.
 
