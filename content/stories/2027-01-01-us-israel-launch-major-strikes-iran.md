@@ -1,12 +1,12 @@
 ---
 title: "United States and Israel launch major strikes against Iran"
 date: 2027-01-01T18:41:36-05:00
-last_updated: 2027-01-01T20:41:48-05:00
+last_updated: 2027-01-01T21:43:21-05:00
 beats: ["politics"]
 regions: ["middle-east", "north-america"]
 status: "story"
-lede: "Iran's retaliation for Friday's US and Israeli strikes widened across the region early on Saturday, as the United Arab Emirates said its air defences were dealing with a missile threat and Jordan said its forces were responding to missiles that had entered its airspace."
-why_it_matters: "Missile threats reaching the Emirates and Jordan take the resumed war beyond Iran and Israel and into the airspace of Gulf and neighbouring states, raising the risk to regional energy facilities and air routes while most markets remain closed for the January 1 holiday and cannot price it until trading resumes."
+lede: "US Central Command said the resumed campaign is a resumption of last year's Operation Epic Fury and that US forces dropped a GBU-43 'Mother of All Bombs' on a Revolutionary Guard facility on an Iranian island in the opening hour, as Iran's retaliation widened to the Emirates and Jordan and the country's internet connectivity collapsed to about 8 percent of normal."
+why_it_matters: "The first use of the largest US conventional bomb in a decade, a campaign US officials say will continue for days, and retaliation reaching Gulf airspace raise the risk to regional energy facilities and shipping, while most markets remain closed for the January 1 holiday and cannot price it until trading resumes."
 featured: true
 evidence_grade: "B"
 sources:
@@ -42,12 +42,32 @@ sources:
     publisher: "Seoul Economic Daily"
     url: "https://en.sedaily.com/world/2027/01/02/uae-detects-missile-threat-jordan-says-it-is-responding-to"
     published: "2027-01-02"
+  - title: "US, Israel Launch Large-Scale Airstrikes Against Iran"
+    publisher: "Air & Space Forces Magazine"
+    url: "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/"
+    published: "2027-01-02"
+  - title: "U.S. drops 'Mother of All Bombs' on Iran, official says"
+    publisher: "Axios"
+    url: "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130"
+    published: "2027-01-02"
+  - title: "Iran plunges into near-total internet blackout amid US-Israeli strikes"
+    publisher: "Azernews, reporting NetBlocks"
+    url: "https://www.azernews.az/region/270275.html"
+    published: "2027-01-02"
 tags: []
-data_as_of: "Update of January 2, 2027: Gulf Business report of January 2, 2027, read in full, quoting the UAE Ministry of Interior statements on X; Xinhua report of January 2, 2027, read in full, carrying the IRGC statement via IRIB and local media reports from Iraq and Jordan; Seoul Economic Daily report of January 2, 2027, read in full, reporting AFP and Al Mamlaka; Yonhap breaking flashes of January 2, 2027, in Korean, were blocked to this reader on the first route and are corroborated by the Seoul Economic Daily and Gulf Business accounts. The IRGC account is a party to the conflict and is reported as its claim. Earlier sourcing: Axios reports of January 1, 2027, read in full via the estate browser route after a direct fetch was blocked, citing US and Israeli officials and, for the Mashhad attempt, three sources briefed on the issue; The War Zone report of January 1, 2027, read in full, quoting President Trump's Truth Social statement and the Israel Defense Forces; UK government readout of the Prime Minister's call with President Trump on January 1, 2027, read in full on gov.uk; Iranian state media reports of explosions carried by Arab News, TASS and Interfax, in Russian, and Yonhap, in Korean. The Pentagon declined to comment to The War Zone and US Central Command had not immediately responded, no casualty figures have been published, and whether the attempt on Mojtaba Khamenei succeeded is not reported, so the item is graded B."
+data_as_of: "Update of January 2, 2027 (21:43 Toronto): Air & Space Forces Magazine report of January 2, 2027, read in full, quoting a US official on the MC-130 MOAB drop and US Central Command statements on X on the resumption of Operation Epic Fury and the island target; the Axios report of January 2, 2027 on the MOAB was blocked to this reader on the direct route and its account is corroborated by the Air & Space Forces report. Azernews report of January 2, 2027, reporting the NetBlocks monitor, read via search copy; an independent host check (BlackoutMap) put answering Iranian hosts below 40 percent by 23:30 UTC on January 1, and no cause for the connectivity collapse has been confirmed. The fentanyl and assassination campaign claims are President Trump's stated justifications, reported as his claims, not as verified facts. Earlier update of January 2, 2027: Gulf Business report of January 2, 2027, read in full, quoting the UAE Ministry of Interior statements on X; Xinhua report of January 2, 2027, read in full, carrying the IRGC statement via IRIB and local media reports from Iraq and Jordan; Seoul Economic Daily report of January 2, 2027, read in full, reporting AFP and Al Mamlaka; Yonhap breaking flashes of January 2, 2027, in Korean, were blocked to this reader on the first route and are corroborated by the Seoul Economic Daily and Gulf Business accounts. The IRGC account is a party to the conflict and is reported as its claim. Earlier sourcing: Axios reports of January 1, 2027, read in full via the estate browser route after a direct fetch was blocked, citing US and Israeli officials and, for the Mashhad attempt, three sources briefed on the issue; The War Zone report of January 1, 2027, read in full, quoting President Trump's Truth Social statement and the Israel Defense Forces; UK government readout of the Prime Minister's call with President Trump on January 1, 2027, read in full on gov.uk; Iranian state media reports of explosions carried by Arab News, TASS and Interfax, in Russian, and Yonhap, in Korean. The Pentagon declined to comment to The War Zone and US Central Command had not immediately responded, no casualty figures have been published, and whether the attempt on Mojtaba Khamenei succeeded is not reported, so the item is graded B."
 update_bump: true
 ---
 
 ## Latest
+
+US Central Command said the campaign is a resumption of Operation Epic Fury, last year's air campaign against Iran, and that during the initial hour US forces dropped a GBU-43 Massive Ordnance Air Blast munition, known as the "Mother of All Bombs", on an Iranian island used by the Islamic Revolutionary Guard Corps to threaten regional neighbours and commercial shipping transiting the area. An Air Force MC-130 dropped the bomb, a US official told Air & Space Forces Magazine. Axios reported it was the first use of the bomb in a decade. B-1B Lancer bombers also took part in the strikes after taking off from the United States, according to people familiar with the matter, and the strikes are expected to continue in the coming days, according to lawmakers briefed by Trump administration officials.
+
+In his social media post announcing the attack, President Trump cited a long list of reasons for resuming hostilities, including an alleged Iranian chemical weapons programme that he said included plans to disperse aerosolized fentanyl over large population centres, Air & Space Forces Magazine reported. Trump also said Iran was planning an assassination campaign against US officials, Arab News and Yonhap reported. Those are the president's stated justifications, reported as his claims; no evidence for them has been published.
+
+Iran's internet connectivity collapsed as the strikes continued. The monitor NetBlocks reported a near-total internet blackout, with national connectivity at about 8 percent of normal levels, Azernews reported. No cause for the collapse has been confirmed, and the blackout leaves most Iranians cut off from the outside world while the campaign continues.
+
+Democrats, who take control of both the House and Senate on January 3, expressed scepticism about the operation. Incoming House Speaker Hakeem Jeffries said his party would deploy every tool available to stop the war, and Senator Jack Reed, the incoming Armed Services Committee chairman, said the administration had declined to make a case to the American people or present evidence of a threat, Air & Space Forces Magazine reported. House Democrats said they would introduce articles of impeachment against Trump on Sunday over the strikes, The Hill and Arab News reported.
 
 Iran's retaliation widened beyond Israel early on Saturday. The United Arab Emirates' Ministry of Interior said shortly after 4 a.m. local time that its air defence systems were dealing with a missile threat, and an emergency notification told residents to take shelter in a safe building away from windows, doors and open areas, Gulf Business reported. Around ten minutes later the ministry told residents the situation was safe and that they could resume normal activities while remaining cautious; it did not specify the origin of the threat or give details of any interceptions. Explosions were heard in Dubai and residents reported seeing at least one interceptor launched, the Seoul Economic Daily reported, citing the New York Times and AFP.
 
